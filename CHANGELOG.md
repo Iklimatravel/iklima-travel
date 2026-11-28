@@ -1,4 +1,20 @@
+# GPT continuation 28.11.2026
+
+R1-R3: response-relative full retry_after; effective recipient readiness and pending recovery; ISO leap-day parsing. Added 12 regression tests: full suite 81/81; original repro 0/6; external 9/9 and 14/14; build OK. UI preview blocked by localhost timeout. No production or intake changes. See docs/GPT_CONTINUATION_2026-11-28.md.
+
 # CHANGELOG
+
+## 28.11.2026 — Claude, исправления по аудиту ChatGPT
+- A1 гонка alarm, A2 регистрация менеджера без KV, A4 телефон в разных форматах (b8f1bb0); A3 повторное согласие (5cc8ce0); A5 RU-подпись, пустой каталог, имена событий (64fd720); A6 год тура от даты каталога, dep, безопасный --fix (66ec4d7); тесты и repro GPT (4634d19).
+- npm test 58/58; audit repro 0/6; сборка OK. Production не менялся.
+
+## 28.11.2026 — Claude, ночной этап
+- claude-dev синхронизирован с gpt-dev@2c888c5 (код ChatGPT — основа): коммиты 6149b06, 574c35f, 5a686f7, 1329ac9. Прежний тест Claude — api/test/claude-handoff.test.mjs.
+- scripts/check-tours.mjs + scripts/check-tours.test.mjs (213dddb): проверка каталога перед публикацией; package.json: check:tours, тесты каталога в npm test.
+- Тесты: регрессия GPT 28/28 в песочнице + 29-й эквивалентно в браузере; каталог 10/10; сборка совпала байт-в-байт (в браузере).
+- Рабочий tours.json проверен: ошибок и истёкших нет → production не менялся.
+- Cloudflare: Turnstile-виджет iklimatravel-site (Managed), sitekey в PROJECT_STATUS.md. API и флаги не трогались. Домен pending.
+- Не проверено: node build.mjs в песочнице целиком, папки ноутбука, деплой загрузкой, Lighthouse. Подробности и откат — PROJECT_STATUS.md.
 
 ## 28.11.2026 — передача проекта
 
@@ -27,10 +43,3 @@
 - В AGENTS.md/CLAUDE.md записано чтение обеих передач, checkpoint после этапа и коммит HANDOFF: до исчерпания лимита.
 - Зафиксирован сообщённый владельцем порядок Telegram-запуска после технического аудита при незавершённой правовой проверке.
 - Функциональные исходники и флаги не менялись; повтор тестов не требовался.
-
-
-## 28.11.2026 — независимый аудит Claude
-- Проверен claude-dev@422e924, добавлены docs/AUDIT_2026-11-28.md и api/test/audit-review.repro.mjs.
-- Пять целевых воспроизведений обнаружили дефекты; шестое отдельно показывает правило года (не полный запуск каталога). Exit 1 ожидается до исправлений.
-- Подтверждены Secret имена, отсутствие bindings и Hello World на API health; только чтение.
-- Runtime-код и production не изменялись. Следующий шаг — исправления Claude и повторная проверка.
