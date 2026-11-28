@@ -1,41 +1,33 @@
-# Local secrets
+# Secrets and local runtime settings
 .env
 .env.*
 !.env.example
-!.env.sample
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
 *.pem
 *.key
 
-# Dependencies
+# Dependencies, build outputs and local Cloudflare data
 node_modules/
-
-# Generated build output and caches
 dist/
 build/
-.next/
-out/
-.nuxt/
-.output/
+.wrangler/
 .cache/
-.parcel-cache/
 coverage/
-
-# Logs and temporary files
 *.log
 *.tmp
 *.temp
-*.swp
-*.swo
 *~
 
-# Local hosting state
-.wrangler/
-.vercel/
-.netlify/
-
-# Operating system and editor files
+# OS / editor files
 .DS_Store
 Thumbs.db
 Desktop.ini
 .vscode/
 .idea/
+
+# Backups, client exports and local reports must not enter source control
+*-backup-*.zip
+private/
+client-data/
