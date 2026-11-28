@@ -10,7 +10,7 @@
     "api/test/regression.test.mjs": "17de786cad32420ccd3cd3b1517c3f0ec8da6f1af74c5a67833834c1077cfba0",
     "api/test/test.mjs": "1c79f27d0b317f143a8acc4a41641ac3a9f856db1c886350dc6d1d02049d45c9",
     "build.mjs": "f20fca5a8aa35063bc19b880b63c08952fd230c63d7fce82dc59e951352d0e17",
-    "CHANGELOG.md": "3119fcbc36c764ff7620be68914a6f8c4f6b363ba1c70f20eaed36919b9c9ecb",
+    "CHANGELOG.md": "5ad0fc0809351cfce79c241d8598b683073930d85dce3ab0f4487abdcfd28843",
     "CLAUDE.md": "3b9d3d566a625a120491b13102336b84ade64f4ff6c30137fb3a2568032857cb",
     "GPT_DELIVERY.md": "b4d00ec471e7fd60eb64e11ee8ce08020e5ca9da1ccde32c1ecfb5b62cd8ca59",
     "HANDOFF.md": "bf26cd45c31b81c2b8a904274a851490046a46f910647871c26ea45890378d7f",
@@ -30,6 +30,8 @@
     "TASKS.md": "1e288aca42142cbaa3f865d76eefea597ec2d37b2f0e4f560f03dad6297aef56",
     "tours.json": "d1020f00446b06121afc41d6c384591e8fa072ea4f5ce180b770522fe38c3e4e",
     "wrangler.api.jsonc": "20b38690efe0944e5e318d7d792d2d7bd98a6f2ac71e6ac8908166546ee8ccba",
-    "wrangler.jsonc": "c362ca18516f2a01942c01f66c80581aa39b3c561fec38c254da206063ab22c1"
+    "wrangler.jsonc": "c362ca18516f2a01942c01f66c80581aa39b3c561fec38c254da206063ab22c1",
+    "api/test/audit-review.repro.mjs": "8b02d30ebc97c1d9fb093911bfd7c2687b77c1bca3423d3818b06c4394ea7ba1",
+    "docs/AUDIT_2026-11-28.md": "2e7b62017a5ed94472fe85187e95a75a99037ca3e394a43d1962d34e0955ea53"
   }
 }
