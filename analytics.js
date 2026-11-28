@@ -24,7 +24,7 @@
     if(window.gtag)gtag('event',name,safe);
     if(window.fbq)fbq('track',({view_tour:'ViewContent',select_tour:'ViewContent',search_tour:'Search',click_telegram:'Contact',click_phone:'Contact',generate_lead:'Lead'})[name],safe);
   };
-  window.IKLIMA_ANALYTICS={setConsent(value){consent=value===true;if(consent)load();else{if(window.gtag)gtag('consent','update',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});if(window.fbq)fbq('consent','revoke');}}};
+  window.IKLIMA_ANALYTICS={setConsent(value){consent=value===true;if(consent){if(loaded){if(window.gtag)gtag('consent','update',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});if(window.fbq)fbq('consent','grant');}else load();}else{if(window.gtag)gtag('consent','update',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});if(window.fbq)fbq('consent','revoke');}}};
   // IDs are intentionally empty. Before activation provide an approved opt-in UI
   // calling setConsent(true/false), and review provider automatic URL collection.
 })();
