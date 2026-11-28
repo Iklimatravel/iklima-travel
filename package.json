@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node --test api/test/regression.test.mjs api/test/analytics.test.mjs api/test/reaudit.test.mjs api/test/third-review.test.mjs scripts/check-tours.test.mjs",
+    "test": "node --test api/test/regression.test.mjs api/test/analytics.test.mjs api/test/reaudit.test.mjs api/test/third-review.test.mjs scripts/check-tours.test.mjs scripts/translations.test.mjs",
     "audit": "node api/test/audit-review.repro.mjs",
     "check:tours": "node scripts/check-tours.mjs tours.json",
     "check:tours:live": "node scripts/check-tours.mjs tours.json --live"
