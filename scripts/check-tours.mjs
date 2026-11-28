@@ -66,7 +66,7 @@ export function parseDeparture(text, ref) {
 const isObj = v => v && typeof v === 'object' && !Array.isArray(v);
 const nonEmpty = v => typeof v === 'string' && v.trim() !== '';
 
-const parseUpdated = s => { const m = /^(\d{2})\.(\d{2})\.(\d{4})$/.exec(s || ''); if (!m) return null; const d = new Date(Date.UTC(+m[3], +m[2] - 1, +m[1])); return d.getUTCDate() === +m[1] ? d : null; };
+const parseUpdated = s => { const m = /^(\d{2})\.(\d{2})\.(\d{4})$/.exec(s || ''); if (!m) return null; const d = new Date(Date.UTC(+m[3], +m[2] - 1, +m[1])); return d.getUTCDate() === +m[1] && d.getUTCMonth() === +m[2] - 1 ? d : null; };
 
 export function checkCatalog(data, today = todayTashkent(), { live = false } = {}) {
   const errors = [], warns = [], expired = [];
@@ -128,7 +128,8 @@ export function checkCatalog(data, today = todayTashkent(), { live = false } = {
         if (isNaN(iso) || fmt(iso) !== t.dep) E(`dep="${t.dep}" — несуществующая дата`);
         else {
           if (!dep.error && (dep.date.getUTCDate() !== iso.getUTCDate() || dep.date.getUTCMonth() !== iso.getUTCMonth())) E(`dep=${t.dep} не совпадает с датой в тексте d.ru`);
-          dep = { date: iso, yearGuessed: false };
+          else if (!dep.error && !dep.yearGuessed && dep.date.getUTCFullYear() !== iso.getUTCFullYear()) E(`dep=${t.dep}: год не совпадает с годом в тексте d.ru (${dep.date.getUTCFullYear()})`);
+          if (!dep.error) dep = { date: iso, yearGuessed: false };
         }
       } else if (!dep.error && dep.yearGuessed) W(`год вылета выведен из даты каталога (${fmt(dep.date)}) — добавьте поле dep: "ГГГГ-ММ-ДД"`);
       if (dep.error) E(`d.ru: ${dep.error}`);
