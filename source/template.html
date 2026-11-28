@@ -17,15 +17,11 @@
 <meta name="theme-color" content="#31564c">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"IKLIMA TRAVEL","legalName":"ООО «IKLIMA»","url":"https://iklimatravel.uz/","email":"iklimatravel@gmail.com","telephone":["+998919777717","+998333797777"],"address":{"@type":"PostalAddress","streetAddress":"ул. Ашхабад 1/3, магазин №6","addressLocality":"Бухара","addressCountry":"UZ"},"openingHours":"Mo-Su 10:00-20:00","foundingDate":"2020","sameAs":["https://t.me/iklimatravel","https://instagram.com/iklimatravel"]}</script>
 <script>
-/* Аналитика: впишите ID, чтобы включить. Пока пусто — ничего не загружается. */
-window.SITE={ga4:'',pixel:''};
+window.SITE={ga4:'',pixel:'',api:'',turnstile:''};
+window.track=function(){};
 if(location.hostname==='www.iklimatravel.uz'){location.replace('https://iklimatravel.uz'+location.pathname+location.search+location.hash)}
-(function(){var S=window.SITE;
- if(S.ga4){var g=document.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id='+S.ga4;document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',S.ga4);}
- if(S.pixel){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',S.pixel);fbq('track','PageView');}
- window.track=function(name,params){try{if(window.gtag)gtag('event',name,params||{});if(window.fbq)fbq('track',name==='generate_lead'?'Lead':'Contact',params||{});}catch(e){}};
-})();
 </script>
+<script src="/analytics.js" defer></script>
 <link rel="icon" href="data:image/jpeg;base64,__MARK__">
 <style>
 :root{--ink:#253b37;--muted:#64746c;--gold:#a27c40;--gold2:#b18a4b;--paper:#faf8f3;--line:#e6e0d5;--green:#31564c;--deep:#26483f;--hot:#b4472b;--shadow:0 16px 45px #263d3520;--serif:Georgia,"Times New Roman",serif}
@@ -120,6 +116,13 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
 textarea{min-height:90px;resize:vertical}
 .fnote{grid-column:1/-1;font-size:12px;color:var(--muted);margin:0}
 .fnote.err{color:var(--hot)}
+.check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400;color:var(--muted);font-size:13px}
+.check input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px;accent-color:var(--green)}
+.tourpick{background:#eef3ee;border:1px solid #cfdccf;border-radius:6px;padding:10px 12px;font-size:14px}
+.linkbtn{background:none;border:0;font-size:18px;cursor:pointer;color:var(--muted);padding:0 6px}
+.okbox{background:#eef3ee;border:1px solid #b9cdbd;border-radius:8px;padding:18px;font-size:15px}
+.okbox.err{background:#fbefea;border-color:#e6c2b5}
+.okbox .btn{margin:10px 8px 0 0;min-height:40px;padding:8px 14px;font-size:13px}
 .contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .cbox{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px}
 .cbox .k{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
@@ -187,7 +190,7 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
   <form class="searchbox" id="search" onsubmit="return false">
     <div class="sgrid">
       <label><span data-i="s_where">Куда хотите?</span><select name="dest" id="sDest"></select></label>
-      <label><span data-i="s_from">Город вылета</span><select name="from"><option>Ташкент</option><option>Самарканд</option><option>Бухара</option><option value="any" data-i="s_any">Любой</option></select></label>
+      <label><span data-i="s_from">Город вылета</span><select name="from"><option value="tashkent" data-i="city_tashkent">Ташкент</option><option value="samarkand" data-i="city_samarkand">Самарканд</option><option value="bukhara" data-i="city_bukhara">Бухара</option><option value="any" data-i="s_any">Любой</option></select></label>
       <label><span data-i="s_date">Дата вылета</span><input type="date" name="date"></label>
       <label><span data-i="s_ad">Взрослые</span><input type="number" name="ad" min="1" max="9" value="2"></label>
       <label><span data-i="s_ch">Дети</span><input type="number" name="ch" min="0" max="6" value="0"></label>
@@ -240,20 +243,25 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
       <li data-i="r3" data-html><b>Ежедневно 10:00–20:00</b>, Бухара и онлайн</li>
     </ul>
   </div>
-  <form class="form" id="f" onsubmit="return false">
-    <label><span data-i="l_name">Имя</span><input name="name" autocomplete="name"></label>
-    <label><span data-i="l_phone">Телефон</span><input name="phone" type="tel" placeholder="+998" autocomplete="tel"></label>
-    <label><span data-i="l_dest">Направление</span><input name="dest" id="fDest"></label>
-    <label><span data-i="l_dates">Даты поездки</span><input name="dates" data-ph="ph_dates" placeholder="напр. 10–20 января"></label>
-    <label><span data-i="l_people">Туристы</span><input name="people" data-ph="ph_people" placeholder="2 взрослых, 1 ребёнок 5 лет"></label>
-    <label><span data-i="l_budget">Бюджет, $</span><input name="budget" data-ph="ph_budget" placeholder="напр. до 2000 $"></label>
-    <label class="full"><span data-i="l_wish">Пожелания</span><textarea name="wish" data-ph="ph_wish" placeholder="всё включено, первая линия, аквапарк…"></textarea></label>
+  <form class="form" id="f" novalidate>
+    <div class="full tourpick" id="tourPick" hidden><span data-i="l_tour">Выбранный тур</span>: <b id="tourName"></b> <button type="button" class="linkbtn" id="tourClear" aria-label="×">×</button></div>
+    <label><span data-i="l_name">Имя</span><input name="name" autocomplete="name" required maxlength="80"></label>
+    <label><span data-i="l_phone">Телефон</span><input name="phone" type="tel" placeholder="+998" autocomplete="tel" required maxlength="32"></label>
+    <label><span data-i="l_dest">Направление</span><input name="dest" id="fDest" maxlength="80"></label>
+    <label><span data-i="l_dates">Даты поездки</span><input name="dates" data-ph="ph_dates" placeholder="напр. 10–20 января" maxlength="80"></label>
+    <label><span data-i="l_people">Туристы</span><input name="people" data-ph="ph_people" placeholder="2 взрослых, 1 ребёнок 5 лет" maxlength="120"></label>
+    <label><span data-i="l_budget">Бюджет, $</span><input name="budget" data-ph="ph_budget" placeholder="напр. до 2000 $" maxlength="60"></label>
+    <label class="full"><span data-i="l_handle">Telegram для ответа (необязательно)</span><input name="handle" placeholder="@username" maxlength="64"></label>
+    <label class="full"><span data-i="l_wish">Пожелания</span><textarea name="wish" data-ph="ph_wish" placeholder="всё включено, первая линия, аквапарк…" maxlength="1000"></textarea></label>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <label class="full check"><input type="checkbox" name="consent" required><span><span data-i="consent2">Я согласен(на) на обработку персональных данных в соответствии с</span> <a href="/privacy.html" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:underline" data-i="privacy">политикой конфиденциальности</a></span></label>
+    <div class="full" id="ts"></div>
     <div class="full" style="display:flex;gap:10px;flex-wrap:wrap">
-      <button class="btn" type="button" id="sendTg"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5l18.5-7.1c.9-.3 1.6.2 1.4 1.2z"/></svg><span data-i="send_tg">Отправить заявку в Telegram</span></button>
+      <button class="btn" type="submit" id="sendBtn"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5l18.5-7.1c.9-.3 1.6.2 1.4 1.2z"/></svg><span id="sendLbl" data-i="send_api">Отправить заявку</span></button>
       <a class="btn light" href="tel:+998919777717" data-i="call">Позвонить</a>
     </div>
-    <p class="fnote" id="fnote" data-i="f_note">Данные не сохраняются на сайте — заявка уходит прямо в наш Telegram.</p>
-    <p class="fnote"><span data-i="consent">Отправляя заявку, вы соглашаетесь с</span> <a href="/privacy.html" style="color:var(--gold);text-decoration:underline" data-i="privacy">политикой конфиденциальности</a></p>
+    <p class="fnote" id="fnote" data-i="f_note2">Менеджер ответит в течение часа в рабочее время (10:00–20:00).</p>
+    <div class="full okbox" id="okBox" hidden></div>
   </form>
 </div></section>
 
@@ -262,7 +270,7 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
   <div class="contacts">
     <div class="cbox"><div class="k" data-i="k_ph">Телефоны</div><div class="v"><a href="tel:+998919777717">+998 91 977 77 17</a><br><a href="tel:+998333797777">+998 33 379 77 77</a></div></div>
     <div class="cbox"><div class="k" data-i="k_ad">Адрес и часы работы</div><div class="v" data-i="addr" data-html>Бухара, ул. Ашхабад 1/3, магазин №6<br>Ежедневно 10:00–20:00</div><p style="margin:12px 0 0"><a class="btn light" style="min-height:40px;padding:8px 14px;font-size:13px" href="https://www.google.com/maps/search/?api=1&query=Iklima+Travel+Bukhara" target="_blank" rel="noopener" data-i="map">Открыть на карте</a></p></div>
-    <div class="cbox"><div class="k" data-i="k_so">Telegram и Instagram</div><div class="v"><a href="https://t.me/iklimatravelvip" target="_blank" rel="noopener">Менеджер · @iklimatravelvip</a><br><a href="https://t.me/iklimatravel" target="_blank" rel="noopener">Канал с турами · @iklimatravel</a><br><a href="https://instagram.com/iklimatravel" target="_blank" rel="noopener">Instagram · @iklimatravel</a></div></div>
+    <div class="cbox"><div class="k" data-i="k_so">Telegram и Instagram</div><div class="v"><a href="https://t.me/iklimatravelvip" target="_blank" rel="noopener"><span data-i="manager_link">Менеджер · @iklimatravelvip</span></a><br><a href="https://t.me/iklimatravel" target="_blank" rel="noopener"><span data-i="channel_link">Канал с турами · @iklimatravel</span></a><br><a href="https://instagram.com/iklimatravel" target="_blank" rel="noopener">Instagram · @iklimatravel</a></div></div>
   </div>
   <div class="cta" style="margin-top:44px"><div><h2 data-i="cta_t">Пора отправиться в путь</h2><p data-i="cta_p">Расскажите о мечте — поможем превратить её в маршрут.</p></div><a class="btn gold" href="https://t.me/iklimatravelvip" target="_blank" rel="noopener" data-i="cta_b">Написать в Telegram</a></div>
 </div></section>
@@ -291,7 +299,7 @@ a_eye:"Biz haqimizda",a_t:"Buxorodagi oilaviy agentlik",a_p1:"Iklima Travel 2020
 r_eye:"Tur tanlash",r_t:"Ariza qoldiring — turni bepul tanlab beramiz",r_p:"Formani to'ldiring va bir bosishda Telegramga yuboring — ish vaqtida bir soat ichida javob beramiz.",r1:"<b>Bepul:</b> tanlov va maslahat",r2:"<b>Narxlar dollarda</b> — yashirin to'lovlarsiz",r3:"<b>Har kuni 10:00–20:00</b>, Buxoro va onlayn",
 l_name:"Ism",l_phone:"Telefon",l_dest:"Yo'nalish",l_dates:"Safar sanalari",l_people:"Sayyohlar",l_budget:"Byudjet, $",l_wish:"Istaklar",ph_dates:"masalan, 10–20 yanvar",ph_people:"2 kattalar, 1 bola 5 yosh",ph_budget:"masalan, 2000 $ gacha",ph_wish:"hammasi kiritilgan, birinchi qator, akvapark…",
 send_tg:"Arizani Telegramga yuborish",call:"Qo'ng'iroq qilish",f_note:"Ma'lumotlar saytda saqlanmaydi — ariza to'g'ridan-to'g'ri Telegramimizga boradi.",
-c_eye:"Aloqa",c_t:"Sizni Buxoroda va onlayn kutamiz",k_ph:"Telefonlar",k_ad:"Manzil va ish vaqti",addr:"Buxoro, Ashxobod ko'chasi 1/3, 6-do'kon<br>Har kuni 10:00–20:00",map:"Xaritada ochish",k_so:"Telegram va Instagram",cta_t:"Yo'lga chiqish vaqti keldi",cta_p:"Orzuingizni ayting — uni marshrutga aylantiramiz.",cta_b:"Telegramga yozish",foot:"O'zbekistondan butun dunyo bo'ylab turlar",photos:"Rasmlar: Unsplash",consent:"Arizani yuborish orqali siz",privacy:"maxfiylik siyosatiga rozilik bildirasiz",privacy_f:"Maxfiylik siyosati",
+c_eye:"Aloqa",c_t:"Sizni Buxoroda va onlayn kutamiz",k_ph:"Telefonlar",k_ad:"Manzil va ish vaqti",addr:"Buxoro, Ashxobod ko'chasi 1/3, 6-do'kon<br>Har kuni 10:00–20:00",map:"Xaritada ochish",k_so:"Telegram va Instagram",cta_t:"Yo'lga chiqish vaqti keldi",cta_p:"Orzuingizni ayting — uni marshrutga aylantiramiz.",cta_b:"Telegramga yozish",foot:"O'zbekistondan butun dunyo bo'ylab turlar",photos:"Rasmlar: Unsplash",consent:"Arizani yuborish orqali siz",consent2:"Shaxsiy ma'lumotlarimni qayta ishlashga roziman:",l_tour:"Tanlangan tur",l_handle:"Javob uchun Telegram (ixtiyoriy)",send_api:"Arizani yuborish",f_note2:"Menejer ish vaqtida (10:00–20:00) bir soat ichida javob beradi.",sending:"Yuborilmoqda…",ok_t:"Rahmat! Arizangiz qabul qilindi",ok_p:"Raqam: {id}. Menejer tez orada siz bilan bog'lanadi.",err_t:"Arizani yuborib bo'lmadi",err_p:"Iltimos, bizga to'g'ridan-to'g'ri Telegram yoki telefon orqali yozing — ma'lumotlaringiz tayyor.",err_captcha:"Iltimos, robot emasligingizni tasdiqlang.",need_consent:"Iltimos, ma'lumotlarni qayta ishlashga rozilik bering.",write_tg:"Telegramga yozish",privacy:"maxfiylik siyosatiga rozilik bildirasiz",privacy_f:"Maxfiylik siyosati",
 want:"Shu turni xohlayman",ask:"Narxini bilish",all:"Barchasi",msg:"Assalomu alaykum! Saytdan ariza",want_msg:"Assalomu alaykum! Shu tur qiziqtiradi",ask_msg:"Assalomu alaykum! Turlar narxi qiziqtiradi",m_name:"Ism",m_phone:"Telefon",m_dest:"Yo'nalish",m_dates:"Sanalar",m_people:"Sayyohlar",m_budget:"Byudjet",m_wish:"Istaklar",m_from:"Uchish",m_date:"Sana",need:"Iltimos, ism va telefonni kiriting",anyc:"Istalgan yo'nalish",adults:"katta",kids:"bola",nights:"kecha"},
 en:{n_tours:"Hot deals",n_dest:"Destinations",n_about:"About us",n_req:"Find a tour",n_cont:"Contacts",
 h_eye:"Travel with taste · Bukhara · since 2020",h_t:"A world <em>worth discovering.</em>",h_p:"We compare tours from 20+ Uzbek tour operators and pick hotels your family will love. Flights from Tashkent and Samarkand.",h_b1:"See hot deals",h_b2:"Find a tour",
@@ -303,24 +311,25 @@ a_eye:"About us",a_t:"A family agency from Bukhara",a_p1:"Iklima Travel has been
 r_eye:"Tour selection",r_t:"Leave a request — we'll find your tour for free",r_p:"Fill in the form and send it to us on Telegram in one tap — we reply within an hour during working hours.",r1:"<b>Free:</b> selection and advice",r2:"<b>Prices in USD</b> — no hidden fees",r3:"<b>Daily 10:00–20:00</b>, Bukhara and online",
 l_name:"Name",l_phone:"Phone",l_dest:"Destination",l_dates:"Travel dates",l_people:"Travellers",l_budget:"Budget, $",l_wish:"Wishes",ph_dates:"e.g. 10–20 January",ph_people:"2 adults, 1 child aged 5",ph_budget:"e.g. up to $2000",ph_wish:"all inclusive, beachfront, aquapark…",
 send_tg:"Send request via Telegram",call:"Call us",f_note:"Nothing is stored on this site — your request goes straight to our Telegram.",
-c_eye:"Contacts",c_t:"Visit us in Bukhara or message us online",k_ph:"Phones",k_ad:"Address & hours",addr:"Bukhara, Ashkhabad street 1/3, shop No. 6<br>Daily 10:00–20:00",map:"Open on the map",k_so:"Telegram & Instagram",cta_t:"Time to set off",cta_p:"Tell us your dream — we'll turn it into a route.",cta_b:"Message us on Telegram",foot:"Tours from Uzbekistan worldwide",photos:"Photos: Unsplash",consent:"By sending a request you agree to our",privacy:"privacy policy",privacy_f:"Privacy policy",
+c_eye:"Contacts",c_t:"Visit us in Bukhara or message us online",k_ph:"Phones",k_ad:"Address & hours",addr:"Bukhara, Ashkhabad street 1/3, shop No. 6<br>Daily 10:00–20:00",map:"Open on the map",k_so:"Telegram & Instagram",cta_t:"Time to set off",cta_p:"Tell us your dream — we'll turn it into a route.",cta_b:"Message us on Telegram",foot:"Tours from Uzbekistan worldwide",photos:"Photos: Unsplash",consent:"By sending a request you agree to our",consent2:"I agree to the processing of my personal data under the",l_tour:"Selected tour",l_handle:"Telegram for reply (optional)",send_api:"Send request",f_note2:"A manager will reply within an hour during working hours (10:00–20:00).",sending:"Sending…",ok_t:"Thank you! Your request has been received",ok_p:"Number: {id}. A manager will contact you shortly.",err_t:"Could not send the request",err_p:"Please message us directly on Telegram or call — your details are ready.",err_captcha:"Please confirm you are not a robot.",need_consent:"Please agree to the processing of personal data.",write_tg:"Message on Telegram",privacy:"privacy policy",privacy_f:"Privacy policy",
 want:"I want this tour",ask:"Get prices",all:"All",msg:"Hello! Request from the website",want_msg:"Hello! I'm interested in this tour",ask_msg:"Hello! I'd like prices for",m_name:"Name",m_phone:"Phone",m_dest:"Destination",m_dates:"Dates",m_people:"Travellers",m_budget:"Budget",m_wish:"Wishes",m_from:"From",m_date:"Date",need:"Please enter your name and phone",anyc:"Any destination",adults:"adults",kids:"children",nights:"nights"},
-ru:{want:"Хочу этот тур",ask:"Узнать цены",all:"Все",msg:"Здравствуйте! Заявка с сайта",want_msg:"Здравствуйте! Интересует тур",ask_msg:"Здравствуйте! Интересуют цены на туры:",m_name:"Имя",m_phone:"Телефон",m_dest:"Направление",m_dates:"Даты",m_people:"Туристы",m_budget:"Бюджет",m_wish:"Пожелания",m_from:"Вылет",m_date:"Дата",need:"Пожалуйста, укажите имя и телефон",anyc:"Любое направление",adults:"взр.",kids:"дет.",nights:"ночей"}
+ru:{want:"Хочу этот тур",sending:"Отправляем…",ok_t:"Спасибо! Заявка принята",ok_p:"Номер: {id}. Менеджер скоро свяжется с вами.",err_t:"Не удалось отправить заявку",err_p:"Пожалуйста, напишите нам напрямую в Telegram или позвоните — ваши данные уже подставлены.",err_captcha:"Пожалуйста, подтвердите, что вы не робот.",need_consent:"Пожалуйста, дайте согласие на обработку данных.",write_tg:"Написать в Telegram",ask:"Узнать цены",all:"Все",msg:"Здравствуйте! Заявка с сайта",want_msg:"Здравствуйте! Интересует тур",ask_msg:"Здравствуйте! Интересуют цены на туры:",m_name:"Имя",m_phone:"Телефон",m_dest:"Направление",m_dates:"Даты",m_people:"Туристы",m_budget:"Бюджет",m_wish:"Пожелания",m_from:"Вылет",m_date:"Дата",need:"Пожалуйста, укажите имя и телефон",anyc:"Любое направление",adults:"взр.",kids:"дет.",nights:"ночей"}
 };
 document.querySelectorAll('[data-i]').forEach(e=>{T.ru[e.dataset.i]=e.hasAttribute('data-html')?e.innerHTML:e.textContent});
 document.querySelectorAll('[data-ph]').forEach(e=>{T.ru[e.dataset.ph]=e.placeholder});
 
+
+Object.assign(T.ru,{city_tashkent:'Ташкент',city_samarkand:'Самарканд',city_bukhara:'Бухара',meta_title:'IKLIMA TRAVEL — туры из Узбекистана · Бухара',menu:'Меню',manager_link:'Менеджер · @iklimatravelvip',channel_link:'Канал с турами · @iklimatravel'});
+Object.assign(T.uz,{city_tashkent:'Toshkent',city_samarkand:'Samarqand',city_bukhara:'Buxoro',meta_title:'IKLIMA TRAVEL — O‘zbekistondan turlar · Buxoro',menu:'Menyu',manager_link:'Menejer · @iklimatravelvip',channel_link:'Turlar kanali · @iklimatravel'});
+Object.assign(T.en,{city_tashkent:'Tashkent',city_samarkand:'Samarkand',city_bukhara:'Bukhara',meta_title:'IKLIMA TRAVEL — Tours from Uzbekistan · Bukhara',menu:'Menu',manager_link:'Manager · @iklimatravelvip',channel_link:'Tour channel · @iklimatravel'});
+T.ru.s_note='Покажем опубликованные предложения по направлению. Даты, город вылета и состав туристов уточнит менеджер.';
+T.uz.s_note='Yo‘nalish bo‘yicha e’lon qilingan takliflarni ko‘rsatamiz. Sanalar, uchish shahri va sayyohlar tarkibini menejer aniqlashtiradi.';
+T.en.s_note='We show published offers for the destination. A manager will confirm dates, departure city and travellers.';
+
 const C={uae:{ru:"ОАЭ",uz:"BAA",en:"UAE"},egypt:{ru:"Египет",uz:"Misr",en:"Egypt"},maldives:{ru:"Мальдивы",uz:"Maldiv",en:"Maldives"},turkey:{ru:"Турция",uz:"Turkiya",en:"Turkey"},thai:{ru:"Таиланд",uz:"Tailand",en:"Thailand"},vietnam:{ru:"Вьетнам",uz:"Vyetnam",en:"Vietnam"},bali:{ru:"Бали",uz:"Bali",en:"Bali"},azer:{ru:"Азербайджан",uz:"Ozarbayjon",en:"Azerbaijan"},cruise:{ru:"Круизы",uz:"Kruizlar",en:"Cruises"}};
 const CAT={beach:{ru:"Пляжный отдых",uz:"Plyaj",en:"Beach"},family:{ru:"Семейные",uz:"Oilaviy",en:"Family"},islands:{ru:"Острова",uz:"Orollar",en:"Islands"},cities:{ru:"Города",uz:"Shaharlar",en:"Cities"},cruise:{ru:"Круизы",uz:"Kruizlar",en:"Cruises"}};
 const PP={fam:{ru:"за семью 2+2",uz:"oila uchun 2+2",en:"family of 2+2"},pp:{ru:"с человека, 2-местное размещение",uz:"kishi boshiga, 2 kishilik xona",en:"per person, twin share"}};
-let TOURS=[
- {c:"uae",ph:"rak",fb:"uae",hot:1,r:{ru:"Рас-эль-Хайма",uz:"Ras al-Xayma",en:"Ras Al Khaimah"},h:"Rixos Bab Al Bahr 5★",d:{ru:"1 декабря из Ташкента · 7 ночей",uz:"1-dekabr Toshkentdan · 7 kecha",en:"1 Dec from Tashkent · 7 nights"},m:"Ultra All Inclusive",p:"3 230 $",pp:"fam"},
- {c:"maldives",ph:"maldives",fb:"maldives",hot:1,r:{ru:"Мальдивы",uz:"Maldiv orollari",en:"Maldives"},h:"Arrival Beach & Spa",d:{ru:"1 декабря из Ташкента · 7 ночей",uz:"1-dekabr Toshkentdan · 7 kecha",en:"1 Dec from Tashkent · 7 nights"},m:{ru:"питание по концепции отеля",uz:"mehmonxona tizimi bo'yicha",en:"per hotel concept"},p:"от 12 500 000 сум",pp:"pp"},
- {c:"egypt",ph:"egypt",fb:"egypt",hot:1,r:{ru:"Шарм-эль-Шейх",uz:"Sharm al-Shayx",en:"Sharm El Sheikh"},h:"Rixos Radamis 5★",d:{ru:"6 декабря · 7 ночей",uz:"6-dekabr · 7 kecha",en:"6 Dec · 7 nights"},m:"Ultra All Inclusive",p:"3 668 $",pp:"fam"},
- {c:"azer",ph:"baku",fb:"custom",hot:1,r:{ru:"Ленкорань + Баку",uz:"Lenkoran + Boku",en:"Lankaran + Baku"},h:"Lankaran Springs Wellness 5★",d:{ru:"3–4 декабря · 8 ночей",uz:"3–4-dekabr · 8 kecha",en:"3–4 Dec · 8 nights"},m:{ru:"полный пансион + лечение",uz:"to'liq pansion + davolanish",en:"full board + treatment"},p:"927 $",pp:"pp"},
- {c:"uae",ph:"uae",fb:"uae",hot:1,r:{ru:"Абу-Даби + Дубай",uz:"Abu-Dabi + Dubay",en:"Abu Dhabi + Dubai"},h:"Copthorne 4★ + MD Hotel 4★",d:{ru:"13 декабря · 7 ночей",uz:"13-dekabr · 7 kecha",en:"13 Dec · 7 nights"},m:{ru:"питание по концепции отеля",uz:"mehmonxona tizimi bo'yicha",en:"per hotel concept"},p:"от 10 400 000 сум",pp:"pp"},
- {c:"turkey",ph:"turkey",fb:"turkey",hot:0,r:{ru:"Белек",uz:"Belek",en:"Belek"},h:"Crystal Waterworld Aqua 5★",d:{ru:"22–29 мая 2027 · 7 ночей, с перелётом",uz:"2027-yil 22–29-may · 7 kecha, parvoz bilan",en:"22–29 May 2027 · 7 nights, flight incl."},m:"Ultimate All Inclusive",p:"1 085 $",pp:"pp"}
-];
+let TOURS=[{"c":"uae","ph":"rak","fb":"uae","hot":1,"r":{"ru":"Рас-эль-Хайма","uz":"Ras al-Xayma","en":"Ras Al Khaimah"},"h":"Rixos Bab Al Bahr 5★","d":{"ru":"1 декабря из Ташкента · 7 ночей","uz":"1-dekabr Toshkentdan · 7 kecha","en":"1 Dec from Tashkent · 7 nights"},"m":"Ultra All Inclusive","p":"3 230 $","pp":"fam"},{"c":"maldives","ph":"maldives","fb":"maldives","hot":1,"r":{"ru":"Мальдивы","uz":"Maldiv orollari","en":"Maldives"},"h":"Arrival Beach & Spa","d":{"ru":"1 декабря из Ташкента · 7 ночей","uz":"1-dekabr Toshkentdan · 7 kecha","en":"1 Dec from Tashkent · 7 nights"},"m":{"ru":"питание по концепции отеля","uz":"mehmonxona tizimi bo'yicha","en":"per hotel concept"},"p":{"ru":"от 12 500 000 сум","uz":"12 500 000 so‘mdan","en":"from 12 500 000 UZS"},"pp":"pp"},{"c":"egypt","ph":"egypt","fb":"egypt","hot":1,"r":{"ru":"Шарм-эль-Шейх","uz":"Sharm al-Shayx","en":"Sharm El Sheikh"},"h":"Rixos Radamis 5★","d":{"ru":"6 декабря · 7 ночей","uz":"6-dekabr · 7 kecha","en":"6 Dec · 7 nights"},"m":"Ultra All Inclusive","p":"3 668 $","pp":"fam"},{"c":"azer","ph":"baku","fb":"custom","hot":1,"r":{"ru":"Ленкорань + Баку","uz":"Lenkoran + Boku","en":"Lankaran + Baku"},"h":"Lankaran Springs Wellness 5★","d":{"ru":"3–4 декабря · 8 ночей","uz":"3–4-dekabr · 8 kecha","en":"3–4 Dec · 8 nights"},"m":{"ru":"полный пансион + лечение","uz":"to'liq pansion + davolanish","en":"full board + treatment"},"p":"927 $","pp":"pp"},{"c":"uae","ph":"uae","fb":"uae","hot":1,"r":{"ru":"Абу-Даби + Дубай","uz":"Abu-Dabi + Dubay","en":"Abu Dhabi + Dubai"},"h":"Copthorne 4★ + MD Hotel 4★","d":{"ru":"13 декабря · 7 ночей","uz":"13-dekabr · 7 kecha","en":"13 Dec · 7 nights"},"m":{"ru":"питание по концепции отеля","uz":"mehmonxona tizimi bo'yicha","en":"per hotel concept"},"p":{"ru":"от 10 400 000 сум","uz":"10 400 000 so‘mdan","en":"from 10 400 000 UZS"},"pp":"pp"},{"c":"turkey","ph":"turkey","fb":"turkey","hot":0,"r":{"ru":"Белек","uz":"Belek","en":"Belek"},"h":"Crystal Waterworld Aqua 5★","d":{"ru":"22–29 мая 2027 · 7 ночей, с перелётом","uz":"2027-yil 22–29-may · 7 kecha, parvoz bilan","en":"22–29 May 2027 · 7 nights, flight incl."},"m":"Ultimate All Inclusive","p":"1 085 $","pp":"pp"}];
 const DEST=[
  {c:"uae",ph:"uae",fb:"uae",cat:["cities","beach","family"],n:5,t:{ru:"Дубай и Эмираты",uz:"Dubay va Amirliklar",en:"Dubai & the Emirates"},x:{ru:"Небоскрёбы, пляжи, аквапарки и шопинг. Лететь всего 3,5 часа.",uz:"Osmono'par binolar, plyajlar, akvaparklar va shoping. Parvoz atigi 3,5 soat.",en:"Skyscrapers, beaches, waterparks and shopping — just a 3.5-hour flight."}},
  {c:"egypt",ph:"egypt",fb:"egypt",cat:["beach","family"],n:7,t:{ru:"Шарм-эль-Шейх",uz:"Sharm al-Shayx",en:"Sharm El Sheikh"},x:{ru:"Красное море, кораллы и «всё включено» круглый год.",uz:"Qizil dengiz, marjonlar va yil bo'yi «hammasi kiritilgan».",en:"Red Sea, coral reefs and all-inclusive all year round."}},
@@ -340,8 +349,9 @@ window.FBX=FB;
 function renderTours(){
   const sd=document.getElementById('sDest').value;
   const list=TOURS.filter(t=>!sd||sd==='any'||t.c===sd);
-  const show=list.length?list:TOURS;
-  document.getElementById('tourCards').innerHTML=show.map(t=>{const i=TOURS.indexOf(t);return `<article class="card"><div class="pic">${img(t.ph,t.fb,tx(C[t.c])+' '+t.h)}<span class="tag ${t.hot?'hot':''}">${t.hot?'🔥 '+e(tx({ru:"Горящий тур",uz:"Qaynoq tur",en:"Hot deal"})):e(tx({ru:"Раннее бронирование",uz:"Erta bron",en:"Early booking"}))}</span></div><div class="body"><div class="meta">${e(tx(C[t.c]))} · ${e(tx(t.r))}</div><h3>${e(t.h)}</h3><ul><li>📅 ${e(tx(t.d))}</li><li>🍽 ${e(tx(t.m))}</li></ul><div class="foot"><div class="price">${e(t.p)}<small>${e(tx(PP[t.pp]))}</small></div><a class="btn" href="#" data-tour="${i}">${e(T[L].want)}</a></div></div></article>`}).join('');
+  const show=list;
+  if(!show.length){document.getElementById('tourCards').innerHTML='<p class="note" style="grid-column:1/-1" role="status">'+e(tx({ru:'Опубликованных туров по этому направлению пока нет. Оставьте заявку на подбор.',uz:'Bu yo‘nalishda e’lon qilingan turlar hozircha yo‘q. Tur tanlash uchun ariza qoldiring.',en:'No published offers for this destination yet. Leave a request for a tour.'}))+'</p>';return;}
+  document.getElementById('tourCards').innerHTML=show.map(t=>{const i=TOURS.indexOf(t);return `<article class="card"><div class="pic">${img(t.ph,t.fb,tx(C[t.c])+' '+t.h)}<span class="tag ${t.hot?'hot':''}">${t.hot?'🔥 '+e(tx({ru:"Горящий тур",uz:"Qaynoq tur",en:"Hot deal"})):e(tx({ru:"Раннее бронирование",uz:"Erta bron",en:"Early booking"}))}</span></div><div class="body"><div class="meta">${e(tx(C[t.c]))} · ${e(tx(t.r))}</div><h3>${e(t.h)}</h3><ul><li>📅 ${e(tx(t.d))}</li><li>🍽 ${e(tx(t.m))}</li></ul><div class="foot"><div class="price">${e(tx(t.p))}<small>${e(tx(PP[t.pp]))}</small></div><a class="btn" href="#" data-tour="${i}">${e(T[L].want)}</a></div></div></article>`}).join('');
 }
 function renderDest(){
   document.getElementById('chips').innerHTML=['all','beach','family','islands','cities','cruise'].map(k=>`<button type="button" class="chip ${k===CF?'on':''}" data-cf="${k}">${e(k==='all'?T[L].all:tx(CAT[k]))}</button>`).join('');
@@ -352,18 +362,22 @@ function renderSelect(){
   s.innerHTML=`<option value="any">${e(T[L].anyc)}</option>`+Object.keys(C).map(k=>`<option value="${k}">${e(tx(C[k]))}</option>`).join('');
   s.value=v||'any';
 }
-function setLang(l){L=l;const d=T[l];document.documentElement.lang=l;
+function setLang(l){if(!['ru','uz','en'].includes(l))l='ru';L=l;const d=T[l];document.documentElement.lang=l;document.title=d.meta_title;document.querySelector('meta[property="og:title"]').content=d.meta_title;document.querySelector('meta[property="og:locale"]').content={ru:'ru_RU',uz:'uz_UZ',en:'en_US'}[l];document.querySelector('meta[name="description"]').content=d.h_p;document.querySelector('meta[property="og:description"]').content=d.h_p;document.getElementById('burger').setAttribute('aria-label',d.menu);
   document.querySelectorAll('[data-i]').forEach(el=>{const v=d[el.dataset.i];if(v==null)return;el.hasAttribute('data-html')?el.innerHTML=v:el.textContent=v});
   document.querySelectorAll('[data-ph]').forEach(el=>{if(d[el.dataset.ph])el.placeholder=d[el.dataset.ph]});
   document.getElementById('lang').value=l;renderSelect();renderTours();renderDest();
+  document.getElementById('sendLbl').textContent=API_READY?d.send_api:d.send_tg;
   try{localStorage.setItem('lang',l)}catch(_){}}
 const go=(m,ev)=>{if(window.track)track(ev||'contact_telegram');location.href=TG+'?text='+encodeURIComponent(m)};
 document.getElementById('lang').onchange=ev=>setLang(ev.target.value);
-document.getElementById('burger').onclick=()=>document.getElementById('links').classList.toggle('open');
-document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>document.getElementById('links').classList.remove('open'));
+document.getElementById('burger').setAttribute('aria-controls','links');document.getElementById('burger').setAttribute('aria-expanded','false');document.getElementById('burger').onclick=()=>{const open=document.getElementById('links').classList.toggle('open');document.getElementById('burger').setAttribute('aria-expanded',String(open));};
+document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>{document.getElementById('links').classList.remove('open');document.getElementById('burger').setAttribute('aria-expanded','false');});
 document.getElementById('chips').addEventListener('click',ev=>{const b=ev.target.closest('[data-cf]');if(b){CF=b.dataset.cf;renderDest()}});
 document.getElementById('tourCards').addEventListener('click',ev=>{const a=ev.target.closest('[data-tour]');if(!a)return;ev.preventDefault();const t=TOURS[+a.dataset.tour];
-  go(T[L].want_msg+': '+tx(C[t.c])+', '+tx(t.r)+' · '+t.h+' · '+tx(t.d)+' · '+t.p+' ('+tx(PP[t.pp])+')')});
+  CUR_TOUR=tx(C[t.c])+', '+tx(t.r)+' · '+t.h+' · '+tx(t.d)+' · '+tx(t.p)+' ('+tx(PP[t.pp])+')';
+  document.getElementById('tourName').textContent=CUR_TOUR;document.getElementById('tourPick').hidden=false;
+  document.getElementById('fDest').value=tx(C[t.c]);track('select_tour',{tour:t.h});
+  document.getElementById('request').scrollIntoView();setTimeout(()=>document.querySelector('#f input[name=name]').focus({preventScroll:true}),400)});
 document.getElementById('destCards').addEventListener('click',ev=>{const a=ev.target.closest('[data-ask]');if(!a)return;ev.preventDefault();
   document.getElementById('fDest').value=tx(C[a.dataset.ask]);document.getElementById('request').scrollIntoView();document.querySelector('#f input[name=name]').focus()});
 document.getElementById('search').onsubmit=ev=>{ev.preventDefault();const f=ev.target,d=T[L];
@@ -374,13 +388,62 @@ document.getElementById('search').onsubmit=ev=>{ev.preventDefault();const f=ev.t
   document.querySelector('#f input[name=people]').value=f.ad.value+' '+d.adults+(+f.ch.value?', '+f.ch.value+' '+d.kids:'');
   return false};
 document.getElementById('sDest').onchange=renderTours;
-document.getElementById('sendTg').onclick=()=>{const f=document.getElementById('f'),d=T[L],v=n=>f.elements[n].value.trim(),nt=document.getElementById('fnote');
-  if(!v('name')||!v('phone')){nt.textContent=d.need;nt.classList.add('err');return}
-  nt.classList.remove('err');nt.textContent=d.f_note;
-  const rows=[['m_name','name'],['m_phone','phone'],['m_dest','dest'],['m_dates','dates'],['m_people','people'],['m_budget','budget'],['m_wish','wish']].filter(r=>v(r[1])).map(r=>d[r[0]]+': '+v(r[1]));
-  go(d.msg+'\n'+rows.join('\n'),'generate_lead')};
+let CUR_TOUR='';
+document.getElementById('tourClear').onclick=()=>{CUR_TOUR='';document.getElementById('tourPick').hidden=true};
+const RID=()=>(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(36).slice(2)).replace(/-/g,'').slice(0,24);
+let REQ_ID=RID();const LEAD_EVENTS=new Set();try{JSON.parse(sessionStorage.getItem('lead_events')||'[]').forEach(id=>LEAD_EVENTS.add(id))}catch(_){};
+const UTM=(()=>{let u={};try{u=JSON.parse(sessionStorage.getItem('utm')||'{}')}catch(_){}
+  const q=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k=>{if(q.get(k))u[k]=q.get(k).slice(0,120)});
+  try{sessionStorage.setItem('utm',JSON.stringify(u))}catch(_){}
+  if(!u._ref&&document.referrer&&!document.referrer.includes(location.hostname)){u._ref=(()=>{try{return new URL(document.referrer).origin}catch(_){return ''}})();try{sessionStorage.setItem('utm',JSON.stringify(u))}catch(_){}}
+  return u})();
+function sourceName(){const s=(UTM.utm_source||'').toLowerCase(),r=(UTM._ref||'').toLowerCase();
+  if(s.includes('insta')||r.includes('instagram'))return'Instagram';if(s.includes('face')||s==='fb'||r.includes('facebook'))return'Facebook';
+  if(s.includes('tele')||s==='tg'||r.includes('t.me')||r.includes('telegram'))return'Telegram';if(s.includes('google')||r.includes('google'))return'Google';
+  if(s)return s.slice(0,40);return'Сайт'}
+let TS_ID=null,TS_TOKEN='';
+let API_READY=false;
+async function checkApi(){if(!window.SITE.api||!window.SITE.turnstile)return;
+  try{const r=await fetch(window.SITE.api.replace(/\/$/,'')+'/api/health',{cache:'no-store'});const h=await r.json();
+    API_READY=!!(r.ok&&h&&h.ok&&h.ready&&h.turnstile&&h.storage&&h.telegram&&h.manager_chats>0);}catch(_){API_READY=false}
+  document.getElementById('sendLbl').textContent=API_READY?T[L].send_api:T[L].send_tg;
+  if(API_READY)initTurnstile();}
+function initTurnstile(){const k=window.SITE.turnstile;if(!k||!window.SITE.api)return;
+  window.onTsLoad=()=>{TS_ID=turnstile.render('#ts',{sitekey:k,action:'lead',language:'auto',callback:t=>{TS_TOKEN=t},'expired-callback':()=>{TS_TOKEN=''},'error-callback':()=>{TS_TOKEN=''}})};
+  const sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onTsLoad&render=explicit';sc.async=true;sc.defer=true;document.head.appendChild(sc)}
+const SEEN_TOURS=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const b=e.target.querySelector('[data-tour]');if(b&&!e.target.dataset.seen){e.target.dataset.seen=1;const t=TOURS[+b.dataset.tour];if(t&&!SEEN_TOURS.has(t.h)){SEEN_TOURS.add(t.h);track('view_tour',{tour_id:String(TOURS.indexOf(t)),language:L})}}}})},{threshold:.5});
+new MutationObserver(()=>document.querySelectorAll('#tourCards .card').forEach(c=>io.observe(c))).observe(document.getElementById('tourCards'),{childList:true});
+document.querySelectorAll('#tourCards .card').forEach(c=>io.observe(c));
+document.addEventListener('click',ev=>{const a=ev.target.closest('a[href]');if(!a)return;const h=a.getAttribute('href');
+  if(h.startsWith('https://t.me/'))track('click_telegram',{place:a.closest('section,header,footer,.float')?.id||a.className||'link'});
+  else if(h.startsWith('tel:'))track('click_phone',{place:a.closest('section,header,footer')?.id||'link'})},true);
+function formMsg(d,v){const rows=[['m_name','name'],['m_phone','phone'],['m_dest','dest'],['m_dates','dates'],['m_people','people'],['m_budget','budget'],['m_wish','wish']].filter(r=>v(r[1])).map(r=>d[r[0]]+': '+v(r[1]));if(CUR_TOUR)rows.unshift('Тур: '+CUR_TOUR);return d.msg+'\n'+rows.join('\n')}
+function showBox(kind,html){const b=document.getElementById('okBox');b.hidden=false;b.className='full okbox'+(kind==='err'?' err':'');b.innerHTML=html;b.scrollIntoView({block:'nearest'})}
+document.getElementById('f').addEventListener('submit',async ev=>{ev.preventDefault();
+  const f=ev.target,d=T[L],v=n=>(f.elements[n].value||'').trim(),nt=document.getElementById('fnote'),btn=document.getElementById('sendBtn'),lbl=document.getElementById('sendLbl');
+  if(btn.disabled)return;
+  nt.classList.remove('err');nt.textContent=d.f_note2;
+  if(!v('name')||v('phone').replace(/\D/g,'').length<9){nt.textContent=d.need;nt.classList.add('err');return}
+  if(!f.elements.consent.checked){nt.textContent=d.need_consent;nt.classList.add('err');return}
+  const msg=formMsg(d,v);
+  if(!API_READY){go(msg,'click_telegram');return}  /* обработчик ещё не подключён — запасной путь через Telegram, это НЕ считается заявкой */
+  if(!f.elements.consent.checked){nt.textContent=d.need_consent;nt.classList.add('err');return}
+  if(!TS_TOKEN){nt.textContent=d.err_captcha;nt.classList.add('err');return}
+  btn.disabled=true;lbl.textContent=d.sending;
+  const payload={request_id:REQ_ID,name:v('name'),phone:v('phone'),handle:v('handle'),dest:v('dest'),dates:v('dates'),people:v('people'),budget:v('budget'),wish:v('wish'),tour:CUR_TOUR,
+    source:sourceName(),utm:Object.fromEntries(Object.entries(UTM).filter(([k])=>k.startsWith('utm_'))),referrer:UTM._ref||'',page:location.origin+location.pathname,lang:L,consent:true,policy_version:'2026-11-28-draft',departure:document.querySelector('#search select[name=from]').selectedOptions[0].textContent,website:v('website'),turnstile:TS_TOKEN};
+  let res=null;try{const r=await fetch(window.SITE.api.replace(/\/$/,'')+'/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});res=r.ok?await r.json().catch(()=>null):{ok:false,...await r.json().catch(()=>({}))}}catch(_){res=null}
+  btn.disabled=false;lbl.textContent=d.send_api;
+  if(res&&res.ok&&typeof res.id==='string'&&res.id!=='ignored'){if(!LEAD_EVENTS.has(res.id)){track('generate_lead',{lead_id:res.id,language:L});LEAD_EVENTS.add(res.id);try{sessionStorage.setItem('lead_events',JSON.stringify([...LEAD_EVENTS].slice(-50)))}catch(_){}};
+    showBox('ok','<b>'+e(d.ok_t)+'</b><br>'+e(d.ok_p.replace('{id}',res.id)));f.reset();CUR_TOUR='';document.getElementById('tourPick').hidden=true;REQ_ID=RID();}
+  else{const tg=TG+'?text='+encodeURIComponent(msg);
+    showBox('err','<b>'+e(res&&res.error==='captcha_failed'?d.err_captcha:d.err_t)+'</b><br>'+e(d.err_p)+'<br><a class="btn" href="'+e(tg)+'">'+e(d.write_tg)+'</a><a class="btn light" href="tel:+998919777717">'+e(d.call)+'</a>');}
+  if(window.turnstile&&TS_ID!==null){turnstile.reset(TS_ID);TS_TOKEN=''}
+});
+checkApi();
+document.getElementById('search').addEventListener('submit',()=>{const f=document.getElementById('search');track('search_tour',{dest:f.dest.value,from:f.from.value,adults:f.ad.value,kids:f.ch.value})});
 document.getElementById('y').textContent=new Date().getFullYear();
-let saved='ru';try{saved=localStorage.getItem('lang')||'ru'}catch(_){}
+let saved='ru';try{saved=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')||'ru'}catch(_){}
 setLang(T[saved]?saved:'ru');
 fetch('/tours.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.tours)&&j.tours.length){TOURS=j.tours;if(j.updated)document.getElementById('tDate').textContent=j.updated;renderTours();}}).catch(()=>{});
 }
