@@ -13,6 +13,7 @@ class Storage {
   async put(key,value){this.data.set(key,structuredClone(value));}
   async delete(key){this.data.delete(key);}
   async setAlarm(value){this.alarm=value;}
+  async getAlarm(){return this.alarm;}
   async list({prefix='',limit=Infinity}={}){return new Map([...this.data].filter(([k])=>k.startsWith(prefix)).slice(0,limit).map(([k,v])=>[k,structuredClone(v)]));}
   transaction(fn){const next=this.lock.then(async()=>{const snapshot=structuredClone(this.data);const alarm=this.alarm;try{return await fn(this);}catch(e){this.data=snapshot;this.alarm=alarm;throw e;}});this.lock=next.catch(()=>{});return next;}
 }
@@ -76,3 +77,21 @@ test('expired pending personal data is removed',async()=>{const e=environment();
 test('GET setup cannot leak an admin token through a query string',async()=>{const e=environment();const r=await worker.fetch(new Request('https://api.test/api/setup?code=test'),e.env,context);assert.equal(r.status,405);assert.equal(externalCalls.length,0);});
 test('daily capacity stops new submissions before queue growth',async()=>{const e=environment();await e.storage.put('quota:'+new Date().toISOString().slice(0,10),1000);assert.equal((await post(e,payload())).status,429);assert.equal(records(e.storage).length,0);});
 test('all inline JavaScript in the built frontend parses',async()=>{const html=await readFile(new URL('../../index.html',import.meta.url),'utf8');let scripts=0;for(const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){if(!match[1].includes('ld+json')&&match[2].trim()){new vm.Script(match[2]);scripts++;}}assert.ok(scripts>=2);assert.equal(/__[A-Z]+__/.test(html),false);});
+
+// ---- Аудит ChatGPT 28.11.2026 (A1, A2, A4) — регрессии ----
+test('A1: lead accepted during delivery keeps an imminent alarm',async()=>{const e=environment();let release,entered;const hold=new Promise(r=>{release=r;}),started=new Promise(r=>{entered=r;});
+telegramPlan=()=>'ok';const realFetch=globalThis.fetch;globalThis.fetch=async(u,o)=>{if(String(u).startsWith('https://api.telegram.org/')){entered();await hold;}return realFetch(u,o);};
+await post(e,payload());e.storage.alarm=null;const flushing=e.coordinator.alarm();await started;await post(e,payload({people:'3 adults'}));const imminent=e.storage.alarm;release();await flushing;
+assert.ok(e.storage.alarm<=imminent+1000,`alarm moved by ${Math.round((e.storage.alarm-imminent)/1000)} s`);assert.equal(records(e.storage).length,1);
+await new Promise(r=>setTimeout(r,0));e.storage.alarm=null;const [key,rec]=records(e.storage)[0];rec.next=0;await e.storage.put(key,rec);await e.coordinator.alarm();assert.equal(records(e.storage).length,0);});
+test('A1: an already scheduled earlier alarm is never postponed',async()=>{const e=environment();await post(e,payload());const early=e.storage.alarm;await e.coordinator.schedule(true);assert.equal(e.storage.alarm,early);});
+test('A1: paused processing does not spin the alarm every second',async()=>{const e=environment();await post(e,payload());e.env.DATA_PROCESSING_APPROVED='false';e.storage.alarm=null;await e.coordinator.alarm();assert.ok(e.storage.alarm-Date.now()>=59000);});
+test('A4: same phone in different formats is one lead',async()=>{const e=environment();const first=await post(e,payload({phone:'+1 202 555 0100'}));const second=await post(e,payload({phone:'+1 (202) 555-0100'}));assert.equal(second.body.id,first.body.id);assert.equal(records(e.storage).length,1);});
+test('A4: different phone numbers stay distinct',async()=>{const e=environment();await post(e,payload({phone:'+1 202 555 0100'}));await post(e,payload({phone:'+1 202 555 0101'}));assert.equal(records(e.storage).length,2);});
+const hook=(env,chat,text)=>worker.fetch(new Request('https://api.test/api/tg-webhook',{method:'POST',headers:{'X-Telegram-Bot-Api-Secret-Token':'TEST_HOOK'},body:JSON.stringify({message:{chat:{id:chat},text}})}),env,context);
+const hookEnv=(x={})=>({TG_BOT_TOKEN:'TEST_TOKEN',TG_WEBHOOK_SECRET:'TEST_HOOK',SETUP_CODE:'TEST_CODE',SETUP_ENABLED:'true',MANAGER_CHAT_IDS:'111',...x});
+test('A2: /start code from allow-listed manager confirms without KV',async()=>{const r=await hook(hookEnv(),111,'/start TEST_CODE');assert.equal(r.status,200);assert.match(sent[0].text,/Этот чат подключён/);assert.equal(sent[0].chat_id,'111');});
+test('A2: right code from unknown chat is told its ID, not connected',async()=>{await hook(hookEnv(),222,'/start TEST_CODE');assert.match(sent[0].text,/нет в списке/);assert.match(sent[0].text,/222/);});
+test('A2: wrong code and disabled setup never confirm',async()=>{await hook(hookEnv(),111,'/start WRONG');await hook(hookEnv({SETUP_ENABLED:'false'}),111,'/start TEST_CODE');assert.equal(sent.some(m=>/подключён/.test(m.text)),false);});
+test('A2: webhook with wrong secret is rejected',async()=>{const r=await worker.fetch(new Request('https://api.test/api/tg-webhook',{method:'POST',headers:{'X-Telegram-Bot-Api-Secret-Token':'nope'},body:'{}'}),hookEnv(),context);assert.equal(r.status,403);assert.equal(sent.length,0);});
+test('A2: shipped wrangler.api.jsonc keeps intake closed and needs no KV for setup',async()=>{const c=JSON.parse(await readFile(new URL('../../wrangler.api.jsonc',import.meta.url),'utf8'));assert.equal(c.vars.LEADS_ENABLED,'false');assert.equal(c.vars.DATA_PROCESSING_APPROVED,'false');assert.equal(c.vars.SETUP_ENABLED,'false');assert.ok(c.durable_objects.bindings.some(b=>b.name==='LEAD_COORDINATOR'));});
