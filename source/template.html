@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#31564c">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"IKLIMA TRAVEL","legalName":"ООО «IKLIMA»","url":"https://iklimatravel.uz/","email":"iklimatravel@gmail.com","telephone":["+998919777717","+998333797777"],"address":{"@type":"PostalAddress","streetAddress":"ул. Ашхабад 1/3, магазин №6","addressLocality":"Бухара","addressCountry":"UZ"},"openingHours":"Mo-Su 10:00-20:00","foundingDate":"2020","sameAs":["https://t.me/iklimatravel","https://instagram.com/iklimatravel"]}</script>
 <script>
-window.SITE={ga4:'',pixel:'',api:'',turnstile:''};
+window.SITE={ga4:'G-JTN9W5DG81',pixel:'1951415452504847',api:'',turnstile:''};
 window.track=function(){};
 if(location.hostname==='www.iklimatravel.uz'){location.replace('https://iklimatravel.uz'+location.pathname+location.search+location.hash)}
 </script>
@@ -136,6 +136,14 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
 .float{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;flex-direction:column;gap:10px}
 .float a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#2AABEE;color:#fff;box-shadow:0 8px 24px #0003}
 .float svg{width:28px;height:28px;fill:currentColor}
+.cc{position:fixed;left:18px;bottom:18px;z-index:40;max-width:420px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);padding:16px 18px;font-size:13.5px;line-height:1.5}
+.cc[hidden]{display:none}
+.cc p{margin:0 0 12px}
+.cc a{color:var(--green);text-decoration:underline}
+.cc-b{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.cc .btn{min-height:40px;padding:8px 16px;font-size:13px;margin:0}
+.ccset{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+@media (max-width:700px){.cc{left:10px;right:10px;bottom:10px;max-width:none}}
 @media (max-width:1020px){
   .links{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;background:#fffdf8;padding:14px 20px;border-bottom:1px solid var(--line);gap:12px}
   .links.open{display:flex}
@@ -279,8 +287,13 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
 <footer><div class="wrap frow">
   <span><b>IKLIMA TRAVEL</b> · © 2020–<span id="y">2026</span> ООО «IKLIMA»</span>
   <span data-i="foot">Туры из Узбекистана по всему миру</span>
-  <span style="font-size:12px"><a href="/privacy.html" data-i="privacy_f" style="text-decoration:underline">Политика конфиденциальности</a> · <span data-i="photos">Фото: Unsplash</span></span>
+  <span style="font-size:12px"><a href="/privacy.html" data-i="privacy_f" style="text-decoration:underline">Политика конфиденциальности</a> · <span data-i="photos">Фото: Unsplash</span> · <button type="button" class="ccset" id="ccOpen" data-i="cc_set">Настройки cookie</button></span>
 </div></footer>
+
+<div class="cc" id="cc" role="dialog" aria-labelledby="ccText" hidden>
+  <p id="ccText"><span data-i="cc_t">Мы используем cookie Google Analytics и Meta Pixel только с вашего согласия — чтобы понимать, какие туры интересны. Имя и телефон из формы им не передаются.</span> <a href="/privacy.html" data-i="cc_more">Подробнее</a></p>
+  <div class="cc-b"><button type="button" class="btn light" id="ccNo" data-i="cc_no">Отклонить</button><button type="button" class="btn" id="ccYes" data-i="cc_yes">Разрешить</button></div>
+</div>
 
 <div class="float"><a href="https://t.me/iklimatravelvip" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5l18.5-7.1c.9-.3 1.6.2 1.4 1.2z"/></svg></a></div>
 
@@ -313,10 +326,12 @@ l_name:"Name",l_phone:"Phone",l_dest:"Destination",l_dates:"Travel dates",l_peop
 send_tg:"Send request via Telegram",call:"Call us",f_note:"Nothing is stored on this site — your request goes straight to our Telegram.",
 c_eye:"Contacts",c_t:"Visit us in Bukhara or message us online",k_ph:"Phones",k_ad:"Address & hours",addr:"Bukhara, Ashkhabad street 1/3, shop No. 6<br>Daily 10:00–20:00",map:"Open on the map",k_so:"Telegram & Instagram",cta_t:"Time to set off",cta_p:"Tell us your dream — we'll turn it into a route.",cta_b:"Message us on Telegram",foot:"Tours from Uzbekistan worldwide",photos:"Photos: Unsplash",consent:"By sending a request you agree to our",consent2:"I agree to the processing of my personal data under the",l_tour:"Selected tour",l_handle:"Telegram for reply (optional)",send_api:"Send request",f_note2:"A manager will reply within an hour during working hours (10:00–20:00).",sending:"Sending…",ok_t:"Thank you! Your request has been received",ok_p:"Number: {id}. A manager will contact you shortly.",err_t:"Could not send the request",err_p:"Please message us directly on Telegram or call — your details are ready.",err_captcha:"Please confirm you are not a robot.",need_consent:"Please agree to the processing of personal data.",write_tg:"Message on Telegram",privacy:"privacy policy",privacy_f:"Privacy policy",
 want:"I want this tour",ask:"Get prices",all:"All",msg:"Hello! Request from the website",want_msg:"Hello! I'm interested in this tour",ask_msg:"Hello! I'd like prices for",m_name:"Name",m_phone:"Phone",m_dest:"Destination",m_dates:"Dates",m_people:"Travellers",m_budget:"Budget",m_wish:"Wishes",m_from:"From",m_date:"Date",need:"Please enter your name and phone",anyc:"Any destination",adults:"adults",kids:"children",nights:"nights"},
-ru:{want:"Хочу этот тур",sending:"Отправляем…",ok_t:"Спасибо! Заявка принята",ok_p:"Номер: {id}. Менеджер скоро свяжется с вами.",err_t:"Не удалось отправить заявку",err_p:"Пожалуйста, напишите нам напрямую в Telegram или позвоните — ваши данные уже подставлены.",err_captcha:"Пожалуйста, подтвердите, что вы не робот.",need_consent:"Пожалуйста, дайте согласие на обработку данных.",write_tg:"Написать в Telegram",ask:"Узнать цены",all:"Все",msg:"Здравствуйте! Заявка с сайта",want_msg:"Здравствуйте! Интересует тур",ask_msg:"Здравствуйте! Интересуют цены на туры:",m_name:"Имя",m_phone:"Телефон",m_dest:"Направление",m_dates:"Даты",m_people:"Туристы",m_budget:"Бюджет",m_wish:"Пожелания",m_from:"Вылет",m_date:"Дата",need:"Пожалуйста, укажите имя и телефон",anyc:"Любое направление",adults:"взр.",kids:"дет.",nights:"ночей"}
+ru:{send_tg:"Отправить заявку в Telegram",want:"Хочу этот тур",sending:"Отправляем…",ok_t:"Спасибо! Заявка принята",ok_p:"Номер: {id}. Менеджер скоро свяжется с вами.",err_t:"Не удалось отправить заявку",err_p:"Пожалуйста, напишите нам напрямую в Telegram или позвоните — ваши данные уже подставлены.",err_captcha:"Пожалуйста, подтвердите, что вы не робот.",need_consent:"Пожалуйста, дайте согласие на обработку данных.",write_tg:"Написать в Telegram",ask:"Узнать цены",all:"Все",msg:"Здравствуйте! Заявка с сайта",want_msg:"Здравствуйте! Интересует тур",ask_msg:"Здравствуйте! Интересуют цены на туры:",m_name:"Имя",m_phone:"Телефон",m_dest:"Направление",m_dates:"Даты",m_people:"Туристы",m_budget:"Бюджет",m_wish:"Пожелания",m_from:"Вылет",m_date:"Дата",need:"Пожалуйста, укажите имя и телефон",anyc:"Любое направление",adults:"взр.",kids:"дет.",nights:"ночей"}
 };
 document.querySelectorAll('[data-i]').forEach(e=>{T.ru[e.dataset.i]=e.hasAttribute('data-html')?e.innerHTML:e.textContent});
 document.querySelectorAll('[data-ph]').forEach(e=>{T.ru[e.dataset.ph]=e.placeholder});
+Object.assign(T.uz,{cc_t:"Google Analytics va Meta Pixel cookie fayllaridan faqat sizning roziligingiz bilan foydalanamiz — qaysi turlar qiziqarli ekanini bilish uchun. Formadagi ism va telefon ularga uzatilmaydi.",cc_more:"Batafsil",cc_no:"Rad etish",cc_yes:"Ruxsat berish",cc_set:"Cookie sozlamalari"});
+Object.assign(T.en,{cc_t:"We use Google Analytics and Meta Pixel cookies only with your consent — to see which tours people like. Your name and phone from the form are never sent to them.",cc_more:"Learn more",cc_no:"Decline",cc_yes:"Allow",cc_set:"Cookie settings"});
 
 
 Object.assign(T.ru,{city_tashkent:'Ташкент',city_samarkand:'Самарканд',city_bukhara:'Бухара',meta_title:'IKLIMA TRAVEL — туры из Узбекистана · Бухара',menu:'Меню',manager_link:'Менеджер · @iklimatravelvip',channel_link:'Канал с турами · @iklimatravel'});
@@ -368,7 +383,7 @@ function setLang(l){if(!['ru','uz','en'].includes(l))l='ru';L=l;const d=T[l];doc
   document.getElementById('lang').value=l;renderSelect();renderTours();renderDest();
   document.getElementById('sendLbl').textContent=API_READY?d.send_api:d.send_tg;
   try{localStorage.setItem('lang',l)}catch(_){}}
-const go=(m,ev)=>{if(window.track)track(ev||'contact_telegram');location.href=TG+'?text='+encodeURIComponent(m)};
+const go=(m,ev)=>{if(window.track)track(ev||'click_telegram',{place:'form'});location.href=TG+'?text='+encodeURIComponent(m)};
 document.getElementById('lang').onchange=ev=>setLang(ev.target.value);
 document.getElementById('burger').setAttribute('aria-controls','links');document.getElementById('burger').setAttribute('aria-expanded','false');document.getElementById('burger').onclick=()=>{const open=document.getElementById('links').classList.toggle('open');document.getElementById('burger').setAttribute('aria-expanded',String(open));};
 document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>{document.getElementById('links').classList.remove('open');document.getElementById('burger').setAttribute('aria-expanded','false');});
@@ -376,7 +391,7 @@ document.getElementById('chips').addEventListener('click',ev=>{const b=ev.target
 document.getElementById('tourCards').addEventListener('click',ev=>{const a=ev.target.closest('[data-tour]');if(!a)return;ev.preventDefault();const t=TOURS[+a.dataset.tour];
   CUR_TOUR=tx(C[t.c])+', '+tx(t.r)+' · '+t.h+' · '+tx(t.d)+' · '+tx(t.p)+' ('+tx(PP[t.pp])+')';
   document.getElementById('tourName').textContent=CUR_TOUR;document.getElementById('tourPick').hidden=false;
-  document.getElementById('fDest').value=tx(C[t.c]);track('select_tour',{tour:t.h});
+  document.getElementById('fDest').value=tx(C[t.c]);track('select_tour',{tour_id:String(TOURS.indexOf(t)),language:L});
   document.getElementById('request').scrollIntoView();setTimeout(()=>document.querySelector('#f input[name=name]').focus({preventScroll:true}),400)});
 document.getElementById('destCards').addEventListener('click',ev=>{const a=ev.target.closest('[data-ask]');if(!a)return;ev.preventDefault();
   document.getElementById('fDest').value=tx(C[a.dataset.ask]);document.getElementById('request').scrollIntoView();document.querySelector('#f input[name=name]').focus()});
@@ -445,7 +460,17 @@ document.getElementById('search').addEventListener('submit',()=>{const f=documen
 document.getElementById('y').textContent=new Date().getFullYear();
 let saved='ru';try{saved=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')||'ru'}catch(_){}
 setLang(T[saved]?saved:'ru');
-fetch('/tours.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.tours)&&j.tours.length){TOURS=j.tours;if(j.updated)document.getElementById('tDate').textContent=j.updated;renderTours();}}).catch(()=>{});
+// Согласие на аналитику: до выбора посетителя GA4/Pixel не загружаются (analytics.js ждёт setConsent).
+{const KEY='iklima_analytics_consent',box=document.getElementById('cc');
+const get=()=>{try{return localStorage.getItem(KEY)}catch{return null}};
+const put=v=>{try{localStorage.setItem(KEY,v)}catch{}};
+const apply=v=>{const go=()=>window.IKLIMA_ANALYTICS&&window.IKLIMA_ANALYTICS.setConsent(v==='yes');window.IKLIMA_ANALYTICS?go():window.addEventListener('DOMContentLoaded',go,{once:true})};
+const choose=v=>{put(v);box.hidden=true;apply(v)};
+const v=get();if(v==='yes'||v==='no')apply(v);else box.hidden=false;
+document.getElementById('ccYes').onclick=()=>choose('yes');
+document.getElementById('ccNo').onclick=()=>choose('no');
+document.getElementById('ccOpen').onclick=()=>{box.hidden=false};}
+fetch('/tours.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.tours)){TOURS=j.tours;/* пустой каталог = честное «туров пока нет», не встроенные старые предложения */if(j.updated)document.getElementById('tDate').textContent=j.updated;renderTours();}}).catch(()=>{});
 }
 </script>
 </body>
