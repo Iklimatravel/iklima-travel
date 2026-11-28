@@ -115,3 +115,7 @@ GA4/Pixel/бот сообщены Claude и записаны в claude-dev/docs/
 Проверен claude-dev@422e924a69f68346477cfd7de9007bf32cc78b1a относительно gpt-dev@2c888c5. Решение: реальные заявки пока не включать. Полный отчёт docs/AUDIT_2026-11-28.md; воспроизведения api/test/audit-review.repro.mjs (exit 1, пока дефекты не исправлены). Найдены: гонка alarm с задержкой новой заявки ~30 минут; /start-регистрация требует отсутствующий LEADS binding; повторное согласие не восстанавливает SDK; разные форматы одного телефона обходят дедупликацию; нет T.ru.send_tg; тур без года может ожить следующим годом. Для последнего локально проверено выделенное правило, а не полный модуль каталога.
 Cloudflare проверен read-only: 7 Secret имён есть, значения не открывались; bindings нет; /api/health — Hello World. Кандидат SITE.api/SITE.turnstile пустые. Включение флагов не заменяет развёртывание и сквозную проверку.
 Следующий шаг Claude: исправить в своей ветке, прогнать регрессии и передать новый commit/предпросмотр. GPT исходники runtime не менял, добавил только аудит/воспроизведения. main/production не трогал.
+
+
+## Cloudflare Builds (2026-11-29)
+API Worker `iklimatravel` подключён к Cloudflare Workers Builds: ветка gpt-dev, команда `npx wrangler deploy -c wrangler.api.jsonc`, сборка пустая. Флаги LEADS_ENABLED, DATA_PROCESSING_APPROVED, EMAIL_BRIDGE_APPROVED, SETUP_ENABLED остаются "false". Первый деплой запущен этим коммитом.
