@@ -1,3 +1,7 @@
+## Подтверждено после сохранения в GitHub
+
+Код gpt-dev@0e9bd1ee08f8a2c49036cf80a09a7fde4fe3cab2 скачан обратно: все runtime/тесты/шаблон/каталог/конфигурации совпали с локальной проверенной версией. На скачанном снимке: 81/81 тест, исходные воспроизведения 0/6, сборка OK. [Результаты проверки](https://github.com/Iklimatravel/iklima-travel/blob/8001836cda9f11b6d18e18976e5ab94f7980e91a/docs/GPT_VERIFICATION_2026-11-28.md); [хеши исходников](https://github.com/Iklimatravel/iklima-travel/blob/9994fe9e3ab9599089a911c007119b49b49232bd/docs/GPT_SOURCE_HASHES.json). Включение production/заявок этим не разрешается.
+
 # Продолжение GPT после лимита Claude — 28.11.2026
 
 База: claude-dev@ad91ee1b95ddae098fee953bf8e85371f3bfa590. Перед началом в GitHub проверены обе ветки: claude-dev — ad91ee1, gpt-dev — b3f8fbdf457de6ec72fb2635d50ba434e374645d. Передачи обеих веток прочитаны. В терминале GitHub недоступен (Could not resolve host); локальная история начинается со снимка проверенного архива и не выдаётся за историю origin. Чужая старая папка с незавершёнными изменениями сохранена.
