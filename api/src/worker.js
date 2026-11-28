@@ -6,7 +6,8 @@ import { DeliveryQueue } from './delivery-queue.js';
 // Переменные (тип Text):
 //   ALLOWED_ORIGINS   — сайты, которым можно отправлять заявки, через запятую
 //   SETUP_CODE        — код привязки менеджеров: в боте написать /start <код>
-// Привязки: LEADS (KV namespace). Необязательно: SEND_EMAIL (send_email) + LEAD_EMAIL_TO.
+// Привязки: LEAD_COORDINATOR (Durable Object). Список менеджеров = MANAGER_CHAT_IDS (Secret), KV не нужен;
+// LEADS (KV) — необязательно, только для /stop без правки секрета. Необязательно: SEND_EMAIL (send_email) + LEAD_EMAIL_TO.
 // Cron: каждые 10 минут — повторная отправка заявок, не дошедших до Telegram.
 
 const MAX = { name: 80, phone: 32, handle: 64, dest: 80, dates: 80, people: 120, budget: 60, wish: 1000, tour: 300, source: 60, utm: 120, page: 300, referrer:300, departure:80 };
@@ -38,7 +39,7 @@ export default {
 async function handleLead(request, env, ctx, cors) {
   if (env.LEADS_ENABLED !== 'true' || env.DATA_PROCESSING_APPROVED !== 'true') return json({ok:false,error:'intake_disabled'},503,cors);
   if (!env.LEAD_COORDINATOR || !env.DEDUP_SECRET) return json({ok:false,error:'storage_not_configured'},503,cors);
-  if (!env.TG_BOT_TOKEN || !env.MANAGER_CHAT_IDS || !env.TURNSTILE_SECRET) return json({ok:false,error:'integration_not_configured'},503,cors);
+  if (!env.TG_BOT_TOKEN || !env.TURNSTILE_SECRET || !(await managerChats(env)).length) return json({ok:false,error:'integration_not_configured'},503,cors);
   const origin = request.headers.get('Origin') || '';
   if (!originAllowed(origin, env)) return json({ ok: false, error: 'origin_not_allowed' }, 403, cors);
   if ((request.headers.get('Content-Type') || '').indexOf('application/json') !== 0) return json({ ok: false, error: 'bad_content_type' }, 415, cors);
@@ -63,9 +64,9 @@ async function handleLead(request, env, ctx, cors) {
   const ts = await verifyTurnstile(String(body.turnstile || ''), ip, lead.request_id, env, new URL(origin).hostname);
   if (!ts.success) return json({ ok: false, error: 'captcha_failed' }, 403, cors);
 
-  const canonical={...lead}; delete canonical.request_id;
+  const canonical={...lead,phone:phoneKey(lead.phone)}; delete canonical.request_id;
   const contentHash=await keyedHash(env.DEDUP_SECRET,JSON.stringify(canonical));
-  const fingerprint=await keyedHash(env.DEDUP_SECRET,[norm(lead.phone),norm(lead.dest),norm(lead.dates),norm(lead.tour),norm(lead.people),norm(lead.budget),norm(lead.wish),norm(lead.departure)].join('|'));
+  const fingerprint=await keyedHash(env.DEDUP_SECRET,JSON.stringify([phoneKey(lead.phone),norm(lead.dest),norm(lead.dates),norm(lead.tour),norm(lead.people),norm(lead.budget),norm(lead.wish),norm(lead.departure)]));
   const stub=env.LEAD_COORDINATOR.get(env.LEAD_COORDINATOR.idFromName('iklima-leads-v1'));
   const response=await stub.fetch(new Request('https://internal/accept',{method:'POST',body:JSON.stringify({lead,fingerprint,contentHash})}));
   return new Response(response.body,{status:response.status,headers:{...cors,'Content-Type':'application/json; charset=utf-8'}});
@@ -108,15 +109,19 @@ async function verifyTurnstile(token, ip, idem, env, hostname) {
 }
 
 /* ---------- Telegram ---------- */
+// Non-empty trimmed IDs only: MANAGER_CHAT_IDS=', ,' means no recipients, not "configured".
+function managerIds(env) { return [...new Set(String(env.MANAGER_CHAT_IDS||'').split(',').map(x=>x.trim()).filter(Boolean))]; }
 async function managerChats(env) {
   let fromKv = null;
   if (env.LEADS) { try { fromKv=await env.LEADS.get('cfg:chats'); } catch { return []; } }
-  const allowed=String(env.MANAGER_CHAT_IDS||'').split(',').map(x=>x.trim()).filter(Boolean);
-  return (fromKv === null ? allowed : fromKv.split(',').map(x=>x.trim())).filter(id=>allowed.includes(id));
+  const allowed=managerIds(env);
+  return [...new Set((fromKv === null ? allowed : fromKv.split(',').map(x=>x.trim())).filter(id=>allowed.includes(id)))];
 }
 async function notifyTelegram(lead, env, persist=async()=>{}) {
-  if (!env.TG_BOT_TOKEN) return {ok:false};
-  const chats=await managerChats(env); const states=lead.status.chats ||= {}; let retry=false;
+  if (!env.TG_BOT_TOKEN) return {ok:false,deferred:true};
+  const chats=await managerChats(env); const states=lead.status.chats ||= {}; let retry=false,retryAfter=0;
+  // No request was sent: keep a previously accepted lead pending until recipients recover or TTL expires.
+  if (!chats.length) return {ok:false,deferred:true};
   for(const chat of chats){
     const prior=states[chat];
     if(prior?.state==='sending'){states[chat]={...prior,state:'uncertain'};await persist();continue;}
@@ -126,12 +131,16 @@ async function notifyTelegram(lead, env, persist=async()=>{}) {
       const r=await fetchT('https://api.telegram.org/bot'+env.TG_BOT_TOKEN+'/sendMessage',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({chat_id:chat,text:leadText(lead),parse_mode:'HTML',disable_web_page_preview:true})},8000);
       const j=await r.json().catch(()=>null);
       if(r.ok&&j?.ok)states[chat]={state:'sent'};
-      else if(r.status===429&&j?.ok===false){states[chat]={state:'retry'};retry=true;}
+      else if(r.status===429&&j?.ok===false){
+        states[chat]={state:'retry'};retry=true;
+        const seconds=Number(j?.parameters?.retry_after);
+        if(Number.isFinite(seconds)&&seconds>0)retryAfter=Math.max(retryAfter,seconds);
+      }
       else states[chat]={state:r.status>=500||!j?'uncertain':'failed'};
     }catch{states[chat]={state:'uncertain'};}
     await persist();
   }
-  return {ok:chats.length>0&&chats.every(id=>states[id]?.state==='sent'),retry};
+  return {ok:chats.length>0&&chats.every(id=>states[id]?.state==='sent'),retry,retryAfter};
 }
 
 function leadText(l) {
@@ -200,14 +209,18 @@ async function tgWebhook(request, env) {
   const text = String(m.text || '').trim();
   const chat = String(m.chat.id);
   let reply = '';
-  if (env.SETUP_ENABLED === 'true' && env.LEADS && String(env.MANAGER_CHAT_IDS||'').split(',').map(x=>x.trim()).includes(chat) && env.SETUP_CODE && text === '/start ' + env.SETUP_CODE) {
-    const chats = new Set(await managerChats(env)); chats.add(chat);
-    await env.LEADS.put('cfg:chats', [...chats].join(','));
+  const allowed = managerIds(env);
+  const isSetup = env.SETUP_ENABLED === 'true' && env.SETUP_CODE && text === '/start ' + env.SETUP_CODE;
+  if (isSetup && allowed.includes(chat)) {
+    // Единый процесс без KV: источник правды — MANAGER_CHAT_IDS. Этот ответ сам является
+    // проверочной доставкой ботом в чат менеджера. KV (если привязан) лишь снимает прежний /stop.
+    if (env.LEADS) { const chats = new Set(await managerChats(env)); chats.add(chat); await env.LEADS.put('cfg:chats', [...chats].join(',')); }
     reply = '✅ Этот чат подключён. Сюда будут приходить заявки с сайта iklimatravel.uz.';
-  } else if (text === '/stop' && env.LEADS) {
-    const chats = (await managerChats(env)).filter(c => c !== chat);
-    await env.LEADS.put('cfg:chats', chats.join(','));
-    reply = 'Чат отключён от заявок.';
+  } else if (isSetup) {
+    reply = 'Код верный, но этого чата нет в списке менеджеров. Передайте владельцу ID чата: ' + chat;
+  } else if (text === '/stop' && allowed.includes(chat)) {
+    if (env.LEADS) { const chats = (await managerChats(env)).filter(c => c !== chat); await env.LEADS.put('cfg:chats', chats.join(',')); reply = 'Чат отключён от заявок.'; }
+    else reply = 'Чтобы отключить этот чат от заявок, владелец удаляет его ID из MANAGER_CHAT_IDS в Cloudflare.';
   } else if (text.startsWith('/start')) {
     reply = 'Здравствуйте! Это служебный бот IKLIMA TRAVEL. Чтобы подобрать тур, напишите менеджеру: @iklimatravelvip';
   }
@@ -241,6 +254,7 @@ function corsHeaders(origin, env) {
 function json(obj, status, headers) { return new Response(JSON.stringify(obj), { status, headers: { ...headers, 'content-type': 'application/json; charset=utf-8' } }); }
 async function fetchT(u, opt, ms) { const c = new AbortController(); const t = setTimeout(() => c.abort(), ms); try { return await fetch(u, { ...opt, signal: c.signal }); } finally { clearTimeout(t); } }
 async function sha256(s) { const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)); return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, '0')).join(''); }
+function phoneKey(s) { return String(s || '').replace(/\D/g, ''); } // +1 (202) 555-0100 == +1 202 555 0100
 function norm(s) { return String(s || '').toLowerCase().replace(/\s+/g, ''); }
 function newId() { const d = new Date(); const p = n => String(n).padStart(2, '0'); return `L${d.getUTCFullYear() % 100}${p(d.getUTCMonth() + 1)}${p(d.getUTCDate())}-${crypto.randomUUID().slice(0, 8)}`; }
 async function safeGet(kv, k) { try { return await kv.get(k); } catch (e) { console.error('kv_read_failed'); return null; } }
@@ -262,6 +276,8 @@ export class LeadCoordinator extends DeliveryQueue{
      if(env.EMAIL_BRIDGE_APPROVED!=='true'){lead.status.emailState='disabled';}
      else{lead.status.emailState='sending';await persist();const em=await notifyEmail(lead,env);lead.status.email=em.ok;lead.status.emailState=em.ok?'awaiting_crm_import':'uncertain';}
    }
-   lead.status.crm=false;await persist();return tg.retry;
+   if(tg.deferred)lead.status.delivery='awaiting_recipients';
+   else if(lead.status.delivery==='awaiting_recipients')delete lead.status.delivery;
+   lead.status.crm=false;await persist();return tg.deferred?{defer:true}:tg.retry?(tg.retryAfter||true):false;
  });}
 }
