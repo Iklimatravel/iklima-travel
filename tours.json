@@ -1,138 +1,146 @@
 {
- "updated": "28.11.2026",
- "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
- "tours": [
-  {
-   "c": "uae",
-   "ph": "rak",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Рас-эль-Хайма",
-    "uz": "Ras al-Xayma",
-    "en": "Ras Al Khaimah"
-   },
-   "h": "Rixos Bab Al Bahr 5★",
-   "d": {
-    "ru": "1 декабря из Ташкента · 7 ночей",
-    "uz": "1-dekabr Toshkentdan · 7 kecha",
-    "en": "1 Dec from Tashkent · 7 nights"
-   },
-   "m": "Ultra All Inclusive",
-   "p": "3 230 $",
-   "pp": "fam"
-  },
-  {
-   "c": "maldives",
-   "ph": "maldives",
-   "fb": "maldives",
-   "hot": 1,
-   "r": {
-    "ru": "Мальдивы",
-    "uz": "Maldiv orollari",
-    "en": "Maldives"
-   },
-   "h": "Arrival Beach & Spa",
-   "d": {
-    "ru": "1 декабря из Ташкента · 7 ночей",
-    "uz": "1-dekabr Toshkentdan · 7 kecha",
-    "en": "1 Dec from Tashkent · 7 nights"
-   },
-   "m": {
-    "ru": "питание по концепции отеля",
-    "uz": "mehmonxona tizimi bo'yicha",
-    "en": "per hotel concept"
-   },
-   "p": "от 12 500 000 сум",
-   "pp": "pp"
-  },
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm al-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Rixos Radamis 5★",
-   "d": {
-    "ru": "6 декабря · 7 ночей",
-    "uz": "6-dekabr · 7 kecha",
-    "en": "6 Dec · 7 nights"
-   },
-   "m": "Ultra All Inclusive",
-   "p": "3 668 $",
-   "pp": "fam"
-  },
-  {
-   "c": "azer",
-   "ph": "baku",
-   "fb": "custom",
-   "hot": 1,
-   "r": {
-    "ru": "Ленкорань + Баку",
-    "uz": "Lenkoran + Boku",
-    "en": "Lankaran + Baku"
-   },
-   "h": "Lankaran Springs Wellness 5★",
-   "d": {
-    "ru": "3–4 декабря · 8 ночей",
-    "uz": "3–4-dekabr · 8 kecha",
-    "en": "3–4 Dec · 8 nights"
-   },
-   "m": {
-    "ru": "полный пансион + лечение",
-    "uz": "to'liq pansion + davolanish",
-    "en": "full board + treatment"
-   },
-   "p": "927 $",
-   "pp": "pp"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Абу-Даби + Дубай",
-    "uz": "Abu-Dabi + Dubay",
-    "en": "Abu Dhabi + Dubai"
-   },
-   "h": "Copthorne 4★ + MD Hotel 4★",
-   "d": {
-    "ru": "13 декабря · 7 ночей",
-    "uz": "13-dekabr · 7 kecha",
-    "en": "13 Dec · 7 nights"
-   },
-   "m": {
-    "ru": "питание по концепции отеля",
-    "uz": "mehmonxona tizimi bo'yicha",
-    "en": "per hotel concept"
-   },
-   "p": "от 10 400 000 сум",
-   "pp": "pp"
-  },
-  {
-   "c": "turkey",
-   "ph": "turkey",
-   "fb": "turkey",
-   "hot": 0,
-   "r": {
-    "ru": "Белек",
-    "uz": "Belek",
-    "en": "Belek"
-   },
-   "h": "Crystal Waterworld Aqua 5★",
-   "d": {
-    "ru": "22–29 мая 2027 · 7 ночей, с перелётом",
-    "uz": "2027-yil 22–29-may · 7 kecha, parvoz bilan",
-    "en": "22–29 May 2027 · 7 nights, flight incl."
-   },
-   "m": "Ultimate All Inclusive",
-   "p": "1 085 $",
-   "pp": "pp"
-  }
- ]
+  "updated": "28.11.2026",
+  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
+  "tours": [
+    {
+      "c": "uae",
+      "ph": "rak",
+      "fb": "uae",
+      "hot": 1,
+      "r": {
+        "ru": "Рас-эль-Хайма",
+        "uz": "Ras al-Xayma",
+        "en": "Ras Al Khaimah"
+      },
+      "h": "Rixos Bab Al Bahr 5★",
+      "d": {
+        "ru": "1 декабря из Ташкента · 7 ночей",
+        "uz": "1-dekabr Toshkentdan · 7 kecha",
+        "en": "1 Dec from Tashkent · 7 nights"
+      },
+      "m": "Ultra All Inclusive",
+      "p": "3 230 $",
+      "pp": "fam"
+    },
+    {
+      "c": "maldives",
+      "ph": "maldives",
+      "fb": "maldives",
+      "hot": 1,
+      "r": {
+        "ru": "Мальдивы",
+        "uz": "Maldiv orollari",
+        "en": "Maldives"
+      },
+      "h": "Arrival Beach & Spa",
+      "d": {
+        "ru": "1 декабря из Ташкента · 7 ночей",
+        "uz": "1-dekabr Toshkentdan · 7 kecha",
+        "en": "1 Dec from Tashkent · 7 nights"
+      },
+      "m": {
+        "ru": "питание по концепции отеля",
+        "uz": "mehmonxona tizimi bo'yicha",
+        "en": "per hotel concept"
+      },
+      "p": {
+        "ru": "от 12 500 000 сум",
+        "uz": "12 500 000 so‘mdan",
+        "en": "from 12 500 000 UZS"
+      },
+      "pp": "pp"
+    },
+    {
+      "c": "egypt",
+      "ph": "egypt",
+      "fb": "egypt",
+      "hot": 1,
+      "r": {
+        "ru": "Шарм-эль-Шейх",
+        "uz": "Sharm al-Shayx",
+        "en": "Sharm El Sheikh"
+      },
+      "h": "Rixos Radamis 5★",
+      "d": {
+        "ru": "6 декабря · 7 ночей",
+        "uz": "6-dekabr · 7 kecha",
+        "en": "6 Dec · 7 nights"
+      },
+      "m": "Ultra All Inclusive",
+      "p": "3 668 $",
+      "pp": "fam"
+    },
+    {
+      "c": "azer",
+      "ph": "baku",
+      "fb": "custom",
+      "hot": 1,
+      "r": {
+        "ru": "Ленкорань + Баку",
+        "uz": "Lenkoran + Boku",
+        "en": "Lankaran + Baku"
+      },
+      "h": "Lankaran Springs Wellness 5★",
+      "d": {
+        "ru": "3–4 декабря · 8 ночей",
+        "uz": "3–4-dekabr · 8 kecha",
+        "en": "3–4 Dec · 8 nights"
+      },
+      "m": {
+        "ru": "полный пансион + лечение",
+        "uz": "to'liq pansion + davolanish",
+        "en": "full board + treatment"
+      },
+      "p": "927 $",
+      "pp": "pp"
+    },
+    {
+      "c": "uae",
+      "ph": "uae",
+      "fb": "uae",
+      "hot": 1,
+      "r": {
+        "ru": "Абу-Даби + Дубай",
+        "uz": "Abu-Dabi + Dubay",
+        "en": "Abu Dhabi + Dubai"
+      },
+      "h": "Copthorne 4★ + MD Hotel 4★",
+      "d": {
+        "ru": "13 декабря · 7 ночей",
+        "uz": "13-dekabr · 7 kecha",
+        "en": "13 Dec · 7 nights"
+      },
+      "m": {
+        "ru": "питание по концепции отеля",
+        "uz": "mehmonxona tizimi bo'yicha",
+        "en": "per hotel concept"
+      },
+      "p": {
+        "ru": "от 10 400 000 сум",
+        "uz": "10 400 000 so‘mdan",
+        "en": "from 10 400 000 UZS"
+      },
+      "pp": "pp"
+    },
+    {
+      "c": "turkey",
+      "ph": "turkey",
+      "fb": "turkey",
+      "hot": 0,
+      "r": {
+        "ru": "Белек",
+        "uz": "Belek",
+        "en": "Belek"
+      },
+      "h": "Crystal Waterworld Aqua 5★",
+      "d": {
+        "ru": "22–29 мая 2027 · 7 ночей, с перелётом",
+        "uz": "2027-yil 22–29-may · 7 kecha, parvoz bilan",
+        "en": "22–29 May 2027 · 7 nights, flight incl."
+      },
+      "m": "Ultimate All Inclusive",
+      "p": "1 085 $",
+      "pp": "pp"
+    }
+  ]
 }
