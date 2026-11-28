@@ -5,7 +5,7 @@ export class DeliveryQueue {
   constructor(ctx,env,deliver) { this.ctx=ctx; this.env=env; this.deliver=deliver; this.running=null; }
   async fetch(request) {
     if (this.env.LEADS_ENABLED!=='true'||this.env.DATA_PROCESSING_APPROVED!=='true') return response({ok:false,error:'intake_disabled'},503);
-    if (new URL(request.url).pathname==='/retry') { await this.ctx.storage.setAlarm(Date.now()+1000); return response({ok:true}); }
+    if (new URL(request.url).pathname==='/retry') { await this.alarmNoLaterThan(Date.now()+1000); return response({ok:true}); }
     const {lead,fingerprint,contentHash}=await request.json();
     const now=Date.now();
     const result=await this.ctx.storage.transaction(async tx=>{
@@ -28,11 +28,13 @@ export class DeliveryQueue {
       await tx.put('dup:'+fingerprint,{id,expires:now+1800000});
       await tx.put(day,count+1);
       // Alarm and record commit together: no accepted record without a scheduled delivery.
-      await this.ctx.storage.setAlarm(now+1000);
+      await this.alarmNoLaterThan(now+1000);
       return {ok:true,id,duplicate:false,queued:true,delivered:false};
     });
     return response(result,result.error==='request_id_conflict'?409:result.ok?200:429);
   }
+  // Never postpones an earlier pending alarm: a new lead must not delay an older delivery.
+  async alarmNoLaterThan(time) { const store=this.ctx.storage; const cur=typeof store.getAlarm==='function'?await store.getAlarm():null; if (cur&&cur>Date.now()&&cur<=time) return; await store.setAlarm(time); }
   async alarm() {
     if (this.running) return this.running;
     this.running=this.flush().finally(()=>{this.running=null;}); return this.running;
@@ -45,10 +47,10 @@ export class DeliveryQueue {
       if (record.expires<=now) { await store.delete(key); continue; }
       if (!record.finished&&record.next<=now&&allowed) {
         const persist=async()=>store.put(key,record);
-        record.attempts++;
-        try { const retry=await this.deliver(record.lead,persist); record.finished=!retry||record.attempts>=3; }
+        record.attempts++; let wait=60000;
+        try { const retry=await this.deliver(record.lead,persist); const sec=typeof retry==='number'?retry:0; if (sec>0) { record.limited=(record.limited||0)+1; if (record.limited<=20) record.attempts--; wait=Math.min(Math.max(sec*1000+1000,60000),3600000); } record.finished=!retry||record.attempts>=3; }
         catch { record.finished=true; record.lead.status.delivery='uncertain'; }
-        record.next=now+60000;
+        record.next=now+wait;
         await persist();
         const st=record.lead.status;
         const emailDone=['disabled','awaiting_crm_import'].includes(st.emailState);
