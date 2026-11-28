@@ -6,13 +6,15 @@
 //
 //   --live  формат опубликованной версии сайта (f7d87329): цена "p" только строкой.
 //           Новый шаблон GPT/claude-dev понимает и объект {ru,uz,en}.
-//   --fix   удалить истёкшие туры, обновить "updated" и записать результат
-//           (в --out, иначе в исходный файл). Ничего другого не меняет.
+//   --fix   удалить истёкшие туры и записать результат (в --out, иначе в исходный файл, копия .bak).
+//           Запись только если после удаления нет ошибок. Ничего другого не меняет.
+//   --touch вместе с --fix: поставить updated = сегодня (только после сверки цен с постами канала).
+//   Поле тура dep: "ГГГГ-ММ-ДД" — точная дата вылета (рекомендуется); без него год выводится от updated.
 //
 // Код выхода: 0 — можно публиковать; 1 — есть ошибки (публиковать нельзя); 2 — файл не читается.
 // Предупреждения (warn) публикацию не блокируют, но их надо прочитать.
 
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, rename, copyFile } from 'node:fs/promises';
 
 const args = process.argv.slice(2);
 const opt = Object.fromEntries(args.filter(a => a.startsWith('--')).map(a => { const [k, v] = a.slice(2).split('='); return [k, v ?? true]; }));
@@ -24,6 +26,7 @@ const PHOTOS = ['uae', 'rak', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 
 const FALLBACKS = [...COUNTRIES, 'custom'];
 const MONTHS = { 'январ': 0, 'феврал': 1, 'март': 2, 'апрел': 3, 'ма': 4, 'июн': 5, 'июл': 6, 'август': 7, 'сентябр': 8, 'октябр': 9, 'ноябр': 10, 'декабр': 11 };
 const MIN_DAYS_AHEAD = 2; // вылет раньше «сегодня + 2 дня» — тур истёк
+const MAX_CATALOG_AGE_DAYS = 45; // каталог старше — цены и наличие надо заново сверить с источником
 
 /** Сегодня по Ташкенту (UTC+5), как Date в полночь UTC. */
 function todayTashkent() {
@@ -34,8 +37,10 @@ function todayTashkent() {
 const fmt = d => d.toISOString().slice(0, 10);
 const ddmmyyyy = d => `${String(d.getUTCDate()).padStart(2, '0')}.${String(d.getUTCMonth() + 1).padStart(2, '0')}.${d.getUTCFullYear()}`;
 
-/** Первая дата вылета из русской строки "d.ru": "1 декабря …", "3–4 декабря", "22–29 мая 2027", "29 декабря – 5 января". */
-export function parseDeparture(text, today) {
+/** Первая дата вылета из русской строки "d.ru": "1 декабря …", "3–4 декабря", "22–29 мая 2027", "29 декабря – 5 января".
+ *  Год без явного указания выводится от даты каталога (ref = "updated"), а НЕ от сегодняшнего дня:
+ *  иначе устаревший «1 декабря» молча превратился бы в тур следующего года. */
+export function parseDeparture(text, ref) {
   const s = String(text || '').toLowerCase();
   const re = /(\d{1,2})(?:\s*[–-]\s*\d{1,2})?\s+([а-яё]+)(?:\s+(\d{4}))?/g;
   let m;
@@ -47,9 +52,9 @@ export function parseDeparture(text, today) {
     const day = Number(m[1]), month = MONTHS[key];
     let year = m[3] ? Number(m[3]) : null;
     if (!year) {
-      // год не указан: ближайшая дата не раньше, чем 31 день назад (иначе — следующий год)
-      year = today.getUTCFullYear();
-      if (Date.UTC(year, month, day) < today.getTime() - 31 * 864e5) year++;
+      // год не указан: ближайшая к дате каталога дата не раньше, чем 31 день до неё (иначе — следующий год)
+      year = ref.getUTCFullYear();
+      if (Date.UTC(year, month, day) < ref.getTime() - 31 * 864e5) year++;
     }
     const d = new Date(Date.UTC(year, month, day));
     if (d.getUTCDate() !== day) return { error: `несуществующая дата "${m[0]}"` };
@@ -61,13 +66,24 @@ export function parseDeparture(text, today) {
 const isObj = v => v && typeof v === 'object' && !Array.isArray(v);
 const nonEmpty = v => typeof v === 'string' && v.trim() !== '';
 
+const parseUpdated = s => { const m = /^(\d{2})\.(\d{2})\.(\d{4})$/.exec(s || ''); if (!m) return null; const d = new Date(Date.UTC(+m[3], +m[2] - 1, +m[1])); return d.getUTCDate() === +m[1] ? d : null; };
+
 export function checkCatalog(data, today = todayTashkent(), { live = false } = {}) {
   const errors = [], warns = [], expired = [];
   if (!isObj(data)) return { errors: ['корень файла должен быть объектом'], warns, expired };
   if (!Array.isArray(data.tours)) errors.push('нет массива "tours"');
-  if (!/^\d{2}\.\d{2}\.\d{4}$/.test(data.updated || '')) errors.push('"updated" должен быть в формате ДД.ММ.ГГГГ');
+  const updated = parseUpdated(data.updated);
+  if (!updated) errors.push('"updated" должен быть датой в формате ДД.ММ.ГГГГ');
+  else {
+    if (updated > new Date(today.getTime() + 864e5)) errors.push(`"updated" ${data.updated} — дата в будущем`);
+    const age = Math.round((today - updated) / 864e5);
+    if (age > MAX_CATALOG_AGE_DAYS) errors.push(`каталог от ${data.updated} устарел (${age} дн.) — сверить туры и цены с каналом и обновить "updated"`);
+  }
+  const ref = updated || today;
   const tours = Array.isArray(data.tours) ? data.tours : [];
-  if (tours.length === 0) errors.push('каталог пуст — сайт покажет пустой список');
+  // Опубликованная версия (--live) при пустом массиве показывает встроенные СТАРЫЕ туры — это ошибка.
+  // Новый шаблон показывает честное «туров пока нет» — допустимо, но с предупреждением.
+  if (Array.isArray(data.tours) && tours.length === 0) (live ? errors : warns).push(live ? 'каталог пуст — опубликованная версия покажет встроенные старые туры; добавьте свежие туры из канала' : 'каталог пуст — сайт покажет «туров пока нет»');
   const limit = new Date(today.getTime() + MIN_DAYS_AHEAD * 864e5);
   const seen = new Map();
 
@@ -95,6 +111,8 @@ export function checkCatalog(data, today = todayTashkent(), { live = false } = {
     if (live && isObj(t.p)) E('p — объект; опубликованная версия сайта понимает цену только строкой (--live)');
     if (nonEmpty(priceRu)) {
       if (!/\d/.test(priceRu)) E(`p="${priceRu}" — нет суммы`);
+      else if (/[-−–]\s*\d/.test(priceRu.replace(/\d\s*[–-]\s*\d/g, ''))) E(`p="${priceRu}" — отрицательная сумма`);
+      else if (Number(priceRu.replace(/[^\d]/g, '')) <= 0) E(`p="${priceRu}" — сумма должна быть больше нуля`);
       if (!/(\$|USD|€|EUR|сум|so['‘’ʻ]?m|UZS)/i.test(priceRu)) E(`p="${priceRu}" — не указана валюта ($, €, сум)`);
       const n = Number(priceRu.replace(/[^\d]/g, ''));
       if (/\$|USD|€|EUR/.test(priceRu) && (n < 100 || n > 50000)) W(`p="${priceRu}" — необычная сумма, сверьте с постом`);
@@ -102,8 +120,17 @@ export function checkCatalog(data, today = todayTashkent(), { live = false } = {
     }
     if (t.pp !== undefined && !['pp', 'fam'].includes(t.pp)) E('pp должен быть "pp" (с человека) или "fam" (за семью 2+2)');
     // даты
+    if (t.dep !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(t.dep)) E('dep должен быть датой вылета ГГГГ-ММ-ДД');
     if (isObj(t.d) && nonEmpty(t.d.ru)) {
-      const dep = parseDeparture(t.d.ru, today);
+      let dep = parseDeparture(t.d.ru, ref);
+      if (/^\d{4}-\d{2}-\d{2}$/.test(t.dep || '')) {
+        const iso = new Date(t.dep + 'T00:00:00Z');
+        if (isNaN(iso) || fmt(iso) !== t.dep) E(`dep="${t.dep}" — несуществующая дата`);
+        else {
+          if (!dep.error && (dep.date.getUTCDate() !== iso.getUTCDate() || dep.date.getUTCMonth() !== iso.getUTCMonth())) E(`dep=${t.dep} не совпадает с датой в тексте d.ru`);
+          dep = { date: iso, yearGuessed: false };
+        }
+      } else if (!dep.error && dep.yearGuessed) W(`год вылета выведен из даты каталога (${fmt(dep.date)}) — добавьте поле dep: "ГГГГ-ММ-ДД"`);
       if (dep.error) E(`d.ru: ${dep.error}`);
       else {
         if (dep.date < limit) expired.push({ index: i, id, date: fmt(dep.date) });
@@ -129,7 +156,7 @@ export function checkCatalog(data, today = todayTashkent(), { live = false } = {
       if (seen.has(key)) E(`дубль тура ${seen.get(key)} (направление+отель+дата)`); else seen.set(key, id);
     }
     // посторонние поля
-    for (const k of Object.keys(t)) if (!['c', 'ph', 'fb', 'hot', 'r', 'h', 'd', 'm', 'p', 'pp', 'src', '__dep'].includes(k)) W(`лишнее поле "${k}"`);
+    for (const k of Object.keys(t)) if (!['c', 'ph', 'fb', 'hot', 'r', 'h', 'd', 'm', 'p', 'pp', 'src', 'dep', '__dep'].includes(k)) W(`лишнее поле "${k}"`);
     if (t.src !== undefined && !/^https:\/\/t\.me\/iklimatravel\/\d+$/.test(t.src)) W('src — ожидается ссылка на пост https://t.me/iklimatravel/<номер>');
   });
   tours.forEach(t => { if (t && typeof t === 'object') delete t.__dep; });
@@ -149,14 +176,20 @@ async function main() {
 
   if (opt.fix) {
     const drop = new Set(res.expired.map(x => x.index));
-    data.tours = data.tours.filter((_, i) => !drop.has(i));
-    data.updated = ddmmyyyy(today);
-    const again = checkCatalog(structuredClone(data), today, { live: !!opt.live });
+    const fixed = structuredClone(data);
+    fixed.tours = fixed.tours.filter((_, i) => !drop.has(i));
+    // updated = дата сверки цен с источником. --fix её не меняет (иначе старые цены «омолодятся»);
+    // --touch ставит сегодняшнюю дату — только когда туры заново сверены с постами канала.
+    if (opt.touch) fixed.updated = ddmmyyyy(today);
+    const again = checkCatalog(structuredClone(fixed), today, { live: !!opt.live });
+    for (const e of again.errors) console.log('  ✖ ' + e);
+    // сначала проверка, затем запись: при ошибке исходный файл не трогаем
+    if (again.errors.length) { console.log('✖ после удаления истёкших остаются ошибки — файл НЕ изменён, НЕ публиковать'); process.exit(1); }
     const out = typeof opt.out === 'string' ? opt.out : file;
-    await writeFile(out, JSON.stringify(data, null, 1) + '\n', 'utf8');
-    console.log(`→ записано ${out}: удалено истёкших ${drop.size}, осталось ${data.tours.length}, updated=${data.updated}`);
-    if (again.errors.length) { console.log('✖ после исправления остаются ошибки — НЕ публиковать'); process.exit(1); }
-    if (data.tours.length === 0) { console.log('✖ каталог пуст — НЕ публиковать, сначала добавить туры из канала'); process.exit(1); }
+    if (out === file) await copyFile(file, file + '.bak');
+    await writeFile(out + '.tmp', JSON.stringify(fixed, null, 1) + '\n', 'utf8');
+    await rename(out + '.tmp', out);
+    console.log(`→ записано ${out}${out === file ? ' (копия: ' + file + '.bak)' : ''}: удалено истёкших ${drop.size}, осталось ${fixed.tours.length}, updated=${fixed.updated}`);
     console.log('✔ можно публиковать'); return;
   }
   if (res.errors.length) { console.log(`✖ ошибок: ${res.errors.length} — НЕ публиковать`); process.exit(1); }
