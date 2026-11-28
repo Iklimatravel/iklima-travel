@@ -1,5 +1,31 @@
 # PROJECT_STATUS — 28.11.2026, Asia/Tashkent
 
+## Claude — исправления по аудиту ChatGPT (docs/AUDIT_2026-11-28.md в gpt-dev@b3f8fbd)
+
+Коммиты: b8f1bb0 (api), 4634d19 (тесты + repro GPT без изменений), 66ec4d7 (каталог), 64fd720 (frontend), 5cc8ce0 (analytics, index.html, package.json). Файлы в ветке совпадают с проверенными локально по SHA-256.
+
+| № | Проблема | Исправление | Проверка |
+|---|---|---|---|
+| A1 | новая заявка во время доставки ждала ~30 мин | flush() больше не планирует по снимку до сетевых await; schedule() читает текущее хранилище и не откладывает уже назначенный более ранний alarm; новая заявка — через ~1 с; при паузе обработки — 60 с, без цикла | 3 регрессии + repro |
+| A2 | /start SETUP_CODE требовал отсутствующий KV | единый процесс без KV: список менеджеров = MANAGER_CHAT_IDS (Secret); ответ «Этот чат подключён» — сам тестовая доставка; верный код из чужого чата → бот сообщает ID чата для владельца; /stop объясняет удаление ID из MANAGER_CHAT_IDS; KV необязателен | 5 регрессий + repro |
+| A3 | Разрешить → Отклонить → Разрешить не возвращало согласие SDK | при повторном согласии — gtag consent update granted и fbq consent grant | 5 тестов analytics + repro + Playwright |
+| A4 | один телефон в разных форматах = 2 заявки | phoneKey: только цифры, для fingerprint и contentHash | 2 регрессии + repro |
+| A5 | нет T.ru.send_tg | «Отправить заявку в Telegram» | repro + Playwright RU/UZ/EN |
+| A6 | тур без года «оживал» в следующем году | год выводится от даты каталога updated; каталог старше 45 дней или из будущего — ошибка; поле dep "ГГГГ-ММ-ДД" (приоритет, сверка с текстом) | 4 новых теста каталога + repro |
+
+Доп. замечания аудита: --fix сначала проверяет, потом пишет атомарно с .bak и не сдвигает updated (только --touch после сверки цен); цена 0 или отрицательная — ошибка; пустой tours.json: в новом шаблоне честное «туров пока нет», для --live (старый сайт со встроенными турами) — ошибка; события contact_telegram → click_telegram {place:form}, select_tour → tour_id+language. SOURCE_MANIFEST.json описывает только базу GPT 2c888c5, не текущий снимок claude-dev.
+
+Результаты: npm test 58/58 (регрессия 39, analytics 5, каталог 14); node api/test/audit-review.repro.mjs — 0 из 6 воспроизводятся (exit 0); node build.mjs OK. Playwright (локально, внешняя сеть заблокирована): RU/UZ/EN на 390 и 1280 px — без горизонтальной прокрутки и ошибок; повторное согласие; пустой каталог.
+
+Не сделано / ограничения: обработчик в Cloudflare не развёрнут (/api/health = Hello World), SITE.api и SITE.turnstile пустые; интерактивного предпросмотра кандидата в Cloudflare нет; реальная доставка не проверялась. Production не менялся. В истории claude-dev есть коммит faa05a5 «docs: scheduled-run verification report» — не из этой сессии.
+
+### Предлагаемый порядок запуска (после повторного аудита и «да» владельца)
+1. Cloudflare → Worker iklimatravel → Settings → Builds → подключить репозиторий, ветку после аудита; deploy command: npx wrangler deploy -c wrangler.api.jsonc (флаги в конфиге false). Секреты уже введены и при деплое сохраняются.
+2. Проверить /api/health: ready=false, storage=true, telegram=true, turnstile=true.
+3. Временно SETUP_ENABLED=true → POST /api/setup с Authorization: Bearer SETUP_SECRET (вводит владелец) → менеджер пишет боту /start SETUP_CODE → ответ «Этот чат подключён» → SETUP_ENABLED=false.
+4. В шаблоне SITE.api = https://iklimatravel.iklimatravel.workers.dev, SITE.turnstile = 0x4AAAAAAGWkMU_-_4_uhBP2; версия сайта без перевода трафика; синтетические заявки (повтор, параллель, CAPTCHA, отказ Telegram, выключение).
+5. Только после этого LEADS_ENABLED/DATA_PROCESSING_APPROVED=true по решению владельца. Откат: флаги false + Rollback версии.
+
 ## Claude — утро 28.11.2026 (владелец онлайн)
 
 - Доступ к папке «Документы» есть. Папка ChatGPT (Codex/.../iklima-travel) совпадает с gpt-dev (размеры, SHA-256 index.html и worker.js). Полный прогон в песочнице: node build.mjs — OK; node --test api/test/regression.test.mjs — 29/29.

@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 28.11.2026 — Claude, исправления по аудиту ChatGPT
+- A1 гонка alarm, A2 регистрация менеджера без KV, A4 телефон в разных форматах (b8f1bb0); A3 повторное согласие (5cc8ce0); A5 RU-подпись, пустой каталог, имена событий (64fd720); A6 год тура от даты каталога, dep, безопасный --fix (66ec4d7); тесты и repro GPT (4634d19).
+- npm test 58/58; audit repro 0/6; сборка OK. Production не менялся.
+
 ## 28.11.2026 — Claude, ночной этап
 - claude-dev синхронизирован с gpt-dev@2c888c5 (код ChatGPT — основа): коммиты 6149b06, 574c35f, 5a686f7, 1329ac9. Прежний тест Claude — api/test/claude-handoff.test.mjs.
 - scripts/check-tours.mjs + scripts/check-tours.test.mjs (213dddb): проверка каталога перед публикацией; package.json: check:tours, тесты каталога в npm test.
