@@ -1,5 +1,60 @@
 # PROJECT_STATUS — 28.11.2026, Asia/Tashkent
 
+## Claude — ночной этап 28.11.2026 (по Ташкенту)
+
+Работал Claude по поручению владельца (решения 28.11 07:14: публикация туров — вариант Б; бесплатные действия в Cloudflare; остальной production — только после аудита ChatGPT и согласия владельца).
+
+### 1. Синхронизация claude-dev с кодом ChatGPT
+- Доступ к папке ноутбука «Документы» не получен (запрос висит в Claude Desktop на компьютере, ночью некому нажать Allow). Поэтому источник кода ChatGPT — ветка gpt-dev@2c888c5 (последний HANDOFF-коммит GPT; в нём исходники d627927). Сверка побайтно по SHA-256 через GitHub. Локальная папка Codex/.../iklima-travel и архив IKLIMA-GPT-HANDOFF-2026-11-28.zip НЕ сверены — сделать при доступе.
+- Коммиты: 6149b06 (корень: документы GPT, index.html, privacy.html, tours.json, site-assets.json, analytics.js, build.mjs, package.json, wrangler.api.jsonc, .dev.vars.example), 574c35f (api/src), 5a686f7 (api/test; прежний тест Claude сохранён без изменений как api/test/claude-handoff.test.mjs), 1329ac9 (source/), 213dddb (scripts/check-tours.mjs + тесты), затем этот коммит документации.
+- Не скопировано намеренно: GPT-WIP-2026-11-28.zip (GPT пометил как устаревший), docs/HANDOFF_NEXT.md GPT (у каждой ветки своя передача; моя — docs/HANDOFF_NEXT.md в claude-dev).
+- После синхронизации claude-dev отличается от gpt-dev только: docs/INTEGRATION_IDS.md, api/test/claude-handoff.test.mjs, scripts/, этими документами и package.json (скрипты check:tours и тесты каталога).
+
+### 2. Тесты и сборка
+- Node 22 в песочнице, без установки пакетов. node --test api/test/regression.test.mjs: 28/28 тестов обработчика прошли (внешние сервисы подменены). 29-й тест (inline JS в index.html) в песочнице не мог выполниться: index.html с картинками не переносился (сеть песочницы выключена). Его проверка выполнена эквивалентно в браузере на файле из ветки: 2 inline-скрипта парсятся, плейсхолдеров __X__ нет.
+- api/test/test.mjs = обёртка GPT, запускает тот же набор (не отдельный тест).
+- Сборка: логика build.mjs (template.html + site-assets.json) выполнена в браузере на реальных файлах ветки — результат байт-в-байт совпал с index.html. Сам node build.mjs в песочнице не запускался (по той же причине).
+- api/test/claude-handoff.test.mjs не запускался: он написан для старого KV-обработчика; к новой очереди Durable Object не относится. Оставлен для истории.
+- Ошибок в коде GPT не найдено; функциональный код не менялся.
+- scripts/check-tours.test.mjs: 10/10.
+
+### 3. Публикация туров (вариант Б)
+- scripts/check-tours.mjs: обязательные поля; c/ph/fb только из существующих (новых фото нет); hot 0/1; цена + валюта ($, €, сум); pp|fam; дата вылета из d.ru («1 декабря», «3–4 декабря», «22–29 мая 2027», год подставляется); число ночей; перелёт/GDS (GDS = без перелёта, противоречия — ошибка); питание; дубли (направление+отель+дата); истёкшие (вылет раньше «сегодня+2 дня» по Ташкенту); переводы ru/uz/en у полей-объектов. Ключ --live: опубликованная версия f7d87329 понимает цену p только строкой (в ветке GPT p может быть объектом {ru,uz,en}). Ключ --fix удаляет истёкшие и ставит updated.
+- Запуск: node scripts/check-tours.mjs tours.json --live (код 0 — можно публиковать, 1 — нельзя).
+- Рабочий каталог https://iklimatravel-site.iklimatravel.workers.dev/tours.json (6 туров, updated 28.11.2026) = tours.json из прежнего claude-dev. Проверка: ошибок 0, истёкших 0 → публиковать было нечего, production НЕ менялся. Цены совпадают с постами t.me/s/iklimatravel от 25–27.11.
+- Предупреждения: у Rixos Radamis, Lankaran Springs и Copthorne + MD Hotel в тексте дат не сказано про перелёт — уточнить по посту при следующем обновлении.
+- Скоро истекут: Rixos Bab Al Bahr и Arrival Beach (вылет 1.12) — с 30.11 скрипт их удалит; заменить свежими постами канала (кандидаты из канала 27.11: DoubleTree Marjan Island 26.12, Rixos Park Belek 16.05.2027, Swissotel Sharm 6.12 — брать цены только из поста).
+- Путь публикации проверен до кнопки (без деплоя): Cloudflare → Workers & Pages → iklimatravel-site → Deployments: активна f7d87329 (100%), предыдущая e22a9b44; кнопка «New deployment» есть. Шаги: 1) взять ВСЕ файлы опубликованной версии (C:/Users/user/Documents/IklimaSite: index.html, privacy.html, robots.txt, sitemap.xml) + новый tours.json; 2) node scripts/check-tours.mjs tours.json --live → код 0; 3) New deployment → загрузить файлы → Deploy; 4) проверить /tours.json и 6 карточек на сайте; 5) коммит tours.json в claude-dev. Ограничение: живой index.html (123 389 байт) не совпадает с index.html ни одной ветки — грузить только файлы из IklimaSite или скачанные с самого сайта, не из Git.
+- Не проверено: сам деплой загрузкой (не было изменений) и доступ к C:/Users/user/Documents/IklimaSite.
+
+### Как дополнить задачу «Горящие туры Iklima Travel» (на согласование; задача НЕ изменена)
+Задача (09:36, 13:36, 21:36, Asia/Samarkand) сейчас публикует в Telegram/Instagram. Предлагаемый шаг 10 после успешного поста в канал: 1) прочитать текущий /tours.json с сайта; 2) добавить опубликованные в канале туры (цены как в посте канала — это уже цены для клиентов, с наценкой), поля как в каталоге, переводы uz/en, ph/fb только из существующих; 3) node scripts/check-tours.mjs tours.json --live --fix; 4) при коде 0 — New deployment iklimatravel-site со всеми файлами опубликованной версии и новым tours.json, проверить /tours.json и карточки; 5) коммит tours.json в claude-dev; 6) при ошибке — не публиковать, сообщить. Нужен постоянный доступ задачи к папке Документы на ноутбуке.
+
+### 4. Cloudflare
+- Turnstile: создан виджет «iklimatravel-site», режим Managed, hostnames: iklimatravel.uz, www.iklimatravel.uz, iklimatravel-site.iklimatravel.workers.dev, pre-clearance выключен. Публичный sitekey: 0x4AAAAAAGWkMU_-_4_uhBP2. Secret никуда не копировался; владелец сам вставит его в Worker iklimatravel → Settings → Variables and Secrets → TURNSTILE_SECRET (тип Secret) перед включением API.
+- API в production не включался; LEADS_ENABLED / DATA_PROCESSING_APPROVED = false. KV IKLIMA_LEADS и Worker iklimatravel не трогал.
+- Домен iklimatravel.uz: зона pending — «Waiting for your registrar to propagate your new nameservers». Ничего не менял.
+
+### 5. Проверка рабочего сайта (workers.dev, f7d87329)
+- RU/UZ/EN: переключатель меняет lang, заголовки и кнопки (UZ «Kashf etishga arziydigan dunyo», EN «A world worth discovering»).
+- 6 карточек туров с фото, ценами и «за кого»; 9 карточек направлений; фильтр направлений работает (Круизы → 1).
+- Форма заявки (имя, телефон, направление, даты, туристы, бюджет, пожелания → Telegram) — присутствует, НЕ отправлялась.
+- Мобильная ширина: окно Chrome не уменьшилось (развёрнуто), проверено в iframe 390 px — горизонтальной прокрутки нет, бургер-меню видно, 6 карточек.
+- Не проверено: новый интерфейс ветки (форма GPT с согласием) в браузере, Lighthouse, реальная отправка.
+
+### Откат
+- Сайт: Cloudflare → Workers & Pages → iklimatravel-site → Deployments → предыдущая версия (сейчас e22a9b44 до f7d87329) → Rollback.
+- tours.json: прежний файл в Git (claude-dev, коммит до изменения) → New deployment с ним.
+- Ветка: коммиты claude-dev можно отменить revert-коммитом; force push не использовать.
+
+### Что ждёт владельца
+- Разрешить в Claude Desktop на ноутбуке доступ к папке Документы (запрос висит) — без него Claude не видит IklimaSite и папку GPT.
+- Telegram-бот @iklimatzbot уже создан, TG_BOT_TOKEN введён; осталось: регистрация чата менеджера и секреты TURNSTILE_SECRET, DEDUP_SECRET, TG_WEBHOOK_SECRET, SETUP_SECRET/SETUP_CODE — вводит владелец в Cloudflare Secrets.
+- GA4 / Pixel — только после интерфейса согласия на аналитику.
+- Search Console — после активации домена.
+- Согласовать дополнение задачи «Горящие туры» публикацией на сайт.
+- Независимая проверка ветки claude-dev в ChatGPT.
+
 ## Сейчас
 
 Claude продолжает разработку в claude-dev, ChatGPT завершает передачу gpt-dev и затем проверяет результат. main и production — после проверки и одобрения владельца. Отдельные checkout; без force push и перезаписи чужих папок. Chrome, Telegram и Cloudflare во время передачи оставлены Claude.

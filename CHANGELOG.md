@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 28.11.2026 — Claude, ночной этап
+- claude-dev синхронизирован с gpt-dev@2c888c5 (код ChatGPT — основа): коммиты 6149b06, 574c35f, 5a686f7, 1329ac9. Прежний тест Claude — api/test/claude-handoff.test.mjs.
+- scripts/check-tours.mjs + scripts/check-tours.test.mjs (213dddb): проверка каталога перед публикацией; package.json: check:tours, тесты каталога в npm test.
+- Тесты: регрессия GPT 28/28 в песочнице + 29-й эквивалентно в браузере; каталог 10/10; сборка совпала байт-в-байт (в браузере).
+- Рабочий tours.json проверен: ошибок и истёкших нет → production не менялся.
+- Cloudflare: Turnstile-виджет iklimatravel-site (Managed), sitekey в PROJECT_STATUS.md. API и флаги не трогались. Домен pending.
+- Не проверено: node build.mjs в песочнице целиком, папки ноутбука, деплой загрузкой, Lighthouse. Подробности и откат — PROJECT_STATUS.md.
+
 ## 28.11.2026 — передача проекта
 
 ### Существующий результат Claude

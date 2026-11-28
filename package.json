@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node --test api/test/regression.test.mjs"
+    "test": "node --test api/test/regression.test.mjs scripts/check-tours.test.mjs",
+    "check:tours": "node scripts/check-tours.mjs tours.json",
+    "check:tours:live": "node scripts/check-tours.mjs tours.json --live"
   }
 }
