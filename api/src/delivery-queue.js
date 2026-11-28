@@ -39,10 +39,10 @@ export class DeliveryQueue {
   }
   async flush() {
     const now=Date.now(),store=this.ctx.storage;
-    const records=await store.list({prefix:'lead:'}); let next=Infinity;
+    const allowed=this.env.LEADS_ENABLED==='true'&&this.env.DATA_PROCESSING_APPROVED==='true';
+    const records=await store.list({prefix:'lead:'});
     for (const [key,record] of records) {
       if (record.expires<=now) { await store.delete(key); continue; }
-      const allowed=this.env.LEADS_ENABLED==='true'&&this.env.DATA_PROCESSING_APPROVED==='true';
       if (!record.finished&&record.next<=now&&allowed) {
         const persist=async()=>store.put(key,record);
         record.attempts++;
@@ -54,7 +54,21 @@ export class DeliveryQueue {
         const emailDone=['disabled','awaiting_crm_import'].includes(st.emailState);
         if (st.telegram&&emailDone) { await store.delete(key); continue; }
       }
-      next=Math.min(next,record.expires,record.finished?record.expires:Math.max(now+60000,record.next));
+    }
+    await this.schedule(allowed);
+  }
+  // The next alarm is computed from CURRENT storage, not from the snapshot read before the
+  // network awaits above: a lead accepted during delivery (it set its own +1 s alarm) must not
+  // be pushed back to a cleanup time. An earlier alarm that is already set is never postponed.
+  async schedule(allowed) {
+    const now=Date.now(),store=this.ctx.storage; let next=Infinity;
+    for (const [,record] of await store.list({prefix:'lead:'})) {
+      let due;
+      if (record.expires<=now) due=now+1000;
+      else if (record.finished) due=record.expires;
+      else if (!allowed) due=Math.min(record.expires,Math.max(now+60000,record.next));
+      else due=record.attempts===0?Math.max(now+1000,record.next):Math.max(now+60000,record.next);
+      next=Math.min(next,due);
     }
     for (const prefix of ['req:','dup:','quota:']) {
       for (const [key,value] of await store.list({prefix})) {
@@ -62,6 +76,9 @@ export class DeliveryQueue {
         else next=Math.min(next,value?.expires||now+DAY);
       }
     }
-    if (Number.isFinite(next)) await store.setAlarm(next);
+    if (!Number.isFinite(next)) return;
+    const current=typeof store.getAlarm==='function'?await store.getAlarm():null;
+    if (current&&current>now&&current<=next) return;
+    await store.setAlarm(next);
   }
 }
