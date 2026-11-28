@@ -1,14 +1,14 @@
 {
   "baseCandidate": "ad91ee1b95ddae098fee953bf8e85371f3bfa590",
-  "note": "Local checked source; not a deployment or upstream history claim",
+  "note": "Hashes of this source snapshot. The public site was not deployed.",
   "sha256": {
     "api/src/worker.js": "15adf7b9e1915bebdd9dab7a0851ea5eb9977347d48de295b0a3ae73544183a4",
     "api/src/delivery-queue.js": "024858a4dbb18963e0304dc9cfaf997573bb9267a99d0aa78a6b63b240fc58bd",
     "api/test/third-review.test.mjs": "baa4d9b340ecfe20529f1105b2d39521b3db851a31280997fa6ab6ba35874e26",
     "scripts/check-tours.mjs": "055c7dc0008b52cefb1af108ea289260d333bd83f2d8f985c03096d34dfff6ff",
-    "package.json": "2c82c1039bd1d510b37f22f5ce2971fd069bdba1779c95b1a7929acb98157a59",
-    "source/template.html": "cf8237a1a666bc0309d6987c72e4ceaef421850532622cbe37016dd657e0e2d3",
-    "index.html": "daf125fc86b24990ca951ac7be54d647f08b08ea4e8ac8c3f8f907bf6812457d",
+    "package.json": "93370a053b67b9cd95aaaca710a1452a826514f27960c5ea1cfc51328d72c093",
+    "source/template.html": "654e058ad0332a57ad5d7407bf97db85c911f47c2e4811df0644c71dc12e6f9d",
+    "index.html": "4db1e9b663454ec94c5455a26c4dea7532d2ea61a7779554a5d2aa36cfb4a28a",
     "analytics.js": "aa94228a952e74773567df789a3d037e4d29cc2602b4dc28a2d2f564842b05b3",
     "tours.json": "d1020f00446b06121afc41d6c384591e8fa072ea4f5ce180b770522fe38c3e4e",
     "wrangler.api.jsonc": "20b38690efe0944e5e318d7d792d2d7bd98a6f2ac71e6ac8908166546ee8ccba",
