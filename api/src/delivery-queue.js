@@ -1,0 +1,67 @@
+// Durable Objects storage is transactional; Workers KV alone cannot serialize duplicates.
+const DAY = 86400000;
+const response = (data,status=200) => new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json','Cache-Control':'no-store'}});
+export class DeliveryQueue {
+  constructor(ctx,env,deliver) { this.ctx=ctx; this.env=env; this.deliver=deliver; this.running=null; }
+  async fetch(request) {
+    if (this.env.LEADS_ENABLED!=='true'||this.env.DATA_PROCESSING_APPROVED!=='true') return response({ok:false,error:'intake_disabled'},503);
+    if (new URL(request.url).pathname==='/retry') { await this.ctx.storage.setAlarm(Date.now()+1000); return response({ok:true}); }
+    const {lead,fingerprint,contentHash}=await request.json();
+    const now=Date.now();
+    const result=await this.ctx.storage.transaction(async tx=>{
+      const reqKey='req:'+lead.request_id;
+      const previous=await tx.get(reqKey);
+      if (previous?.expires>now) return previous.contentHash===contentHash ? {ok:true,id:previous.id,duplicate:true} : {ok:false,error:'request_id_conflict'};
+      const day='quota:'+new Date(now).toISOString().slice(0,10);
+      const count=await tx.get(day)||0;
+      if (count>=1000) return {ok:false,error:'capacity_reached'};
+      const alias=await tx.get('dup:'+fingerprint);
+      if (alias?.expires>now) {
+        await tx.put(reqKey,{id:alias.id,contentHash,expires:now+DAY}); await tx.put(day,count+1);
+        return {ok:true,id:alias.id,duplicate:true};
+      }
+      const id=crypto.randomUUID();
+      lead.id=id; lead.created_at=new Date(now).toISOString();
+      lead.status={telegram:false,email:false,crm:false,chats:{},emailState:'pending'};
+      await tx.put('lead:'+id,{lead,expires:now+DAY,next:now,attempts:0,finished:false});
+      await tx.put(reqKey,{id,contentHash,expires:now+DAY});
+      await tx.put('dup:'+fingerprint,{id,expires:now+1800000});
+      await tx.put(day,count+1);
+      // Alarm and record commit together: no accepted record without a scheduled delivery.
+      await this.ctx.storage.setAlarm(now+1000);
+      return {ok:true,id,duplicate:false,queued:true,delivered:false};
+    });
+    return response(result,result.error==='request_id_conflict'?409:result.ok?200:429);
+  }
+  async alarm() {
+    if (this.running) return this.running;
+    this.running=this.flush().finally(()=>{this.running=null;}); return this.running;
+  }
+  async flush() {
+    const now=Date.now(),store=this.ctx.storage;
+    const records=await store.list({prefix:'lead:'}); let next=Infinity;
+    for (const [key,record] of records) {
+      if (record.expires<=now) { await store.delete(key); continue; }
+      const allowed=this.env.LEADS_ENABLED==='true'&&this.env.DATA_PROCESSING_APPROVED==='true';
+      if (!record.finished&&record.next<=now&&allowed) {
+        const persist=async()=>store.put(key,record);
+        record.attempts++;
+        try { const retry=await this.deliver(record.lead,persist); record.finished=!retry||record.attempts>=3; }
+        catch { record.finished=true; record.lead.status.delivery='uncertain'; }
+        record.next=now+60000;
+        await persist();
+        const st=record.lead.status;
+        const emailDone=['disabled','awaiting_crm_import'].includes(st.emailState);
+        if (st.telegram&&emailDone) { await store.delete(key); continue; }
+      }
+      next=Math.min(next,record.expires,record.finished?record.expires:Math.max(now+60000,record.next));
+    }
+    for (const prefix of ['req:','dup:','quota:']) {
+      for (const [key,value] of await store.list({prefix})) {
+        if (value?.expires<=now||(prefix==='quota:'&&key.slice(6)<new Date(now-DAY).toISOString().slice(0,10))) await store.delete(key);
+        else next=Math.min(next,value?.expires||now+DAY);
+      }
+    }
+    if (Number.isFinite(next)) await store.setAlarm(next);
+  }
+}

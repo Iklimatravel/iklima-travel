@@ -1,3 +1,3 @@
-# API source
+# Unpublished lead API
 
-Original unpublished API from the Claude handoff is stored here. Do not deploy before review and approval.
+Read ../../GPT_DELIVERY.md before deployment. The existing production site has not been replaced.
