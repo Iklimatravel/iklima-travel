@@ -1,5 +1,14 @@
 # PROJECT_STATUS — 28.11.2026, Asia/Tashkent
 
+## Claude — утро 28.11.2026 (владелец онлайн)
+
+- Доступ к папке «Документы» есть. Папка ChatGPT (Codex/.../iklima-travel) совпадает с gpt-dev (размеры, SHA-256 index.html и worker.js). Полный прогон в песочнице: node build.mjs — OK; node --test api/test/regression.test.mjs — 29/29.
+- Файлы опубликованной версии (IklimaSite: index.html, privacy.html, robots.txt, sitemap.xml, tours.json) получены — путь публикации туров готов целиком; tours.json --live: можно публиковать, истёкших нет.
+- Search Console: добавлен доменный ресурс iklimatravel.uz (аккаунт Google владельца); TXT google-site-verification=XDHnfRl_U6-qVEeuqQfXHy5iq_lSH7o532Cjmuw1WfM добавлен в DNS Cloudflare (@, DNS only). Подтверждение отложено — нажать «Подтвердить» после активации зоны.
+- GA4/Pixel: в шаблон добавлен баннер согласия RU/UZ/EN (Разрешить/Отклонить, выбор в localStorage, ссылка «Настройки cookie» в подвале) и ID G-JTN9W5DG81 / 1951415452504847. До согласия скрипты провайдеров не грузятся (Playwright: до — нет, после «Разрешить» — да, после «Отклонить» — нет; 390 и 1280 px; ошибок нет). Коммиты: 28b378c (index.html) и предыдущий (source/template.html). НЕ опубликовано — ждёт аудита ChatGPT и согласия владельца. Политика конфиденциальности уже упоминает GA/Pixel (раздел 8); правовая проверка баннера — за LEGAL_REVIEW.
+- Секреты Worker iklimatravel (TURNSTILE_SECRET, DEDUP_SECRET, TG_WEBHOOK_SECRET, SETUP_SECRET, SETUP_CODE, MANAGER_CHAT_IDS) — вводит владелец; на момент записи в Worker был только TG_BOT_TOKEN, bindings нет. API код не развёрнут, флаги false.
+- Замечание для аудита: в шаблоне track('contact_telegram') и track('select_tour',{tour}) не входят в разрешённые события/ключи analytics.js — молча отбрасываются (не ошибка, но события не считаются).
+
 ## Claude — ночной этап 28.11.2026 (по Ташкенту)
 
 Работал Claude по поручению владельца (решения 28.11 07:14: публикация туров — вариант Б; бесплатные действия в Cloudflare; остальной production — только после аудита ChatGPT и согласия владельца).
