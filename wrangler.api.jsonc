@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "iklimatravel",
+  "main": "api/src/worker.js",
+  "compatibility_date": "2026-11-28",
+  "observability": {"enabled": false},
+  "vars": {
+    "LEADS_ENABLED": "false",
+    "DATA_PROCESSING_APPROVED": "false",
+    "EMAIL_BRIDGE_APPROVED": "false",
+    "SETUP_ENABLED": "false",
+    "ALLOWED_ORIGINS": "https://iklimatravel.uz,https://www.iklimatravel.uz,https://iklimatravel-site.iklimatravel.workers.dev"
+  },
+  "durable_objects": {"bindings": [{"name": "LEAD_COORDINATOR", "class_name": "LeadCoordinator"}]},
+  "migrations": [{"tag": "lead-coordinator-v1", "new_sqlite_classes": ["LeadCoordinator"]}]
+}

@@ -1,0 +1,15 @@
+# Example names only. Do not commit a real .dev.vars or send secrets in chat.
+LEADS_ENABLED=false
+DATA_PROCESSING_APPROVED=false
+TURNSTILE_SECRET=
+TG_BOT_TOKEN=
+MANAGER_CHAT_IDS=
+DEDUP_SECRET=
+TG_WEBHOOK_SECRET=
+SETUP_SECRET=
+SETUP_CODE=
+SETUP_ENABLED=false
+EMAIL_BRIDGE_APPROVED=false
+LEAD_EMAIL_TO=iklimatravel@gmail.com
+LEAD_EMAIL_FROM=
+ALLOWED_ORIGINS=https://iklimatravel.uz,https://iklimatravel-site.iklimatravel.workers.dev

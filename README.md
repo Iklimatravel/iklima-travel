@@ -1,36 +1,30 @@
-# IKLIMA TRAVEL
+# IKLIMA TRAVEL — черновик GPT
 
-Приватный репозиторий существующего сайта. Дизайн и фотографии исходного снимка сохранены.
+Существующий сайт: https://iklimatravel-site.iklimatravel.workers.dev . Основной домен: https://iklimatravel.uz . Этот черновик не опубликован.
 
-- Основной адрес: https://iklimatravel.uz
-- Опубликованный временный адрес: https://iklimatravel-site.iklimatravel.workers.dev
-- Существующий Worker: iklimatravel-site
-- Менеджер: https://t.me/iklimatravelvip
+Прочитать AGENTS.md, PROJECT_STATUS.md и GPT_DELIVERY.md. Claude продолжает в claude-dev, ChatGPT проверяет результат; main и production — после проверки и одобрения владельца.
 
-Начинать с [PROJECT_STATUS.md](PROJECT_STATUS.md), [AGENTS.md](AGENTS.md) и [ROADMAP.md](ROADMAP.md). Claude также читает [CLAUDE.md](CLAUDE.md).
+## Сборка и тесты
 
-## Ветки
-
-main — исходный проверенный снимок действующего сайта; claude-dev — Claude; gpt-dev — ChatGPT. Функциональные изменения не публикуются автоматически. Перед работой git fetch origin, git status и сравнение веток. Изменения в main через проверку и согласование.
-
-## Файлы и сборка
-
-Корневой index.html — переданный готовый сайт. privacy.html, robots.txt, sitemap.xml, tours.json — его ресурсы. source/ содержит переданный шаблон и старый Python-сборщик; старый build.py использует недоступные пути Claude и в текущем виде не работает.
-
-Для упаковки существующей стабильной страницы без её изменения:
+Node.js 22+; для локальной сборки и тестов зависимости не требуются:
 
 ```sh
 node build.mjs
+node --test api/test/regression.test.mjs
 ```
 
-Результат — dist/. Установка зависимостей для этой сборки не нужна. wrangler.jsonc описывает существующий Worker со статическими ресурсами dist/. Настройки облачного Worker ещё нужно сравнить до подключения: не заменять неизвестный серверный код.
+source/template.html — исходный шаблон, site-assets.json — сохранённые встроенные изображения и фото. build.mjs формирует index.html и шесть статических файлов в dist/. source/build.py — переносимая обёртка этой же сборки. Каталог tours.json остаётся отдельным файлом. Дизайн и фотографии не переписывались.
 
-## Cloudflare GitHub Builds — подготовка
+api/src/worker.js и delivery-queue.js — неопубликованный серверный черновик. api/test/regression.test.mjs — 29 проверок с подменой внешних сервисов; api/test/test.mjs — обёртка того же набора, а не ещё один независимый тест. Реальные сервисы и мобильная версия нового черновика требуют отдельной проверки.
 
-После авторизации открыть именно существующий iklimatravel-site → Settings → Builds. Сначала проверить его текущие bindings, routes, код, secrets, тариф и deployment history. Подключить только этот приватный репозиторий и ветку main. Build command: `node build.mjs`. Для первой проверки использовать загрузку версии `npx wrangler versions upload`, без перевода production-трафика. Не включать production-автопубликацию и не выполнять `wrangler deploy` без согласования.
+## Cloudflare
 
-После проверки версии, домена, всех языков и отката владелец согласовывает публикацию. Не создавать второй сайт вместо существующего.
+wrangler.jsonc — существующий статический iklimatravel-site. wrangler.api.jsonc — подготовленная конфигурация существующего iklimatravel с Durable Object LEAD_COORDINATOR; миграция не запускалась. Не применять конфигурацию вслепую: сверить текущие bindings/secrets/версии. Приём закрыт LEADS_ENABLED=false и DATA_PROCESSING_APPROVED=false. Email-мост и setup также выключены.
 
-## Данные и секреты
+Связь Cloudflare с main уже настроена, Disable builds включён. GitHub-коммит сам по себе не является публикацией. Не включать автопубликацию всего черновика ради обновления tours.json. Сначала проверить механизм каталога, публикацию и откат; получить одобрение владельца.
 
-Никаких данных клиентов и ключей в Git. .env/.dev.vars исключены. Реальные токены вводить в Cloudflare Secrets. Переход в Telegram не означает полученную заявку. Новая серверная обработка должна оставаться выключенной до юридической проверки и готовности существующей CRM.
+## Интеграции
+
+INTEGRATIONS.md — контракты и условия включения. LEGAL_REVIEW.md и privacy.html — проект правовой проверки и политики, не доказательство допустимости конкретной архитектуры. Нужен интерфейс согласия на аналитику; IDs и API в клиентском SITE по умолчанию пустые. generate_lead — подтверждённый сервером приём, переход в Telegram — click_telegram.
+
+Реальные секреты вводить только в Cloudflare Secrets. .dev.vars.example содержит только имена и пустые значения. Данные клиентов в Git не хранить. Существующую CRM не заменять. HANDOFF.md — историческое описание исходной работы Claude, его ранние предположения не считать текущей проверкой.
