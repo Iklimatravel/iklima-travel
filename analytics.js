@@ -9,10 +9,11 @@
   function load(){
     if(loaded)return;loaded=true;
     const cleanURL=location.origin+location.pathname;
+    const ref=document.referrer?new URL(document.referrer).origin:'';
     if(hasGA){window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
       gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
-      gtag('js',new Date());gtag('config',config.ga4,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});
-      gtag('event','page_view',{page_location:cleanURL,page_referrer:document.referrer?new URL(document.referrer).origin:'',page_title:document.title});
+      gtag('js',new Date());gtag('config',config.ga4,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:cleanURL,page_referrer:ref});
+      gtag('event','page_view',{page_location:cleanURL,page_referrer:ref,page_title:document.title});
       const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+config.ga4;document.head.appendChild(script);}
     if(hasMeta){const q=window.fbq=function(){q.callMethod?q.callMethod.apply(q,arguments):q.queue.push(arguments)};q.queue=[];q.loaded=true;q.version='2.0';
       q('init',config.pixel);q('track','PageView',{page_path:location.pathname});
