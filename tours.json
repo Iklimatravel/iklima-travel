@@ -1,50 +1,54 @@
 {
- "updated": "28.11.2026",
+ "updated": "02.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
    "c": "uae",
-   "ph": "rak",
+   "ph": "uae",
    "fb": "uae",
    "hot": 1,
    "r": {
-    "ru": "Рас-эль-Хайма",
-    "uz": "Ras al-Xayma",
-    "en": "Ras Al Khaimah"
+    "ru": "Шарджа",
+    "uz": "Shorja",
+    "en": "Sharjah"
    },
-   "h": "Rixos Bab Al Bahr 5★",
+   "h": "Sheraton Sharjah Beach Resort 5★",
    "d": {
-    "ru": "1 декабря из Ташкента · 7 ночей",
-    "uz": "1-dekabr Toshkentdan · 7 kecha",
-    "en": "1 Dec from Tashkent · 7 nights"
+    "ru": "4–9 декабря 2026 · 5 ночей, с перелётом",
+    "uz": "2026-yil 4–9-dekabr · 5 kecha, parvoz bilan",
+    "en": "4–9 Dec 2026 · 5 nights, flight incl."
    },
-   "m": "Ultra All Inclusive",
-   "p": "3 230 $",
+   "m": {
+    "ru": "завтрак + ужин",
+    "uz": "nonushta + kechki ovqat",
+    "en": "half board"
+   },
+   "p": "2 490 $",
    "pp": "fam"
   },
   {
-   "c": "maldives",
-   "ph": "maldives",
-   "fb": "maldives",
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
    "hot": 1,
    "r": {
-    "ru": "Мальдивы",
-    "uz": "Maldiv orollari",
-    "en": "Maldives"
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
    },
-   "h": "Arrival Beach & Spa",
+   "h": "MD Hotel by Gewan 4★",
    "d": {
-    "ru": "1 декабря из Ташкента · 7 ночей",
-    "uz": "1-dekabr Toshkentdan · 7 kecha",
-    "en": "1 Dec from Tashkent · 7 nights"
+    "ru": "6–11 декабря 2026 · 5 ночей, с перелётом и 6 экскурсиями",
+    "uz": "2026-yil 6–11-dekabr · 5 kecha, parvoz va 6 ta ekskursiya bilan",
+    "en": "6–11 Dec 2026 · 5 nights, flight + 6 excursions incl."
    },
    "m": {
-    "ru": "питание по концепции отеля",
-    "uz": "mehmonxona tizimi bo'yicha",
-    "en": "per hotel concept"
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
    },
-   "p": "от 12 500 000 сум",
-   "pp": "pp"
+   "p": "от 3 230 $",
+   "pp": "fam"
   },
   {
    "c": "egypt",
@@ -67,28 +71,92 @@
    "pp": "fam"
   },
   {
-   "c": "azer",
-   "ph": "baku",
-   "fb": "custom",
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
    "hot": 1,
    "r": {
-    "ru": "Ленкорань + Баку",
-    "uz": "Lenkoran + Boku",
-    "en": "Lankaran + Baku"
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm al-Shayx",
+    "en": "Sharm El Sheikh"
    },
-   "h": "Lankaran Springs Wellness 5★",
+   "h": "Sunrise Arabian Beach Resort 5★",
    "d": {
-    "ru": "3–4 декабря · 8 ночей",
-    "uz": "3–4-dekabr · 8 kecha",
-    "en": "3–4 Dec · 8 nights"
+    "ru": "10–17 декабря 2026 · 7 ночей, с перелётом",
+    "uz": "2026-yil 10–17-dekabr · 7 kecha, parvoz bilan",
+    "en": "10–17 Dec 2026 · 7 nights, flight incl."
+   },
+   "m": "All Inclusive",
+   "p": "1 224 $",
+   "pp": "pp"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm al-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Sunrise Grand Select Montemare 5★",
+   "d": {
+    "ru": "10–17 декабря 2026 · 7 ночей, с перелётом",
+    "uz": "2026-yil 10–17-dekabr · 7 kecha, parvoz bilan",
+    "en": "10–17 Dec 2026 · 7 nights, flight incl."
+   },
+   "m": "All Inclusive",
+   "p": "1 242 $",
+   "pp": "pp"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Wyndham Garden Grandworld 4★+",
+   "d": {
+    "ru": "8–16 декабря 2026 · 7 ночей, с перелётом",
+    "uz": "2026-yil 8–16-dekabr · 7 kecha, parvoz bilan",
+    "en": "8–16 Dec 2026 · 7 nights, flight incl."
    },
    "m": {
-    "ru": "полный пансион + лечение",
-    "uz": "to'liq pansion + davolanish",
-    "en": "full board + treatment"
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
    },
-   "p": "927 $",
-   "pp": "pp"
+   "p": "3 800 $",
+   "pp": "fam"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Wyndham Grand Phu Quoc 5★",
+   "d": {
+    "ru": "9–16 декабря 2026 · 7 ночей, с перелётом",
+    "uz": "2026-yil 9–16-dekabr · 7 kecha, parvoz bilan",
+    "en": "9–16 Dec 2026 · 7 nights, flight incl."
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "от 4 070 $",
+   "pp": "fam"
   },
   {
    "c": "uae",
@@ -115,6 +183,158 @@
    "pp": "pp"
   },
   {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm al-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Sunrise Remal Resort 4★",
+   "d": {
+    "ru": "17–24 декабря 2026 · 7 ночей, с перелётом",
+    "uz": "2026-yil 17–24-dekabr · 7 kecha, parvoz bilan",
+    "en": "17–24 Dec 2026 · 7 nights, flight incl."
+   },
+   "m": "All Inclusive",
+   "p": "1 006 $",
+   "pp": "pp"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm al-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Sunrise Remal Beach Resort 5★",
+   "d": {
+    "ru": "17–24 декабря 2026 · 7 ночей, с перелётом",
+    "uz": "2026-yil 17–24-dekabr · 7 kecha, parvoz bilan",
+    "en": "17–24 Dec 2026 · 7 nights, flight incl."
+   },
+   "m": "All Inclusive",
+   "p": "1 366 $",
+   "pp": "pp"
+  },
+  {
+   "c": "azer",
+   "ph": "baku",
+   "fb": "custom",
+   "hot": 1,
+   "r": {
+    "ru": "Баку, Новый год",
+    "uz": "Boku, Yangi yil",
+    "en": "Baku, New Year"
+   },
+   "h": "Congress Hotel / Graaf Hotel Baku 4★",
+   "d": {
+    "ru": "29.12.2026–03.01.2027 · 5 ночей, прямой перелёт, экскурсии",
+    "uz": "29.12.2026–03.01.2027 · 5 kecha, to'g'ridan-to'g'ri parvoz, ekskursiyalar",
+    "en": "29 Dec 2026–3 Jan 2027 · 5 nights, direct flight, excursions"
+   },
+   "m": {
+    "ru": "новогодний гала-ужин",
+    "uz": "Yangi yil gala-kechasi",
+    "en": "New Year gala dinner"
+   },
+   "p": "1 218 $",
+   "pp": "pp"
+  },
+  {
+   "c": "thai",
+   "ph": "thai",
+   "fb": "custom",
+   "hot": 1,
+   "r": {
+    "ru": "Пхукет, Патонг",
+    "uz": "Puket, Patong",
+    "en": "Phuket, Patong"
+   },
+   "h": "Mövenpick Myth Hotel Patong 5★",
+   "d": {
+    "ru": "2–9 января 2027 · 7 ночей, перелёт и виза включены",
+    "uz": "2027-yil 2–9-yanvar · 7 kecha, parvoz va viza kiritilgan",
+    "en": "2–9 Jan 2027 · 7 nights, flight & visa incl."
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "2 035 $",
+   "pp": "pp"
+  },
+  {
+   "c": "thai",
+   "ph": "thai",
+   "fb": "custom",
+   "hot": 1,
+   "r": {
+    "ru": "Пхукет, Патонг",
+    "uz": "Puket, Patong",
+    "en": "Phuket, Patong"
+   },
+   "h": "iCheck Inn Central Patong",
+   "d": {
+    "ru": "2–9 января 2027 · 7 ночей, перелёт и виза включены",
+    "uz": "2027-yil 2–9-yanvar · 7 kecha, parvoz va viza kiritilgan",
+    "en": "2–9 Jan 2027 · 7 nights, flight & visa incl."
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 520 $",
+   "pp": "pp"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 0,
+   "r": {
+    "ru": "Кемер",
+    "uz": "Kemer",
+    "en": "Kemer"
+   },
+   "h": "Rixos Sungate 5★",
+   "d": {
+    "ru": "16 мая 2027 из Ташкента · 7 ночей",
+    "uz": "2027-yil 16-may Toshkentdan · 7 kecha",
+    "en": "16 May 2027 from Tashkent · 7 nights"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "6 800 $",
+   "pp": "fam"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 0,
+   "r": {
+    "ru": "Белек",
+    "uz": "Belek",
+    "en": "Belek"
+   },
+   "h": "Rixos Park Belek 5★",
+   "d": {
+    "ru": "16 мая 2027 из Ташкента · 7 ночей, вход в The Land of Legends",
+    "uz": "2027-yil 16-may Toshkentdan · 7 kecha, The Land of Legends'ga kirish",
+    "en": "16 May 2027 from Tashkent · 7 nights, The Land of Legends access"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "5 750 $",
+   "pp": "fam"
+  },
+  {
    "c": "turkey",
    "ph": "turkey",
    "fb": "turkey",
@@ -133,6 +353,46 @@
    "m": "Ultimate All Inclusive",
    "p": "1 085 $",
    "pp": "pp"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 0,
+   "r": {
+    "ru": "Белек",
+    "uz": "Belek",
+    "en": "Belek"
+   },
+   "h": "Crystal Tat Beach Pearl 5★",
+   "d": {
+    "ru": "22–29 мая 2027 · 7 ночей, с перелётом",
+    "uz": "2027-yil 22–29-may · 7 kecha, parvoz bilan",
+    "en": "22–29 May 2027 · 7 nights, flight incl."
+   },
+   "m": "Ultimate All Inclusive",
+   "p": "1 231 $",
+   "pp": "pp"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 0,
+   "r": {
+    "ru": "Белек",
+    "uz": "Belek",
+    "en": "Belek"
+   },
+   "h": "Papillon Ayscha Resort & Spa 5★",
+   "d": {
+    "ru": "24 мая 2027 · 7 ночей, перелёт Uzbekistan Airways",
+    "uz": "2027-yil 24-may · 7 kecha, Uzbekistan Airways parvozi",
+    "en": "24 May 2027 · 7 nights, Uzbekistan Airways flight"
+   },
+   "m": "All Inclusive",
+   "p": "от 5 040 $",
+   "pp": "fam"
   }
  ]
 }
