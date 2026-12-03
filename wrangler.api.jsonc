@@ -5,8 +5,8 @@
   "compatibility_date": "2026-11-28",
   "observability": {"enabled": false},
   "vars": {
-    "LEADS_ENABLED": "false",
-    "DATA_PROCESSING_APPROVED": "false",
+    "LEADS_ENABLED": "true",
+    "DATA_PROCESSING_APPROVED": "true",
     "EMAIL_BRIDGE_APPROVED": "false",
     "SETUP_ENABLED": "false",
     "ALLOWED_ORIGINS": "https://iklimatravel.uz,https://www.iklimatravel.uz,https://iklimatravel-site.iklimatravel.workers.dev"
