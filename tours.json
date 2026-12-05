@@ -170,6 +170,31 @@
    "dep": "2026-12-10"
   },
   {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай + 6 экскурсий",
+    "uz": "Dubay + 6 ta ekskursiya",
+    "en": "Dubai + 6 excursions"
+   },
+   "h": "MD Hotel by Gewan 4★",
+   "d": {
+    "ru": "10–15 декабря 2026 · 5 ночей, с перелётом; сити-туры Абу-Даби и Дубая, сафари, Global Village, Miracle Garden, круиз с ужином",
+    "uz": "2026-yil 10–15-dekabr · 5 kecha, parvoz bilan; Abu-Dabi va Dubay siti-turlari, safari, Global Village, Miracle Garden, kechki ovqatli kruiz",
+    "en": "10–15 Dec 2026 · 5 nights, flight incl.; Abu Dhabi & Dubai city tours, desert safari, Global Village, Miracle Garden, dinner cruise"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "3 220 $",
+   "pp": "fam",
+   "dep": "2026-12-10"
+  },
+  {
    "c": "turkey",
    "ph": "turkey",
    "fb": "turkey",
@@ -222,6 +247,31 @@
    "p": "от 10 400 000 сум",
    "pp": "pp",
    "dep": "2026-12-13"
+  },
+  {
+   "c": "bali",
+   "ph": "bali",
+   "fb": "bali",
+   "hot": 1,
+   "r": {
+    "ru": "Бали, Нуса-Дуа + Убуд",
+    "uz": "Bali, Nusa-Dua + Ubud",
+    "en": "Bali, Nusa Dua + Ubud"
+   },
+   "h": "Holiday Inn Resort Nusa Dua 5★",
+   "d": {
+    "ru": "14–21 декабря 2026 · 6 ночей, с перелётом, вилла в Убуде; цена при 2-местном размещении",
+    "uz": "2026-yil 14–21-dekabr · 6 kecha, parvoz bilan, Ubudda villa; narx 2 kishilik joylashuvda",
+    "en": "14–21 Dec 2026 · 6 nights, flight incl., villa in Ubud; price based on double occupancy"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "от 1 990 $",
+   "pp": "pp",
+   "dep": "2026-12-14"
   },
   {
    "c": "egypt",
