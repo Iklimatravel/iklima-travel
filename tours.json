@@ -274,6 +274,31 @@
    "dep": "2026-12-14"
   },
   {
+   "c": "azer",
+   "ph": "baku",
+   "fb": "azer",
+   "hot": 1,
+   "r": {
+    "ru": "Нафталан, оздоровление",
+    "uz": "Naftalan, sog‘lomlashtirish",
+    "en": "Naftalan, wellness"
+   },
+   "h": "Gashalti Health Hotel 5★",
+   "d": {
+    "ru": "15–22 декабря 2026 · 7 ночей, лечебные процедуры, перелёт, трансфер; цена при 2-местном размещении",
+    "uz": "2026-yil 15–22-dekabr · 7 kecha, davolash muolajalari, parvoz, transfer; narx 2 kishilik joylashuvda",
+    "en": "15–22 Dec 2026 · 7 nights, treatments, flight, transfer; price based on double occupancy"
+   },
+   "m": {
+    "ru": "3-разовое питание",
+    "uz": "3 mahal ovqatlanish",
+    "en": "3 meals a day"
+   },
+   "p": "865 $",
+   "pp": "pp",
+   "dep": "2026-12-15"
+  },
+  {
    "c": "egypt",
    "ph": "egypt",
    "fb": "egypt",
@@ -492,6 +517,31 @@
    "dep": "2026-12-20"
   },
   {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Дейра",
+    "uz": "Dubay, Deyra",
+    "en": "Dubai, Deira"
+   },
+   "h": "Crowne Plaza Dubai Deira 5★",
+   "d": {
+    "ru": "Вылет 23 декабря 2026 · 5 ночей, 2 парка Yas Island в подарок; цена при 2-местном размещении",
+    "uz": "Uchish 2026-yil 23-dekabr · 5 kecha, sovg‘a sifatida Yas Islanddagi 2 ta park; narx 2 kishilik joylashuvda",
+    "en": "Departure 23 Dec 2026 · 5 nights, 2 Yas Island parks as a gift; price based on double occupancy"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "595 $",
+   "pp": "pp",
+   "dep": "2026-12-23"
+  },
+  {
    "c": "azer",
    "ph": "baku",
    "fb": "custom",
@@ -515,6 +565,27 @@
    "p": "1 218 $",
    "pp": "pp",
    "dep": "2026-12-29"
+  },
+  {
+   "c": "uae",
+   "ph": "rak",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Рас-эль-Хайма, о. Марджан",
+    "uz": "Ras al-Xayma, Marjan oroli",
+    "en": "Ras Al Khaimah, Marjan Island"
+   },
+   "h": "DoubleTree by Hilton Resort & Spa Marjan Island 5★",
+   "d": {
+    "ru": "Вылет 31 декабря 2026 · 6 ночей; цена для семьи 2+2 (1 315 $ с человека)",
+    "uz": "Uchish 2026-yil 31-dekabr · 6 kecha; narx 2+2 oila uchun (1 kishiga 1 315 $)",
+    "en": "Departure 31 Dec 2026 · 6 nights; price for a family of 2+2 (1 315 $ per person)"
+   },
+   "m": "All Inclusive",
+   "p": "5 260 $",
+   "pp": "fam",
+   "dep": "2026-12-31"
   },
   {
    "c": "thai",
