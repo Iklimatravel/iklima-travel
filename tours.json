@@ -1,28 +1,7 @@
 {
- "updated": "05.12.2026",
+ "updated": "06.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm al-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Sunrise Arabian Beach Resort 5★",
-   "d": {
-    "ru": "7–13 декабря 2026 · 6 ночей, с перелётом из Ташкента",
-    "uz": "2026-yil 7–13-dekabr · 6 kecha, Toshkentdan parvoz bilan",
-    "en": "7–13 Dec 2026 · 6 nights, flight from Tashkent incl."
-   },
-   "m": "All Inclusive",
-   "p": "3 000 $",
-   "pp": "fam",
-   "dep": "2026-12-07"
-  },
   {
    "c": "azer",
    "ph": "baku",
@@ -100,6 +79,31 @@
    },
    "p": "3 800 $",
    "pp": "fam",
+   "dep": "2026-12-08"
+  },
+  {
+   "c": "azer",
+   "ph": "baku",
+   "fb": "azer",
+   "hot": 1,
+   "r": {
+    "ru": "Нафталан + Баку",
+    "uz": "Naftalan + Boku",
+    "en": "Naftalan + Baku"
+   },
+   "h": "Naftalan Central Wellness Resort 4★",
+   "d": {
+    "ru": "Вылет 8 декабря 2026 · 10 ночей (7 в Нафталане + 3 в Баку), лечебные процедуры, перелёт, трансфер; цена при 2-местном размещении",
+    "uz": "Uchish 2026-yil 8-dekabr · 10 kecha (Naftalanda 7 + Bokuda 3), davolash muolajalari, parvoz, transfer; narx 2 kishilik joylashuvda",
+    "en": "Departure 8 Dec 2026 · 10 nights (7 in Naftalan + 3 in Baku), treatments, flight, transfer; price based on double occupancy"
+   },
+   "m": {
+    "ru": "3-разовое питание",
+    "uz": "3 mahal ovqatlanish",
+    "en": "3 meals a day"
+   },
+   "p": "870 $",
+   "pp": "pp",
    "dep": "2026-12-08"
   },
   {
@@ -295,6 +299,31 @@
     "en": "3 meals a day"
    },
    "p": "865 $",
+   "pp": "pp",
+   "dep": "2026-12-15"
+  },
+  {
+   "c": "maldives",
+   "ph": "maldives",
+   "fb": "maldives",
+   "hot": 1,
+   "r": {
+    "ru": "Мальдивы",
+    "uz": "Maldiv orollari",
+    "en": "Maldives"
+   },
+   "h": "Kandima Maldives 5★",
+   "d": {
+    "ru": "15–22 декабря 2026 · 7 ночей, прямой перелёт из Ташкента, трансфер, страховка; цена при 2-местном размещении",
+    "uz": "2026-yil 15–22-dekabr · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda",
+    "en": "15–22 Dec 2026 · 7 nights, direct flight from Tashkent, transfer, insurance; price based on double occupancy"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "1 815 $",
    "pp": "pp",
    "dep": "2026-12-15"
   },
@@ -588,6 +617,31 @@
    "dep": "2026-12-31"
   },
   {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Аль-Барша, Новый год",
+    "uz": "Dubay, Al-Barsha, Yangi yil",
+    "en": "Dubai, Al Barsha, New Year"
+   },
+   "h": "Novotel Dubai Al Barsha 4★",
+   "d": {
+    "ru": "Вылет 31 декабря 2026 · 6 ночей; цена для семьи 2+2 (995 $ с человека)",
+    "uz": "Uchish 2026-yil 31-dekabr · 6 kecha; narx 2+2 oila uchun (1 kishiga 995 $)",
+    "en": "Departure 31 Dec 2026 · 6 nights; price for a family of 2+2 (995 $ per person)"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "3 980 $",
+   "pp": "fam",
+   "dep": "2026-12-31"
+  },
+  {
    "c": "thai",
    "ph": "thai",
    "fb": "custom",
@@ -741,6 +795,27 @@
    "p": "от 5 040 $",
    "pp": "fam",
    "dep": "2027-05-24"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 0,
+   "r": {
+    "ru": "Кемер",
+    "uz": "Kemer",
+    "en": "Kemer"
+   },
+   "h": "Amara Comfort Resort 5★",
+   "d": {
+    "ru": "6–13 июня 2027 · 7 ночей, перелёт Uzbekistan Airways, трансфер, страховка; цена для семьи 2+2 (1 143 $ с человека)",
+    "uz": "2027-yil 6–13-iyun · 7 kecha, Uzbekistan Airways parvozi, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 1 143 $)",
+    "en": "6–13 Jun 2027 · 7 nights, Uzbekistan Airways flight, transfer, insurance; price for a family of 2+2 (1 143 $ per person)"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "4 570 $",
+   "pp": "fam",
+   "dep": "2027-06-06"
   }
  ]
 }
