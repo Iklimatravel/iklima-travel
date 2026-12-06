@@ -1,111 +1,7 @@
 {
- "updated": "06.12.2026",
+ "updated": "07.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "azer",
-   "ph": "baku",
-   "fb": "custom",
-   "hot": 1,
-   "r": {
-    "ru": "Баку",
-    "uz": "Boku",
-    "en": "Baku"
-   },
-   "h": "Premier Hotel 4★",
-   "d": {
-    "ru": "8–15 декабря 2026 · 7 ночей, с перелётом",
-    "uz": "2026-yil 8–15-dekabr · 7 kecha, parvoz bilan",
-    "en": "8–15 Dec 2026 · 7 nights, flight incl."
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "505 $",
-   "pp": "pp",
-   "dep": "2026-12-08"
-  },
-  {
-   "c": "turkey",
-   "ph": "turkey",
-   "fb": "turkey",
-   "hot": 1,
-   "r": {
-    "ru": "Экскурсионный тур",
-    "uz": "Ekskursiya turi",
-    "en": "Sightseeing tour"
-   },
-   "h": "Istanbul · Ankara · Cappadocia · Pamukkale · Antalya",
-   "d": {
-    "ru": "8 декабря 2026 · 7 ночей / 8 дней, вылет из Ташкента",
-    "uz": "2026-yil 8-dekabr · 7 kecha / 8 kun, Toshkentdan uchish",
-    "en": "8 Dec 2026 · 7 nights / 8 days, flight from Tashkent"
-   },
-   "m": {
-    "ru": "ужины — в доплате на месте",
-    "uz": "kechki ovqatlar — joyida qo‘shimcha to‘lovda",
-    "en": "dinners — in the on-site supplement"
-   },
-   "p": {
-    "ru": "505 $ + 300 $ на месте",
-    "uz": "505 $ + joyida 300 $",
-    "en": "505 $ + 300 $ on site"
-   },
-   "pp": "pp",
-   "dep": "2026-12-08"
-  },
-  {
-   "c": "vietnam",
-   "ph": "vietnam",
-   "fb": "vietnam",
-   "hot": 1,
-   "r": {
-    "ru": "Фукуок",
-    "uz": "Fukuok",
-    "en": "Phu Quoc"
-   },
-   "h": "Wyndham Garden Grandworld 4★+",
-   "d": {
-    "ru": "8–16 декабря 2026 · 7 ночей, с перелётом",
-    "uz": "2026-yil 8–16-dekabr · 7 kecha, parvoz bilan",
-    "en": "8–16 Dec 2026 · 7 nights, flight incl."
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "3 800 $",
-   "pp": "fam",
-   "dep": "2026-12-08"
-  },
-  {
-   "c": "azer",
-   "ph": "baku",
-   "fb": "azer",
-   "hot": 1,
-   "r": {
-    "ru": "Нафталан + Баку",
-    "uz": "Naftalan + Boku",
-    "en": "Naftalan + Baku"
-   },
-   "h": "Naftalan Central Wellness Resort 4★",
-   "d": {
-    "ru": "Вылет 8 декабря 2026 · 10 ночей (7 в Нафталане + 3 в Баку), лечебные процедуры, перелёт, трансфер; цена при 2-местном размещении",
-    "uz": "Uchish 2026-yil 8-dekabr · 10 kecha (Naftalanda 7 + Bokuda 3), davolash muolajalari, parvoz, transfer; narx 2 kishilik joylashuvda",
-    "en": "Departure 8 Dec 2026 · 10 nights (7 in Naftalan + 3 in Baku), treatments, flight, transfer; price based on double occupancy"
-   },
-   "m": {
-    "ru": "3-разовое питание",
-    "uz": "3 mahal ovqatlanish",
-    "en": "3 meals a day"
-   },
-   "p": "870 $",
-   "pp": "pp",
-   "dep": "2026-12-08"
-  },
   {
    "c": "vietnam",
    "ph": "vietnam",
@@ -324,6 +220,31 @@
     "en": "meals — ask our manager"
    },
    "p": "1 815 $",
+   "pp": "pp",
+   "dep": "2026-12-15"
+  },
+  {
+   "c": "maldives",
+   "ph": "maldives",
+   "fb": "maldives",
+   "hot": 1,
+   "r": {
+    "ru": "Мальдивы, атолл Раа",
+    "uz": "Maldiv orollari, Raa atolli",
+    "en": "Maldives, Raa Atoll"
+   },
+   "h": "Furaveri Maldives 5★",
+   "d": {
+    "ru": "15–22 декабря 2026 · 7 ночей, прямой перелёт Ташкент–Мале, трансфер, страховка; цена при 2-местном размещении",
+    "uz": "2026-yil 15–22-dekabr · 7 kecha, Toshkent–Male to‘g‘ridan-to‘g‘ri parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda",
+    "en": "15–22 Dec 2026 · 7 nights, direct flight Tashkent–Malé, transfer, insurance; price based on double occupancy"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "1 907 $",
    "pp": "pp",
    "dep": "2026-12-15"
   },
@@ -772,6 +693,27 @@
    },
    "m": "Ultimate All Inclusive",
    "p": "1 231 $",
+   "pp": "pp",
+   "dep": "2027-05-22"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 0,
+   "r": {
+    "ru": "Кемер",
+    "uz": "Kemer",
+    "en": "Kemer"
+   },
+   "h": "Armas Gul Beach 5★",
+   "d": {
+    "ru": "22–29 мая 2027 · 7 ночей, перелёт, трансфер, страховка; цена при 2-местном размещении",
+    "uz": "2027-yil 22–29-may · 7 kecha, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda",
+    "en": "22–29 May 2027 · 7 nights, flight, transfer, insurance; price based on double occupancy"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "от 1 170 $",
    "pp": "pp",
    "dep": "2027-05-22"
   },
