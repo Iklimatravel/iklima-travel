@@ -492,6 +492,27 @@
    "dep": "2026-12-23"
   },
   {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Sharm Grand Plaza 5★",
+   "d": {
+    "ru": "26 декабря 2026 · 7 ночей, прямой перелёт, новогодний гала-ужин",
+    "uz": "2026-yil 26-dekabr · 7 kecha, to‘g‘ridan-to‘g‘ri parvoz, Yangi yil gala-kechasi",
+    "en": "26 Dec 2026 · 7 nights, direct flight, New Year gala dinner"
+   },
+   "m": "All Inclusive",
+   "p": "1 528 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
    "c": "azer",
    "ph": "baku",
    "fb": "custom",
