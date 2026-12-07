@@ -95,6 +95,31 @@
    "dep": "2026-12-10"
   },
   {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm al-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Amwaj Oyoun Hotel & Resort 4★",
+   "d": {
+    "ru": "Вылет 10 декабря 2026 (также 12, 15, 17 декабря) · 7 ночей; цена при 2-местном размещении",
+    "uz": "Uchish 2026-yil 10-dekabr (shuningdek 12, 15, 17-dekabr) · 7 kecha; narx 2 kishilik joylashuvda",
+    "en": "Departure 10 Dec 2026 (also 12, 15, 17 Dec) · 7 nights; price based on double occupancy"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "от 10 500 000 сум",
+   "pp": "pp",
+   "dep": "2026-12-10"
+  },
+  {
    "c": "turkey",
    "ph": "turkey",
    "fb": "turkey",
@@ -170,6 +195,31 @@
     "en": "breakfast"
    },
    "p": "от 1 990 $",
+   "pp": "pp",
+   "dep": "2026-12-14"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Elite Byblos Hotel Mall of the Emirates 5★",
+   "d": {
+    "ru": "Вылет 14 декабря 2026 · 6 ночей, 2 парка Yas Island в подарок; цена при 2-местном размещении",
+    "uz": "Uchish 2026-yil 14-dekabr · 6 kecha, sovg‘a sifatida Yas Islanddagi 2 ta park; narx 2 kishilik joylashuvda",
+    "en": "Departure 14 Dec 2026 · 6 nights, 2 Yas Island parks as a gift; price based on double occupancy"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "от 690 $",
    "pp": "pp",
    "dep": "2026-12-14"
   },
