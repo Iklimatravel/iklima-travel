@@ -1,32 +1,7 @@
 {
- "updated": "07.12.2026",
+ "updated": "08.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "vietnam",
-   "ph": "vietnam",
-   "fb": "vietnam",
-   "hot": 1,
-   "r": {
-    "ru": "Фукуок",
-    "uz": "Fukuok",
-    "en": "Phu Quoc"
-   },
-   "h": "Wyndham Grand Phu Quoc 5★",
-   "d": {
-    "ru": "9–16 декабря 2026 · 7 ночей, с перелётом",
-    "uz": "2026-yil 9–16-dekabr · 7 kecha, parvoz bilan",
-    "en": "9–16 Dec 2026 · 7 nights, flight incl."
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "от 4 070 $",
-   "pp": "fam",
-   "dep": "2026-12-09"
-  },
   {
    "c": "egypt",
    "ph": "egypt",
@@ -295,6 +270,31 @@
     "en": "meals — ask our manager"
    },
    "p": "1 907 $",
+   "pp": "pp",
+   "dep": "2026-12-15"
+  },
+  {
+   "c": "maldives",
+   "ph": "maldives",
+   "fb": "maldives",
+   "hot": 1,
+   "r": {
+    "ru": "Мальдивы, атолл Ваавю",
+    "uz": "Maldiv orollari, Vaavu atolli",
+    "en": "Maldives, Vaavu Atoll"
+   },
+   "h": "Cinnamon Velifushi Maldives 5★",
+   "d": {
+    "ru": "15–22 декабря 2026 · 7 ночей, прямой перелёт, трансфер, страховка; цена при 2-местном размещении",
+    "uz": "2026-yil 15–22-dekabr · 7 kecha, to‘g‘ridan-to‘g‘ri parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda",
+    "en": "15–22 Dec 2026 · 7 nights, direct flight, transfer, insurance; price based on double occupancy"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi kiritilgan",
+    "en": "all inclusive"
+   },
+   "p": "от 2 421 $",
    "pp": "pp",
    "dep": "2026-12-15"
   },
@@ -682,6 +682,35 @@
    "p": "1 520 $",
    "pp": "pp",
    "dep": "2027-01-02"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул · Каппадокия · Анталья",
+    "uz": "Istanbul · Kappadokiya · Antalya",
+    "en": "Istanbul · Cappadocia · Antalya"
+   },
+   "h": "Экскурсионный тур 3 в 1",
+   "d": {
+    "ru": "3 января 2027 · 6 ночей, перелёт, экскурсии, гид, трансфер, страховка",
+    "uz": "2027-yil 3-yanvar · 6 kecha, parvoz, ekskursiyalar, gid, transfer, sug‘urta",
+    "en": "3 Jan 2027 · 6 nights, flight, excursions, guide, transfer, insurance"
+   },
+   "m": {
+    "ru": "2-разовое питание",
+    "uz": "2 mahal ovqatlanish",
+    "en": "half board (2 meals a day)"
+   },
+   "p": {
+    "ru": "640 $ + 250 $ услуги гида",
+    "uz": "640 $ + 250 $ gid xizmati",
+    "en": "640 $ + 250 $ guide fee"
+   },
+   "pp": "pp",
+   "dep": "2027-01-03"
   },
   {
    "c": "turkey",
