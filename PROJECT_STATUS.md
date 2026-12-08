@@ -1,3 +1,7 @@
+# Сайт v2 — 09.12.2026 (Claude)
+
+Ветка claude/site-v2 от gpt-dev@7218b12. Изменены source/template.html, index.html (сборка), build.mjs, sitemap.xml. tours.json и его схема не тронуты. В gpt-dev (= production, автодеплой ~3 мин) НЕ влито — ждёт согласования владельца. Влить: fast-forward/merge claude/site-v2 → gpt-dev без force. Подробности — CHANGELOG.md.
+
 ## Подтверждено после сохранения в GitHub
 
 Код gpt-dev@0e9bd1ee08f8a2c49036cf80a09a7fde4fe3cab2 скачан обратно: все runtime/тесты/шаблон/каталог/конфигурации совпали с локальной проверенной версией. На скачанном снимке: 81/81 тест, исходные воспроизведения 0/6, сборка OK. [Результаты проверки](https://github.com/Iklimatravel/iklima-travel/blob/8001836cda9f11b6d18e18976e5ab94f7980e91a/docs/GPT_VERIFICATION_2026-11-28.md); [хеши исходников](https://github.com/Iklimatravel/iklima-travel/blob/9994fe9e3ab9599089a911c007119b49b49232bd/docs/GPT_SOURCE_HASHES.json). Включение production/заявок этим не разрешается.

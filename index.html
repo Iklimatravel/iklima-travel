@@ -8,6 +8,10 @@
 <meta property="og:title" content="IKLIMA TRAVEL — путешествия со вкусом">
 <meta property="og:description" content="Горящие туры из Узбекистана. Подбор бесплатно, заявка в Telegram.">
 <link rel="canonical" href="https://iklimatravel.uz/">
+<link rel="alternate" hreflang="ru" href="https://iklimatravel.uz/">
+<link rel="alternate" hreflang="uz" href="https://iklimatravel.uz/uz/">
+<link rel="alternate" hreflang="en" href="https://iklimatravel.uz/en/">
+<link rel="alternate" hreflang="x-default" href="https://iklimatravel.uz/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://iklimatravel.uz/">
 <meta property="og:site_name" content="IKLIMA TRAVEL">
@@ -20,6 +24,8 @@
 window.SITE={ga4:'G-JTN9W5DG81',pixel:'1951415452504847',api:'https://iklimatravel.iklimatravel.workers.dev',turnstile:'0x4AAAAAAGWkMU_-_4_uhBP2'};
 window.track=function(){};
 if(location.hostname==='www.iklimatravel.uz'){location.replace('https://iklimatravel.uz'+location.pathname+location.search+location.hash)}
+window.PATH_LANG=(location.pathname.match(/^\/(uz|en)(\/|$)/)||[])[1]||'';
+if(!window.PATH_LANG&&location.hostname==='iklimatravel.uz'&&!/[?&]lang=/.test(location.search)){try{const sl=localStorage.getItem('lang');if(sl==='uz'||sl==='en')location.replace('/'+sl+'/'+location.search+location.hash)}catch(_){}}
 </script>
 <script src="/analytics.js" defer></script>
 <link rel="icon" href="data:image/jpeg;base64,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">
@@ -167,6 +173,39 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
   .cta{padding:28px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* v2: каталог, поиск, мобильная панель */
+.tbar{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;margin:0 0 18px}
+.tbar .chips{margin:0}.chip .n{opacity:.55;margin-left:3px;font-size:12px}
+.tbar .sort{min-width:200px}.tbar .sort select{min-height:40px}
+.more-in .share{font-size:13.5px;color:var(--green);font-weight:650;padding:4px 0}
+.qbar .linkbtn{color:var(--green);text-decoration:underline;font-weight:650;font-size:14px;background:none;border:0;cursor:pointer;padding:4px 0}
+.qbar{display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 16px;width:100%;font-size:14px}
+.count{grid-column:1/-1;margin:-6px 0 0;font-size:13px;color:var(--muted)}
+.grp{grid-column:1/-1;margin:14px 0 -4px;font-size:19px}.grp .n{font-size:13px;color:var(--muted);font-weight:600;margin-left:4px}
+.grp:first-child{margin-top:0}
+.morewrap{grid-column:1/-1;text-align:center}
+.empty{grid-column:1/-1;background:#fff;border:1px dashed #c9b48a;border-radius:8px;padding:22px 24px;margin:0}
+.empty p{color:var(--muted);margin:8px 0 14px}
+.phl{position:absolute;right:10px;bottom:10px;background:#00000066;color:#fff;font-size:10.5px;padding:3px 7px;border-radius:3px;letter-spacing:.02em}
+.why{font-size:12.5px;line-height:1.4;color:#8a5414;background:#fbf2e2;border-radius:4px;padding:6px 9px;margin:0 0 12px}
+details.more{margin:0 0 12px;font-size:13.5px}details.more summary{cursor:pointer;color:var(--green);font-weight:650;list-style-position:inside}
+.more-in{padding:8px 0 0}.more-in p{margin:0 0 8px}.more-in a{color:var(--green);text-decoration:underline}.more-in .muted{color:var(--muted);font-size:12.5px}
+.price small.tot{color:#8a5414;font-weight:650;margin-top:3px}
+.card.hl{box-shadow:0 0 0 3px var(--gold),var(--shadow)}
+.ages{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0 0;font-size:12px;font-weight:650}.ages[hidden]{display:none}.ages select{width:auto;min-width:96px}
+details.fmore summary{cursor:pointer;color:var(--green);font-weight:650;font-size:14px;padding:4px 0}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}.fgrid .full{grid-column:1/-1}
+.float .fcall{background:var(--green);display:none}.float a span{display:none}
+@media (max-width:700px){
+  .tchips{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:none}.tchips .chip{flex:0 0 auto}
+  .fgrid{grid-template-columns:1fr}
+  .tbar .sort{min-width:0;width:100%}
+  .float{left:0;right:0;bottom:0;flex-direction:row;gap:8px;background:#fffdf8f2;border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));backdrop-filter:blur(6px)}
+  .float a{flex:1;width:auto;height:46px;border-radius:6px;gap:8px;display:flex;align-items:center;justify-content:center;font-weight:650;font-size:15px}
+  .float a svg{width:20px;height:20px}.float a span{display:inline}.float .fcall{display:flex}
+  body{padding-bottom:70px}.cc{bottom:76px}
+}
 </style>
 </head>
 <body>
@@ -204,12 +243,14 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
       <label><span data-i="s_ch">Дети</span><input type="number" name="ch" min="0" max="6" value="0"></label>
       <button class="btn sb" type="submit" data-i="s_btn">Найти тур</button>
     </div>
+    <div class="ages" id="ages" hidden></div>
     <p class="snote" data-i="s_note">Покажем подходящие туры ниже, а менеджер в Telegram пришлёт лучшие цены на ваши даты в течение часа.</p>
   </form>
 </div></section>
 
 <section class="section" id="tours"><div class="wrap">
   <div class="shead"><div><div class="eyebrow" data-i="t_eye">Актуальные предложения</div><h2 data-i="t_t">Горящие туры и раннее бронирование</h2><p data-i="t_p">Реальные туры из нашего Telegram-канала. Цены меняются ежедневно — нажмите «Хочу этот тур», и мы проверим места.</p></div></div>
+  <div class="tbar" id="tourBar"></div>
   <div class="cards" id="tourCards"></div>
   <p class="note"><span data-i="t_note">Цены актуальны на</span> <span id="tDate">28.11.2026</span>. <span data-i="t_note2">Все свежие туры —</span> <a href="https://t.me/iklimatravel" target="_blank" rel="noopener" style="color:var(--gold)">t.me/iklimatravel</a></p>
 </div></section>
@@ -247,7 +288,7 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
     <p style="color:var(--muted)" data-i="r_p">Заполните форму и отправьте её нам в Telegram одним нажатием — в рабочее время ответим в течение часа.</p>
     <ul>
       <li data-i="r1" data-html><b>Бесплатно:</b> подбор и консультация</li>
-      <li data-i="r2" data-html><b>Цены в долларах</b> — без скрытых доплат</li>
+      <li data-i="r2" data-html><b>Без скрытых доплат</b> — обязательные доплаты указываем сразу</li>
       <li data-i="r3" data-html><b>Ежедневно 10:00–20:00</b>, Бухара и онлайн</li>
     </ul>
   </div>
@@ -255,12 +296,14 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
     <div class="full tourpick" id="tourPick" hidden><span data-i="l_tour">Выбранный тур</span>: <b id="tourName"></b> <button type="button" class="linkbtn" id="tourClear" aria-label="×">×</button></div>
     <label><span data-i="l_name">Имя</span><input name="name" autocomplete="name" required maxlength="80"></label>
     <label><span data-i="l_phone">Телефон</span><input name="phone" type="tel" placeholder="+998" autocomplete="tel" required maxlength="32"></label>
-    <label><span data-i="l_dest">Направление</span><input name="dest" id="fDest" maxlength="80"></label>
-    <label><span data-i="l_dates">Даты поездки</span><input name="dates" data-ph="ph_dates" placeholder="напр. 10–20 января" maxlength="80"></label>
-    <label><span data-i="l_people">Туристы</span><input name="people" data-ph="ph_people" placeholder="2 взрослых, 1 ребёнок 5 лет" maxlength="120"></label>
-    <label><span data-i="l_budget">Бюджет, $</span><input name="budget" data-ph="ph_budget" placeholder="напр. до 2000 $" maxlength="60"></label>
-    <label class="full"><span data-i="l_handle">Telegram для ответа (необязательно)</span><input name="handle" placeholder="@username" maxlength="64"></label>
-    <label class="full"><span data-i="l_wish">Пожелания</span><textarea name="wish" data-ph="ph_wish" placeholder="всё включено, первая линия, аквапарк…" maxlength="1000"></textarea></label>
+    <details class="full fmore" id="fmore"><summary data-i="f_more">Добавить детали поездки (необязательно)</summary><div class="fgrid">
+      <label><span data-i="l_dest">Направление</span><input name="dest" id="fDest" maxlength="80"></label>
+      <label><span data-i="l_dates">Даты поездки</span><input name="dates" data-ph="ph_dates" placeholder="напр. 10–20 января" maxlength="80"></label>
+      <label><span data-i="l_people">Туристы</span><input name="people" data-ph="ph_people" placeholder="2 взрослых, 1 ребёнок 5 лет" maxlength="120"></label>
+      <label><span data-i="l_budget">Бюджет, $</span><input name="budget" data-ph="ph_budget" placeholder="напр. до 2000 $" maxlength="60"></label>
+      <label class="full"><span data-i="l_handle">Telegram для ответа (необязательно)</span><input name="handle" placeholder="@username" maxlength="64"></label>
+      <label class="full"><span data-i="l_wish">Пожелания</span><textarea name="wish" data-ph="ph_wish" placeholder="всё включено, первая линия, аквапарк…" maxlength="1000"></textarea></label>
+    </div></details>
     <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
     <label class="full check"><input type="checkbox" name="consent" required><span><span data-i="consent2">Я согласен(на) на обработку персональных данных в соответствии с</span> <a href="/privacy.html" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:underline" data-i="privacy">политикой конфиденциальности</a></span></label>
     <div class="full" id="ts"></div>
@@ -287,7 +330,7 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
 <footer><div class="wrap frow">
   <span><b>IKLIMA TRAVEL</b> · © 2020–<span id="y">2026</span> ООО «IKLIMA»</span>
   <span data-i="foot">Туры из Узбекистана по всему миру</span>
-  <span style="font-size:12px"><a href="/privacy.html" data-i="privacy_f" style="text-decoration:underline">Политика конфиденциальности</a> · <span data-i="photos">Фото: Unsplash</span> · <button type="button" class="ccset" id="ccOpen" data-i="cc_set">Настройки cookie</button></span>
+  <span style="font-size:12px"><a href="/privacy.html" data-i="privacy_f" style="text-decoration:underline">Политика конфиденциальности</a> · <span data-i="photos">Фото направлений: Unsplash, Pexels</span> · <button type="button" class="ccset" id="ccOpen" data-i="cc_set">Настройки cookie</button></span>
 </div></footer>
 
 <div class="cc" id="cc" role="dialog" aria-labelledby="ccText" hidden>
@@ -295,7 +338,7 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
   <div class="cc-b"><button type="button" class="btn light" id="ccNo" data-i="cc_no">Отклонить</button><button type="button" class="btn" id="ccYes" data-i="cc_yes">Разрешить</button></div>
 </div>
 
-<div class="float"><a href="https://t.me/iklimatravelvip" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5l18.5-7.1c.9-.3 1.6.2 1.4 1.2z"/></svg></a></div>
+<div class="float"><a class="fcall" href="tel:+998919777717" aria-label="Позвонить"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span data-i="call">Позвонить</span></a><a href="https://t.me/iklimatravelvip" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5l18.5-7.1c.9-.3 1.6.2 1.4 1.2z"/></svg><span>Telegram</span></a></div>
 
 <script>
 {
@@ -341,9 +384,11 @@ Object.assign(T.ru,{
   f_note:'Заявка отправляется напрямую в Telegram.',
   consent:'Отправляя заявку, вы соглашаетесь с'
 });
-T.ru.s_note='Покажем опубликованные предложения по направлению. Даты, город вылета и состав туристов уточнит менеджер.';
-T.uz.s_note='Yo‘nalish bo‘yicha e’lon qilingan takliflarni ko‘rsatamiz. Sanalar, uchish shahri va sayyohlar tarkibini menejer aniqlashtiradi.';
-T.en.s_note='We show published offers for the destination. A manager will confirm dates, departure city and travellers.';
+T.ru.s_note='Покажем опубликованные туры по стране, датам (±7 дней) и городу вылета; с детьми скроем отели «только для взрослых». Не нашли — менеджер подберёт у 20+ туроператоров.';
+T.uz.s_note='E’lon qilingan turlarni mamlakat, sanalar (±7 kun) va uchish shahri bo‘yicha ko‘rsatamiz; bolalar bilan «faqat kattalar uchun» mehmonxonalarni yashiramiz. Topilmasa — menejer 20+ turoperatordan tanlab beradi.';
+T.en.s_note='We show published tours by country, dates (±7 days) and departure city; with children, adults-only hotels are hidden. Nothing found? A manager will search 20+ tour operators.';
+Object.assign(T.uz,{f_more:'Sayohat tafsilotlarini qo‘shish (ixtiyoriy)',r2:'<b>Yashirin to‘lovlarsiz</b> — majburiy qo‘shimcha to‘lovlarni darhol ko‘rsatamiz',photos:'Yo‘nalish suratlari: Unsplash, Pexels'});
+Object.assign(T.en,{f_more:'Add trip details (optional)',r2:'<b>No hidden fees</b> — mandatory surcharges are shown upfront',photos:'Destination photos: Unsplash, Pexels'});
 
 const C={uae:{ru:"ОАЭ",uz:"BAA",en:"UAE"},egypt:{ru:"Египет",uz:"Misr",en:"Egypt"},maldives:{ru:"Мальдивы",uz:"Maldiv",en:"Maldives"},turkey:{ru:"Турция",uz:"Turkiya",en:"Turkey"},thai:{ru:"Таиланд",uz:"Tailand",en:"Thailand"},vietnam:{ru:"Вьетнам",uz:"Vyetnam",en:"Vietnam"},bali:{ru:"Бали",uz:"Bali",en:"Bali"},azer:{ru:"Азербайджан",uz:"Ozarbayjon",en:"Azerbaijan"},qatar:{ru:"Катар",uz:"Qatar",en:"Qatar"},malaysia:{ru:"Малайзия",uz:"Malayziya",en:"Malaysia"},mauritius:{ru:"Маврикий",uz:"Mavrikiy",en:"Mauritius"},cruise:{ru:"Круизы",uz:"Kruizlar",en:"Cruises"}};
 const CAT={beach:{ru:"Пляжный отдых",uz:"Plyaj",en:"Beach"},family:{ru:"Семейные",uz:"Oilaviy",en:"Family"},islands:{ru:"Острова",uz:"Orollar",en:"Islands"},cities:{ru:"Города",uz:"Shaharlar",en:"Cities"},cruise:{ru:"Круизы",uz:"Kruizlar",en:"Cruises"}};
@@ -365,13 +410,186 @@ const tx=v=>typeof v==='string'?v:(v[L]||v.ru);
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(ph,fb,alt)=>`<img loading="lazy" src="${PH[ph]}" alt="${e(alt)}" onerror="this.onerror=null;this.src=FBX['${fb}']">`;
 window.FBX=FB;
-function renderTours(){
-  const sd=document.getElementById('sDest').value;
-  const list=TOURS.filter(t=>!sd||sd==='any'||t.c===sd);
-  const show=list;
-  if(!show.length){document.getElementById('tourCards').innerHTML='<p class="note" style="grid-column:1/-1" role="status">'+e(tx({ru:'Опубликованных туров по этому направлению пока нет. Оставьте заявку на подбор.',uz:'Bu yo‘nalishda e’lon qilingan turlar hozircha yo‘q. Tur tanlash uchun ariza qoldiring.',en:'No published offers for this destination yet. Leave a request for a tour.'}))+'</p>';return;}
-  document.getElementById('tourCards').innerHTML=show.map(t=>{const i=TOURS.indexOf(t);return `<article class="card"><div class="pic">${img(t.ph,t.fb,tx(C[t.c])+' '+t.h)}<span class="tag ${t.hot?'hot':''}">${t.hot?'🔥 '+e(tx({ru:"Горящий тур",uz:"Qaynoq tur",en:"Hot deal"})):e(tx({ru:"Раннее бронирование",uz:"Erta bron",en:"Early booking"}))}</span></div><div class="body"><div class="meta">${e(tx(C[t.c]))} · ${e(tx(t.r))}</div><h3>${e(t.h)}</h3><ul><li>📅 ${e(tx(t.d))}</li><li>🍽 ${e(tx(t.m))}</li></ul><div class="foot"><div class="price">${e(tx(t.p))}<small>${e(tx(PP[t.pp]))}</small></div><a class="btn" href="#" data-tour="${i}">${e(T[L].want)}</a></div></div></article>`}).join('');
+/* ===== Каталог v2: честный поиск, фильтры, «Показать ещё», подробности, ссылки на тур =====
+   Схема tours.json НЕ меняется (её пишут задачи автообновления): {c, ph, fb, hot, r, h, d, m, p, pp, dep}.
+   Всё остальное выводится из этих полей при показе. Необязательные поля, если когда-нибудь появятся:
+   from ["tashkent"|"samarkand"|"bukhara"], deps ["ГГГГ-ММ-ДД",…], ao (16/18 — только взрослые),
+   kids (текст о возрасте детей), img (фото отеля), bk (ссылка Booking), id. */
+const tr=o=>o[L]||o.ru;
+const MS=864e5;
+const todayTK=()=>{const t=new Date(Date.now()+5*36e5);return Date.UTC(t.getUTCFullYear(),t.getUTCMonth(),t.getUTCDate())};
+const isoMs=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(String(s||''));return m?Date.UTC(+m[1],+m[2]-1,+m[3]):NaN};
+const ruTxt=v=>typeof v==='string'?v:(v&&v.ru)||'';
+function hashId(s){let h=2166136261;for(const ch of s){h^=ch.codePointAt(0);h=Math.imul(h,16777619)}return (h>>>0).toString(36)}
+const CITY_RE={tashkent:/ташкент/i,samarkand:/самарканд/i,bukhara:/бухар/i};
+const NORM=new WeakMap();
+function norm(t){
+  let n=NORM.get(t);if(n)return n;
+  const dru=ruTxt(t.d),pru=ruTxt(t.p);
+  const deps=(Array.isArray(t.deps)&&t.deps.length?t.deps:[t.dep]).map(isoMs).filter(x=>!isNaN(x)).sort((a,b)=>a-b);
+  const from=t.from?[].concat(t.from).filter(k=>CITY_RE[k]):Object.keys(CITY_RE).filter(k=>CITY_RE[k].test(dru));
+  const nm=/(\d+)\s*ноч/.exec(dru);
+  const ageTxt=t.h+' '+dru;
+  const ao=t.ao!=null?+t.ao||0:(/adults?\s*only|(^|\D)1[68]\s*\+/i.test(ageTxt)?(/(^|\D)18\s*\+/.test(ageTxt)?18:16):0);
+  const pm=/^\s*(от\s+)?(\d[\d\s ]*)\s*(\$|€|сум)/i.exec(pru);
+  let amt=null,cur=null,isFrom=false,extra=null;
+  if(pm){amt=+pm[2].replace(/\D/g,'');cur=pm[3]==='$'?'USD':pm[3]==='€'?'EUR':'UZS';isFrom=!!pm[1];
+    const em=/\+\s*(\d[\d\s ]*)\s*(\$|€|сум)/i.exec(pru.slice(pm[0].length));
+    if(em&&em[2].toLowerCase()===pm[3].toLowerCase())extra=+em[1].replace(/\D/g,'');}
+  n={id:t.id?String(t.id):hashId(t.c+'|'+t.h+'|'+(t.dep||'')+'|'+pru),deps,from,nights:t.n||(nm?+nm[1]:null),ao,amt,cur,isFrom,extra,
+     simple:!!pm&&typeof t.p==='string'&&pru.trim()===pm[0].trim()};
+  NORM.set(t,n);return n;
 }
+const fmtN=x=>String(x).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+const CUR={USD:{ru:'$',uz:'$',en:'$'},EUR:{ru:'€',uz:'€',en:'€'},UZS:{ru:'сум',uz:'so‘m',en:'UZS'}};
+const money=(x,c)=>fmtN(x)+' '+tr(CUR[c]);
+function priceMain(t){const n=norm(t);
+  if(n.simple){const v=money(n.amt,n.cur);return n.isFrom?tr({ru:'от '+v,uz:v+' dan',en:'from '+v}):v}
+  /* сложная строка: «505 $ + 300 $ на месте». Если перевода нет — переводим хотя бы «от»/«сум» */
+  if(typeof t.p==='string'&&L!=='ru')return t.p.replace(/^от\s+/i,L==='en'?'from ':'').replace(/сум/g,tr(CUR.UZS)).replace(/на месте/g,L==='en'?'on site':'joyida');
+  return tx(t.p)}
+function priceTotal(t){const n=norm(t);if(!(n.extra&&n.amt))return '';
+  return tr({ru:'Итого с обязательной доплатой: ',uz:'Majburiy qo‘shimcha to‘lov bilan jami: ',en:'Total incl. mandatory surcharge: '})+(n.isFrom?tr({ru:'от ',uz:'',en:'from '}):'')+money(n.amt+n.extra,n.cur)+(n.isFrom&&L==='uz'?' dan':'')}
+function perText(t){const base=tx(PP[t.pp]||PP.pp);
+  if(t.pp==='fam')return base+' · '+(t.kids?tx(t.kids):tr({ru:'возраст детей уточняйте',uz:'bolalar yoshini aniqlang',en:'ask about children’s ages'}));
+  return base}
+/* цена для сортировки: $ с человека; € и сумы — после долларовых */
+function sortPrice(t){const n=norm(t);if(n.amt==null)return 9e15;const per=t.pp==='fam'?n.amt/4:n.amt;return per+(n.cur==='USD'?0:n.cur==='EUR'?1e12:2e12)}
+function upcoming(){const td=todayTK();return TOURS.filter(t=>{const n=norm(t);return !n.deps.length||n.deps[n.deps.length-1]>td})}
+function nextDep(t){const td=todayTK(),n=norm(t);return n.deps.find(d=>d>td)??9e15}
+const fmtDate=ms=>{const d=new Date(ms);return tr({ru:d.getUTCDate()+' '+['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'][d.getUTCMonth()],
+  uz:d.getUTCDate()+'-'+['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'][d.getUTCMonth()],
+  en:d.getUTCDate()+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getUTCMonth()]})};
+const cityName=k=>T[L]['city_'+k]||k;
+const GEN={tashkent:'Ташкента',samarkand:'Самарканда',bukhara:'Бухары'};
+const fromCities=ks=>L==='ru'?'из '+ks.map(k=>GEN[k]||k).join(', '):L==='uz'?ks.map(cityName).join(', ')+'dan':'from '+ks.map(cityName).join(', ');
+
+/* состояние каталога */
+let Q=null;            // активный поиск {c,from,date,ad,ch,ages}
+let CC='all';          // фильтр страны без поиска
+let SORT='date';
+const LIMIT={all:9,exact:9,check:6,alt:6};
+const STEP=9;
+const DATE_WIN=7;      // ± дней от выбранной даты
+
+function matchQ(t){const n=norm(t);
+  if(Q.ch>0&&n.ao)return null;                      // отели «только для взрослых» не показываем семьям с детьми
+  if(Q.c!=='any'&&t.c!==Q.c)return null;
+  const why=[];let check=false;
+  if(Q.date!=null&&!n.deps.some(d=>Math.abs(d-Q.date)<=DATE_WIN*MS))why.push('date');
+  if(Q.from!=='any'){if(!n.from.length)check=true;else if(!n.from.includes(Q.from))why.push('from');}
+  return {why,check}}
+
+function whyText(t,m){const n=norm(t),parts=[];
+  if(m.why.includes('date'))parts.push(tr({ru:'другая дата: ',uz:'boshqa sana: ',en:'other date: '})+fmtDate(nextDep(t)));
+  if(m.why.includes('from'))parts.push(tr({ru:'вылет ',uz:'uchish: ',en:'departs '})+fromCities(n.from));
+  if(m.check)parts.push(tr({ru:'город вылета уточнит менеджер',uz:'uchish shahrini menejer aniqlaydi',en:'manager will confirm departure city'}));
+  return parts.join(' · ')}
+
+function bookingLinks(t){if(t.bk)return [[t.h,t.bk]];
+  if(!/★/.test(t.h))return [];
+  return t.h.split(/\s*\+\s*|\s*\/\s*/).map(x=>x.trim()).filter(x=>x.length>2).map(x=>[x,'https://www.booking.com/searchresults.html?ss='+encodeURIComponent(x.replace(/\s*\d?\s*★/g,'').trim())])}
+
+function card(t,m){const n=norm(t),i=TOURS.indexOf(t),alt=tx(C[t.c]||{ru:t.c})+' '+t.h;
+  const pic=t.img?`<img loading="lazy" src="${e(t.img)}" alt="${e(alt)}" onerror="this.onerror=null;this.src=FBX['${e(t.fb)}']">`:img(t.ph,t.fb,alt);
+  const fromTxt=n.from.length?tr({ru:'Вылет ',uz:'Uchish: ',en:'Departs '})+fromCities(n.from):tr({ru:'Город вылета — уточняйте',uz:'Uchish shahri — aniqlang',en:'Departure city — please ask'});
+  const why=m?whyText(t,m):'';
+  const bl=bookingLinks(t);
+  const total=priceTotal(t);
+  return `<article class="card" id="tour-${n.id}" data-id="${n.id}"><div class="pic">${pic}<span class="tag ${t.hot?'hot':''}">${t.hot?'🔥 '+e(tr({ru:"Горящий тур",uz:"Qaynoq tur",en:"Hot deal"})):e(tr({ru:"Раннее бронирование",uz:"Erta bron",en:"Early booking"}))}</span>${t.img?'':`<span class="phl">${e(tr({ru:'Фото направления',uz:'Yo‘nalish surati',en:'Destination photo'}))}</span>`}</div>
+<div class="body"><div class="meta">${e(tx(C[t.c]||{ru:t.c}))} · ${e(tx(t.r))}</div><h3>${e(t.h)}</h3>
+<ul><li>📅 ${e(tx(t.d))}</li><li>✈️ ${e(fromTxt)}</li><li>🍽 ${e(tx(t.m))}</li>${n.ao?`<li>🔞 ${e(tr({ru:'Только для взрослых, '+n.ao+'+',uz:'Faqat kattalar uchun, '+n.ao+'+',en:'Adults only, '+n.ao+'+'}))}</li>`:''}</ul>
+${why?`<div class="why">${e(why)}</div>`:''}
+<details class="more"><summary>${e(tr({ru:'Подробнее',uz:'Batafsil',en:'Details'}))}</summary><div class="more-in">
+${n.nights?`<p>🌙 ${n.nights} ${e(T[L].nights)}</p>`:''}
+<p>💵 ${e(priceMain(t))} — ${e(perText(t))}${total?'<br><b>'+e(total)+'</b>':''}</p>
+${bl.length?`<p>🏨 ${bl.map(([nm,u])=>`<a href="${e(u)}" target="_blank" rel="noopener">${e(nm)} — Booking</a>`).join('<br>')}</p>`:''}
+<p class="muted">${e(tr({ru:'Наличие мест и итоговую цену менеджер проверит перед бронированием.',uz:'Joylar va yakuniy narxni menejer bron qilishdan oldin tekshiradi.',en:'A manager will confirm availability and the final price before booking.'}))}</p>
+<button type="button" class="linkbtn share" data-share="${n.id}">🔗 ${e(tr({ru:'Ссылка на этот тур',uz:'Ushbu tur havolasi',en:'Link to this tour'}))}</button>
+</div></details>
+<div class="foot"><div class="price">${e(priceMain(t))}<small>${e(perText(t))}</small>${total?`<small class="tot">${e(total)}</small>`:''}</div><a class="btn" href="#" data-tour="${i}">${e(T[L].want)}</a></div></div></article>`}
+
+function moreBtn(g,left){return left>0?`<div class="morewrap"><button type="button" class="btn light" data-more="${g}">${e(tr({ru:'Показать ещё',uz:'Yana ko‘rsatish',en:'Show more'}))} (${left})</button></div>`:''}
+function sortList(a){return a.slice().sort(SORT==='price'?(x,y)=>sortPrice(x)-sortPrice(y)||nextDep(x)-nextDep(y):(x,y)=>nextDep(x)-nextDep(y)||sortPrice(x)-sortPrice(y))}
+function emptyBox(){return `<div class="empty" role="status"><b>${e(tr({ru:'Среди опубликованных предложений совпадений нет',uz:'E’lon qilingan takliflar orasida mos keladigani yo‘q',en:'No matching offers among published tours'}))}</b><p>${e(tr({ru:'Это не значит, что подходящих туров нет: мы сравниваем цены у 20+ туроператоров. Оставьте заявку — менеджер подберёт варианты на ваши даты.',uz:'Bu mos turlar yo‘q degani emas: biz 20+ turoperator narxlarini solishtiramiz. Ariza qoldiring — menejer sanalaringizga variantlar tanlaydi.',en:'That doesn’t mean there are no suitable tours: we compare 20+ tour operators. Leave a request and a manager will find options for your dates.'}))}</p><a class="btn gold" href="#request" data-req="1">${e(tr({ru:'Оставить заявку на подбор',uz:'Tanlash uchun ariza qoldirish',en:'Request a tour selection'}))}</a></div>`}
+
+function renderTours(){
+  const box=document.getElementById('tourCards'),bar=document.getElementById('tourBar');
+  const list=upcoming();
+  if(!Q){
+    const counts={};list.forEach(t=>counts[t.c]=(counts[t.c]||0)+1);
+    if(CC!=='all'&&!counts[CC])CC='all';
+    const keys=Object.keys(C).filter(k=>counts[k]);
+    bar.innerHTML=`<div class="chips tchips">${['all',...keys].map(k=>`<button type="button" class="chip ${k===CC?'on':''}" data-tc="${k}">${e(k==='all'?T[L].all:tx(C[k]))} <span class="n">${k==='all'?list.length:counts[k]}</span></button>`).join('')}</div>
+<label class="sort"><span>${e(tr({ru:'Сортировка',uz:'Saralash',en:'Sort'}))}</span><select id="tSort"><option value="date">${e(tr({ru:'Ближайшие вылеты',uz:'Eng yaqin parvozlar',en:'Soonest departure'}))}</option><option value="price">${e(tr({ru:'Сначала дешевле ($)',uz:'Avval arzonroq ($)',en:'Cheapest first ($)'}))}</option></select></label>`;
+    document.getElementById('tSort').value=SORT;
+    const shown=sortList(list.filter(t=>CC==='all'||t.c===CC));
+    if(!shown.length){box.innerHTML=`<p class="note" style="grid-column:1/-1" role="status">${e(tr({ru:'Опубликованных туров по этому направлению пока нет. Оставьте заявку на подбор.',uz:'Bu yo‘nalishda e’lon qilingan turlar hozircha yo‘q. Tur tanlash uchun ariza qoldiring.',en:'No published offers for this destination yet. Leave a request for a tour.'}))}</p>`;return}
+    box.innerHTML=`<p class="count">${e(tr({ru:'Показано',uz:'Ko‘rsatildi',en:'Showing'}))} ${Math.min(LIMIT.all,shown.length)} ${e(tr({ru:'из',uz:'/',en:'of'}))} ${shown.length}</p>`+shown.slice(0,LIMIT.all).map(t=>card(t)).join('')+moreBtn('all',shown.length-LIMIT.all);
+    return}
+  /* активный поиск */
+  const g={exact:[],check:[],alt:[]};const mm=new Map();
+  list.forEach(t=>{const m=matchQ(t);if(!m)return;mm.set(t,m);(m.why.length?g.alt:m.check?g.check:g.exact).push(t)});
+  const near=t=>Q.date!=null?Math.abs(nextDep(t)-Q.date):nextDep(t);
+  g.exact=sortList(g.exact);g.check=sortList(g.check);g.alt.sort((a,b)=>mm.get(a).why.length-mm.get(b).why.length||near(a)-near(b));
+  const parts=[Q.c==='any'?T[L].anyc:tx(C[Q.c]),Q.from==='any'?tr({ru:'любой город вылета',uz:'istalgan shahar',en:'any departure city'}):fromCities([Q.from])];
+  if(Q.date!=null)parts.push('≈ '+fmtDate(Q.date)+' (±'+DATE_WIN+' '+tr({ru:'дн.',uz:'kun',en:'days'})+')');
+  parts.push(Q.ad+' '+T[L].adults+(Q.ch?' + '+Q.ch+' '+T[L].kids:''));
+  bar.innerHTML=`<div class="qbar"><span>🔎 ${e(parts.join(' · '))}</span><button type="button" class="linkbtn" id="qReset">${e(tr({ru:'Сбросить поиск',uz:'Qidiruvni bekor qilish',en:'Reset search'}))}</button></div>`;
+  const head=(txt,nm)=>`<h3 class="grp">${e(txt)} <span class="n">${nm}</span></h3>`;
+  let html='';
+  if(g.exact.length)html+=head(tr({ru:'Подходят под ваш запрос',uz:'So‘rovingizga mos',en:'Match your search'}),g.exact.length)+g.exact.slice(0,LIMIT.exact).map(t=>card(t,mm.get(t))).join('')+moreBtn('exact',g.exact.length-LIMIT.exact);
+  else html+=emptyBox();
+  if(g.check.length)html+=head(tr({ru:'Подходят, но город вылета нужно уточнить',uz:'Mos, lekin uchish shahrini aniqlash kerak',en:'Match, but departure city needs confirming'}),g.check.length)+g.check.slice(0,LIMIT.check).map(t=>card(t,mm.get(t))).join('')+moreBtn('check',g.check.length-LIMIT.check);
+  if(g.alt.length)html+=head(tr({ru:'Похожие варианты — отличаются датой или городом вылета',uz:'O‘xshash variantlar — sana yoki uchish shahri boshqacha',en:'Similar options — different date or departure city'}),g.alt.length)+g.alt.slice(0,LIMIT.alt).map(t=>card(t,mm.get(t))).join('')+moreBtn('alt',g.alt.length-LIMIT.alt);
+  if(Q.ch>0){const hid=list.filter(t=>(Q.c==='any'||t.c===Q.c)&&norm(t).ao).length;if(hid)html+=`<p class="note" style="grid-column:1/-1">${e(tr({ru:'Скрыто отелей «только для взрослых»: ',uz:'«Faqat kattalar uchun» mehmonxonalar yashirildi: ',en:'Adults-only hotels hidden: '}))}${hid}</p>`}
+  box.innerHTML=html;
+}
+
+/* возраст детей в поиске */
+function renderAges(){const f=document.getElementById('search'),n=Math.max(0,Math.min(6,+f.ch.value||0)),w=document.getElementById('ages');
+  const old=[...w.querySelectorAll('select')].map(s=>s.value);
+  w.hidden=!n;
+  w.innerHTML=n?`<span>${e(tr({ru:'Возраст детей на дату вылета',uz:'Uchish sanasida bolalar yoshi',en:'Children’s ages on departure'}))}</span>`+Array.from({length:n},(_,k)=>`<select aria-label="${e(tr({ru:'Возраст ребёнка',uz:'Bola yoshi',en:'Child age'}))} ${k+1}"><option value="">${e(tr({ru:'возраст',uz:'yosh',en:'age'}))}</option>${Array.from({length:18},(_,a)=>`<option value="${a}">${a<1?tr({ru:'до 1 года',uz:'1 yoshgacha',en:'under 1'}):a}</option>`).join('')}</select>`).join(''):'';
+  w.querySelectorAll('select').forEach((s,k)=>{if(old[k]!=null)s.value=old[k]})}
+
+function openTourForm(){const m=document.getElementById('fmore');if(m)m.open=true}
+
+function applySearch(f){
+  const ages=[...document.querySelectorAll('#ages select')].map(s=>s.value).filter(v=>v!=='');
+  const dt=f.date.value?isoMs(f.date.value):null;
+  Q={c:f.dest.value||'any',from:f.from.value||'any',date:isNaN(dt)?null:dt,ad:Math.max(1,+f.ad.value||1),ch:Math.max(0,+f.ch.value||0),ages};
+  LIMIT.exact=9;LIMIT.check=6;LIMIT.alt=6;
+  renderTours();
+  /* перенос в форму заявки */
+  const d=T[L];
+  document.getElementById('fDest').value=Q.c==='any'?'':tx(C[Q.c]);
+  if(f.date.value)document.querySelector('#f input[name=dates]').value=f.date.value.split('-').reverse().join('.')+' (±'+DATE_WIN+')';
+  document.querySelector('#f input[name=people]').value=Q.ad+' '+d.adults+(Q.ch?', '+Q.ch+' '+d.kids+(ages.length?' ('+ages.join(', ')+' '+tr({ru:'лет',uz:'yosh',en:'y.o.'})+')':''):'');
+  openTourForm();
+}
+
+function shareTour(id){const url=location.origin+location.pathname+'?tour='+id+'#tours';
+  const done=()=>{const b=document.querySelector(`[data-share="${id}"]`);if(b){const o=b.textContent;b.textContent='✓ '+tr({ru:'Ссылка скопирована',uz:'Havola nusxalandi',en:'Link copied'});setTimeout(()=>b.textContent=o,2200)}};
+  if(navigator.share&&matchMedia('(max-width:700px)').matches){navigator.share({url}).catch(()=>{});return}
+  if(navigator.clipboard)navigator.clipboard.writeText(url).then(done,()=>prompt('',url));else prompt('',url)}
+
+function openDeepLink(){const id=new URLSearchParams(location.search).get('tour');if(!id)return;
+  const t=upcoming().find(x=>norm(x).id===id);
+  if(!t){const box=document.getElementById('tourCards');box.insertAdjacentHTML('afterbegin',`<p class="empty" style="grid-column:1/-1" role="status">${e(tr({ru:'Этот тур уже недоступен — посмотрите актуальные предложения ниже.',uz:'Bu tur endi mavjud emas — quyidagi dolzarb takliflarni ko‘ring.',en:'This tour is no longer available — see current offers below.'}))}</p>`);return}
+  Q=null;CC=t.c;const pos=sortList(upcoming().filter(x=>x.c===CC)).indexOf(t);LIMIT.all=Math.max(9,pos+1);renderTours();
+  const el=document.getElementById('tour-'+id);if(!el)return;el.classList.add('hl');const dt=el.querySelector('details');if(dt)dt.open=true;
+  setTimeout(()=>el.scrollIntoView({block:'center'}),60)}
+
+document.getElementById('tourBar').addEventListener('click',ev=>{
+  const c=ev.target.closest('[data-tc]');if(c){CC=c.dataset.tc;LIMIT.all=9;document.getElementById('sDest').value=CC==='all'?'any':CC;renderTours();return}
+  if(ev.target.closest('#qReset')){Q=null;renderTours()}});
+document.getElementById('tourBar').addEventListener('change',ev=>{if(ev.target.id==='tSort'){SORT=ev.target.value;renderTours()}});
+document.getElementById('tourCards').addEventListener('click',ev=>{
+  const mb=ev.target.closest('[data-more]');if(mb){LIMIT[mb.dataset.more]+=STEP;renderTours();return}
+  const sh=ev.target.closest('[data-share]');if(sh){shareTour(sh.dataset.share);return}
+  const rq=ev.target.closest('[data-req]');if(rq){ev.preventDefault();openTourForm();document.getElementById('request').scrollIntoView();setTimeout(()=>document.querySelector('#f input[name=name]').focus({preventScroll:true}),300)}});
+
 function renderDest(){
   document.getElementById('chips').innerHTML=['all','beach','family','islands','cities','cruise'].map(k=>`<button type="button" class="chip ${k===CF?'on':''}" data-cf="${k}">${e(k==='all'?T[L].all:tx(CAT[k]))}</button>`).join('');
   document.getElementById('destCards').innerHTML=DEST.filter(d=>CF==='all'||d.cat.includes(CF)).map(d=>`<article class="card"><div class="pic">${img(d.ph,d.fb,tx(d.t))}</div><div class="body"><div class="meta">${e(tx(C[d.c]))} · ${d.n}+ ${e(T[L].nights)}</div><h3>${e(tx(d.t))}</h3><p>${e(tx(d.x))}</p><div class="foot"><span style="font-size:13px;color:var(--muted)">${e(tx({ru:"Цена — по вашим датам",uz:"Narx — sanalaringiz bo'yicha",en:"Price for your dates"}))}</span><a class="btn light" href="#" data-ask="${d.c}" style="color:var(--ink)">${e(T[L].ask)}</a></div></div></article>`).join('');
@@ -384,11 +602,14 @@ function renderSelect(){
 function setLang(l){if(!['ru','uz','en'].includes(l))l='ru';L=l;const d=T[l];document.documentElement.lang=l;document.title=d.meta_title;document.querySelector('meta[property="og:title"]').content=d.meta_title;document.querySelector('meta[property="og:locale"]').content={ru:'ru_RU',uz:'uz_UZ',en:'en_US'}[l];document.querySelector('meta[name="description"]').content=d.h_p;document.querySelector('meta[property="og:description"]').content=d.h_p;document.getElementById('burger').setAttribute('aria-label',d.menu);
   document.querySelectorAll('[data-i]').forEach(el=>{const v=d[el.dataset.i];if(v==null)return;el.hasAttribute('data-html')?el.innerHTML=v:el.textContent=v});
   document.querySelectorAll('[data-ph]').forEach(el=>{if(d[el.dataset.ph])el.placeholder=d[el.dataset.ph]});
-  document.getElementById('lang').value=l;renderSelect();renderTours();renderDest();
+  document.getElementById('lang').value=l;renderSelect();renderTours();renderDest();renderAges();
   document.getElementById('sendLbl').textContent=API_READY?d.send_api:d.send_tg;
   try{localStorage.setItem('lang',l)}catch(_){}}
 const go=(m,ev)=>{if(window.track)track(ev||'click_telegram',{place:'form'});location.href=TG+'?text='+encodeURIComponent(m)};
-document.getElementById('lang').onchange=ev=>setLang(ev.target.value);
+const PATHS=/(^|\.)iklimatravel\.uz$/.test(location.hostname);
+document.getElementById('lang').onchange=ev=>{const l=ev.target.value;try{localStorage.setItem('lang',l)}catch(_){}
+  if(PATHS){const q=new URLSearchParams(location.search);q.delete('lang');const qs=q.toString();location.href=(l==='ru'?'/':'/'+l+'/')+(qs?'?'+qs:'')+location.hash;return}
+  setLang(l)};
 document.getElementById('burger').setAttribute('aria-controls','links');document.getElementById('burger').setAttribute('aria-expanded','false');document.getElementById('burger').onclick=()=>{const open=document.getElementById('links').classList.toggle('open');document.getElementById('burger').setAttribute('aria-expanded',String(open));};
 document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>{document.getElementById('links').classList.remove('open');document.getElementById('burger').setAttribute('aria-expanded','false');});
 document.getElementById('chips').addEventListener('click',ev=>{const b=ev.target.closest('[data-cf]');if(b){CF=b.dataset.cf;renderDest()}});
@@ -399,14 +620,9 @@ document.getElementById('tourCards').addEventListener('click',ev=>{const a=ev.ta
   document.getElementById('request').scrollIntoView();setTimeout(()=>document.querySelector('#f input[name=name]').focus({preventScroll:true}),400)});
 document.getElementById('destCards').addEventListener('click',ev=>{const a=ev.target.closest('[data-ask]');if(!a)return;ev.preventDefault();
   document.getElementById('fDest').value=tx(C[a.dataset.ask]);document.getElementById('request').scrollIntoView();document.querySelector('#f input[name=name]').focus()});
-document.getElementById('search').onsubmit=ev=>{ev.preventDefault();const f=ev.target,d=T[L];
-  renderTours();document.getElementById('tours').scrollIntoView();
-  const sd=f.dest.value,dest=sd==='any'?d.anyc:tx(C[sd]);
-  document.getElementById('fDest').value=sd==='any'?'':dest;
-  if(f.date.value)document.querySelector('#f input[name=dates]').value=f.date.value.split('-').reverse().join('.');
-  document.querySelector('#f input[name=people]').value=f.ad.value+' '+d.adults+(+f.ch.value?', '+f.ch.value+' '+d.kids:'');
-  return false};
-document.getElementById('sDest').onchange=renderTours;
+document.getElementById('search').onsubmit=ev=>{ev.preventDefault();applySearch(ev.target);document.getElementById('tours').scrollIntoView();return false};
+document.getElementById('search').ch.addEventListener('input',renderAges);
+document.getElementById('sDest').onchange=ev=>{const v=ev.target.value;if(Q){Q.c=v;renderTours()}else{CC=v==='any'?'all':v;LIMIT.all=9;renderTours()}};
 let CUR_TOUR='';
 document.getElementById('tourClear').onclick=()=>{CUR_TOUR='';document.getElementById('tourPick').hidden=true};
 const RID=()=>(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(36).slice(2)).replace(/-/g,'').slice(0,24);
@@ -462,7 +678,7 @@ document.getElementById('f').addEventListener('submit',async ev=>{ev.preventDefa
 checkApi();
 document.getElementById('search').addEventListener('submit',()=>{const f=document.getElementById('search');track('search_tour',{dest:f.dest.value,from:f.from.value,adults:f.ad.value,kids:f.ch.value})});
 document.getElementById('y').textContent=new Date().getFullYear();
-let saved='ru';try{saved=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')||'ru'}catch(_){}
+let saved='ru';try{saved=window.PATH_LANG||new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')||'ru'}catch(_){}
 setLang(T[saved]?saved:'ru');
 // Согласие на аналитику: до выбора посетителя GA4/Pixel не загружаются (analytics.js ждёт setConsent).
 {const KEY='iklima_analytics_consent',box=document.getElementById('cc');
@@ -474,7 +690,7 @@ const v=get();if(v==='yes'||v==='no')apply(v);else box.hidden=false;
 document.getElementById('ccYes').onclick=()=>choose('yes');
 document.getElementById('ccNo').onclick=()=>choose('no');
 document.getElementById('ccOpen').onclick=()=>{box.hidden=false};}
-fetch('/tours.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.tours)){TOURS=j.tours;/* пустой каталог = честное «туров пока нет», не встроенные старые предложения */if(j.updated)document.getElementById('tDate').textContent=j.updated;renderTours();}}).catch(()=>{});
+fetch('/tours.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.tours)){TOURS=j.tours;/* пустой каталог = честное «туров пока нет», не встроенные старые предложения */if(j.updated)document.getElementById('tDate').textContent=j.updated;renderTours();}openDeepLink();}).catch(()=>{});
 }
 </script>
 </body>

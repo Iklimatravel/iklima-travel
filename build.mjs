@@ -1,4 +1,4 @@
-import { mkdir, copyFile, readFile } from 'node:fs/promises';
+import { mkdir, copyFile, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -9,10 +9,34 @@ const template = await readFile(path.join(root, 'source/template.html'), 'utf8')
 const html = template.replaceAll('__MARK__', data.mark).replaceAll('__PH__', JSON.stringify(data.photos))
   .replaceAll('__FB__', JSON.stringify(data.fallbacks)).replaceAll('__HERO__', data.photos.hero).replaceAll('__HEROFB__', data.fallbacks.hero);
 if (/__[A-Z]+__/.test(html)) throw new Error('Unresolved template placeholder');
-const {writeFile} = await import('node:fs/promises');
-await writeFile(path.join(root,'index.html'),html,'utf8');
+await writeFile(path.join(root, 'index.html'), html, 'utf8');
 const assets = ['index.html', 'privacy.html', 'robots.txt', 'sitemap.xml', 'tours.json', 'analytics.js'];
 JSON.parse(await readFile(path.join(root, 'tours.json'), 'utf8'));
 await mkdir(output, { recursive: true });
 for (const file of assets) await copyFile(path.join(root, file), path.join(output, file));
-console.log(`Built ${assets.length} static files in dist/; existing design and image assets retained.`);
+
+// Языковые адреса /uz/ и /en/ для поисковиков. Пишутся ТОЛЬКО в dist/ (в репозитории не появляются,
+// поэтому задачи автообновления каталога, которые после сборки делают `git checkout index.html`, не затрагиваются).
+const META = {
+  uz: { locale: 'uz_UZ', title: 'IKLIMA TRAVEL — O‘zbekistondan turlar · Buxoro',
+    desc: "Iklima Travel — Buxorodagi turagentlik. Qaynoq turlar va erta bron: BAA, Misr, Turkiya, Maldiv, Tailand, Vyetnam, Bali. Toshkent va Samarqanddan parvozlar." },
+  en: { locale: 'en_US', title: 'IKLIMA TRAVEL — Tours from Uzbekistan · Bukhara',
+    desc: 'Iklima Travel — travel agency in Bukhara. Hot deals and early booking: UAE, Egypt, Turkey, Maldives, Thailand, Vietnam, Bali. Flights from Tashkent and Samarkand.' }
+};
+const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+for (const [lang, m] of Object.entries(META)) {
+  const url = `https://iklimatravel.uz/${lang}/`;
+  let page = html
+    .replace('<html lang="ru">', `<html lang="${lang}">`)
+    .replace(/<title>[^<]*<\/title>/, `<title>${esc(m.title)}</title>`)
+    .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(m.desc)}">`)
+    .replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(m.title)}">`)
+    .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(m.desc)}">`)
+    .replace('<link rel="canonical" href="https://iklimatravel.uz/">', `<link rel="canonical" href="${url}">`)
+    .replace('<meta property="og:url" content="https://iklimatravel.uz/">', `<meta property="og:url" content="${url}">`)
+    .replace('<meta property="og:locale" content="ru_RU">', `<meta property="og:locale" content="${m.locale}">`);
+  if (!page.includes(`<link rel="canonical" href="${url}">`) || !page.includes(`<html lang="${lang}">`)) throw new Error(`lang page ${lang}: head markers not found`);
+  await mkdir(path.join(output, lang), { recursive: true });
+  await writeFile(path.join(output, lang, 'index.html'), page, 'utf8');
+}
+console.log(`Built ${assets.length} static files + /uz/ and /en/ pages in dist/.`);
