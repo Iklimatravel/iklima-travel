@@ -1,0 +1,343 @@
+#!/usr/bin/env python3
+"""IKLIMA TRAVEL — ночное заполнение справочника отелей (hotels.json) бесплатным Gemini.
+
+Запускается GitHub Actions (.github/workflows/hotels-fill.yml). Для отелей из tours.json, у которых ещё нет
+страницы, собирает факты (Gemini + Google Search), фото с официального сайта отеля, пишет карточку на RU/UZ/EN
+своими словами и проверяет её. Ничего не публикует сам: коммит и push делает workflow.
+
+Переменные окружения: GEMINI_API_KEY (секрет репозитория), HOTELS_PER_RUN (по умолчанию 8).
+Только бесплатный тариф Gemini: если лимит исчерпан (429) — скрипт останавливается и продолжит в следующую ночь.
+"""
+import base64, io, json, os, re, sys, time, unicodedata
+from urllib.parse import urljoin, urlparse
+
+import requests
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KEY = os.environ.get('GEMINI_API_KEY', '').strip()
+PER_RUN = int(os.environ.get('HOTELS_PER_RUN', '8'))
+API = 'https://generativelanguage.googleapis.com/v1beta'
+UA = {'User-Agent': 'Mozilla/5.0 (IklimaTravel hotel catalog; +https://iklimatravel.uz)'}
+COUNTRIES = {'uae', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bali', 'azer', 'cruise', 'mauritius'}
+PAUSE = 13  # секунд между запросами: бесплатный тариф ≈ 5 запросов в минуту
+REPORT = []
+
+
+class QuotaExhausted(Exception):
+    pass
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def nz(s):
+    s = re.sub(r'\s*\d?\s*★', '', str(s or '').lower())
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def slugify(s):
+    s = unicodedata.normalize('NFKD', nz(s)).encode('ascii', 'ignore').decode()
+    return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', s)).strip('-')[:60]
+
+
+# ---------- Gemini ----------
+_MODEL = None
+
+
+def model():
+    global _MODEL
+    if _MODEL:
+        return _MODEL
+    r = requests.get(f'{API}/models', params={'key': KEY, 'pageSize': 200}, timeout=30)
+    r.raise_for_status()
+    names = [m['name'].split('/', 1)[1] for m in r.json().get('models', [])
+             if 'generateContent' in m.get('supportedGenerationMethods', [])]
+    if 'gemini-flash-latest' in names:
+        _MODEL = 'gemini-flash-latest'
+    else:
+        flash = [n for n in names if re.fullmatch(r'gemini-[\d.]+-flash', n)]
+        flash.sort(key=lambda n: [int(x) for x in re.findall(r'\d+', n)])
+        _MODEL = flash[-1] if flash else 'gemini-flash-latest'
+    log('model:', _MODEL)
+    return _MODEL
+
+
+def gemini(parts, *, search=False, json_out=False, temperature=0.3):
+    body = {'contents': [{'role': 'user', 'parts': parts}], 'generationConfig': {'temperature': temperature}}
+    if search:
+        body['tools'] = [{'google_search': {}}]
+    if json_out:
+        body['generationConfig']['responseMimeType'] = 'application/json'
+    for attempt in range(3):
+        time.sleep(PAUSE)
+        r = requests.post(f'{API}/models/{model()}:generateContent', params={'key': KEY}, json=body, timeout=180)
+        if r.status_code == 429:
+            msg = r.text[:300]
+            if 'PerDay' in msg or 'per day' in msg.lower() or attempt == 2:
+                raise QuotaExhausted(msg)
+            time.sleep(60)
+            continue
+        if r.status_code >= 500:
+            time.sleep(30)
+            continue
+        r.raise_for_status()
+        cands = r.json().get('candidates') or []
+        if not cands:
+            return ''
+        return ''.join(p.get('text', '') for p in cands[0].get('content', {}).get('parts', []))
+    raise RuntimeError('Gemini: нет ответа')
+
+
+def parse_json(text):
+    m = re.search(r'```(?:json)?\s*(\{.*\})\s*```', text, re.S) or re.search(r'(\{.*\})', text, re.S)
+    if not m:
+        raise ValueError('нет JSON в ответе')
+    return json.loads(m.group(1))
+
+
+# ---------- шаг 1: факты из интернета ----------
+FACTS_PROMPT = """Ты помогаешь турагентству. Найди в интернете точные сведения об отеле «{name}» ({country}, курорт: {resort}).
+Нужны ТОЛЬКО проверяемые факты из официального сайта отеля и каталогов туроператоров (например pegast.ru, kompastour.com, anextour, coral.ru). Не выдумывай.
+Ответь одним JSON-объектом:
+{{"official_name": "...", "official_site": "https://... (главная страница или страница отеля на сайте сети)", "gallery_url": "https://... страница галереи на официальном сайте или null",
+ "stars": 5, "address": "...", "city_ru": "курорт/район по-русски", "opened": "год или null", "renovated": "год или null",
+ "rooms_total": число или null, "area_m2": число или null,
+ "beach": ["факты о пляже: линия, песок/галька/понтон/риф, длина, что бесплатно"],
+ "distances": ["аэропорт — N км", "центр — N км", ...],
+ "food": ["концепции питания (AI, UAI, HB...)", "рестораны и кухни", "бары"],
+ "kids": ["детский клуб и возраст", "детские бассейны, горки", ...],
+ "pools": ["бассейны, аквапарк, горки"], "leisure": ["спорт, SPA, анимация — пометь (платно), если платно"],
+ "services": ["Wi-Fi, трансфер, парковка... — пометь (платно)"],
+ "rooms": [{{"name": "Deluxe Sea View", "m2": 30, "max": "2+1", "note": "этаж/вид/особенности"}}],
+ "for_whom": ["для пар", "для семей", "только для взрослых 16+" ...],
+ "sources": ["URL1", "URL2"]}}
+Если отель не найден однозначно — верни {{"not_found": true}}."""
+
+
+def collect_facts(name, country, resort):
+    txt = gemini([{'text': FACTS_PROMPT.format(name=name, country=country, resort=resort)}], search=True, temperature=0.1)
+    return parse_json(txt)
+
+
+# ---------- шаг 2: фото с официального сайта ----------
+BAD_IMG = re.compile(r'logo|icon|favicon|sprite|award|badge|tripadvisor|booking|certificate|flag|map|qr|avatar|placeholder', re.I)
+
+
+def page_images(url):
+    out = []
+    try:
+        r = requests.get(url, headers=UA, timeout=30)
+        if r.status_code != 200:
+            return out
+        html = r.text
+    except requests.RequestException:
+        return out
+    for m in re.finditer(r'(?:src|data-src|data-lazy-src|href|content)=["\']([^"\']+\.(?:jpe?g|webp)(?:\?[^"\']*)?)["\']', html, re.I):
+        u = urljoin(url, m.group(1))
+        if BAD_IMG.search(u):
+            continue
+        u2 = re.sub(r'-\d{2,4}x\d{2,4}(?=\.(?:jpe?g|webp))', '', u)  # WordPress: берём оригинал вместо миниатюры
+        for cand in (u2, u):
+            if cand not in out:
+                out.append(cand)
+    for m in re.finditer(r'srcset=["\']([^"\']+)["\']', html, re.I):
+        best = m.group(1).split(',')[-1].strip().split(' ')[0]
+        if re.search(r'\.(jpe?g|webp)', best, re.I) and not BAD_IMG.search(best):
+            u = urljoin(url, best)
+            if u not in out:
+                out.append(u)
+    return out
+
+
+def fetch_image(u):
+    try:
+        r = requests.get(u, headers=UA, timeout=30)
+        if r.status_code != 200 or len(r.content) < 30_000:
+            return None
+        im = Image.open(io.BytesIO(r.content)).convert('RGB')
+        if im.width < 700 or im.height < 450 or im.width / im.height > 2.4 or im.height / im.width > 1.3:
+            return None
+        return im
+    except Exception:
+        return None
+
+
+def thumb_b64(im):
+    t = im.copy()
+    t.thumbnail((384, 384))
+    b = io.BytesIO()
+    t.save(b, 'JPEG', quality=70)
+    return base64.b64encode(b.getvalue()).decode()
+
+
+PICK_PROMPT = """Это фото с официального сайта отеля «{name}». Выбери от 3 до 6 лучших для карточки отеля в турагентстве:
+светлые, чёткие, реальные фото ЭТОГО отеля (общий вид/территория, пляж, бассейн, номер, ресторан), разные по содержанию.
+Исключи: логотипы, текст и надписи поверх фото, коллажи, тёмные/ночные, людей крупным планом, еду крупным планом, чужие места.
+Первым поставь лучший общий вид отеля или пляжа. Ответь JSON: {{"pick": [номера фото по порядку]}}. Если подходящих меньше 2 — {{"pick": []}}."""
+
+
+def choose_photos(name, urls, slug):
+    imgs = []
+    for u in urls:
+        if len(imgs) >= 14:
+            break
+        im = fetch_image(u)
+        if im is None:
+            continue
+        sig = im.resize((8, 8)).convert('L').tobytes()
+        if any(s == sig for s, _, _ in imgs):
+            continue
+        imgs.append((sig, u, im))
+    if len(imgs) < 2:
+        return [], []
+    parts = [{'text': PICK_PROMPT.format(name=name)}]
+    for i, (_, _, im) in enumerate(imgs, 1):
+        parts += [{'text': f'Фото {i}:'}, {'inline_data': {'mime_type': 'image/jpeg', 'data': thumb_b64(im)}}]
+    pick = parse_json(gemini(parts, json_out=True, temperature=0)).get('pick') or []
+    pick = [p for p in pick if isinstance(p, int) and 1 <= p <= len(imgs)][:6]
+    if len(pick) < 2:
+        return [], []
+    saved, src = [], []
+    os.makedirs(os.path.join(ROOT, 'img', 'hotels'), exist_ok=True)
+    for k, p in enumerate(pick, 1):
+        im = imgs[p - 1][2]
+        if im.width > 1200:
+            im = im.resize((1200, round(im.height * 1200 / im.width)))
+        rel = f'/img/hotels/{slug}-{k}.jpg'
+        path = os.path.join(ROOT, rel.lstrip('/'))
+        for q in (80, 72, 64):
+            im.save(path, 'JPEG', quality=q, optimize=True, progressive=True)
+            if os.path.getsize(path) <= 450 * 1024:
+                break
+        saved.append(rel)
+        src.append(imgs[p - 1][1])
+    return saved, src
+
+
+# ---------- шаг 3: карточка на трёх языках ----------
+CARD_PROMPT = """Ты пишешь карточку отеля для сайта турагентства Iklima Travel (Бухара, Узбекистан). Клиенты — семьи и пары из Узбекистана.
+Используй ТОЛЬКО факты из JSON ниже. Ничего не добавляй от себя. Не копируй чужие тексты — пиши своими словами, коротко и по делу.
+Платные услуги помечай "paid": true. Узбекский — латиница (o‘zbek lotin), естественный, не дословный перевод.
+Факты: {facts}
+
+Верни JSON строго такой структуры (все тексты — объекты {{"ru","uz","en"}}):
+{{"city": {{...курорт/район}},
+ "tags": [2–4 метки: "1-я линия", "Для семей", "Для пар", "Аквапарк", "Только 16+" ...],
+ "key": [{{"i": "эмодзи", "ru","uz","en"}} — 4–6 главных фактов: пляж и вход в море, до аэропорта, питание, дети],
+ "desc": {{...}} — 3–5 предложений: кому подходит и чем отель хорош, честно упомяни ограничения (например, вход с понтона),
+ "facts": [{{...}} — год открытия/реновации, территория, корпуса, число номеров, если есть],
+ "sections": [{{"t": {{...название раздела}}, "items": [{{"ru","uz","en","paid": true|false}}]}}] — разделы из: Пляж, Питание, Для детей, Бассейны и отдых, Услуги (только те, где есть факты),
+ "rooms": [{{"n": "название номера как у отеля", "m2": число|null, "max": "2+1"|null, "x": {{...коротко: корпус/вид/особенность}}}}],
+ "inroom": {{...что есть во всех номерах}} или null}}"""
+
+
+def write_card(facts):
+    return parse_json(gemini([{'text': CARD_PROMPT.format(facts=json.dumps(facts, ensure_ascii=False))}], json_out=True, temperature=0.4))
+
+
+# ---------- проверка ----------
+def tri(v):
+    return isinstance(v, dict) and all(isinstance(v.get(k), str) and v[k].strip() for k in ('ru', 'uz', 'en'))
+
+
+def validate(h):
+    errs = []
+    if not tri(h.get('city')): errs.append('city')
+    if not tri(h.get('desc')) or len(h['desc']['ru']) < 120: errs.append('desc')
+    if not isinstance(h.get('key'), list) or not (3 <= len(h['key']) <= 8) or not all(tri(k) for k in h['key']): errs.append('key')
+    if not isinstance(h.get('sections'), list) or not h['sections']: errs.append('sections')
+    for s in h.get('sections') or []:
+        if not tri(s.get('t')) or not isinstance(s.get('items'), list) or not all(tri(i) for i in s['items']): errs.append('section'); break
+    for x in h.get('tags') or []:
+        if not tri(x): errs.append('tags'); break
+    for r in h.get('rooms') or []:
+        if not isinstance(r.get('n'), str) or not tri(r.get('x') or {'ru': '-', 'uz': '-', 'en': '-'}): errs.append('rooms'); break
+    if re.search(r'[А-Яа-яЁё]', json.dumps([h['desc'].get('uz'), h['desc'].get('en')] if isinstance(h.get('desc'), dict) else '', ensure_ascii=False)):
+        errs.append('кириллица в uz/en')
+    return errs
+
+
+# ---------- главный цикл ----------
+def wanted_hotels(tours, hotels):
+    known = {nz(m) for h in hotels.values() for m in (h.get('match') or []) + [h.get('name', '')]}
+    out, seen = [], set()
+    for t in tours:
+        if t.get('c') not in COUNTRIES:
+            continue
+        for part in re.split(r'\s*\+\s*|\s*/\s*', str(t.get('h', ''))):
+            if '★' not in part:
+                continue
+            k = nz(part)
+            if k and k not in known and k not in seen:
+                seen.add(k)
+                r = t.get('r')
+                out.append({'raw': part.strip(), 'key': k, 'c': t['c'], 'resort': r.get('ru') if isinstance(r, dict) else str(r or '')})
+    return out
+
+
+def main():
+    if not KEY:
+        log('GEMINI_API_KEY не задан — пропуск.')
+        return 0
+    tours = json.load(open(os.path.join(ROOT, 'tours.json'), encoding='utf-8')).get('tours', [])
+    hpath = os.path.join(ROOT, 'hotels.json')
+    data = json.load(open(hpath, encoding='utf-8'))
+    hotels = data.setdefault('hotels', {})
+    # отели, которые не удалось заполнить: повторная попытка не раньше чем через 7 дней
+    skip = data.get('skip') if isinstance(data.get('skip'), dict) else {}
+    data['skip'] = skip
+    today = time.strftime('%Y-%m-%d')
+    recent = {k for k, d in skip.items() if (time.mktime(time.strptime(today, '%Y-%m-%d')) - time.mktime(time.strptime(d, '%Y-%m-%d'))) < 7 * 86400}
+    todo = [w for w in wanted_hotels(tours, hotels) if w['key'] not in recent][:PER_RUN]
+    log(f'отелей без страницы: {len(todo)} (за запуск до {PER_RUN})')
+    added = 0
+    for w in todo:
+        name = re.sub(r'\s*\d?\s*★', '', w['raw']).strip()
+        log(f'\n=== {name} ({w["c"]}, {w["resort"]})')
+        try:
+            facts = collect_facts(name, w['c'], w['resort'])
+            if facts.get('not_found'):
+                raise ValueError('отель не найден однозначно')
+            slug = slugify(facts.get('official_name') or name)
+            if slug in hotels:
+                slug = slugify(f'{slug}-{w["resort"]}') or f'{slug}-2'
+            urls = []
+            for u in (facts.get('gallery_url'), facts.get('official_site')):
+                if u and urlparse(u).scheme in ('http', 'https'):
+                    urls += page_images(u)
+            imgs, img_src = choose_photos(name, urls, slug)
+            card = write_card(facts)
+            errs = validate(card)
+            if errs:
+                raise ValueError('проверка не пройдена: ' + ', '.join(errs))
+            stars = facts.get('stars') if isinstance(facts.get('stars'), int) and 1 <= facts['stars'] <= 5 else None
+            h = {'name': facts.get('official_name') or name, 'stars': stars, 'c': w['c'], 'city': card['city'],
+                 'addr': facts.get('address') or '', 'site': facts.get('official_site') or '',
+                 'match': sorted({w['key'], nz(facts.get('official_name') or name)}),
+                 'imgs': imgs, 'rating': None, 'tags': card.get('tags') or [], 'key': card['key'], 'desc': card['desc'],
+                 'facts': card.get('facts') or [], 'sections': card['sections'], 'rooms': card.get('rooms') or [],
+                 'inroom': card.get('inroom'), 'auto': time.strftime('%Y-%m-%d'),
+                 'src': (facts.get('sources') or [])[:6] + img_src[:6]}
+            hotels[slug] = h
+            skip.pop(w['key'], None)
+            added += 1
+            REPORT.append(f'✅ {h["name"]} → /hotels/{slug}/ (фото: {len(imgs)})')
+            json.dump(data, open(hpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        except QuotaExhausted as e:
+            REPORT.append(f'⏸ лимит Gemini на сегодня исчерпан — продолжу завтра ({str(e)[:120]})')
+            break
+        except Exception as e:
+            REPORT.append(f'⚠️ {name}: {str(e)[:200]}')
+            skip[w['key']] = today
+            json.dump(data, open(hpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    summary = f'Добавлено отелей: {added}\n' + '\n'.join(REPORT)
+    log('\n' + summary)
+    if os.environ.get('GITHUB_STEP_SUMMARY'):
+        open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8').write(summary + '\n')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
