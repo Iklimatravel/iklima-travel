@@ -1,99 +1,7 @@
 {
- "updated": "08.12.2026",
+ "updated": "09.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm al-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Sunrise Arabian Beach Resort 5★",
-   "d": {
-    "ru": "10–17 декабря 2026 · 7 ночей, с перелётом",
-    "uz": "2026-yil 10–17-dekabr · 7 kecha, parvoz bilan",
-    "en": "10–17 Dec 2026 · 7 nights, flight incl."
-   },
-   "m": "All Inclusive",
-   "p": "1 224 $",
-   "pp": "pp",
-   "dep": "2026-12-10"
-  },
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm al-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Sunrise Grand Select Montemare 5★",
-   "d": {
-    "ru": "10–17 декабря 2026 · 7 ночей, с перелётом",
-    "uz": "2026-yil 10–17-dekabr · 7 kecha, parvoz bilan",
-    "en": "10–17 Dec 2026 · 7 nights, flight incl."
-   },
-   "m": "All Inclusive",
-   "p": "1 242 $",
-   "pp": "pp",
-   "dep": "2026-12-10"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай + 6 экскурсий",
-    "uz": "Dubay + 6 ta ekskursiya",
-    "en": "Dubai + 6 excursions"
-   },
-   "h": "MD Hotel by Gewan 4★",
-   "d": {
-    "ru": "10–15 декабря 2026 · 5 ночей, с перелётом; сити-туры Абу-Даби и Дубая, сафари, Global Village, Miracle Garden, круиз с ужином",
-    "uz": "2026-yil 10–15-dekabr · 5 kecha, parvoz bilan; Abu-Dabi va Dubay siti-turlari, safari, Global Village, Miracle Garden, kechki ovqatli kruiz",
-    "en": "10–15 Dec 2026 · 5 nights, flight incl.; Abu Dhabi & Dubai city tours, desert safari, Global Village, Miracle Garden, dinner cruise"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "3 220 $",
-   "pp": "fam",
-   "dep": "2026-12-10"
-  },
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm al-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Amwaj Oyoun Hotel & Resort 4★",
-   "d": {
-    "ru": "Вылет 10 декабря 2026 (также 12, 15, 17 декабря) · 7 ночей; цена при 2-местном размещении",
-    "uz": "Uchish 2026-yil 10-dekabr (shuningdek 12, 15, 17-dekabr) · 7 kecha; narx 2 kishilik joylashuvda",
-    "en": "Departure 10 Dec 2026 (also 12, 15, 17 Dec) · 7 nights; price based on double occupancy"
-   },
-   "m": {
-    "ru": "питание — уточняйте у менеджера",
-    "uz": "ovqatlanish — menejerdan aniqlang",
-    "en": "meals — ask our manager"
-   },
-   "p": "от 10 500 000 сум",
-   "pp": "pp",
-   "dep": "2026-12-10"
-  },
   {
    "c": "uae",
    "ph": "uae",
@@ -145,6 +53,31 @@
     "uz": "505 $ + joyida 300 $",
     "en": "505 $ + 300 $ on site"
    },
+   "pp": "pp",
+   "dep": "2026-12-12"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Wyndham Garden Grandworld Phu Quoc 4★",
+   "d": {
+    "ru": "12–20 декабря 2026 · 8 ночей, вылет из Ташкента, багаж, трансфер, страховка; цена при 2-местном размещении (за двоих — 3 200 $)",
+    "uz": "2026-yil 12–20-dekabr · 8 kecha, Toshkentdan parvoz, bagaj, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 200 $)",
+    "en": "12–20 Dec 2026 · 8 nights, flight from Tashkent, baggage, transfer, insurance; price per person in a double room (for two — 3 200 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 600 $",
    "pp": "pp",
    "dep": "2026-12-12"
   },
@@ -567,6 +500,31 @@
    "dep": "2026-12-23"
   },
   {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Новый год",
+    "uz": "Dubay, Yangi yil",
+    "en": "Dubai, New Year"
+   },
+   "h": "Avani Ibn Battuta Dubai 4★",
+   "d": {
+    "ru": "25 декабря 2026 – 1 января 2027 · 7 ночей, прямой рейс flydubai из Ташкента, багаж 20 кг, трансфер, страховка; цена при 2-местном размещении (за двоих — 2 000 $)",
+    "uz": "2026-yil 25-dekabr – 2027-yil 1-yanvar · 7 kecha, Toshkentdan flydubai to‘g‘ridan-to‘g‘ri reysi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 000 $)",
+    "en": "25 Dec 2026 – 1 Jan 2027 · 7 nights, direct flydubai flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 000 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 000 $",
+   "pp": "pp",
+   "dep": "2026-12-25"
+  },
+  {
    "c": "egypt",
    "ph": "egypt",
    "fb": "egypt",
@@ -986,6 +944,114 @@
    },
    "pp": "pp",
    "dep": "2027-01-11"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул · Чанаккале · Памуккале · Анталья",
+    "uz": "Istanbul · Chanakkale · Pamukkale · Antalya",
+    "en": "Istanbul · Çanakkale · Pamukkale · Antalya"
+   },
+   "h": "Экскурсионный тур «Великолепный век», отели 4–5★",
+   "d": {
+    "ru": "13 января 2027 · 6 ночей, вылет из Ташкента, русскоязычный гид, перелёт и трансферы",
+    "uz": "2027-yil 13-yanvar · 6 kecha, Toshkentdan parvoz, rus tilida gid, parvoz va transferlar",
+    "en": "13 Jan 2027 · 6 nights, flight from Tashkent, Russian-speaking guide, flights and transfers"
+   },
+   "m": {
+    "ru": "завтрак + ужин",
+    "uz": "nonushta + kechki ovqat",
+    "en": "breakfast + dinner"
+   },
+   "p": {
+    "ru": "550 $ + 250 $ на месте",
+    "uz": "550 $ + joyida 250 $",
+    "en": "550 $ + 250 $ on site"
+   },
+   "pp": "pp",
+   "dep": "2027-01-13"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул · Каппадокия · Анталья",
+    "uz": "Istanbul · Kappadokiya · Antalya",
+    "en": "Istanbul · Cappadocia · Antalya"
+   },
+   "h": "Экскурсионный тур, отели 4–5★",
+   "d": {
+    "ru": "16 января 2027 · 6 ночей, перелёт Turkish Airlines из Ташкента, русскоязычный гид, трансферы",
+    "uz": "2027-yil 16-yanvar · 6 kecha, Toshkentdan Turkish Airlines parvozi, rus tilida gid, transferlar",
+    "en": "16 Jan 2027 · 6 nights, Turkish Airlines flight from Tashkent, Russian-speaking guide, transfers"
+   },
+   "m": {
+    "ru": "завтрак + ужин",
+    "uz": "nonushta + kechki ovqat",
+    "en": "breakfast + dinner"
+   },
+   "p": {
+    "ru": "650 $ + 250 $ на месте",
+    "uz": "650 $ + joyida 250 $",
+    "en": "650 $ + 250 $ on site"
+   },
+   "pp": "pp",
+   "dep": "2027-01-16"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул, футбол Barcelona – Atlético",
+    "uz": "Istanbul, futbol Barcelona – Atlético",
+    "en": "Istanbul, football Barcelona – Atlético"
+   },
+   "h": "Emerald Mansion Hotel",
+   "d": {
+    "ru": "1–5 февраля 2027 · 4 ночи, билет на матч 2 февраля, перелёт с багажом, трансфер, страховка; цена при 2-местном размещении (за двоих — 2 098 $)",
+    "uz": "2027-yil 1–5-fevral · 4 kecha, 2-fevraldagi o‘yinga chipta, bagajli parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 098 $)",
+    "en": "1–5 Feb 2027 · 4 nights, ticket to the 2 Feb match, flight with baggage, transfer, insurance; price per person in a double room (for two — 2 098 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 049 $",
+   "pp": "pp",
+   "dep": "2027-02-01"
+  },
+  {
+   "c": "thai",
+   "ph": "thai",
+   "fb": "custom",
+   "hot": 0,
+   "r": {
+    "ru": "Бангкок, концерт Bruno Mars",
+    "uz": "Bangkok, Bruno Mars konserti",
+    "en": "Bangkok, Bruno Mars concert"
+   },
+   "h": "The Berkeley Hotel Pratunam",
+   "d": {
+    "ru": "23–27 апреля 2027 · 4 ночи, билет на концерт, виза, перелёт Ташкент–Бангкок–Ташкент, трансфер; цена при 2-местном размещении (за двоих — 2 200 $)",
+    "uz": "2027-yil 23–27-aprel · 4 kecha, konsert chiptasi, viza, Toshkent–Bangkok–Toshkent parvozi, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 200 $)",
+    "en": "23–27 Apr 2027 · 4 nights, concert ticket, visa, Tashkent–Bangkok–Tashkent flight, transfer; price per person in a double room (for two — 2 200 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 100 $",
+   "pp": "pp",
+   "dep": "2027-04-23"
   },
   {
    "c": "turkey",
