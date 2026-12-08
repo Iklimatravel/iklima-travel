@@ -32,6 +32,7 @@ RESORTS = [
  ('azer','Баку'),('azer','Габала'),('mauritius','Маврикий'),
 ]
 REPORT = []
+LAST_ERR = []
 
 
 class QuotaExhausted(Exception):
@@ -60,8 +61,9 @@ def model():
     global _MODEL
     if _MODEL:
         return _MODEL
-    r = requests.get(f'{API}/models', params={'key': KEY, 'pageSize': 200}, timeout=30)
-    r.raise_for_status()
+    r = requests.get(f'{API}/models', params={'pageSize': 200}, headers={'x-goog-api-key': KEY}, timeout=30)
+    if r.status_code != 200:
+        raise RuntimeError(f'Gemini models: HTTP {r.status_code} {r.text[:300]}')
     names = [m['name'].split('/', 1)[1] for m in r.json().get('models', [])
              if 'generateContent' in m.get('supportedGenerationMethods', [])]
     if 'gemini-flash-latest' in names:
@@ -82,9 +84,10 @@ def gemini(parts, *, search=False, json_out=False, temperature=0.3):
         body['generationConfig']['responseMimeType'] = 'application/json'
     for attempt in range(3):
         time.sleep(PAUSE)
-        r = requests.post(f'{API}/models/{model()}:generateContent', params={'key': KEY}, json=body, timeout=180)
+        r = requests.post(f'{API}/models/{model()}:generateContent', headers={'x-goog-api-key': KEY}, json=body, timeout=180)
         if r.status_code == 429:
-            msg = r.text[:300]
+            msg = r.text[:600]
+            LAST_ERR.append(f'429 {model()} search={search}: {msg}')
             if 'PerDay' in msg or 'per day' in msg.lower() or attempt == 2:
                 raise QuotaExhausted(msg)
             time.sleep(60)
@@ -92,7 +95,9 @@ def gemini(parts, *, search=False, json_out=False, temperature=0.3):
         if r.status_code >= 500:
             time.sleep(30)
             continue
-        r.raise_for_status()
+        if r.status_code != 200:
+            LAST_ERR.append(f'HTTP {r.status_code} {model()} search={search}: {r.text[:600]}')
+            raise RuntimeError(f'Gemini HTTP {r.status_code}: {r.text[:200]}')
         cands = r.json().get('candidates') or []
         if not cands:
             return ''
@@ -410,10 +415,14 @@ def main():
             REPORT.append(f'⏸ лимит Gemini на сегодня исчерпан — продолжу завтра ({str(e)[:120]})')
             break
         except Exception as e:
-            REPORT.append(f'⚠️ {name}: {str(e)[:200]}')
+            REPORT.append(f'⚠️ {name}: {str(e)[:200]}'.replace(KEY, '***') if KEY else f'⚠️ {name}: {str(e)[:200]}')
             skip[w['key']] = today
             json.dump(data, open(hpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     summary = f'Добавлено отелей: {added}\n' + '\n'.join(REPORT)
+    # безопасный отчёт о запуске (без ключа) — его видно в репозитории
+    rep = {'time': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), 'model': _MODEL, 'todo': [w['raw'] for w in todo], 'added': added,
+           'report': REPORT, 'errors': [e.replace(KEY, '***') for e in LAST_ERR][-10:]}
+    json.dump(rep, open(os.path.join(ROOT, 'hotels_fill_report.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     log('\n' + summary)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8').write(summary + '\n')
