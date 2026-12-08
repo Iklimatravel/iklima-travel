@@ -413,5 +413,15 @@
     }
    ]
   }
+ },
+ "skip": {
+  "rove dubai marina": "2026-12-08",
+  "wyndham garden grandworld phu quoc": "2026-12-08",
+  "copthorne": "2026-12-08",
+  "md hotel": "2026-12-08",
+  "holiday inn resort nusa dua": "2026-12-08",
+  "elite byblos hotel mall of the emirates": "2026-12-08",
+  "gashalti health hotel": "2026-12-08",
+  "kandima maldives": "2026-12-08"
  }
 }
