@@ -17,6 +17,9 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = os.environ.get('GEMINI_API_KEY', '').strip()
 PER_RUN = int(os.environ.get('HOTELS_PER_RUN', '8'))
+# лимит времени на запуск: бесплатные минуты GitHub Actions (≈2000/мес) при 6 запусках в день
+MAX_MINUTES = float(os.environ.get('HOTELS_MAX_MINUTES', '9'))
+STARTED = time.time()
 API = 'https://generativelanguage.googleapis.com/v1beta'
 UA = {'User-Agent': 'Mozilla/5.0 (IklimaTravel hotel catalog; +https://iklimatravel.uz)'}
 COUNTRIES = {'uae', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bali', 'azer', 'cruise', 'mauritius'}
@@ -536,6 +539,9 @@ def main():
     log(f'отелей без страницы: {len(todo)} (за запуск до {PER_RUN})')
     added = 0
     for w in todo:
+        if (time.time() - STARTED) / 60 > MAX_MINUTES:
+            REPORT.append(f'⏱ лимит времени запуска ({MAX_MINUTES:g} мин) — остальные в следующий раз')
+            break
         name = re.sub(r'\s*\d?\s*★', '', w['raw']).strip()
         log(f'\n=== {name} ({w["c"]}, {w["resort"]})')
         try:
