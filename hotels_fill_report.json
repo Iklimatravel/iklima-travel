@@ -1,26 +1,22 @@
 {
- "time": "2026-12-08 22:20 UTC",
+ "time": "2026-12-08 22:36 UTC",
  "model": "gemini-3.5-flash-lite",
  "todo": [
-  "Rove Dubai Marina 3★",
-  "Wyndham Garden Grandworld Phu Quoc 4★",
-  "Copthorne 4★",
-  "MD Hotel 4★",
-  "Holiday Inn Resort Nusa Dua 5★",
-  "Elite Byblos Hotel Mall of the Emirates 5★",
-  "Gashalti Health Hotel 5★",
-  "Kandima Maldives 5★"
+  "Furaveri Maldives 5★",
+  "Cinnamon Velifushi Maldives 5★",
+  "Cleopatra Luxury Resort 5★",
+  "Baron Resort Sharm El Sheikh 5★",
+  "Rixos Radamis 5★",
+  "Stella Di Mare Dubai Marina 5★",
+  "Sunrise Remal Resort 4★",
+  "Sunrise Remal Beach Resort 5★"
  ],
  "added": 2,
  "report": [
-  "⚠️ Rove Dubai Marina: официальный сайт не найден",
-  "⚠️ Wyndham Garden Grandworld Phu Quoc: официальный сайт не найден",
-  "⚠️ Copthorne: официальный сайт не найден",
-  "⚠️ MD Hotel: официальный сайт не найден",
-  "⚠️ Holiday Inn Resort Nusa Dua: официальный сайт не найден",
-  "✅ Elite Byblos Hotel Mall of the Emirates → /hotels/elite-byblos-hotel-mall-of-the-emirates/ (фото: 3)",
-  "⚠️ Gashalti Health Hotel: официальный сайт не найден",
-  "✅ Kandima Maldives → /hotels/kandima-maldives/ (фото: 4)"
+  "✅ Furaveri Maldives → /hotels/furaveri-maldives/ (фото: 4)",
+  "⚠️ Cinnamon Velifushi Maldives: официальный сайт не найден",
+  "✅ Cleopatra Luxury Resort Sharm El Sheikh → /hotels/cleopatra-luxury-resort-sharm-el-sheikh/ (фото: 4)",
+  "⏱ лимит времени запуска (9 мин) — остальные в следующий раз"
  ],
  "errors": []
 }

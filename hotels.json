@@ -999,6 +999,625 @@
     "https://kandima.com/images/images/villas/aqua/261216_Kandima_1020_LR.jpg",
     "https://kandima.com/images/images/restaurants/flavour/2017_Kandinma_1092_LQ.jpg"
    ]
+  },
+  "furaveri-maldives": {
+   "name": "Furaveri Maldives",
+   "stars": 5,
+   "c": "maldives",
+   "city": {
+    "ru": "Раа Атолл, Мальдивы",
+    "uz": "Raa Atoll, Maldiv orollari",
+    "en": "Raa Atoll, Maldives"
+   },
+   "addr": "Raa Atoll, Maldives",
+   "site": "https://furaveri.com/",
+   "match": [
+    "furaveri maldives"
+   ],
+   "imgs": [
+    "/img/hotels/furaveri-maldives-1.jpg",
+    "/img/hotels/furaveri-maldives-2.jpg",
+    "/img/hotels/furaveri-maldives-3.jpg",
+    "/img/hotels/furaveri-maldives-4.jpg"
+   ],
+   "rating": null,
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi qator",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный, мягкий песчаный берег",
+     "uz": "Plyaj: xususiy, yumshoq qumli qirg'oq",
+     "en": "Beach: private, soft sandy shore"
+    },
+    {
+     "ru": "Питание: от завтраков до «Все включено»",
+     "uz": "Ovqatlanish: nonushtadan All Inclusive'gacha",
+     "en": "Food: from breakfast to All Inclusive"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: клуб Koamas (4-11 лет) и услуги няни",
+     "uz": "Bolalar uchun: Koamas klubi (4-11 yosh) va enaga xizmati",
+     "en": "For kids: Koamas club (4-11 years) and babysitting"
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейны: частные бассейны и лап-пул",
+     "uz": "Hovuzlar: xususiy hovuzlar va lap-pul",
+     "en": "Pools: private pools and lap pool"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Furaveri Maldives расположен на Раа Атолле и отлично подходит для семей и пар. К услугам гостей собственный песчаный пляж, 169 номеров, разнообразное питание и множество ресторанов. Также доступны спа-процедуры, фитнес и детский клуб.",
+    "uz": "Furaveri Maldives mehmonxonasi Raa Atollda joylashgan bo'lib, oilalar va juftliklar uchun juda mos keladi. Mehmonlar ixtiyorida xususiy qumli plyaj, 169 ta xona, turli xil ovqatlanish va ko'plab restoranlar mavjud. Shuningdek, spa muolajalari, fitnes va bolalar klubi mavjud.",
+    "en": "Furaveri Maldives hotel is located in Raa Atoll and is great for families and couples. Guests have access to a private sandy shore, 169 rooms, diverse dining, and multiple restaurants. Spa treatments, fitness, and a kids' club are also available."
+   },
+   "facts": [
+    {
+     "ru": "Всего номеров: 169",
+     "uz": "Jami xonalar: 169",
+     "en": "Total rooms: 169"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, 1-я линия",
+     "uz": "Xususiy plyaj, 1-chi qator",
+     "en": "Private beach, 1st line"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб Koamas для детей от 4 до 11 лет",
+     "uz": "4 dan 11 yoshgacha bo'lgan bolalar uchun Koamas bolalar klubi",
+     "en": "Koamas Kids Club for children aged 4 to 11"
+    },
+    {
+     "i": "👶",
+     "w": true,
+     "ru": "Услуги няни предоставляются за дополнительную плату",
+     "uz": "Enaga xizmati qo'shimcha haq evaziga taqdim etiladi",
+     "en": "Babysitting is available on request for a fee"
+    },
+    {
+     "i": "🍸",
+     "w": false,
+     "ru": "Алкоголь доступен в баре Aqua и других ресторанах",
+     "uz": "Alkogol Aqua barida va boshqa restoranlarda mavjud",
+     "en": "Alcohol available at Aqua and other dining venues"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен на территории",
+     "uz": "Hududda bepul Wi-Fi mavjud",
+     "en": "Free Wifi is available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж с мягким песчаным берегом",
+       "uz": "Yumshoq qumli qirg'oqqa ega xususiy plyaj",
+       "en": "Private beach with soft powdery shore",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны и бары с блюдами разных стран",
+       "uz": "Turli mamlakatlar taomlari bilan restoranlar va barlar",
+       "en": "Restaurants and bars with various cuisines",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Koamas для детей от 4 до 11 лет",
+       "uz": "4 dan 11 yoshgacha bo'lgan bolalar uchun Koamas bolalar klubi",
+       "en": "Koamas Kids Club for children aged 4 to 11",
+       "paid": false
+      },
+      {
+       "ru": "Услуги няни по запросу",
+       "uz": "So'rov bo'yicha enaga xizmati",
+       "en": "Babysitting available on request",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Спа, аюрведа, йога и фитнес-центр",
+       "uz": "Spa, ajurveda, yoga va fitnes markazi",
+       "en": "Spa, Ayurveda, yoga and fitness centre",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Island Villa",
+     "m2": 110,
+     "max": "3 Adults OR 2 Adults & 2 Children",
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden views"
+     }
+    },
+    {
+     "n": "Garden Villa",
+     "m2": 110,
+     "max": "3 Adults OR 2 Adults & 2 Children",
+     "x": {
+      "ru": "В пышной зелени у берега",
+      "uz": "Qirg'oq yaqinidagi yashillikda",
+      "en": "Nestled in lush tropical greenery near the shore"
+     }
+    },
+    {
+     "n": "Beach Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Эксклюзивный пляж",
+      "uz": "Eksklyuziv plyaj",
+      "en": "Exclusive beachfront"
+     }
+    },
+    {
+     "n": "Island Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Частный бассейн, беседка и гамак",
+      "uz": "Xususiy hovuz, besedka va gamak",
+      "en": "Private pool, gazebo and hammock"
+     }
+    },
+    {
+     "n": "Beach Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "У девственного пляжа",
+      "uz": "O'zgarmagan plyaj oldida",
+      "en": "In front of pristine untouched beach"
+     }
+    },
+    {
+     "n": "Beach Pool Villa with Jacuzzi",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Дизайн в стиле традиционных лодок дхони",
+      "uz": "An'anaviy dhoni qayig'i uslubida",
+      "en": "Inspired by traditional Dhoni boat"
+     }
+    },
+    {
+     "n": "Ocean Villa Horizon",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "На воде, джакузи и выход к лагуне",
+      "uz": "Suv ustida, jakuzi va lagunaga chiqish",
+      "en": "Over water, jacuzzi and lagoon access"
+     }
+    },
+    {
+     "n": "Ocean Villa Infinity",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "На воде, уличная ванна и гамак",
+      "uz": "Suv ustida, tashqi vanna va gamak",
+      "en": "Over water, outdoor bathtub and hammock"
+     }
+    },
+    {
+     "n": "Ocean Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "На воде, частный бассейн и открытая терраса",
+      "uz": "Suv ustida, xususiy hovuz va ochiq terrasa",
+      "en": "Over water, private pool and open-air deck"
+     }
+    },
+    {
+     "n": "Sunset Ocean Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "На воде, прямой выход к морю и бассейн",
+      "uz": "Suv ustida, dengizga to'g'ridan-to'g'ri chiqish va hovuz",
+      "en": "Over water, direct sea access and pool"
+     }
+    },
+    {
+     "n": "Two Bedroom Private Luxury Beach Residence",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейная вилла с выходом к берегу",
+      "uz": "Qirg'oqqa chiqish imkoniyatiga ega oilaviy villa",
+      "en": "Family villa with access to shore"
+     }
+    },
+    {
+     "n": "Two Bedroom Private Ocean Reef Residence",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейная вилла над водой с бассейном",
+      "uz": "Hovuzli suv ustidagi oilaviy villa",
+      "en": "Over-water family home with lap pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-08",
+   "src": [
+    "https://furaveri.com/",
+    "https://furaveri.com/villas/",
+    "https://furaveri.com/dining/",
+    "https://furaveri.com/koamas-kids-club/",
+    "https://furaveri.com/wellness/",
+    "https://furaveri.com/villas/island-villa/",
+    "https://furaveri.com/wp-content/uploads/2022/03/DJI_0056-Edited-1024x731-1.jpg",
+    "https://furaveri.com/wp-content/uploads/2026/11/Garden-Villa-1-scaled.jpg",
+    "https://furaveri.com/wp-content/uploads/2022/04/GardenVilla_Sleep.jpg",
+    "https://furaveri.com/wp-content/uploads/2022/07/Furaveri-Beach-Villa-inside-view-scaled.jpg"
+   ]
+  },
+  "cleopatra-luxury-resort-sharm-el-sheikh": {
+   "name": "Cleopatra Luxury Resort Sharm El Sheikh",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Набк-Бей, Шарм-эль-Шейх",
+    "uz": "Nabq Bay, Sharm al-Shayx",
+    "en": "Nabq Bay, Sharm El Sheikh"
+   },
+   "addr": "Nabq Bay Sharm El Sheikh, on the South Sinai coast",
+   "site": "https://www.cleopatraluxuryhotels.com",
+   "match": [
+    "cleopatra luxury resort",
+    "cleopatra luxury resort sharm el sheikh"
+   ],
+   "imgs": [
+    "/img/hotels/cleopatra-luxury-resort-sharm-el-sheikh-1.jpg",
+    "/img/hotels/cleopatra-luxury-resort-sharm-el-sheikh-2.jpg",
+    "/img/hotels/cleopatra-luxury-resort-sharm-el-sheikh-3.jpg",
+    "/img/hotels/cleopatra-luxury-resort-sharm-el-sheikh-4.jpg"
+   ],
+   "rating": null,
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: первая линия в заливе Набк-Бей с видом на остров Тиран",
+     "uz": "Plyaj: Tiran oroliga qaragan Nabq Bay qo‘ltig‘idagi birinchi qator",
+     "en": "Beach: beachfront in Nabq Bay with views towards Tiran Island"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны The Market, Fellini и Red Sea Wharf",
+     "uz": "Ovqatlanish: The Market, Fellini va Red Sea Wharf restoranlari",
+     "en": "Dining: The Market, Fellini and Red Sea Wharf restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб и детские бассейны",
+     "uz": "Bolalar uchun: bolalar klubi va bolalar basseynlari",
+     "en": "For kids: Kids’ Club and children’s pools"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны: 6 бассейнов, включая инфинити-бассейн",
+     "uz": "Basseynlar: 6 ta basseyn, shu jumladan cheksiz basseyn",
+     "en": "Pools: 6 swimming pools, including an infinity pool"
+    }
+   ],
+   "desc": {
+    "ru": "Cleopatra Luxury Resort Sharm El Sheikh расположен на первой линии в заливе Набк-Бей и отлично подходит для семейного отдыха и пар. К услугам гостей собственный пляж, шесть бассейнов, рестораны и условия для отдыха с детьми. Отель предлагает разнообразные типы номеров с видом на сад, бассейн, море или пляж.",
+    "uz": "Cleopatra Luxury Resort Sharm El Sheikh Nabq Bay qo‘ltig‘ida birinchi qatorda joylashgan bo‘lib, oilaviy dam olish va juftliklar uchun juda mos keladi. Mehmonlar uchun xususiy plyaj, oltita basseyn, restoranlar va bolalar bilan dam olish uchun sharoitlar mavjud. Mehmonxona bog‘, basseyn, dengiz yoki plyaj manzarali xonalarni taklif etadi.",
+    "en": "Cleopatra Luxury Resort Sharm El Sheikh is located beachfront in Nabq Bay and is ideal for families and couples. Guests can enjoy a private beach, six pools, restaurants, and family amenities. The hotel offers a variety of rooms with garden, pool, sea, or beach views."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж на 1-й береговой линии",
+     "uz": "1-chi qirg‘oq chizig‘ida xususiy plyaj",
+     "en": "Private beach on the 1st coastline"
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": true,
+     "ru": "Активный бассейн подогревается зимой (уточняйте при бронировании)",
+     "uz": "Faol basseyn qishda isitiladi (bron qilishda aniqlashtiring)",
+     "en": "Active pool is heated in winter (check with reservations)"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха, есть детский клуб",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos, bolalar klubi mavjud",
+     "en": "Family-friendly hotel with a kids' club"
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Доступен трансфер из аэропорта по запросу при предоставлении данных рейса",
+     "uz": "Rey ma'lumotlari taqdim etilganda so'rov bo'yicha aeroport transferi mavjud",
+     "en": "Airport transfer available upon request with flight details"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi",
+     "uz": "Bepul Wi-Fi",
+     "en": "Free Wi-Fi"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж на первой линии в заливе Набк-Бей",
+       "uz": "Nabq Bay qo‘ltig‘idagi birinchi qatordagi plyaj",
+       "en": "Beachfront in Nabq Bay",
+       "paid": false
+      },
+      {
+       "ru": "Вид на Красное море и остров Тиран",
+       "uz": "Qizil dengiz va Tiran oroliga manzara",
+       "en": "Red Sea views towards Tiran Island",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Шведский стол The Market, рестораны Fellini и Red Sea Wharf",
+       "uz": "The Market shved stoli, Fellini va Red Sea Wharf restoranlari",
+       "en": "The Market buffet, Fellini and Red Sea Wharf restaurants",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids’ Club",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны",
+       "uz": "Bolalar basseynlari",
+       "en": "Children’s pools",
+       "paid": false
+      },
+      {
+       "ru": "Семейное размещение",
+       "uz": "Oilaviy joylashish",
+       "en": "Family accommodation",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "6 плавательных бассейнов",
+       "uz": "6 ta suzish havzasi",
+       "en": "Six swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Инфинити-бассейн",
+       "uz": "Cheksiz basseyn",
+       "en": "An infinity pool",
+       "paid": false
+      },
+      {
+       "ru": "Активный бассейн с подогревом",
+       "uz": "Isitiladigan faol basseyn",
+       "en": "Heated activity pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа и фитнес-центр, хаммам и процедуры",
+       "uz": "Spa va fitness markazi, hammom va muolajalar",
+       "en": "Spa & fitness, hammam, treatments and a fitness centre",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Room with Garden View",
+     "m2": 38,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Вид на сад, балкон или терраса",
+      "uz": "Bog‘ manzarasi, balkon yoki terrasa",
+      "en": "Garden view, balcony or terrace"
+     }
+    },
+    {
+     "n": "Superior Room with Pool View",
+     "m2": 38,
+     "max": "3 adults, 1 child",
+     "x": {
+      "ru": "Вид на сад / бассейн, балкон или терраса",
+      "uz": "Bog‘ / basseyn manzarasi, balkon yoki terrasa",
+      "en": "Garden view / pool view, balcony or terrace"
+     }
+    },
+    {
+     "n": "Superior Room with Sea View",
+     "m2": 38,
+     "max": "3 adults, 1 child",
+     "x": {
+      "ru": "Вид на море, балкон или терраса",
+      "uz": "Dengiz manzarasi, balkon yoki terrasa",
+      "en": "Sea view, balcony or terrace"
+     }
+    },
+    {
+     "n": "Deluxe Garden View Room",
+     "m2": 48,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Вид на сад / бассейн, балкон или терраса",
+      "uz": "Bog‘ / basseyn manzarasi, balkon yoki terrasa",
+      "en": "Garden view / pool view, balcony or terrace"
+     }
+    },
+    {
+     "n": "Deluxe Pool View Room",
+     "m2": 48,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Вид на бассейн, балкон или терраса",
+      "uz": "Basseyn manzarasi, balkon yoki terrasa",
+      "en": "Pool view, balcony or terrace"
+     }
+    },
+    {
+     "n": "Deluxe Sea View Room",
+     "m2": 48,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Вид на море, балкон или терраса",
+      "uz": "Dengiz manzarasi, balkon yoki terrasa",
+      "en": "Sea view, balcony or terrace"
+     }
+    },
+    {
+     "n": "Premium Beach Front Room",
+     "m2": 48,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Пляжная зона, балкон или терраса",
+      "uz": "Plyaj bo‘yi, balkon yoki terrasa",
+      "en": "Beachfront, balcony or terrace"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 85,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн, балкон или терраса",
+      "uz": "Basseyn manzarasi, balkon yoki terrasa",
+      "en": "Pool view, balcony / terrace"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-08",
+   "src": [
+    "https://www.cleopatraluxuryhotels.com",
+    "https://www.cleopatraluxuryhotels.com/privacy-policy/",
+    "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-luxury-resort-sharm-sheikh/recreation-activities/beach/",
+    "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-luxury-resort-makadi-bay/activities/watersport-activities/",
+    "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-sidi-heneish/dining/",
+    "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-luxury-resort-sharm-adults-only/activities/swimming-pools/",
+    "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2026/11/03-20261030-16-16-DJI_0325.jpg",
+    "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2023/11/Cleopatra-Luxury-Resort-NorthCoast.jpg",
+    "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2026/11/marsa26-pool-palms.jpg",
+    "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2024/07/reception-4.jpg"
+   ]
   }
  },
  "skip": {
@@ -1007,6 +1626,7 @@
   "copthorne": "2026-12-08",
   "md hotel": "2026-12-08",
   "holiday inn resort nusa dua": "2026-12-08",
-  "gashalti health hotel": "2026-12-08"
+  "gashalti health hotel": "2026-12-08",
+  "cinnamon velifushi maldives": "2026-12-08"
  }
 }
