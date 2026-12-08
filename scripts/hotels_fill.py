@@ -139,41 +139,108 @@ def parse_json(text):
     return json.loads(m.group(1))
 
 
-# ---------- шаг 1: факты из интернета ----------
-FACTS_PROMPT = """Ты помогаешь турагентству. Найди в интернете точные сведения об отеле «{name}» ({country}, курорт: {resort}).
-Нужны ТОЛЬКО проверяемые факты из официального сайта отеля и каталогов туроператоров (например pegast.ru, kompastour.com, anextour, coral.ru). Не выдумывай.
-Ответь одним JSON-объектом:
-{{"official_name": "...", "official_site": "https://... (главная страница или страница отеля на сайте сети)", "gallery_url": "https://... страница галереи на официальном сайте или null",
- "stars": 5, "address": "...", "city_ru": "курорт/район по-русски", "opened": "год или null", "renovated": "год или null",
- "rooms_total": число или null, "area_m2": число или null,
- "beach": ["факты о пляже: линия, песок/галька/понтон/риф, длина, что бесплатно"],
- "distances": ["аэропорт — N км", "центр — N км", ...],
- "food": ["концепции питания (AI, UAI, HB...)", "рестораны и кухни", "бары"],
- "kids": ["детский клуб и возраст", "детские бассейны, горки", ...],
- "pools": ["бассейны, аквапарк, горки"], "leisure": ["спорт, SPA, анимация — пометь (платно), если платно"],
- "services": ["Wi-Fi, трансфер, парковка... — пометь (платно)"],
- "rooms": [{{"name": "Deluxe Sea View", "m2": 30, "max": "2+1", "note": "этаж/вид/особенности"}}],
- "for_whom": ["для пар", "для семей", "только для взрослых 16+" ...],
- "policies": {{"beach": "собственный | общественный | общий с соседним отелем | нет пляжа", "line": "1 | 2 | 3 | город", "sea_m": расстояние до моря в метрах или null,
-   "metro": "ближайшая станция метро/трамвая и расстояние или null", "family": true/false/null, "adults_only": возраст (16/18) или null,
-   "single_men": "правило отеля о заселении одиноких мужчин и мужских компаний, если оно ЯВНО указано, иначе null",
-   "halal": "халяльная кухня/ресторан, если явно указано, иначе null", "alcohol": "алкоголь есть | отель без алкоголя | null",
-   "sea_entry": "песок | галька | понтон | риф (нужны коралловые тапочки) | плиты — или null",
-   "pools_heated": "какие бассейны подогреваются и в какие месяцы, или «без подогрева», или null",
-   "aquapark": "аквапарк/горки: сколько горок, есть ли детские, или null", "kids_club": "детский клуб: возраст, часы, русскоязычные аниматоры — или null",
-   "shuttle_beach": "бесплатный/платный шаттл на пляж — или null", "shuttle_mall": "бесплатный шаттл в ТЦ/центр — куда и как часто — или null",
-   "airport_transfer": "бесплатная встреча/трансфер из аэропорта, условия — или null",
-   "russian": "русскоязычный персонал/анимация — или null", "women": "отдельный женский пляж/бассейн/SPA — или null", "prayer": "молельная комната/мечеть рядом — или null",
-   "fees": "обязательный туристический/курортный сбор, депозит при заселении — суммы, если указаны, или null",
-   "checkin": "время заезда/выезда или null", "wifi": "Wi-Fi бесплатно/платно/только в лобби — или null", "pets": "можно ли с животными или null",
-   "other": ["другие важные правила: дресс-код в ресторане, лифт, курение, ремонт и т.п."]}},
- "sources": ["URL1", "URL2"]}}
-Если отель не найден однозначно — верни {{"not_found": true}}."""
+# ---------- шаг 1: официальный сайт отеля и факты с него ----------
+# Бесплатный Gemini не даёт поиск Google, поэтому: Gemini подсказывает адрес официального сайта,
+# программа сама открывает сайт и нужные страницы, а Gemini раскладывает ПРОЧИТАННЫЙ текст по полям.
+import html as _html
+
+SITE_PROMPT = """Отель «{name}» ({country}, {resort}). Назови адрес его ОФИЦИАЛЬНОГО сайта (сайт самого отеля или страница отеля на сайте его сети,
+например rixos.com/…, hilton.com/…, marriott.com/…). Не Booking, не TripAdvisor, не туроператоры. Если не уверен — дай до 3 вариантов.
+Ответь JSON: {{"official_name": "точное название", "sites": ["https://...", "..."]}}"""
+
+GOOD_LINK = re.compile(r'room|suite|accommodat|villa|dining|restaurant|bar|food|all-?inclusive|facilit|amenit|beach|pool|aqua|slide|kids|child|family|spa|wellness|activit|entertain|overview|about|faq|polic|info|transfer|location|gallery|номер|ресторан|пляж|дет', re.I)
+
+
+def page_text(html_s):
+    html_s = re.sub(r'(?is)<(script|style|noscript|svg|header|footer|nav)[^>]*>.*?</\1>', ' ', html_s)
+    t = _html.unescape(re.sub(r'(?s)<[^>]+>', ' ', html_s))
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def get(url):
+    try:
+        r = requests.get(url, headers=UA, timeout=30)
+        if r.status_code == 200 and 'html' in r.headers.get('content-type', ''):
+            return r.text, r.url
+    except requests.RequestException:
+        pass
+    return None, None
+
+
+def name_tokens(name):
+    stop = {'hotel', 'resort', 'spa', 'and', 'the', 'beach', 'by', 'de', 'la', 'le', 'club', 'suites', 'collection', 'adults', 'only', 'aqua', 'park'}
+    return [w for w in re.findall(r'[a-z0-9]{3,}', nz(name)) if w not in stop] or re.findall(r'[a-z0-9]{3,}', nz(name))
+
+
+def find_site(name, country, resort):
+    ans = parse_json(gemini([{'text': SITE_PROMPT.format(name=name, country=country, resort=resort)}], json_out=True, temperature=0))
+    toks = name_tokens(ans.get('official_name') or name)
+    for u in (ans.get('sites') or [])[:3]:
+        if not isinstance(u, str) or urlparse(u).scheme not in ('http', 'https'):
+            continue
+        if re.search(r'booking\.|tripadvisor|expedia|hotels\.com|agoda|trip\.com', u):
+            continue
+        h, final = get(u)
+        if not h:
+            continue
+        txt = page_text(h).lower()
+        if sum(1 for w in toks if w in txt) >= max(1, (len(toks) + 1) // 2):
+            return ans.get('official_name') or name, final, h
+    return None, None, None
+
+
+def crawl(home_url, home_html, limit=7):
+    """Главная + до limit внутренних страниц про номера, питание, пляж, детей, правила."""
+    pages = [(home_url, home_html)]
+    host = urlparse(home_url).netloc
+    base_path = urlparse(home_url).path.rstrip('/')
+    links = []
+    for m in re.finditer(r'href=["\']([^"\'#]+)["\']', home_html, re.I):
+        u = urljoin(home_url, m.group(1))
+        pu = urlparse(u)
+        if pu.netloc != host or not GOOD_LINK.search(pu.path) or re.search(r'\.(pdf|jpg|png|webp|zip)$', pu.path, re.I):
+            continue
+        if base_path and len(base_path) > 1 and not pu.path.startswith(base_path):  # сайт сети: только страницы этого отеля
+            continue
+        if u not in links and u.rstrip('/') != home_url.rstrip('/'):
+            links.append(u)
+    for u in links[:limit]:
+        h, final = get(u)
+        if h:
+            pages.append((final, h))
+    return pages
+
+
+FACTS_PROMPT = """Ниже текст с официального сайта отеля «{name}» ({country}, {resort}). Выпиши ТОЛЬКО факты, которые прямо есть в этом тексте. Не добавляй ничего от себя.
+Ответь одним JSON-объектом (неизвестное — null или пустой список):
+{{"stars": 5, "address": "...", "opened": "год или null", "renovated": "год или null", "rooms_total": число или null, "area_m2": число или null,
+ "beach": ["факты о пляже"], "distances": ["аэропорт — N км", ...], "food": ["концепции питания", "рестораны и кухни", "бары"],
+ "kids": ["детский клуб и возраст", "детские бассейны, горки"], "pools": ["бассейны, подогрев, аквапарк"], "leisure": ["спорт, SPA, анимация — (платно), если платно"],
+ "services": ["Wi-Fi, трансфер, шаттлы, парковка — (платно), если платно"],
+ "rooms": [{{"name": "...", "m2": число|null, "max": "2+1"|null, "note": "вид/корпус/особенности"}}],
+ "for_whom": ["для пар", "для семей", "только для взрослых 16+"],
+ "policies": {{"beach": "собственный | общественный | общий | нет", "line": "1 | 2 | 3 | город", "sea_m": число|null, "sea_entry": "...", "pools_heated": "...",
+   "aquapark": "...", "kids_club": "...", "shuttle_beach": "...", "shuttle_mall": "...", "airport_transfer": "...", "metro": "...",
+   "family": true|false|null, "adults_only": 16|18|null, "single_men": "правило о заселении одиноких мужчин/мужских компаний, только если ЯВНО написано",
+   "halal": "...", "alcohol": "...", "russian": "...", "women": "...", "prayer": "...", "fees": "...", "checkin": "...", "wifi": "...", "pets": "...", "other": ["..."]}}}}
+ТЕКСТ САЙТА:
+{text}"""
 
 
 def collect_facts(name, country, resort):
-    txt = gemini([{'text': FACTS_PROMPT.format(name=name, country=country, resort=resort)}], search=True, temperature=0.1)
-    return parse_json(txt)
+    official, url, home = find_site(name, country, resort)
+    if not url:
+        raise ValueError('официальный сайт не найден')
+    pages = crawl(url, home)
+    text = ''
+    for u, h in pages:
+        text += f'\n[{u}]\n' + page_text(h)[:9000]
+    facts = parse_json(gemini([{'text': FACTS_PROMPT.format(name=official, country=country, resort=resort, text=text[:45000])}], json_out=True, temperature=0.1))
+    facts['official_name'] = official
+    facts['official_site'] = url
+    facts['sources'] = [u for u, _ in pages][:8]
+    facts['_pages'] = pages
+    return facts
 
 
 # ---------- шаг 2: фото с официального сайта ----------
@@ -181,14 +248,12 @@ BAD_IMG = re.compile(r'logo|icon|favicon|sprite|award|badge|tripadvisor|booking|
 
 
 def page_images(url):
+    h, final = get(url)
+    return page_images_html(final or url, h) if h else []
+
+
+def page_images_html(url, html):
     out = []
-    try:
-        r = requests.get(url, headers=UA, timeout=30)
-        if r.status_code != 200:
-            return out
-        html = r.text
-    except requests.RequestException:
-        return out
     for m in re.finditer(r'(?:src|data-src|data-lazy-src|href|content)=["\']([^"\']+\.(?:jpe?g|webp)(?:\?[^"\']*)?)["\']', html, re.I):
         u = urljoin(url, m.group(1))
         if BAD_IMG.search(u):
@@ -319,7 +384,7 @@ def validate(h):
 
 
 # ---------- очередь популярных отелей ----------
-DISCOVER_PROMPT = """Найди в интернете 25 самых популярных у туристов из Узбекистана, Казахстана и России отелей 4–5★ на курорте «{resort}».
+DISCOVER_PROMPT = """Назови 25 самых популярных у туристов из Узбекистана, Казахстана и России отелей 4–5★ на курорте «{resort}».
 Бери отели, которые продают туроператоры (Pegas, Anex, Coral, Kompas, Fun&Sun). Ответь JSON: {{"hotels": ["точное официальное название отеля", ...]}}."""
 
 
@@ -338,7 +403,7 @@ def refill_queue(q, known):
         tag = f'{c}|{resort}'
         if tag in q['resorts_done']:
             continue
-        names = parse_json(gemini([{'text': DISCOVER_PROMPT.format(resort=resort)}], search=True, temperature=0.1)).get('hotels') or []
+        names = parse_json(gemini([{'text': DISCOVER_PROMPT.format(resort=resort)}], json_out=True, temperature=0.1)).get('hotels') or []
         have = known | {nz(x['raw']) for x in q['queue']}
         for n in names:
             if isinstance(n, str) and 3 < len(n) < 90 and nz(n) not in have:
@@ -415,9 +480,10 @@ def main():
             if slug in hotels:
                 slug = slugify(f'{slug}-{w["resort"]}') or f'{slug}-2'
             urls = []
-            for u in (facts.get('gallery_url'), facts.get('official_site')):
-                if u and urlparse(u).scheme in ('http', 'https'):
-                    urls += page_images(u)
+            for pu, ph in facts.pop('_pages', []):
+                for u in page_images_html(pu, ph):
+                    if u not in urls:
+                        urls.append(u)
             imgs, img_src = choose_photos(name, urls, slug)
             card = write_card(facts)
             errs = validate(card)
