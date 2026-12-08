@@ -36,13 +36,14 @@ for (const [lang, m] of Object.entries(META)) {
     .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(m.desc)}">`)
     .replace('<link rel="canonical" href="https://iklimatravel.uz/">', `<link rel="canonical" href="${url}">`)
     .replace('<meta property="og:url" content="https://iklimatravel.uz/">', `<meta property="og:url" content="${url}">`)
-    .replace('<meta property="og:locale" content="ru_RU">', `<meta property="og:locale" content="${m.locale}">`);
+    .replace('<meta property="og:locale" content="ru_RU">', `<meta property="og:locale" content="${m.locale}">`)
+    .replaceAll('href="/hotels/"', `href="/${lang}/hotels/"`);
   if (!page.includes(`<link rel="canonical" href="${url}">`) || !page.includes(`<html lang="${lang}">`)) throw new Error(`lang page ${lang}: head markers not found`);
   await mkdir(path.join(output, lang), { recursive: true });
   await writeFile(path.join(output, lang, 'index.html'), page, 'utf8');
 }
 // Страницы отелей из hotels.json + индекс для карточек туров (/hotels/index.json).
-const { renderHotel } = await import('./scripts/hotel-page.mjs');
+const { renderHotel, renderHotelsIndex, hotelUrl } = await import('./scripts/hotel-page.mjs');
 const hotels = JSON.parse(await readFile(path.join(root, 'hotels.json'), 'utf8')).hotels || {};
 const index = {};
 for (const [slug, h] of Object.entries(hotels)) {
@@ -56,4 +57,14 @@ for (const [slug, h] of Object.entries(hotels)) {
 }
 await mkdir(path.join(output, 'hotels'), { recursive: true });
 await writeFile(path.join(output, 'hotels', 'index.json'), JSON.stringify(index), 'utf8');
+for (const l of ['ru', 'uz', 'en']) {
+  const dir = path.join(output, ...(l === 'ru' ? [] : [l]), 'hotels');
+  await mkdir(dir, { recursive: true });
+  await writeFile(path.join(dir, 'index.html'), renderHotelsIndex(hotels, l, { mark: data.mark }), 'utf8');
+}
+// sitemap в dist/ дополняется страницами отелей (исходный sitemap.xml в репозитории не меняется)
+const smAlt = p => ['ru', 'uz', 'en'].map(x => `<xhtml:link rel="alternate" hreflang="${x}" href="https://iklimatravel.uz${x === 'ru' ? '' : '/' + x}${p}"/>`).join('');
+const smUrls = ['/hotels/', ...Object.keys(hotels).map(s => `/hotels/${s}/`)].flatMap(p => ['ru', 'uz', 'en'].map(l => `  <url><loc>https://iklimatravel.uz${l === 'ru' ? '' : '/' + l}${p}</loc><changefreq>monthly</changefreq><priority>0.6</priority>${smAlt(p)}</url>`)).join('\n');
+const sm = await readFile(path.join(output, 'sitemap.xml'), 'utf8');
+await writeFile(path.join(output, 'sitemap.xml'), sm.replace('</urlset>', smUrls + '\n</urlset>'), 'utf8');
 console.log(`Built ${assets.length} static files + /uz/ and /en/ pages + ${Object.keys(hotels).length} hotel page(s) in dist/.`);

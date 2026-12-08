@@ -20,7 +20,17 @@ PER_RUN = int(os.environ.get('HOTELS_PER_RUN', '8'))
 API = 'https://generativelanguage.googleapis.com/v1beta'
 UA = {'User-Agent': 'Mozilla/5.0 (IklimaTravel hotel catalog; +https://iklimatravel.uz)'}
 COUNTRIES = {'uae', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bali', 'azer', 'cruise', 'mauritius'}
-PAUSE = 13  # секунд между запросами: бесплатный тариф ≈ 5 запросов в минуту
+PAUSE = 8  # секунд между запросами (бесплатный тариф: несколько запросов в минуту)
+MAX_PHOTOS = 4
+QUEUE_FILE = os.path.join(ROOT, 'hotels_queue.json')
+# Курорты для очереди популярных отелей (после отелей из туров). c — код направления сайта.
+RESORTS = [
+ ('egypt','Шарм-эль-Шейх'),('egypt','Хургада'),('egypt','Макади-Бей'),('egypt','Сома-Бей и Сахл-Хашиш'),('egypt','Эль-Гуна'),('egypt','Марса-Алам'),
+ ('turkey','Анталья (Лара и Кунду)'),('turkey','Белек'),('turkey','Сиде'),('turkey','Аланья'),('turkey','Кемер'),('turkey','Бодрум'),('turkey','Стамбул'),
+ ('uae','Дубай'),('uae','Абу-Даби'),('uae','Рас-эль-Хайма'),('uae','Фуджейра'),('uae','Шарджа'),
+ ('maldives','Мальдивы'),('thai','Пхукет'),('thai','Паттайя'),('thai','Самуи'),('vietnam','Нячанг'),('vietnam','Фукуок'),('bali','Бали'),
+ ('azer','Баку'),('azer','Габала'),('mauritius','Маврикий'),
+]
 REPORT = []
 
 
@@ -197,19 +207,20 @@ def choose_photos(name, urls, slug):
         parts += [{'text': f'Фото {i}:'}, {'inline_data': {'mime_type': 'image/jpeg', 'data': thumb_b64(im)}}]
     pick = parse_json(gemini(parts, json_out=True, temperature=0)).get('pick') or []
     pick = [p for p in pick if isinstance(p, int) and 1 <= p <= len(imgs)][:6]
+    pick = pick[:MAX_PHOTOS]
     if len(pick) < 2:
         return [], []
     saved, src = [], []
     os.makedirs(os.path.join(ROOT, 'img', 'hotels'), exist_ok=True)
     for k, p in enumerate(pick, 1):
         im = imgs[p - 1][2]
-        if im.width > 1200:
-            im = im.resize((1200, round(im.height * 1200 / im.width)))
+        if im.width > 1000:
+            im = im.resize((1000, round(im.height * 1000 / im.width)))
         rel = f'/img/hotels/{slug}-{k}.jpg'
         path = os.path.join(ROOT, rel.lstrip('/'))
-        for q in (80, 72, 64):
+        for q in (76, 68, 60):
             im.save(path, 'JPEG', quality=q, optimize=True, progressive=True)
-            if os.path.getsize(path) <= 450 * 1024:
+            if os.path.getsize(path) <= 200 * 1024:
                 break
         saved.append(rel)
         src.append(imgs[p - 1][1])
@@ -259,6 +270,38 @@ def validate(h):
     return errs
 
 
+# ---------- очередь популярных отелей ----------
+DISCOVER_PROMPT = """Найди в интернете 25 самых популярных у туристов из Узбекистана, Казахстана и России отелей 4–5★ на курорте «{resort}».
+Бери отели, которые продают туроператоры (Pegas, Anex, Coral, Kompas, Fun&Sun). Ответь JSON: {{"hotels": ["точное официальное название отеля", ...]}}."""
+
+
+def load_queue():
+    try:
+        q = json.load(open(QUEUE_FILE, encoding='utf-8'))
+    except Exception:
+        q = {}
+    q.setdefault('queue', [])
+    q.setdefault('resorts_done', [])
+    return q
+
+
+def refill_queue(q, known):
+    for c, resort in RESORTS:
+        tag = f'{c}|{resort}'
+        if tag in q['resorts_done']:
+            continue
+        names = parse_json(gemini([{'text': DISCOVER_PROMPT.format(resort=resort)}], search=True, temperature=0.1)).get('hotels') or []
+        have = known | {nz(x['raw']) for x in q['queue']}
+        for n in names:
+            if isinstance(n, str) and 3 < len(n) < 90 and nz(n) not in have:
+                q['queue'].append({'raw': n.strip(), 'c': c, 'resort': resort})
+                have.add(nz(n))
+        q['resorts_done'].append(tag)
+        log(f'очередь: +{len(names)} отелей курорта {resort}')
+        return True
+    return False
+
+
 # ---------- главный цикл ----------
 def wanted_hotels(tours, hotels):
     known = {nz(m) for h in hotels.values() for m in (h.get('match') or []) + [h.get('name', '')]}
@@ -291,6 +334,26 @@ def main():
     today = time.strftime('%Y-%m-%d')
     recent = {k for k, d in skip.items() if (time.mktime(time.strptime(today, '%Y-%m-%d')) - time.mktime(time.strptime(d, '%Y-%m-%d'))) < 7 * 86400}
     todo = [w for w in wanted_hotels(tours, hotels) if w['key'] not in recent][:PER_RUN]
+    # после отелей из туров — очередь популярных отелей по курортам
+    q = load_queue()
+    known = {nz(m) for h in hotels.values() for m in (h.get('match') or []) + [h.get('name', '')]}
+    q['queue'] = [x for x in q['queue'] if nz(x['raw']) not in known]
+    refills = 0
+    try:
+        while len(todo) < PER_RUN and refills < 2:  # не больше 2 запросов на пополнение очереди за запуск
+            for x in list(q['queue']):
+                k = nz(x['raw'])
+                if len(todo) >= PER_RUN:
+                    break
+                if k in recent or any(w['key'] == k for w in todo):
+                    continue
+                todo.append({'raw': x['raw'], 'key': k, 'c': x['c'], 'resort': x['resort']})
+            if len(todo) >= PER_RUN or not refill_queue(q, known):
+                break
+            refills += 1
+    except QuotaExhausted as e:
+        REPORT.append(f'⏸ лимит Gemini исчерпан при пополнении очереди ({str(e)[:100]})')
+    json.dump(q, open(QUEUE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     log(f'отелей без страницы: {len(todo)} (за запуск до {PER_RUN})')
     added = 0
     for w in todo:
@@ -322,6 +385,8 @@ def main():
                  'src': (facts.get('sources') or [])[:6] + img_src[:6]}
             hotels[slug] = h
             skip.pop(w['key'], None)
+            q['queue'] = [x for x in q['queue'] if nz(x['raw']) != w['key']]
+            json.dump(q, open(QUEUE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
             added += 1
             REPORT.append(f'✅ {h["name"]} → /hotels/{slug}/ (фото: {len(imgs)})')
             json.dump(data, open(hpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

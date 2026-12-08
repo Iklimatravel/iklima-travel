@@ -138,3 +138,31 @@ fetch('/tours.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(
 </body>
 </html>`;
 }
+
+const IDX = {
+  title: { ru: 'Отели — каталог Iklima Travel', uz: 'Mehmonxonalar — Iklima Travel katalogi', en: 'Hotels — Iklima Travel catalogue' },
+  h1: { ru: 'Каталог отелей', uz: 'Mehmonxonalar katalogi', en: 'Hotel catalogue' },
+  p: { ru: 'Фото, номера, пляж, питание и условия для детей — по отелям, куда мы отправляем туристов из Узбекистана. Цены на ваши даты подберёт менеджер.', uz: 'O‘zbekistondan sayyohlarni yuboradigan mehmonxonalar bo‘yicha suratlar, xonalar, plyaj, ovqatlanish va bolalar uchun sharoitlar. Sanalaringizga narxni menejer topadi.', en: 'Photos, rooms, beach, food and kids facilities for the hotels we send travellers from Uzbekistan to. A manager will find prices for your dates.' },
+  all: { ru: 'Все', uz: 'Barchasi', en: 'All' },
+};
+export function renderHotelsIndex(hotels, l, { mark }) {
+  const list = Object.entries(hotels).sort((a, b) => (a[1].c || '').localeCompare(b[1].c || '') || a[1].name.localeCompare(b[1].name));
+  const cs = [...new Set(list.map(([, h]) => h.c))];
+  const url = SITE + base(l) + '/hotels/';
+  const cards = list.map(([slug, h]) => `<a class="hc" data-c="${esc(h.c)}" href="${hotelUrl(slug, l)}">${h.imgs?.[0] ? `<img loading="lazy" src="${esc(h.imgs[0])}" alt="${esc(h.name)}">` : '<span class="noimg"></span>'}<span class="b"><small>${esc(t(C[h.c], l))} · ${esc(t(h.city, l))}</small><b>${esc(h.name)} ${h.stars ? '<i>' + '★'.repeat(h.stars) + '</i>' : ''}</b>${h.rating?.booking ? `<em>Booking ${h.rating.booking.toFixed(1)} · ${h.rating.year}</em>` : ''}</span></a>`).join('');
+  return `<!DOCTYPE html><html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(t(IDX.title, l))}</title><meta name="description" content="${esc(t(IDX.p, l))}"><link rel="canonical" href="${url}">
+${['ru', 'uz', 'en'].map(x => `<link rel="alternate" hreflang="${x}" href="${SITE + base(x)}/hotels/">`).join('')}
+<link rel="icon" href="data:image/jpeg;base64,${mark}"><meta name="theme-color" content="#31564c">
+<style>:root{--ink:#253b37;--muted:#64746c;--gold:#a27c40;--paper:#faf8f3;--line:#e6e0d5;--green:#31564c;--serif:Georgia,serif}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}header{border-bottom:1px solid var(--line);background:#fffdf8}.nav{display:flex;align-items:center;gap:14px;min-height:70px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}.brand img{width:44px;height:44px;border-radius:50%}.brand strong{font:600 19px var(--serif);letter-spacing:2px;display:block;line-height:1.1}.brand small{font-size:10px;letter-spacing:5px;color:var(--gold)}.sp{flex:1}.langs a{font-size:13px;font-weight:650;padding:6px;text-decoration:none;color:var(--muted)}.langs a.on{color:var(--green)}
+h1{font:400 40px/1.15 var(--serif);margin:28px 0 6px}.lead{color:var(--muted);max-width:760px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.chip{border:1px solid var(--line);background:#fff;border-radius:30px;padding:7px 14px;cursor:pointer;font-size:13px}.chip.on{background:var(--green);color:#fff;border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 50px}.hc{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;color:inherit}.hc img,.noimg{height:190px;width:100%;object-fit:cover;background:#cfdcd4;display:block}.hc .b{padding:14px 16px;display:flex;flex-direction:column;gap:3px}.hc small{color:var(--gold);font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:650}.hc b{font:400 19px/1.25 var(--serif)}.hc i{font-style:normal;color:var(--gold);font-size:13px}.hc em{font-style:normal;font-size:12px;color:var(--green);font-weight:650}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:32px}}</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="${base(l)}/"><img src="data:image/jpeg;base64,${mark}" alt="Iklima Travel"><span><strong>IKLIMA</strong><small>TRAVEL</small></span></a><span class="sp"></span><span class="langs">${['ru', 'uz', 'en'].map(x => `<a href="${base(x)}/hotels/" class="${x === l ? 'on' : ''}">${x.toUpperCase()}</a>`).join('')}</span></div></header>
+<main class="wrap"><h1>${t(IDX.h1, l)}</h1><p class="lead">${t(IDX.p, l)}</p>
+<div class="chips"><button class="chip on" data-f="all">${t(IDX.all, l)} ${list.length}</button>${cs.map(c => `<button class="chip" data-f="${esc(c)}">${esc(t(C[c], l))} ${list.filter(([, h]) => h.c === c).length}</button>`).join('')}</div>
+<div class="grid">${cards}</div></main>
+<script>document.querySelector('.chips').onclick=function(e){var b=e.target.closest('[data-f]');if(!b)return;document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b)});document.querySelectorAll('.hc').forEach(function(a){a.style.display=b.dataset.f==='all'||a.dataset.c===b.dataset.f?'':'none'})}</script>
+</body></html>`;
+}

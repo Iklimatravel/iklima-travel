@@ -218,6 +218,7 @@ details.fmore summary{cursor:pointer;color:var(--green);font-weight:650;font-siz
   <nav class="links" id="links">
     <a href="#tours" data-i="n_tours">Горящие туры</a>
     <a href="#dest" data-i="n_dest">Направления</a>
+    <a href="/hotels/" data-i="n_hotels">Отели</a>
     <a href="#about" data-i="n_about">О нас</a>
     <a href="#request" data-i="n_req">Подобрать тур</a>
     <a href="#contacts" data-i="n_cont">Контакты</a>
@@ -391,8 +392,8 @@ Object.assign(T.ru,{
 T.ru.s_note='Покажем опубликованные туры по стране, датам (±7 дней) и городу вылета; с детьми скроем отели «только для взрослых». Не нашли — менеджер подберёт у 20+ туроператоров.';
 T.uz.s_note='E’lon qilingan turlarni mamlakat, sanalar (±7 kun) va uchish shahri bo‘yicha ko‘rsatamiz; bolalar bilan «faqat kattalar uchun» mehmonxonalarni yashiramiz. Topilmasa — menejer 20+ turoperatordan tanlab beradi.';
 T.en.s_note='We show published tours by country, dates (±7 days) and departure city; with children, adults-only hotels are hidden. Nothing found? A manager will search 20+ tour operators.';
-Object.assign(T.uz,{f_more:'Sayohat tafsilotlarini qo‘shish (ixtiyoriy)',r2:'<b>Yashirin to‘lovlarsiz</b> — majburiy qo‘shimcha to‘lovlarni darhol ko‘rsatamiz',photos:'Yo‘nalish suratlari: Unsplash, Pexels'});
-Object.assign(T.en,{f_more:'Add trip details (optional)',r2:'<b>No hidden fees</b> — mandatory surcharges are shown upfront',photos:'Destination photos: Unsplash, Pexels'});
+Object.assign(T.uz,{n_hotels:'Mehmonxonalar',f_more:'Sayohat tafsilotlarini qo‘shish (ixtiyoriy)',r2:'<b>Yashirin to‘lovlarsiz</b> — majburiy qo‘shimcha to‘lovlarni darhol ko‘rsatamiz',photos:'Yo‘nalish suratlari: Unsplash, Pexels'});
+Object.assign(T.en,{n_hotels:'Hotels',f_more:'Add trip details (optional)',r2:'<b>No hidden fees</b> — mandatory surcharges are shown upfront',photos:'Destination photos: Unsplash, Pexels'});
 
 const C={uae:{ru:"ОАЭ",uz:"BAA",en:"UAE"},egypt:{ru:"Египет",uz:"Misr",en:"Egypt"},maldives:{ru:"Мальдивы",uz:"Maldiv",en:"Maldives"},turkey:{ru:"Турция",uz:"Turkiya",en:"Turkey"},thai:{ru:"Таиланд",uz:"Tailand",en:"Thailand"},vietnam:{ru:"Вьетнам",uz:"Vyetnam",en:"Vietnam"},bali:{ru:"Бали",uz:"Bali",en:"Bali"},azer:{ru:"Азербайджан",uz:"Ozarbayjon",en:"Azerbaijan"},qatar:{ru:"Катар",uz:"Qatar",en:"Qatar"},malaysia:{ru:"Малайзия",uz:"Malayziya",en:"Malaysia"},mauritius:{ru:"Маврикий",uz:"Mavrikiy",en:"Mauritius"},cruise:{ru:"Круизы",uz:"Kruizlar",en:"Cruises"}};
 const CAT={beach:{ru:"Пляжный отдых",uz:"Plyaj",en:"Beach"},family:{ru:"Семейные",uz:"Oilaviy",en:"Family"},islands:{ru:"Острова",uz:"Orollar",en:"Islands"},cities:{ru:"Города",uz:"Shaharlar",en:"Cities"},cruise:{ru:"Круизы",uz:"Kruizlar",en:"Cruises"}};
