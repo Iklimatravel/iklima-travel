@@ -4,6 +4,9 @@ name: hotels-fill
 on:
   schedule:
     - cron: '17 1,5,9,13,17,21 * * *'   # 02:17, 06:17, 10:17, 14:17, 18:17, 22:17 по Ташкенту
+  push:   # запуск при изменении кода заполнялки в рабочей ветке (проверка без доступа к Actions API)
+    branches: [gpt-dev]
+    paths: ['.github/workflows/hotels-fill.yml', 'scripts/hotels_fill.py']
   workflow_dispatch:
     inputs:
       per_run:
