@@ -1,26 +1,26 @@
 {
- "time": "2026-12-08 22:09 UTC",
+ "time": "2026-12-08 22:20 UTC",
  "model": "gemini-3.5-flash-lite",
  "todo": [
-  "Furaveri Maldives 5★",
-  "Cinnamon Velifushi Maldives 5★",
-  "Cleopatra Luxury Resort 5★",
-  "Baron Resort Sharm El Sheikh 5★",
-  "Rixos Radamis 5★",
-  "Stella Di Mare Dubai Marina 5★",
-  "Sunrise Remal Resort 4★",
-  "Sunrise Remal Beach Resort 5★"
+  "Rove Dubai Marina 3★",
+  "Wyndham Garden Grandworld Phu Quoc 4★",
+  "Copthorne 4★",
+  "MD Hotel 4★",
+  "Holiday Inn Resort Nusa Dua 5★",
+  "Elite Byblos Hotel Mall of the Emirates 5★",
+  "Gashalti Health Hotel 5★",
+  "Kandima Maldives 5★"
  ],
- "added": 0,
+ "added": 2,
  "report": [
-  "⚠️ Furaveri Maldives: проверка не пройдена: tags",
-  "⚠️ Cinnamon Velifushi Maldives: официальный сайт не найден",
-  "⚠️ Cleopatra Luxury Resort: проверка не пройдена: tags",
-  "⚠️ Baron Resort Sharm El Sheikh: официальный сайт не найден",
-  "⚠️ Rixos Radamis: проверка не пройдена: key, sections, кириллица в uz/en",
-  "⚠️ Stella Di Mare Dubai Marina: проверка не пройдена: tags, кириллица в uz/en",
-  "⚠️ Sunrise Remal Resort: официальный сайт не найден",
-  "⚠️ Sunrise Remal Beach Resort: официальный сайт не найден"
+  "⚠️ Rove Dubai Marina: официальный сайт не найден",
+  "⚠️ Wyndham Garden Grandworld Phu Quoc: официальный сайт не найден",
+  "⚠️ Copthorne: официальный сайт не найден",
+  "⚠️ MD Hotel: официальный сайт не найден",
+  "⚠️ Holiday Inn Resort Nusa Dua: официальный сайт не найден",
+  "✅ Elite Byblos Hotel Mall of the Emirates → /hotels/elite-byblos-hotel-mall-of-the-emirates/ (фото: 3)",
+  "⚠️ Gashalti Health Hotel: официальный сайт не найден",
+  "✅ Kandima Maldives → /hotels/kandima-maldives/ (фото: 4)"
  ],
  "errors": []
 }

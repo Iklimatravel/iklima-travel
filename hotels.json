@@ -412,7 +412,601 @@
      "en": "Family-friendly: kids club and heated kids’ pool"
     }
    ]
+  },
+  "elite-byblos-hotel-mall-of-the-emirates": {
+   "name": "Elite Byblos Hotel Mall of the Emirates",
+   "stars": 5,
+   "c": "uae",
+   "city": {
+    "ru": "Аль-Барша, Дубай",
+    "uz": "Al Barsha, Dubay",
+    "en": "Al Barsha, Dubai"
+   },
+   "addr": "Al Barsha, Dubai",
+   "site": "https://elitebybloshotel.com/",
+   "match": [
+    "elite byblos hotel mall of the emirates"
+   ],
+   "imgs": [
+    "/img/hotels/elite-byblos-hotel-mall-of-the-emirates-1.jpg",
+    "/img/hotels/elite-byblos-hotel-mall-of-the-emirates-2.jpg",
+    "/img/hotels/elite-byblos-hotel-mall-of-the-emirates-3.jpg"
+   ],
+   "rating": null,
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "5 звезд, 329 номеров",
+     "uz": "5 yulduzli, 329 ta xona",
+     "en": "5 stars, 329 rooms"
+    },
+    {
+     "i": "📍",
+     "ru": "Молл Эмиратов в шаговой доступности",
+     "uz": "Emirates savdo markazi yaqin masofada",
+     "en": "Mall of the Emirates just minutes away"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейн на крыше с регулируемой температурой",
+     "uz": "Tomda harorati boshqariladigan basseyn",
+     "en": "Rooftop temperature-controlled swimming pool"
+    },
+    {
+     "i": "👶",
+     "ru": "Детская зона на этаже R",
+     "uz": "R qavatida bolalar zonasi",
+     "en": "Kids zone on R floor"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Elite Byblos Hotel Mall of the Emirates 5* расположен в районе Аль-Барша и отлично подходит для семей, пар и деловых поездок. К услугам гостей бассейн на крыше, рестораны, бары, спа-центр и детская зона. Торговый центр Mall of the Emirates находится всего в нескольких минутах ходьбы. Пляжа у отеля нет, так как это городской отель.",
+    "uz": "Elite Byblos Hotel Mall of the Emirates 5* mehmonxonasi Al Barsha tumanida joylashgan bo‘lib, oilalar, juftliklar va ishbilarmonlik safarlari uchun juda mos keladi. Mehmonlarga tomdagi basseyn, restoranlar, barlar, spa markazi va bolalar zonasi xizmat qiladi. Emirates savdo markazi atigi bir necha daqiqalik masofada joylashgan. Mehmonxona shahar tipida bo‘lgani sababli o‘z plaji yo‘q.",
+    "en": "Elite Byblos Hotel Mall of the Emirates 5* is located in Al Barsha and is ideal for families, couples, and business trips. Guests can enjoy a rooftop pool, restaurants, bars, a spa, and a kids zone. Mall of the Emirates is just minutes away. The hotel does not have a beach as it is a city hotel."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 329",
+     "uz": "Xonalar soni: 329",
+     "en": "Rooms total: 329"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Отель городской, пляжа нет",
+     "uz": "Mehmonxona shahar tipida, plaji yo‘q",
+     "en": "City hotel, no beach"
+    },
+    {
+     "i": "🚇",
+     "w": false,
+     "ru": "Лёгкий доступ к общественному транспорту",
+     "uz": "Jamoat transportiga oson chiqish imkoniyati",
+     "en": "Easy access to public transportation"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Бассейн с контролируемой температурой воды",
+     "uz": "Suv harorati boshqariladigan basseyn",
+     "en": "Temperature-controlled pool"
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Бесплатный высокоскоростной Wi-Fi",
+     "uz": "Bepul yuqori tezlikdagi Wi-Fi",
+     "en": "Complimentary High-Speed Wi-Fi"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Подходит для семейного отдыха",
+     "uz": "Oila bilan dam olish uchun mos keladi",
+     "en": "Family friendly"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан и кафе All Day Dining (международная кухня)",
+       "uz": "All Day Dining restorani va kafe (xalqaro oshxona)",
+       "en": "All Day Dining Restaurant & Cafe (international cuisine)",
+       "paid": true
+      },
+      {
+       "ru": "Кофейня Monarch",
+       "uz": "Monarch kofexonasi",
+       "en": "Monarch Coffee Shop",
+       "paid": true
+      },
+      {
+       "ru": "Спортивный бар Brooklyn",
+       "uz": "Brooklyn sport bari",
+       "en": "Brooklyn Sports Bar",
+       "paid": true
+      },
+      {
+       "ru": "Лаунж на крыше Zodiac",
+       "uz": "Zodiac tomidagi louj",
+       "en": "Zodiac Rooftop Lounge",
+       "paid": true
+      },
+      {
+       "ru": "Индийский ресторан B-Town",
+       "uz": "B-Town hind restorani",
+       "en": "B-Town Indian Restro",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детская зона на этаже R",
+       "uz": "R qavatidagi bolalar zonasi",
+       "en": "Kids Zone on R Floor",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн на крыше с джакузи и шезлонгами",
+       "uz": "Jakuzi va shezlonglar bilan tomdagi basseyn",
+       "en": "Rooftop swimming pool with jacuzzi and loungers",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Rus Elite Spa (массаж, марокканская баня)",
+       "uz": "Rus Elite Spa markazi (massaj, marokash hammomi)",
+       "en": "Rus Elite Spa (massage, Moroccan bath)",
+       "paid": true
+      },
+      {
+       "ru": "Оздоровительный клуб (тренажерный зал)",
+       "uz": "Sog‘lomlashtirish klubi (trenajyor zali)",
+       "en": "Health Club (gym)",
+       "paid": false
+      },
+      {
+       "ru": "Ночной клуб Gravity Lounge & Club",
+       "uz": "Gravity Lounge & Club tungi klubi",
+       "en": "Gravity Lounge & Club",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высокоскоростной Wi-Fi",
+       "uz": "Yuqori tezlikdagi Wi-Fi",
+       "en": "Complimentary High-Speed Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Салон красоты",
+       "uz": "Go‘zallik saloni",
+       "en": "Hair Salon",
+       "paid": true
+      },
+      {
+       "ru": "Конференц-залы",
+       "uz": "Anjumanlar zallari",
+       "en": "Meeting Rooms",
+       "paid": true
+      },
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes markaz",
+       "en": "Business Centre",
+       "paid": true
+      },
+      {
+       "ru": "Обслуживание номеров круглосуточно",
+       "uz": "Xonalarga xizmat ko‘rsatish 24 soat",
+       "en": "24-Hour Room Service",
+       "paid": true
+      },
+      {
+       "ru": "Услуги прачечной",
+       "uz": "Kir yuvish xizmatlari",
+       "en": "Laundry Services",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Classic King Room",
+     "m2": 36,
+     "max": "2 Pax",
+     "x": {
+      "ru": "Кровать King, вид на город",
+      "uz": "King o‘lchamli karavot, shahar manzarasi",
+      "en": "King bed, city view"
+     }
+    },
+    {
+     "n": "Classic Twin Room",
+     "m2": 36,
+     "max": "2 Pax",
+     "x": {
+      "ru": "Две односпальные кровати, вид на город",
+      "uz": "Ikkita bir kishilik karavot, shahar manzarasi",
+      "en": "Twin beds, city view"
+     }
+    },
+    {
+     "n": "Deluxe King Room",
+     "m2": 42,
+     "max": "2 Pax",
+     "x": {
+      "ru": "Кровать King, письменный стол, зона отдыха",
+      "uz": "King o‘lchamli karavot, yozuv stoli, dam olish zonasi",
+      "en": "King bed, work desk, seating area"
+     }
+    },
+    {
+     "n": "Deluxe Twin Room",
+     "m2": 42,
+     "max": "2 Pax",
+     "x": {
+      "ru": "Две односпальные кровати",
+      "uz": "Ikkita bir kishilik karavot",
+      "en": "Twin beds"
+     }
+    },
+    {
+     "n": "Executive King Room",
+     "m2": 47,
+     "max": "3 Pax",
+     "x": {
+      "ru": "Кровать King",
+      "uz": "King o‘lchamli karavot",
+      "en": "King bed"
+     }
+    },
+    {
+     "n": "Executive Twin Room",
+     "m2": 47,
+     "max": "3 Pax",
+     "x": {
+      "ru": "Две односпальные кровати",
+      "uz": "Ikkita bir kishilik karavot",
+      "en": "Twin beds"
+     }
+    },
+    {
+     "n": "1 Bedroom Suite",
+     "m2": 76,
+     "max": "3 Pax",
+     "x": {
+      "ru": "Кровать King, спальня и гостиная",
+      "uz": "King o‘lchamli karavot, yotoqxona va mehmonxona",
+      "en": "King bed, separate bedroom and lounge"
+     }
+    },
+    {
+     "n": "Executive One-Bedroom Suite",
+     "m2": 91,
+     "max": "3 Pax",
+     "x": {
+      "ru": "Кровать King, гостиная, ванная в спальне",
+      "uz": "King o‘lchamli karavot, yashash zonasi, yotoqxonada vanna",
+      "en": "King bed, separate living area, en-suite bathroom"
+     }
+    },
+    {
+     "n": "Two Bedroom Suite",
+     "m2": 110,
+     "max": "5 Pax",
+     "x": {
+      "ru": "Кровати King и Twin",
+      "uz": "King va Twin karavotlar",
+      "en": "King & Twin beds"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-08",
+   "src": [
+    "https://elitebybloshotel.com/",
+    "https://elitebybloshotel.com/rooms/",
+    "https://elitebybloshotel.com/restaurants-bars/",
+    "https://elitebybloshotel.com/facilities/",
+    "https://elitebybloshotel.com/gallery/",
+    "https://elitebybloshotel.com/rooms/classic-king-room/",
+    "https://elitebybloshotel.com/wp-content/uploads/2022/11/elite_byblos_hotel_exterior01-scaled.jpg",
+    "https://elitebybloshotel.com/wp-content/themes/elitebyblostheme/assets/images/home-carousel/8/8E6A9899_3_swnmai_c_scale,w_2000.jpg",
+    "https://elitebybloshotel.com/wp-content/themes/elitebyblostheme/assets/images/rooms/deluxe-twin-room/deluxe-twin-room-home-740-740.webp"
+   ]
+  },
+  "kandima-maldives": {
+   "name": "Kandima Maldives",
+   "stars": null,
+   "c": "maldives",
+   "city": {
+    "ru": "Атолл Даалу, Мальдивы",
+    "uz": "Dhaalu Atoll, Maldiv",
+    "en": "Dhaalu Atoll, Maldives"
+   },
+   "addr": "Dhaalu Atoll, Maldives",
+   "site": "https://kandima.com/en/",
+   "match": [
+    "kandima maldives"
+   ],
+   "imgs": [
+    "/img/hotels/kandima-maldives-1.jpg",
+    "/img/hotels/kandima-maldives-2.jpg",
+    "/img/hotels/kandima-maldives-3.jpg",
+    "/img/hotels/kandima-maldives-4.jpg"
+   ],
+   "rating": null,
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж с белоснежным песком и лагуной, вход прямо с песка.",
+     "uz": "Oq qumli plyaj va lagun, qumdan to'g'ridan-to'g'ri kirish.",
+     "en": "White sand beach and lagoon with direct sandy entry."
+    },
+    {
+     "i": "✈️",
+     "ru": "Трансфер: гидросамолет или внутренний рейс плюс катер.",
+     "uz": "Transfer: gidrosamolyot yoki ichki reys va katera.",
+     "en": "Transfer: seaplane or domestic flight plus boat."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе Full Board, All Inclusive и Dine Around.",
+     "uz": "Full Board, All Inclusive va Dine Around ovqatlanish tizimlari.",
+     "en": "Full Board, All Inclusive and Dine Around meal plans."
+    },
+    {
+     "i": "👶",
+     "ru": "Один из крупнейших детских клубов на Мальдивах (Kandiland).",
+     "uz": "Maldivdagi eng yirik bolalar klublaridan biri (Kandiland).",
+     "en": "One of the largest kids' clubs in the Maldives (Kandiland)."
+    }
+   ],
+   "desc": {
+    "ru": "Kandima Maldives отлично подходит для семей, пар и компаний друзей. К услугам гостей 270 номеров, 10 ресторанов и баров, огромный бассейн длиной 100 метров, аквазоны и множество развлечений. Обратите внимание на правила отелей на Мальдивах: беспилотники запрещены, а старые долларовые купюры не принимаются.",
+    "uz": "Kandima Maldives oilalar, juftliklar va do'stlar guruhlari uchun juda mos keladi. Mehmonlar uchun 270 ta xona, 10 ta restoran va bar, 100 metrlik ulkan basseyn va ko'plab ko'ngilochar maskanlar mavjud. Maldivdagi qoidalarga e'tibor bering: dronlar taqiqlangan va eski dollar kupyuralari qabul qilinmaydi.",
+    "en": "Kandima Maldives is great for families, couples and groups of friends. It features 270 rooms, 10 restaurants and bars, a 100-meter large pool and numerous activities. Please note Maldives resort rules: drones are not allowed and old US dollar bills are not accepted."
+   },
+   "facts": [
+    {
+     "i": "🚪",
+     "ru": "Количество номеров: 270",
+     "uz": "Xonalar soni: 270",
+     "en": "Number of rooms: 270"
+    }
+   ],
+   "notes": [
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Трансфер на гидросамолете или внутреннем рейс с катером организуется курортом при предоставлении данных рейса за 7 дней.",
+     "uz": "Gidrosamolyot yoki ichki reys va kater orqali transfer reys ma'lumotlari 7 kun oldin taqdim etilganda tashkil etiladi.",
+     "en": "Seaplane or domestic flight transfer arranged by resort upon providing flight details 7 days prior."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На всей территории предоставляется бесплатный Wi-Fi.",
+     "uz": "Butun hududda bepul Wi-Fi mavjud.",
+     "en": "Complimentary Wi-Fi is available throughout the resort."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Доступен круглосуточный заезд и выезд (24 Hour Check-in/Check-Out).",
+     "uz": "Kunning istalgan vaqtida kelish va ketish imkoniyati (24 Hour Check-in/Check-Out).",
+     "en": "24 Hour Check-in/Check-Out available."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Двое детей до 5.99 лет проживают и питаются бесплатно.",
+     "uz": "5.99 yoshgacha bo'lgan ikki nafar bola bepul yashaydi va ovqatlanadi.",
+     "en": "2 children up to 5.99 years stay and eat free."
+    },
+    {
+     "i": "🗣️",
+     "w": false,
+     "ru": "Персонал говорит на русском языке.",
+     "uz": "Xodimlar rus tilida gaplashadi.",
+     "en": "Russian language is spoken by the staff."
+    },
+    {
+     "i": "🚫",
+     "w": true,
+     "ru": "Строгий запрет на использование дронов на территории курорта.",
+     "uz": "Kurort hududida dronlardan foydalanish qat'iyan taqiqlangan.",
+     "en": "No Drone Policy: no drones allowed to be flown at Kandima."
+    },
+    {
+     "i": "💵",
+     "w": true,
+     "ru": "Долларовые купюры старше серий 2003-2006 годов не принимаются, только 2009 года и новее.",
+     "uz": "2003-2006 yillardagi eski dollar kupyuralari qabul qilinmaydi, faqat 2009 yil va undan keyingilari qabul qilinadi.",
+     "en": "USD bills older than series 2003-2006 not accepted; only series 2009 and later accepted."
+    },
+    {
+     "i": "🔌",
+     "w": true,
+     "ru": "В номерах используются британские розетки (Type G).",
+     "uz": "Xonalarda Britaniya turidagi rozetkalar (Type G) ishlatiladi.",
+     "en": "British sockets (Type G British BS-1363) used throughout the resort."
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "Все студии и виллы для некурящих (курить можно на террасе при наличии пепельницы).",
+     "uz": "Barcha studiya va villalar chekmaydiganlar uchun (chekish faqat terastada mumkin).",
+     "en": "Every studio and villa is non-smoking (smokers may use the terrace)."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж с чистейшим белым песком и прозрачной лагуной",
+       "uz": "Toza oq qumli va tiniq lagunali plyaj",
+       "en": "Pristine white sands and crystal-clear lagoon side",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны и бары (10 уникальных заведений)",
+       "uz": "Restoranlar va barlar (10 ta noyob maskan)",
+       "en": "Ten unique restaurants and bars",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Kandiland",
+       "uz": "Kandiland bolalar klubi",
+       "en": "Kandiland kids' club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Медицинский центр",
+       "uz": "Tibbiyot markazi",
+       "en": "Medical centre",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной и глажки",
+       "uz": "Kir yuvish va dazmollash xizmatlari",
+       "en": "Laundry and pressing services",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Beach Studio",
+     "m2": 55,
+     "max": "4 adults OR 2 adults/2 children",
+     "x": {
+      "ru": "Первый этаж, у главного пляжа",
+      "uz": "Birinchi qavat, asosiy plyaj bo'yida",
+      "en": "Ground floor, along the main beach"
+     }
+    },
+    {
+     "n": "Sky Studio",
+     "m2": 55,
+     "max": "4 adults OR 2 adults/2 children",
+     "x": {
+      "ru": "Верхний этаж, вид на океан",
+      "uz": "Yuqori qavat, okeanga manzara",
+      "en": "Upper floor, ocean view"
+     }
+    },
+    {
+     "n": "Beach Villa with Swirl Pool",
+     "m2": 97,
+     "max": "4 adults OR 2 adults + 2 kids",
+     "x": {
+      "ru": "У пляжа, с джакузи",
+      "uz": "Plyaj bo'yida, jakuzi bilan",
+      "en": "Beachfront with swirl pool"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Кондиционер, сейф, мини-бар, телевизор, набор для чая и кофе",
+    "uz": "Konditsioner, seyf, minibar, televizor, choy va qahva to'plami",
+    "en": "Air conditioning, safe, mini-bar, TV, tea and coffee facilities"
+   },
+   "auto": "2026-12-08",
+   "src": [
+    "https://kandima.com/en/",
+    "https://kandima.com/en/explore/about-kandima-maldives",
+    "https://kandima.com/en/explore/gallery",
+    "https://kandima.com/en/explore/faq",
+    "https://kandima.com/en/studios-villas",
+    "https://kandima.com/en/studios-villas/beach-studio",
+    "https://kandima.com/images/images/mob_header-image.jpg",
+    "https://kandima.com/images/images/villas/aqua/261216_Kandima_1004_LR.jpg",
+    "https://kandima.com/images/images/villas/aqua/261216_Kandima_1020_LR.jpg",
+    "https://kandima.com/images/images/restaurants/flavour/2017_Kandinma_1092_LQ.jpg"
+   ]
   }
  },
- "skip": {}
+ "skip": {
+  "rove dubai marina": "2026-12-08",
+  "wyndham garden grandworld phu quoc": "2026-12-08",
+  "copthorne": "2026-12-08",
+  "md hotel": "2026-12-08",
+  "holiday inn resort nusa dua": "2026-12-08",
+  "gashalti health hotel": "2026-12-08"
+ }
 }
