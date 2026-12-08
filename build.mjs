@@ -41,4 +41,19 @@ for (const [lang, m] of Object.entries(META)) {
   await mkdir(path.join(output, lang), { recursive: true });
   await writeFile(path.join(output, lang, 'index.html'), page, 'utf8');
 }
-console.log(`Built ${assets.length} static files + /uz/ and /en/ pages in dist/.`);
+// Страницы отелей из hotels.json + индекс для карточек туров (/hotels/index.json).
+const { renderHotel } = await import('./scripts/hotel-page.mjs');
+const hotels = JSON.parse(await readFile(path.join(root, 'hotels.json'), 'utf8')).hotels || {};
+const index = {};
+for (const [slug, h] of Object.entries(hotels)) {
+  if (!/^[a-z0-9][a-z0-9-]*$/.test(slug)) throw new Error(`hotels.json: bad slug ${slug}`);
+  for (const l of ['ru', 'uz', 'en']) {
+    const dir = path.join(output, ...(l === 'ru' ? [] : [l]), 'hotels', slug);
+    await mkdir(dir, { recursive: true });
+    await writeFile(path.join(dir, 'index.html'), renderHotel(slug, h, l, { mark: data.mark }), 'utf8');
+  }
+  index[slug] = { name: h.name, match: [...(h.match || []), h.name].map(s => s.toLowerCase()), imgs: (h.imgs || []).slice(0, 3), rating: h.rating || null };
+}
+await mkdir(path.join(output, 'hotels'), { recursive: true });
+await writeFile(path.join(output, 'hotels', 'index.json'), JSON.stringify(index), 'utf8');
+console.log(`Built ${assets.length} static files + /uz/ and /en/ pages + ${Object.keys(hotels).length} hotel page(s) in dist/.`);

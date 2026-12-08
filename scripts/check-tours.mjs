@@ -26,7 +26,7 @@ const COUNTRIES = ['uae', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bal
 const PHOTOS = ['uae', 'rak', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bali', 'cruise', 'baku', 'mauritius'];
 const FALLBACKS = [...COUNTRIES, 'custom'];
 const MONTHS = { 'январ': 0, 'феврал': 1, 'март': 2, 'апрел': 3, 'ма': 4, 'июн': 5, 'июл': 6, 'август': 7, 'сентябр': 8, 'октябр': 9, 'ноябр': 10, 'декабр': 11 };
-export const IMG_RE = /^\/img\/tours\/[a-z0-9][a-z0-9-]*\.(jpg|webp)$/;
+export const IMG_RE = /^\/img\/(tours|hotels)\/[a-z0-9][a-z0-9-]*\.(jpg|webp)$/;
 const MIN_DAYS_AHEAD = 2; // вылет раньше «сегодня + 2 дня» — тур истёк
 const MAX_CATALOG_AGE_DAYS = 45; // каталог старше — цены и наличие надо заново сверить с источником
 

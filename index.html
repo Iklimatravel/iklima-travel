@@ -189,6 +189,8 @@ footer{background:#eae7dc;padding:30px 0;color:#56665b;font-size:13px}
 .empty p{color:var(--muted);margin:8px 0 14px}
 .pic .col{display:grid;gap:2px;height:100%}.pic .col img{width:100%;height:100%;object-fit:cover;min-height:0}
 .pic .col.c2{grid-template-columns:1fr 1fr}.pic .col.c3{grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr}.pic .col.c3 img:first-child{grid-row:1/3}
+.rbadge{position:absolute;top:13px;right:13px;background:var(--green);color:#fff;border-radius:4px 4px 4px 0;font-size:11px;font-weight:700;padding:4px 8px;z-index:1}
+.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
 .phl{position:absolute;right:10px;bottom:10px;background:#00000066;color:#fff;font-size:10.5px;padding:3px 7px;border-radius:3px;letter-spacing:.02em}
 .why{font-size:12.5px;line-height:1.4;color:#8a5414;background:#fbf2e2;border-radius:4px;padding:6px 9px;margin:0 0 12px}
 details.more{margin:0 0 12px;font-size:13.5px}details.more summary{cursor:pointer;color:var(--green);font-weight:650;list-style-position:inside}
@@ -492,22 +494,29 @@ function bookingLinks(t){if(t.bk)return [[t.h,t.bk]];
   if(!/★/.test(t.h))return [];
   return t.h.split(/\s*\+\s*|\s*\/\s*/).map(x=>x.trim()).filter(x=>x.length>2).map(x=>[x,'https://www.booking.com/searchresults.html?ss='+encodeURIComponent(x.replace(/\s*\d?\s*★/g,'').trim())])}
 
-function card(t,m){const n=norm(t),i=TOURS.indexOf(t),alt=tx(C[t.c]||{ru:t.c})+' '+t.h;
-  const real=(Array.isArray(t.imgs)?t.imgs:t.img?[t.img]:[]).filter(u=>typeof u==='string'&&/^(\/img\/tours\/|https:\/\/)/.test(u)).slice(0,4);
+/* справочник отелей: /hotels/index.json (строит build.mjs из hotels.json) */
+let HOTELS={},HL_ID='';
+const nzH=s=>String(s||'').toLowerCase().replace(/\s*\d?\s*★/g,'').replace(/\s+/g,' ').trim();
+function hotelOf(t){const parts=String(t.h).split(/\s*\+\s*|\s*\/\s*/).map(nzH);for(const [slug,h] of Object.entries(HOTELS)){if((h.match||[]).some(m=>parts.includes(nzH(m))))return [slug,h]}return null}
+const hotelPath=slug=>(L==='ru'?'':'/'+L)+'/hotels/'+slug+'/';
+function card(t,m){const n=norm(t),i=TOURS.indexOf(t),alt=tx(C[t.c]||{ru:t.c})+' '+t.h,ho=hotelOf(t);
+  let real=(Array.isArray(t.imgs)?t.imgs:t.img?[t.img]:[]).filter(u=>typeof u==='string'&&/^(\/img\/tours\/|https:\/\/)/.test(u)).slice(0,4);
+  if(!real.length&&ho)real=(ho[1].imgs||[]).slice(0,3);
   const rimg=(u,k)=>`<img loading="lazy" src="${e(u)}" alt="${e(alt)}${k?' — '+(k+1):''}" onerror="this.onerror=null;this.src=PH['${e(t.ph)}']||FBX['${e(t.fb)}']">`;
   const pic=real.length>1?`<div class="col c${Math.min(real.length,3)}">${real.slice(0,3).map(rimg).join('')}</div>`:real.length?rimg(real[0],0):img(t.ph,t.fb,alt);
   const fromTxt=n.from.length?tr({ru:'Вылет ',uz:'Uchish: ',en:'Departs '})+fromCities(n.from):tr({ru:'Город вылета — уточняйте',uz:'Uchish shahri — aniqlang',en:'Departure city — please ask'});
   const why=m?whyText(t,m):'';
   const bl=bookingLinks(t);
   const total=priceTotal(t);
-  return `<article class="card" id="tour-${n.id}" data-id="${n.id}"><div class="pic">${pic}<span class="tag ${t.hot?'hot':''}">${t.hot?'🔥 '+e(tr({ru:"Горящий тур",uz:"Qaynoq tur",en:"Hot deal"})):e(tr({ru:"Раннее бронирование",uz:"Erta bron",en:"Early booking"}))}</span>${real.length?'':`<span class="phl">${e(tr({ru:'Фото направления',uz:'Yo‘nalish surati',en:'Destination photo'}))}</span>`}</div>
-<div class="body"><div class="meta">${e(tx(C[t.c]||{ru:t.c}))} · ${e(tx(t.r))}</div><h3>${e(t.h)}</h3>
+  return `<article class="card${n.id===HL_ID?' hl':''}" id="tour-${n.id}" data-id="${n.id}"><div class="pic">${pic}${ho&&ho[1].rating&&ho[1].rating.booking?`<span class="rbadge">Booking ${String(ho[1].rating.booking.toFixed(1)).replace('.',L==='en'?'.':',')} · ${ho[1].rating.year}</span>`:''}<span class="tag ${t.hot?'hot':''}">${t.hot?'🔥 '+e(tr({ru:"Горящий тур",uz:"Qaynoq tur",en:"Hot deal"})):e(tr({ru:"Раннее бронирование",uz:"Erta bron",en:"Early booking"}))}</span>${real.length?'':`<span class="phl">${e(tr({ru:'Фото направления',uz:'Yo‘nalish surati',en:'Destination photo'}))}</span>`}</div>
+<div class="body"><div class="meta">${e(tx(C[t.c]||{ru:t.c}))} · ${e(tx(t.r))}</div><h3>${ho?`<a href="${hotelPath(ho[0])}">${e(t.h)}</a>`:e(t.h)}</h3>
 <ul><li>📅 ${e(tx(t.d))}</li><li>✈️ ${e(fromTxt)}</li><li>🍽 ${e(tx(t.m))}</li>${n.ao?`<li>🔞 ${e(tr({ru:'Только для взрослых, '+n.ao+'+',uz:'Faqat kattalar uchun, '+n.ao+'+',en:'Adults only, '+n.ao+'+'}))}</li>`:''}</ul>
 ${why?`<div class="why">${e(why)}</div>`:''}
-<details class="more"><summary>${e(tr({ru:'Подробнее',uz:'Batafsil',en:'Details'}))}</summary><div class="more-in">
+<details class="more"${n.id===HL_ID?' open':''}><summary>${e(tr({ru:'Подробнее',uz:'Batafsil',en:'Details'}))}</summary><div class="more-in">
 ${n.nights?`<p>🌙 ${n.nights} ${e(T[L].nights)}</p>`:''}
 <p>💵 ${e(priceMain(t))} — ${e(perText(t))}${total?'<br><b>'+e(total)+'</b>':''}</p>
-${bl.length?`<p>🏨 ${bl.map(([nm,u])=>`<a href="${e(u)}" target="_blank" rel="noopener">${e(nm)} — Booking</a>`).join('<br>')}</p>`:''}
+${ho?`<p>🏨 <a href="${hotelPath(ho[0])}"><b>${e(tr({ru:'Всё об отеле: номера, пляж, питание, фото',uz:'Mehmonxona haqida hammasi: xonalar, plyaj, ovqat, suratlar',en:'All about the hotel: rooms, beach, food, photos'}))} →</b></a></p>`:''}
+${!ho&&bl.length?`<p>🏨 ${bl.map(([nm,u])=>`<a href="${e(u)}" target="_blank" rel="noopener">${e(nm)} — Booking</a>`).join('<br>')}</p>`:''}
 <p class="muted">${e(tr({ru:'Наличие мест и итоговую цену менеджер проверит перед бронированием.',uz:'Joylar va yakuniy narxni menejer bron qilishdan oldin tekshiradi.',en:'A manager will confirm availability and the final price before booking.'}))}</p>
 <button type="button" class="linkbtn share" data-share="${n.id}">🔗 ${e(tr({ru:'Ссылка на этот тур',uz:'Ushbu tur havolasi',en:'Link to this tour'}))}</button>
 </div></details>
@@ -581,7 +590,7 @@ function shareTour(id){const url=location.origin+location.pathname+'?tour='+id+'
 function openDeepLink(){const id=new URLSearchParams(location.search).get('tour');if(!id)return;
   const t=upcoming().find(x=>norm(x).id===id);
   if(!t){const box=document.getElementById('tourCards');box.insertAdjacentHTML('afterbegin',`<p class="empty" style="grid-column:1/-1" role="status">${e(tr({ru:'Этот тур уже недоступен — посмотрите актуальные предложения ниже.',uz:'Bu tur endi mavjud emas — quyidagi dolzarb takliflarni ko‘ring.',en:'This tour is no longer available — see current offers below.'}))}</p>`);return}
-  Q=null;CC=t.c;const pos=sortList(upcoming().filter(x=>x.c===CC)).indexOf(t);LIMIT.all=Math.max(9,pos+1);renderTours();
+  HL_ID=id;Q=null;CC=t.c;const pos=sortList(upcoming().filter(x=>x.c===CC)).indexOf(t);LIMIT.all=Math.max(9,pos+1);renderTours();
   const el=document.getElementById('tour-'+id);if(!el)return;el.classList.add('hl');const dt=el.querySelector('details');if(dt)dt.open=true;
   setTimeout(()=>el.scrollIntoView({block:'center'}),60)}
 
@@ -694,6 +703,8 @@ const v=get();if(v==='yes'||v==='no')apply(v);else box.hidden=false;
 document.getElementById('ccYes').onclick=()=>choose('yes');
 document.getElementById('ccNo').onclick=()=>choose('no');
 document.getElementById('ccOpen').onclick=()=>{box.hidden=false};}
+fetch('/hotels/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j==='object'){HOTELS=j;renderTours()}}).catch(()=>{});
+{const hq=new URLSearchParams(location.search).get('hotel');if(hq){CUR_TOUR=tr({ru:'Отель: ',uz:'Mehmonxona: ',en:'Hotel: '})+hq.slice(0,120);document.getElementById('tourName').textContent=CUR_TOUR;document.getElementById('tourPick').hidden=false;}}
 fetch('/tours.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.tours)){TOURS=j.tours;/* пустой каталог = честное «туров пока нет», не встроенные старые предложения */if(j.updated)document.getElementById('tDate').textContent=j.updated;renderTours();}openDeepLink();}).catch(()=>{});
 }
 </script>
