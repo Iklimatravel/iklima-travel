@@ -1,9 +1,9 @@
-# Ночное заполнение страниц отелей бесплатным Gemini (scripts/hotels_fill.py).
+# Заполнение страниц отелей бесплатным Gemini каждые 4 часа (scripts/hotels_fill.py).
 # Расписание GitHub берёт только из ветки по умолчанию (main), а работает и публикует — в gpt-dev (живой сайт).
 name: hotels-fill
 on:
   schedule:
-    - cron: '17 21 * * *'   # 02:17 по Ташкенту
+    - cron: '17 1,5,9,13,17,21 * * *'   # 02:17, 06:17, 10:17, 14:17, 18:17, 22:17 по Ташкенту
   workflow_dispatch:
     inputs:
       per_run:
@@ -34,7 +34,7 @@ jobs:
           git checkout -- index.html
       - name: Опубликовать
         run: |
-          git add hotels.json img/hotels
+          git add hotels.json hotels_queue.json img/hotels
           if git diff --cached --quiet; then echo "Нечего публиковать"; exit 0; fi
           git -c user.name="IKLIMA hotels bot" -c user.email="iklimatravel@gmail.com" commit -m "hotels: автозаполнение $(TZ=Asia/Tashkent date '+%d.%m.%Y %H:%M')"
           for i in 1 2 3; do git pull --rebase origin gpt-dev && git push origin HEAD:gpt-dev && exit 0; sleep 20; done
