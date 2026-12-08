@@ -1,4 +1,8 @@
-# Сайт v2 — 09.12.2026 (Claude)
+# Страницы отелей — 09.12.2026 (Claude)
+
+Ветка claude/site-v2. Нужны от владельца: секрет GEMINI_API_KEY в GitHub, merge PR #3 (расписание в main), согласие на выкладку страниц отелей в gpt-dev. После первого ночного запуска проверить коммит «hotels: автозаполнение» в gpt-dev и 2–3 страницы против источников (поле src).
+
+# Сайт v2 — 09.12.2026 (Claude) — ОПУБЛИКОВАНО в gpt-dev 01:17 (4fe7351), живой сайт проверен
 
 Ветка claude/site-v2 от gpt-dev@7218b12. Изменены source/template.html, index.html (сборка), build.mjs, sitemap.xml. tours.json и его схема не тронуты. В gpt-dev (= production, автодеплой ~3 мин) НЕ влито — ждёт согласования владельца. Влить: fast-forward/merge claude/site-v2 → gpt-dev без force. Подробности — CHANGELOG.md.
 
