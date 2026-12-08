@@ -1,75 +1,7 @@
 {
- "updated": "02.12.2026",
+ "updated": "08.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Шарджа",
-    "uz": "Shorja",
-    "en": "Sharjah"
-   },
-   "h": "Sheraton Sharjah Beach Resort 5★",
-   "d": {
-    "ru": "4–9 декабря 2026 · 5 ночей, с перелётом",
-    "uz": "2026-yil 4–9-dekabr · 5 kecha, parvoz bilan",
-    "en": "4–9 Dec 2026 · 5 nights, flight incl."
-   },
-   "m": {
-    "ru": "завтрак + ужин",
-    "uz": "nonushta + kechki ovqat",
-    "en": "half board"
-   },
-   "p": "2 490 $",
-   "pp": "fam"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай",
-    "uz": "Dubay",
-    "en": "Dubai"
-   },
-   "h": "MD Hotel by Gewan 4★",
-   "d": {
-    "ru": "6–11 декабря 2026 · 5 ночей, с перелётом и 6 экскурсиями",
-    "uz": "2026-yil 6–11-dekabr · 5 kecha, parvoz va 6 ta ekskursiya bilan",
-    "en": "6–11 Dec 2026 · 5 nights, flight + 6 excursions incl."
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "от 3 230 $",
-   "pp": "fam"
-  },
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm al-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Rixos Radamis 5★",
-   "d": {
-    "ru": "6 декабря · 7 ночей",
-    "uz": "6-dekabr · 7 kecha",
-    "en": "6 Dec · 7 nights"
-   },
-   "m": "Ultra All Inclusive",
-   "p": "3 668 $",
-   "pp": "fam"
-  },
   {
    "c": "egypt",
    "ph": "egypt",
@@ -109,30 +41,6 @@
    "m": "All Inclusive",
    "p": "1 242 $",
    "pp": "pp"
-  },
-  {
-   "c": "vietnam",
-   "ph": "vietnam",
-   "fb": "vietnam",
-   "hot": 1,
-   "r": {
-    "ru": "Фукуок",
-    "uz": "Fukuok",
-    "en": "Phu Quoc"
-   },
-   "h": "Wyndham Garden Grandworld 4★+",
-   "d": {
-    "ru": "8–16 декабря 2026 · 7 ночей, с перелётом",
-    "uz": "2026-yil 8–16-dekabr · 7 kecha, parvoz bilan",
-    "en": "8–16 Dec 2026 · 7 nights, flight incl."
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "3 800 $",
-   "pp": "fam"
   },
   {
    "c": "vietnam",
@@ -292,6 +200,54 @@
     "en": "breakfast"
    },
    "p": "1 520 $",
+   "pp": "pp"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул — Чанаккале — Памуккале — Анталия",
+    "uz": "Istanbul — Chanakkale — Pamukkale — Antaliya",
+    "en": "Istanbul — Çanakkale — Pamukkale — Antalya"
+   },
+   "h": "«Великолепный век» · отели 4–5★",
+   "d": {
+    "ru": "13–19 января 2027 · 6 ночей, перелёт из Ташкента, русский гид; + 250 $ доплата на месте",
+    "uz": "2027-yil 13–19-yanvar · 6 kecha, Toshkentdan parvoz, rusiyzabon gid; joyida + 250 $ qo‘shimcha to‘lov",
+    "en": "13–19 Jan 2027 · 6 nights, flight from Tashkent, Russian-speaking guide; + $250 paid on arrival"
+   },
+   "m": {
+    "ru": "завтрак + ужин",
+    "uz": "nonushta + kechki ovqat",
+    "en": "half board"
+   },
+   "p": "550 $",
+   "pp": "pp"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул — Каппадокия — Анталия",
+    "uz": "Istanbul — Kappadokiya — Antaliya",
+    "en": "Istanbul — Cappadocia — Antalya"
+   },
+   "h": "«Стамбул — Каппадокия» · отели 4–5★",
+   "d": {
+    "ru": "16–22 января 2027 · 6 ночей, перелёт Turkish Airlines из Ташкента, русский гид; + 250 $ доплата на месте",
+    "uz": "2027-yil 16–22-yanvar · 6 kecha, Toshkentdan Turkish Airlines parvozi, rusiyzabon gid; joyida + 250 $ qo‘shimcha to‘lov",
+    "en": "16–22 Jan 2027 · 6 nights, Turkish Airlines flight from Tashkent, Russian-speaking guide; + $250 paid on arrival"
+   },
+   "m": {
+    "ru": "завтрак + ужин",
+    "uz": "nonushta + kechki ovqat",
+    "en": "half board"
+   },
+   "p": "650 $",
    "pp": "pp"
   },
   {
