@@ -95,6 +95,31 @@
    "dep": "2026-12-10"
   },
   {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай Марина",
+    "uz": "Dubay Marina",
+    "en": "Dubai Marina"
+   },
+   "h": "Rove Dubai Marina 3★",
+   "d": {
+    "ru": "Вылет 11 декабря 2026 · 6 ночей, вылет из Ташкента; цена при 2-местном размещении (за двоих — 1 740 $)",
+    "uz": "Uchish 2026-yil 11-dekabr · 6 kecha, Toshkentdan uchish; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 740 $)",
+    "en": "Departure 11 Dec 2026 · 6 nights, departing from Tashkent; price based on double occupancy (for two — 1 740 $)"
+   },
+   "m": {
+    "ru": "Завтраки",
+    "uz": "Nonushta",
+    "en": "Breakfast"
+   },
+   "p": "870 $",
+   "pp": "pp",
+   "dep": "2026-12-11"
+  },
+  {
    "c": "turkey",
    "ph": "turkey",
    "fb": "turkey",
@@ -711,6 +736,56 @@
    },
    "pp": "pp",
    "dep": "2027-01-03"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул + Анталья",
+    "uz": "Istanbul + Antalya",
+    "en": "Istanbul + Antalya"
+   },
+   "h": "Pullman Istanbul + Porto Bello Hotel Resort",
+   "d": {
+    "ru": "3–10 января 2027 · 7 ночей: Стамбул 2 + Анталья 5, перелёт Turkish Airlines (за двоих — 2 370 $)",
+    "uz": "2027-yil 3–10-yanvar · 7 kecha: Istanbul 2 + Antalya 5, Turkish Airlines parvozi (ikki kishi uchun — 2 370 $)",
+    "en": "3–10 Jan 2027 · 7 nights: Istanbul 2 + Antalya 5, Turkish Airlines flight (for two — 2 370 $)"
+   },
+   "m": {
+    "ru": "Стамбул — завтраки, Анталья — всё включено",
+    "uz": "Istanbul — nonushta, Antalya — hammasi ichida",
+    "en": "Istanbul — breakfast, Antalya — all inclusive"
+   },
+   "p": "1 185 $",
+   "pp": "pp",
+   "dep": "2027-01-03"
+  },
+  {
+   "c": "maldives",
+   "ph": "maldives",
+   "fb": "maldives",
+   "hot": 1,
+   "r": {
+    "ru": "Мальдивы",
+    "uz": "Maldiv orollari",
+    "en": "Maldives"
+   },
+   "h": "Ocean Retreat & Spa",
+   "d": {
+    "ru": "Вылет 5 января 2027 · 7 ночей; цена при 2-местном размещении (за двоих — 2 640 $)",
+    "uz": "Uchish 2027-yil 5-yanvar · 7 kecha; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 640 $)",
+    "en": "Departure 5 Jan 2027 · 7 nights; price based on double occupancy (for two — 2 640 $)"
+   },
+   "m": {
+    "ru": "Завтраки",
+    "uz": "Nonushta",
+    "en": "Breakfast"
+   },
+   "p": "1 320 $",
+   "pp": "pp",
+   "dep": "2027-01-05"
   },
   {
    "c": "turkey",
