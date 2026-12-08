@@ -20,7 +20,7 @@ PER_RUN = int(os.environ.get('HOTELS_PER_RUN', '8'))
 API = 'https://generativelanguage.googleapis.com/v1beta'
 UA = {'User-Agent': 'Mozilla/5.0 (IklimaTravel hotel catalog; +https://iklimatravel.uz)'}
 COUNTRIES = {'uae', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bali', 'azer', 'cruise', 'mauritius'}
-PAUSE = 8  # секунд между запросами (бесплатный тариф: несколько запросов в минуту)
+PAUSE = 5  # секунд между запросами (бесплатный тариф: несколько запросов в минуту)
 MAX_PHOTOS = 4
 QUEUE_FILE = os.path.join(ROOT, 'hotels_queue.json')
 # Курорты для очереди популярных отелей (после отелей из туров). c — код направления сайта.
@@ -54,26 +54,40 @@ def slugify(s):
 
 
 # ---------- Gemini ----------
+# Бесплатный тариф даёт разные лимиты разным моделям (у части — 0). Берём модели с большим дневным лимитом
+# (Flash Lite: 500 запросов/день), при 429 переходим к следующей модели из списка.
+PREFER = [r'gemini-3\.5-flash-lite', r'gemini-3\.1-flash-lite', r'gemini-[\d.]+-flash-lite', r'gemini-3\.8-flash', r'gemini-3\.6-flash', r'gemini-3-flash', r'gemini-[\d.]+-flash']
+_CANDS = None
 _MODEL = None
+DEAD = set()
 
 
-def model():
-    global _MODEL
-    if _MODEL:
-        return _MODEL
-    r = requests.get(f'{API}/models', params={'pageSize': 200}, headers={'x-goog-api-key': KEY}, timeout=30)
+def candidates():
+    global _CANDS
+    if _CANDS is not None:
+        return _CANDS
+    r = requests.get(f'{API}/models', params={'pageSize': 300}, headers={'x-goog-api-key': KEY}, timeout=30)
     if r.status_code != 200:
         raise RuntimeError(f'Gemini models: HTTP {r.status_code} {r.text[:300]}')
     names = [m['name'].split('/', 1)[1] for m in r.json().get('models', [])
              if 'generateContent' in m.get('supportedGenerationMethods', [])]
-    if 'gemini-flash-latest' in names:
-        _MODEL = 'gemini-flash-latest'
-    else:
-        flash = [n for n in names if re.fullmatch(r'gemini-[\d.]+-flash', n)]
-        flash.sort(key=lambda n: [int(x) for x in re.findall(r'\d+', n)])
-        _MODEL = flash[-1] if flash else 'gemini-flash-latest'
-    log('model:', _MODEL)
-    return _MODEL
+    out = []
+    for pat in PREFER:
+        found = [n for n in names if re.fullmatch(pat, n) and n not in out]
+        found.sort(key=lambda n: [int(x) for x in re.findall(r'\d+', n)], reverse=True)
+        out += found
+    _CANDS = out or ['gemini-3.5-flash-lite']
+    log('модели по порядку:', _CANDS[:6])
+    return _CANDS
+
+
+def model():
+    global _MODEL
+    for m in candidates():
+        if m not in DEAD:
+            _MODEL = m
+            return m
+    raise QuotaExhausted('у всех бесплатных моделей исчерпан лимит')
 
 
 def gemini(parts, *, search=False, json_out=False, temperature=0.3):
@@ -82,21 +96,34 @@ def gemini(parts, *, search=False, json_out=False, temperature=0.3):
         body['tools'] = [{'google_search': {}}]
     if json_out:
         body['generationConfig']['responseMimeType'] = 'application/json'
-    for attempt in range(3):
+    tries = 0
+    while tries < 8:
+        tries += 1
+        m = model()
         time.sleep(PAUSE)
-        r = requests.post(f'{API}/models/{model()}:generateContent', headers={'x-goog-api-key': KEY}, json=body, timeout=180)
+        r = requests.post(f'{API}/models/{m}:generateContent', headers={'x-goog-api-key': KEY}, json=body, timeout=180)
         if r.status_code == 429:
             msg = r.text[:600]
-            LAST_ERR.append(f'429 {model()} search={search}: {msg}')
-            if 'PerDay' in msg or 'per day' in msg.lower() or attempt == 2:
-                raise QuotaExhausted(msg)
-            time.sleep(60)
+            LAST_ERR.append(f'429 {m} search={search}: {msg}')
+            if 'PerMinute' in msg or 'per minute' in msg.lower():
+                time.sleep(65)
+                continue
+            DEAD.add(m)  # дневной лимит этой модели исчерпан (или 0) — следующая модель
+            continue
+        if r.status_code == 400 and search and 'google_search' in json.dumps(body) and ('tool' in r.text.lower() or 'search' in r.text.lower()):
+            LAST_ERR.append(f'400 {m} search не поддерживается: {r.text[:300]}')
+            body.pop('tools', None)
+            search = False
+            continue
+        if r.status_code in (404, 400) and ('not found' in r.text.lower() or 'not supported' in r.text.lower()):
+            LAST_ERR.append(f'{r.status_code} {m}: {r.text[:300]}')
+            DEAD.add(m)
             continue
         if r.status_code >= 500:
             time.sleep(30)
             continue
         if r.status_code != 200:
-            LAST_ERR.append(f'HTTP {r.status_code} {model()} search={search}: {r.text[:600]}')
+            LAST_ERR.append(f'HTTP {r.status_code} {m} search={search}: {r.text[:600]}')
             raise RuntimeError(f'Gemini HTTP {r.status_code}: {r.text[:200]}')
         cands = r.json().get('candidates') or []
         if not cands:
