@@ -414,22 +414,5 @@
    ]
   }
  },
- "skip": {
-  "rove dubai marina": "2026-12-08",
-  "wyndham garden grandworld phu quoc": "2026-12-08",
-  "copthorne": "2026-12-08",
-  "md hotel": "2026-12-08",
-  "holiday inn resort nusa dua": "2026-12-08",
-  "elite byblos hotel mall of the emirates": "2026-12-08",
-  "gashalti health hotel": "2026-12-08",
-  "kandima maldives": "2026-12-08",
-  "furaveri maldives": "2026-12-08",
-  "cinnamon velifushi maldives": "2026-12-08",
-  "cleopatra luxury resort": "2026-12-08",
-  "baron resort sharm el sheikh": "2026-12-08",
-  "rixos radamis": "2026-12-08",
-  "stella di mare dubai marina": "2026-12-08",
-  "sunrise remal resort": "2026-12-08",
-  "sunrise remal beach resort": "2026-12-08"
- }
+ "skip": {}
 }

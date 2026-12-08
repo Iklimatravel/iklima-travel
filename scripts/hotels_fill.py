@@ -172,10 +172,33 @@ def name_tokens(name):
     return [w for w in re.findall(r'[a-z0-9]{3,}', nz(name)) if w not in stop] or re.findall(r'[a-z0-9]{3,}', nz(name))
 
 
+def ddg_sites(q):
+    """Запасной поиск адреса сайта через DuckDuckGo (HTML-версия), без OTA и агрегаторов."""
+    try:
+        r = requests.get('https://html.duckduckgo.com/html/', params={'q': q}, headers=UA, timeout=30)
+        if r.status_code != 200:
+            return []
+    except requests.RequestException:
+        return []
+    out = []
+    for m in re.finditer(r'class="result__a"[^>]*href="([^"]+)"', r.text):
+        u = _html.unescape(m.group(1))
+        if 'uddg=' in u:
+            from urllib.parse import parse_qs
+            u = parse_qs(urlparse(u).query).get('uddg', [u])[0]
+        if re.search(r'booking\.|tripadvisor|expedia|hotels\.com|agoda|trip\.com|kayak|trivago|wikipedia|facebook|instagram|youtube|tez-tour|anextour|pegast|coral|kompas|level\.travel|travelata|tophotels|holidaycheck|google\.', u):
+            continue
+        if u not in out:
+            out.append(u)
+    return out[:4]
+
+
 def find_site(name, country, resort):
     ans = parse_json(gemini([{'text': SITE_PROMPT.format(name=name, country=country, resort=resort)}], json_out=True, temperature=0))
     toks = name_tokens(ans.get('official_name') or name)
-    for u in (ans.get('sites') or [])[:3]:
+    sites = [u for u in (ans.get('sites') or [])[:3] if isinstance(u, str)]
+    sites += ddg_sites(f'{ans.get("official_name") or name} {resort} official site')
+    for u in sites[:7]:
         if not isinstance(u, str) or urlparse(u).scheme not in ('http', 'https'):
             continue
         if re.search(r'booking\.|tripadvisor|expedia|hotels\.com|agoda|trip\.com', u):
@@ -359,27 +382,70 @@ def write_card(facts):
     return parse_json(gemini([{'text': CARD_PROMPT.format(facts=json.dumps(facts, ensure_ascii=False))}], json_out=True, temperature=0.4))
 
 
-# ---------- проверка ----------
+# ---------- проверка и починка ----------
+CYR = re.compile(r'[А-Яа-яЁё]')
+
+
 def tri(v):
     return isinstance(v, dict) and all(isinstance(v.get(k), str) and v[k].strip() for k in ('ru', 'uz', 'en'))
 
 
+def ok_tri(v):
+    return tri(v) and not CYR.search(v['uz']) and not CYR.search(v['en'])
+
+
+TR_PROMPT = """Переведи каждую строку с русского на узбекский (латиница, естественно) и английский. Ничего не добавляй.
+Ответь JSON: {{"items": [{{"uz": "...", "en": "..."}}, ...]}} — ровно {n} элементов в том же порядке.
+Строки: {items}"""
+
+
+def fix_translations(card):
+    """Находит все тексты, где нет uz/en или там осталась кириллица, и переводит их одним запросом."""
+    bad = []
+
+    def walk(o):
+        if isinstance(o, dict):
+            if isinstance(o.get('ru'), str) and o['ru'].strip() and not ok_tri(o):
+                bad.append(o)
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(card)
+    for i in range(0, len(bad), 40):
+        chunk = bad[i:i + 40]
+        res = parse_json(gemini([{'text': TR_PROMPT.format(n=len(chunk), items=json.dumps([x['ru'] for x in chunk], ensure_ascii=False))}], json_out=True, temperature=0)).get('items') or []
+        for x, t in zip(chunk, res):
+            if isinstance(t, dict):
+                x['uz'], x['en'] = str(t.get('uz') or '').strip(), str(t.get('en') or '').strip()
+
+
+def clean(card):
+    """Отбрасывает неверные пункты, а не всю карточку."""
+    card['tags'] = [x for x in (card.get('tags') or []) if ok_tri(x)][:5]
+    card['key'] = [x for x in (card.get('key') or []) if ok_tri(x)][:8]
+    card['notes'] = [x for x in (card.get('notes') or []) if ok_tri(x)][:14]
+    card['facts'] = [x for x in (card.get('facts') or []) if ok_tri(x)][:8]
+    secs = []
+    for sct in card.get('sections') or []:
+        if isinstance(sct, dict) and ok_tri(sct.get('t')):
+            items = [i for i in (sct.get('items') or []) if ok_tri(i)]
+            if items:
+                secs.append({'t': sct['t'], 'items': items})
+    card['sections'] = secs
+    card['rooms'] = [r for r in (card.get('rooms') or []) if isinstance(r, dict) and isinstance(r.get('n'), str) and (r.get('x') is None or ok_tri(r.get('x')))][:12]
+    if card.get('inroom') is not None and not ok_tri(card['inroom']):
+        card['inroom'] = None
+    return card
+
+
 def validate(h):
     errs = []
-    if not tri(h.get('city')): errs.append('city')
-    if not tri(h.get('desc')) or len(h['desc']['ru']) < 120: errs.append('desc')
-    if not isinstance(h.get('key'), list) or not (3 <= len(h['key']) <= 8) or not all(tri(k) for k in h['key']): errs.append('key')
-    if not isinstance(h.get('sections'), list) or not h['sections']: errs.append('sections')
-    for s in h.get('sections') or []:
-        if not tri(s.get('t')) or not isinstance(s.get('items'), list) or not all(tri(i) for i in s['items']): errs.append('section'); break
-    for x in h.get('tags') or []:
-        if not tri(x): errs.append('tags'); break
-    for r in h.get('rooms') or []:
-        if not isinstance(r.get('n'), str) or not tri(r.get('x') or {'ru': '-', 'uz': '-', 'en': '-'}): errs.append('rooms'); break
-    for x in h.get('notes') or []:
-        if not tri(x): errs.append('notes'); break
-    if re.search(r'[А-Яа-яЁё]', json.dumps([h['desc'].get('uz'), h['desc'].get('en')] if isinstance(h.get('desc'), dict) else '', ensure_ascii=False)):
-        errs.append('кириллица в uz/en')
+    if not ok_tri(h.get('city')): errs.append('city')
+    if not ok_tri(h.get('desc')) or len(h['desc']['ru']) < 120: errs.append('desc')
+    if len(h.get('key') or []) < 3: errs.append('key')
+    if not h.get('sections'): errs.append('sections')
     return errs
 
 
@@ -486,6 +552,8 @@ def main():
                         urls.append(u)
             imgs, img_src = choose_photos(name, urls, slug)
             card = write_card(facts)
+            fix_translations(card)
+            card = clean(card)
             errs = validate(card)
             if errs:
                 raise ValueError('проверка не пройдена: ' + ', '.join(errs))
