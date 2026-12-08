@@ -1,4 +1,4 @@
-import { mkdir, copyFile, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, copyFile, readFile, writeFile, cp, access } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -14,6 +14,8 @@ const assets = ['index.html', 'privacy.html', 'robots.txt', 'sitemap.xml', 'tour
 JSON.parse(await readFile(path.join(root, 'tours.json'), 'utf8'));
 await mkdir(output, { recursive: true });
 for (const file of assets) await copyFile(path.join(root, file), path.join(output, file));
+// Реальные фото отелей (поле imgs в tours.json) — папка img/ целиком.
+if (await access(path.join(root, 'img')).then(() => true, () => false)) await cp(path.join(root, 'img'), path.join(output, 'img'), { recursive: true });
 
 // Языковые адреса /uz/ и /en/ для поисковиков. Пишутся ТОЛЬКО в dist/ (в репозитории не появляются,
 // поэтому задачи автообновления каталога, которые после сборки делают `git checkout index.html`, не затрагиваются).

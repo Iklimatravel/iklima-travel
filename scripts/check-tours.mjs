@@ -14,7 +14,8 @@
 // Код выхода: 0 — можно публиковать; 1 — есть ошибки (публиковать нельзя); 2 — файл не читается.
 // Предупреждения (warn) публикацию не блокируют, но их надо прочитать.
 
-import { readFile, writeFile, rename, copyFile } from 'node:fs/promises';
+import { readFile, writeFile, rename, copyFile, stat } from 'node:fs/promises';
+import path from 'node:path';
 
 const args = process.argv.slice(2);
 const opt = Object.fromEntries(args.filter(a => a.startsWith('--')).map(a => { const [k, v] = a.slice(2).split('='); return [k, v ?? true]; }));
@@ -25,6 +26,7 @@ const COUNTRIES = ['uae', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bal
 const PHOTOS = ['uae', 'rak', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bali', 'cruise', 'baku', 'mauritius'];
 const FALLBACKS = [...COUNTRIES, 'custom'];
 const MONTHS = { 'январ': 0, 'феврал': 1, 'март': 2, 'апрел': 3, 'ма': 4, 'июн': 5, 'июл': 6, 'август': 7, 'сентябр': 8, 'октябр': 9, 'ноябр': 10, 'декабр': 11 };
+export const IMG_RE = /^\/img\/tours\/[a-z0-9][a-z0-9-]*\.(jpg|webp)$/;
 const MIN_DAYS_AHEAD = 2; // вылет раньше «сегодня + 2 дня» — тур истёк
 const MAX_CATALOG_AGE_DAYS = 45; // каталог старше — цены и наличие надо заново сверить с источником
 
@@ -158,8 +160,14 @@ export function checkCatalog(data, today = todayTashkent(), { live = false } = {
       const key = [t.c, String(t.h || '').toLowerCase().replace(/\s+|★/g, ''), t.__dep].join('|');
       if (seen.has(key)) E(`дубль тура ${seen.get(key)} (направление+отель+дата)`); else seen.set(key, id);
     }
+    // реальные фото отеля: imgs = ["/img/tours/<имя>.jpg", …] (1–4 файла, лежат в репозитории)
+    if (t.imgs !== undefined) {
+      if (!Array.isArray(t.imgs) || !t.imgs.length || t.imgs.length > 4) E('imgs — массив из 1–4 путей к фото');
+      else for (const u of t.imgs) if (typeof u !== 'string' || !IMG_RE.test(u)) E(`imgs: "${u}" — ожидается /img/tours/<латиница-цифры-дефис>.jpg|.webp`);
+      if (Array.isArray(t.imgs) && new Set(t.imgs).size !== t.imgs.length) E('imgs — одно и то же фото повторяется');
+    }
     // посторонние поля
-    for (const k of Object.keys(t)) if (!['c', 'ph', 'fb', 'hot', 'r', 'h', 'd', 'm', 'p', 'pp', 'src', 'dep', '__dep'].includes(k)) W(`лишнее поле "${k}"`);
+    for (const k of Object.keys(t)) if (!['c', 'ph', 'fb', 'hot', 'r', 'h', 'd', 'm', 'p', 'pp', 'src', 'dep', '__dep', 'imgs', 'from', 'ao', 'kids', 'bk', 'id'].includes(k)) W(`лишнее поле "${k}"`);
     if (t.src !== undefined && !/^https:\/\/t\.me\/iklimatravel\/\d+$/.test(t.src)) W('src — ожидается ссылка на пост https://t.me/iklimatravel/<номер>');
   });
   tours.forEach(t => { if (t && typeof t === 'object') delete t.__dep; });
@@ -175,6 +183,17 @@ async function main() {
   console.log(`Каталог ${file}: туров ${data.tours?.length ?? 0}, сегодня ${fmt(today)} (Ташкент), истекает всё с вылетом раньше ${fmt(new Date(today.getTime() + MIN_DAYS_AHEAD * 864e5))}`);
   for (const w of res.warns) console.log('  ⚠ ' + w);
   for (const x of res.expired) console.log(`  ⌛ истёк: ${x.id} (вылет ${x.date})`);
+  // файлы фото должны существовать, быть небольшими и не повторяться у разных отелей
+  const base = path.dirname(path.resolve(file)), owner = new Map(), imgErr = [];
+  for (const [i, t] of (data.tours || []).entries()) for (const u of (Array.isArray(t?.imgs) ? t.imgs : [])) {
+    if (typeof u !== 'string' || !IMG_RE.test(u)) continue;
+    const id = `#${i + 1} ${t.h}`;
+    try { const st = await stat(path.join(base, u)); if (st.size > 450 * 1024) imgErr.push(`${id}: ${u} — ${Math.round(st.size / 1024)} КБ, сожмите до ≤ 450 КБ (ширина 1200 px)`); }
+    catch { imgErr.push(`${id}: ${u} — файла нет в репозитории`); }
+    const hotel = String(t.h || '').toLowerCase().replace(/\s+|★/g, '');
+    if (owner.has(u) && owner.get(u) !== hotel) imgErr.push(`${id}: ${u} — это фото уже стоит у другого отеля; у разных отелей фото должны быть разные`); else owner.set(u, hotel);
+  }
+  res.errors.push(...imgErr);
   for (const e of res.errors) console.log('  ✖ ' + e);
 
   if (opt.fix) {
@@ -187,6 +206,7 @@ async function main() {
     const again = checkCatalog(structuredClone(fixed), today, { live: !!opt.live });
     for (const e of again.errors) console.log('  ✖ ' + e);
     // сначала проверка, затем запись: при ошибке исходный файл не трогаем
+    again.errors.push(...imgErr);
     if (again.errors.length) { console.log('✖ после удаления истёкших остаются ошибки — файл НЕ изменён, НЕ публиковать'); process.exit(1); }
     const out = typeof opt.out === 'string' ? opt.out : file;
     if (out === file) await copyFile(file, file + '.bak');
