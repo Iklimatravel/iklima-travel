@@ -122,6 +122,11 @@ FACTS_PROMPT = """Ты помогаешь турагентству. Найди �
  "services": ["Wi-Fi, трансфер, парковка... — пометь (платно)"],
  "rooms": [{{"name": "Deluxe Sea View", "m2": 30, "max": "2+1", "note": "этаж/вид/особенности"}}],
  "for_whom": ["для пар", "для семей", "только для взрослых 16+" ...],
+ "policies": {{"beach": "собственный | общественный | общий с соседним отелем | нет пляжа", "line": "1 | 2 | 3 | город", "sea_m": расстояние до моря в метрах или null,
+   "metro": "ближайшая станция метро/трамвая и расстояние или null", "family": true/false/null, "adults_only": возраст (16/18) или null,
+   "single_men": "правило отеля о заселении одиноких мужчин и мужских компаний, если оно ЯВНО указано, иначе null",
+   "halal": "халяльная кухня/ресторан, если явно указано, иначе null", "alcohol": "алкоголь есть | отель без алкоголя | null",
+   "other": ["другие важные правила: дресс-код в ресторане, депозит, курортный сбор, животные, лифт и т.п."]}},
  "sources": ["URL1", "URL2"]}}
 Если отель не найден однозначно — верни {{"not_found": true}}."""
 
@@ -241,6 +246,7 @@ CARD_PROMPT = """Ты пишешь карточку отеля для сайта
  "facts": [{{...}} — год открытия/реновации, территория, корпуса, число номеров, если есть],
  "sections": [{{"t": {{...название раздела}}, "items": [{{"ru","uz","en","paid": true|false}}]}}] — разделы из: Пляж, Питание, Для детей, Бассейны и отдых, Услуги (только те, где есть факты),
  "rooms": [{{"n": "название номера как у отеля", "m2": число|null, "max": "2+1"|null, "x": {{...коротко: корпус/вид/особенность}}}}],
+ "notes": [{{"i": "эмодзи", "w": true|false, "ru","uz","en"}}] — блок «Важно знать» ТОЛЬКО из policies: собственный/общественный пляж, какая береговая линия и сколько до моря, метро рядом, семейный отель или только для взрослых (с какого возраста), правило о заселении одиноких мужчин и мужских компаний, халяльный ресторан, алкоголь, прочие правила. "w": true — ограничение, о котором клиенту важно знать заранее (только взрослые, не селят мужские компании, 2-я линия, вход с понтона, курортный сбор). Пункты с null не пиши.
  "inroom": {{...что есть во всех номерах}} или null}}"""
 
 
@@ -265,6 +271,8 @@ def validate(h):
         if not tri(x): errs.append('tags'); break
     for r in h.get('rooms') or []:
         if not isinstance(r.get('n'), str) or not tri(r.get('x') or {'ru': '-', 'uz': '-', 'en': '-'}): errs.append('rooms'); break
+    for x in h.get('notes') or []:
+        if not tri(x): errs.append('notes'); break
     if re.search(r'[А-Яа-яЁё]', json.dumps([h['desc'].get('uz'), h['desc'].get('en')] if isinstance(h.get('desc'), dict) else '', ensure_ascii=False)):
         errs.append('кириллица в uz/en')
     return errs
@@ -380,7 +388,7 @@ def main():
                  'addr': facts.get('address') or '', 'site': facts.get('official_site') or '',
                  'match': sorted({w['key'], nz(facts.get('official_name') or name)}),
                  'imgs': imgs, 'rating': None, 'tags': card.get('tags') or [], 'key': card['key'], 'desc': card['desc'],
-                 'facts': card.get('facts') or [], 'sections': card['sections'], 'rooms': card.get('rooms') or [],
+                 'facts': card.get('facts') or [], 'notes': card.get('notes') or [], 'sections': card['sections'], 'rooms': card.get('rooms') or [],
                  'inroom': card.get('inroom'), 'auto': time.strftime('%Y-%m-%d'),
                  'src': (facts.get('sources') or [])[:6] + img_src[:6]}
             hotels[slug] = h

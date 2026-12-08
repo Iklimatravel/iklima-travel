@@ -5,25 +5,91 @@
    "name": "Stella Di Mare Beach Hotel & Spa",
    "stars": 5,
    "c": "egypt",
-   "city": {"ru": "Шарм-эль-Шейх, залив Наама-Бей", "uz": "Sharm al-Shayx, Naama-Bey ko‘rfazi", "en": "Sharm El Sheikh, Naama Bay"},
+   "city": {
+    "ru": "Шарм-эль-Шейх, залив Наама-Бей",
+    "uz": "Sharm al-Shayx, Naama-Bey ko‘rfazi",
+    "en": "Sharm El Sheikh, Naama Bay"
+   },
    "addr": "Naama Bay, Sharm El Sheikh 46619, Egypt",
    "site": "https://stelladimare.com/beach-hotel-spa/",
-   "match": ["stella di mare beach hotel & spa", "stella di mare beach hotel and spa", "stella di mare beach hotel", "stella di mare sharm"],
-   "imgs": ["/img/hotels/stella-di-mare-sharm-1.jpg", "/img/hotels/stella-di-mare-sharm-2.jpg", "/img/hotels/stella-di-mare-sharm-3.jpg", "/img/hotels/stella-di-mare-sharm-4.jpg", "/img/hotels/stella-di-mare-sharm-5.jpg", "/img/hotels/stella-di-mare-sharm-6.jpg"],
-   "rating": {"booking": 9.0, "booking_reviews": 3817, "year": 2026},
+   "match": [
+    "stella di mare beach hotel & spa",
+    "stella di mare beach hotel and spa",
+    "stella di mare beach hotel",
+    "stella di mare sharm"
+   ],
+   "imgs": [
+    "/img/hotels/stella-di-mare-sharm-1.jpg",
+    "/img/hotels/stella-di-mare-sharm-2.jpg",
+    "/img/hotels/stella-di-mare-sharm-3.jpg",
+    "/img/hotels/stella-di-mare-sharm-4.jpg",
+    "/img/hotels/stella-di-mare-sharm-5.jpg",
+    "/img/hotels/stella-di-mare-sharm-6.jpg"
+   ],
+   "rating": {
+    "booking": 9.0,
+    "booking_reviews": 3817,
+    "year": 2026
+   },
    "tags": [
-    {"ru": "1-я линия", "uz": "1-qator", "en": "Beachfront"},
-    {"ru": "Для пар", "uz": "Juftliklar uchun", "en": "For couples"},
-    {"ru": "Для семей", "uz": "Oilalar uchun", "en": "For families"},
-    {"ru": "Коралловый риф", "uz": "Marjon rifi", "en": "Coral reef"}
+    {
+     "ru": "1-я линия",
+     "uz": "1-qator",
+     "en": "Beachfront"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Коралловый риф",
+     "uz": "Marjon rifi",
+     "en": "Coral reef"
+    }
    ],
    "key": [
-    {"i": "🏖", "ru": "Свой песчаный пляж 400 м", "uz": "O‘z qumli plyaji, 400 m", "en": "Own sandy beach, 400 m"},
-    {"i": "🪸", "ru": "Вход в море только с понтона (риф)", "uz": "Dengizga faqat ponton orqali kirish (rif)", "en": "Sea entry via pontoon only (reef)"},
-    {"i": "✈️", "ru": "Аэропорт — 15 км", "uz": "Aeroport — 15 km", "en": "Airport — 15 km"},
-    {"i": "🚶", "ru": "Центр Наама-Бей — 1 км", "uz": "Naama-Bey markazi — 1 km", "en": "Naama Bay centre — 1 km"},
-    {"i": "🧒", "ru": "Детский клуб 4–12 лет", "uz": "Bolalar klubi 4–12 yosh", "en": "Kids club, ages 4–12"},
-    {"i": "🍽", "ru": "Полупансион или Premium All Inclusive", "uz": "Yarim pansion yoki Premium All Inclusive", "en": "Half board or Premium All Inclusive"}
+    {
+     "i": "🏖",
+     "ru": "Свой песчаный пляж 400 м",
+     "uz": "O‘z qumli plyaji, 400 m",
+     "en": "Own sandy beach, 400 m"
+    },
+    {
+     "i": "🪸",
+     "ru": "Вход в море только с понтона (риф)",
+     "uz": "Dengizga faqat ponton orqali kirish (rif)",
+     "en": "Sea entry via pontoon only (reef)"
+    },
+    {
+     "i": "✈️",
+     "ru": "Аэропорт — 15 км",
+     "uz": "Aeroport — 15 km",
+     "en": "Airport — 15 km"
+    },
+    {
+     "i": "🚶",
+     "ru": "Центр Наама-Бей — 1 км",
+     "uz": "Naama-Bey markazi — 1 km",
+     "en": "Naama Bay centre — 1 km"
+    },
+    {
+     "i": "🧒",
+     "ru": "Детский клуб 4–12 лет",
+     "uz": "Bolalar klubi 4–12 yosh",
+     "en": "Kids club, ages 4–12"
+    },
+    {
+     "i": "🍽",
+     "ru": "Полупансион или Premium All Inclusive",
+     "uz": "Yarim pansion yoki Premium All Inclusive",
+     "en": "Half board or Premium All Inclusive"
+    }
    ],
    "desc": {
     "ru": "Пятизвёздочный отель у самого входа в залив Наама-Бей: почти из всех номеров главного корпуса видно Красное море. Подойдёт тем, кто хочет спокойный отдых без шумной анимации, хорошую кухню и снорклинг прямо у пляжа — коралловый риф начинается сразу за понтонами. До набережной Наама-Бей с ресторанами и магазинами около километра, отель возит туда бесплатно. С маленькими детьми учитывайте, что в море заходят только с понтона, зато есть подогреваемый детский бассейн и клуб.",
@@ -31,56 +97,300 @@
     "en": "A five-star hotel right at the entrance to Naama Bay, with Red Sea views from almost every room in the main building. It suits travellers who want a calm holiday without loud entertainment, good food and snorkelling straight from the beach — the coral reef starts just beyond the pontoons. Naama Bay promenade with its restaurants and shops is about a kilometre away, and the hotel runs a free shuttle. With small children, note that sea entry is from the pontoon only, but there is a heated kids’ pool and a kids’ club."
    },
    "facts": [
-    {"ru": "Открыт в 2010 году, косметический ремонт — по необходимости", "uz": "2010-yilda ochilgan, kosmetik ta’mir — zarurat bo‘yicha", "en": "Opened in 2010, refreshed as needed"},
-    {"ru": "Территория 42 000 м²: 8-этажный главный корпус и 12 двухэтажных вилл", "uz": "Hudud 42 000 m²: 8 qavatli asosiy bino va 12 ta ikki qavatli villa", "en": "42,000 m² grounds: 8-storey main building and 12 two-storey villas"},
-    {"ru": "298 номеров, есть смежные и 2 номера для гостей с ограниченными возможностями", "uz": "298 xona, tutash xonalar va imkoniyati cheklanganlar uchun 2 xona bor", "en": "298 rooms, incl. connecting rooms and 2 accessible rooms"},
-    {"ru": "Лифт в главном корпусе", "uz": "Asosiy binoda lift", "en": "Lift in the main building"}
+    {
+     "ru": "Открыт в 2010 году, косметический ремонт — по необходимости",
+     "uz": "2010-yilda ochilgan, kosmetik ta’mir — zarurat bo‘yicha",
+     "en": "Opened in 2010, refreshed as needed"
+    },
+    {
+     "ru": "Территория 42 000 м²: 8-этажный главный корпус и 12 двухэтажных вилл",
+     "uz": "Hudud 42 000 m²: 8 qavatli asosiy bino va 12 ta ikki qavatli villa",
+     "en": "42,000 m² grounds: 8-storey main building and 12 two-storey villas"
+    },
+    {
+     "ru": "298 номеров, есть смежные и 2 номера для гостей с ограниченными возможностями",
+     "uz": "298 xona, tutash xonalar va imkoniyati cheklanganlar uchun 2 xona bor",
+     "en": "298 rooms, incl. connecting rooms and 2 accessible rooms"
+    },
+    {
+     "ru": "Лифт в главном корпусе",
+     "uz": "Asosiy binoda lift",
+     "en": "Lift in the main building"
+    }
    ],
    "sections": [
-    {"t": {"ru": "Пляж", "uz": "Plyaj", "en": "Beach"}, "items": [
-     {"ru": "Собственный песчаный пляж с коралловым рифом, 400 м", "uz": "Marjon rifli o‘z qumli plyaji, 400 m", "en": "Private sandy beach with a coral reef, 400 m"},
-     {"ru": "2 понтона по 45 м, вход в море только с понтона", "uz": "Har biri 45 m dan 2 ta ponton, dengizga faqat ponton orqali", "en": "2 pontoons of 45 m, sea entry from pontoon only"},
-     {"ru": "Зонтики, шезлонги и полотенца — бесплатно", "uz": "Soyabonlar, shezlonglar va sochiqlar — bepul", "en": "Umbrellas, sunbeds and towels — free"},
-     {"ru": "Водные развлечения и дайвинг", "uz": "Suv o‘yinlari va dayving", "en": "Water sports and diving", "paid": true}
-    ]},
-    {"t": {"ru": "Питание", "uz": "Ovqatlanish", "en": "Food & drinks"}, "items": [
-     {"ru": "Концепции: полупансион (HB) или Premium All Inclusive", "uz": "Konsepsiyalar: yarim pansion (HB) yoki Premium All Inclusive", "en": "Plans: half board (HB) or Premium All Inclusive"},
-     {"ru": "Главный ресторан La Terrazza — шведский стол", "uz": "La Terrazza asosiy restorani — shved stoli", "en": "Main restaurant La Terrazza — buffet"},
-     {"ru": "Corallo Rosso — средиземноморская кухня (à la carte)", "uz": "Corallo Rosso — O‘rta yer dengizi oshxonasi (à la carte)", "en": "Corallo Rosso — Mediterranean (à la carte)"},
-     {"ru": "La Scogliera — азиатская кухня и суши (à la carte)", "uz": "La Scogliera — Osiyo oshxonasi va sushi (à la carte)", "en": "La Scogliera — Asian cuisine and sushi (à la carte)"},
-     {"ru": "5 баров", "uz": "5 ta bar", "en": "5 bars"}
-    ]},
-    {"t": {"ru": "Для детей", "uz": "Bolalar uchun", "en": "For kids"}, "items": [
-     {"ru": "Детский бассейн с подогревом", "uz": "Isitiladigan bolalar hovuzi", "en": "Heated kids’ pool"},
-     {"ru": "Детский клуб 4–12 лет, 09:00–17:00", "uz": "Bolalar klubi 4–12 yosh, 09:00–17:00", "en": "Kids club 4–12 years, 09:00–17:00"},
-     {"ru": "Мини-диско и анимация", "uz": "Mini-disko va animatsiya", "en": "Mini disco and entertainment"},
-     {"ru": "Детские стульчики в ресторане, детская кроватка бесплатно", "uz": "Restoranda bolalar stulchasi, bolalar karavoti bepul", "en": "High chairs, baby cot free"}
-    ]},
-    {"t": {"ru": "Бассейны и отдых", "uz": "Hovuzlar va dam olish", "en": "Pools & leisure"}, "items": [
-     {"ru": "2 бассейна для взрослых с подогревом и бассейн-джакузи", "uz": "Kattalar uchun 2 ta isitiladigan hovuz va jakuzi-hovuz", "en": "2 heated adult pools and a jacuzzi pool"},
-     {"ru": "Тренажёрный зал, аэробика, пляжный волейбол", "uz": "Trenajyor zali, aerobika, plyaj voleyboli", "en": "Gym, aerobics, beach volleyball"},
-     {"ru": "Бильярд, настольный теннис, дартс, библиотека", "uz": "Bilyard, stol tennisi, darts, kutubxona", "en": "Billiards, table tennis, darts, library"},
-     {"ru": "Спокойная анимация и живая музыка", "uz": "Tinch animatsiya va jonli musiqa", "en": "Soft entertainment and live music"},
-     {"ru": "SPA, массаж, сауна, хаммам", "uz": "SPA, massaj, sauna, hammom", "en": "Spa, massage, sauna, hammam", "paid": true},
-     {"ru": "Теннисный корт (освещение платно), гольф на 9 лунок", "uz": "Tennis korti (yoritish pullik), 9 lunkali golf", "en": "Tennis court (lighting paid), 9-hole golf", "paid": true}
-    ]},
-    {"t": {"ru": "Услуги", "uz": "Xizmatlar", "en": "Services"}, "items": [
-     {"ru": "Wi-Fi бесплатно", "uz": "Wi-Fi bepul", "en": "Free Wi-Fi"},
-     {"ru": "Бесплатный трансфер в Наама-Бей (по записи)", "uz": "Naama-Beyga bepul transfer (yozilish orqali)", "en": "Free shuttle to Naama Bay (on booking)"},
-     {"ru": "Обмен валюты, банкомат, хранение багажа, парковка", "uz": "Valyuta ayirboshlash, bankomat, yuk saqlash, avtoturargoh", "en": "Currency exchange, ATM, luggage storage, parking"},
-     {"ru": "Врач, прачечная, салон красоты", "uz": "Shifokor, kir yuvish, go‘zallik saloni", "en": "Doctor, laundry, beauty salon", "paid": true}
-    ]}
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж с коралловым рифом, 400 м",
+       "uz": "Marjon rifli o‘z qumli plyaji, 400 m",
+       "en": "Private sandy beach with a coral reef, 400 m"
+      },
+      {
+       "ru": "2 понтона по 45 м, вход в море только с понтона",
+       "uz": "Har biri 45 m dan 2 ta ponton, dengizga faqat ponton orqali",
+       "en": "2 pontoons of 45 m, sea entry from pontoon only"
+      },
+      {
+       "ru": "Зонтики, шезлонги и полотенца — бесплатно",
+       "uz": "Soyabonlar, shezlonglar va sochiqlar — bepul",
+       "en": "Umbrellas, sunbeds and towels — free"
+      },
+      {
+       "ru": "Водные развлечения и дайвинг",
+       "uz": "Suv o‘yinlari va dayving",
+       "en": "Water sports and diving",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food & drinks"
+     },
+     "items": [
+      {
+       "ru": "Концепции: полупансион (HB) или Premium All Inclusive",
+       "uz": "Konsepsiyalar: yarim pansion (HB) yoki Premium All Inclusive",
+       "en": "Plans: half board (HB) or Premium All Inclusive"
+      },
+      {
+       "ru": "Главный ресторан La Terrazza — шведский стол",
+       "uz": "La Terrazza asosiy restorani — shved stoli",
+       "en": "Main restaurant La Terrazza — buffet"
+      },
+      {
+       "ru": "Corallo Rosso — средиземноморская кухня (à la carte)",
+       "uz": "Corallo Rosso — O‘rta yer dengizi oshxonasi (à la carte)",
+       "en": "Corallo Rosso — Mediterranean (à la carte)"
+      },
+      {
+       "ru": "La Scogliera — азиатская кухня и суши (à la carte)",
+       "uz": "La Scogliera — Osiyo oshxonasi va sushi (à la carte)",
+       "en": "La Scogliera — Asian cuisine and sushi (à la carte)"
+      },
+      {
+       "ru": "5 баров",
+       "uz": "5 ta bar",
+       "en": "5 bars"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский бассейн с подогревом",
+       "uz": "Isitiladigan bolalar hovuzi",
+       "en": "Heated kids’ pool"
+      },
+      {
+       "ru": "Детский клуб 4–12 лет, 09:00–17:00",
+       "uz": "Bolalar klubi 4–12 yosh, 09:00–17:00",
+       "en": "Kids club 4–12 years, 09:00–17:00"
+      },
+      {
+       "ru": "Мини-диско и анимация",
+       "uz": "Mini-disko va animatsiya",
+       "en": "Mini disco and entertainment"
+      },
+      {
+       "ru": "Детские стульчики в ресторане, детская кроватка бесплатно",
+       "uz": "Restoranda bolalar stulchasi, bolalar karavoti bepul",
+       "en": "High chairs, baby cot free"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools & leisure"
+     },
+     "items": [
+      {
+       "ru": "2 бассейна для взрослых с подогревом и бассейн-джакузи",
+       "uz": "Kattalar uchun 2 ta isitiladigan hovuz va jakuzi-hovuz",
+       "en": "2 heated adult pools and a jacuzzi pool"
+      },
+      {
+       "ru": "Тренажёрный зал, аэробика, пляжный волейбол",
+       "uz": "Trenajyor zali, aerobika, plyaj voleyboli",
+       "en": "Gym, aerobics, beach volleyball"
+      },
+      {
+       "ru": "Бильярд, настольный теннис, дартс, библиотека",
+       "uz": "Bilyard, stol tennisi, darts, kutubxona",
+       "en": "Billiards, table tennis, darts, library"
+      },
+      {
+       "ru": "Спокойная анимация и живая музыка",
+       "uz": "Tinch animatsiya va jonli musiqa",
+       "en": "Soft entertainment and live music"
+      },
+      {
+       "ru": "SPA, массаж, сауна, хаммам",
+       "uz": "SPA, massaj, sauna, hammom",
+       "en": "Spa, massage, sauna, hammam",
+       "paid": true
+      },
+      {
+       "ru": "Теннисный корт (освещение платно), гольф на 9 лунок",
+       "uz": "Tennis korti (yoritish pullik), 9 lunkali golf",
+       "en": "Tennis court (lighting paid), 9-hole golf",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi бесплатно",
+       "uz": "Wi-Fi bepul",
+       "en": "Free Wi-Fi"
+      },
+      {
+       "ru": "Бесплатный трансфер в Наама-Бей (по записи)",
+       "uz": "Naama-Beyga bepul transfer (yozilish orqali)",
+       "en": "Free shuttle to Naama Bay (on booking)"
+      },
+      {
+       "ru": "Обмен валюты, банкомат, хранение багажа, парковка",
+       "uz": "Valyuta ayirboshlash, bankomat, yuk saqlash, avtoturargoh",
+       "en": "Currency exchange, ATM, luggage storage, parking"
+      },
+      {
+       "ru": "Врач, прачечная, салон красоты",
+       "uz": "Shifokor, kir yuvish, go‘zallik saloni",
+       "en": "Doctor, laundry, beauty salon",
+       "paid": true
+      }
+     ]
+    }
    ],
    "rooms": [
-    {"n": "Villa Room", "m2": 25, "max": "2+1", "x": {"ru": "в двухэтажных виллах, 49 номеров", "uz": "ikki qavatli villalarda, 49 xona", "en": "in two-storey villas, 49 rooms"}},
-    {"n": "Comfort Room", "m2": 25, "max": "2+1", "x": {"ru": "главный корпус, 4–7 этаж", "uz": "asosiy bino, 4–7 qavat", "en": "main building, floors 4–7"}},
-    {"n": "Deluxe Sea View", "m2": 30, "max": "2+1", "x": {"ru": "главный корпус, 4–8 этаж, вид на море", "uz": "asosiy bino, 4–8 qavat, dengiz manzarasi", "en": "main building, floors 4–8, sea view"}},
-    {"n": "Superior Deluxe", "m2": 32, "max": "3+1 / 2+3", "x": {"ru": "1–2 этаж, прямой выход к пляжу", "uz": "1–2 qavat, plyajga to‘g‘ridan-to‘g‘ri chiqish", "en": "floors 1–2, direct beach access"}},
-    {"n": "Family Room", "m2": 44, "max": "2+2 / 3+1", "x": {"ru": "две комнаты: спальня и гостиная с диваном", "uz": "ikki xona: yotoqxona va divanli mehmonxona", "en": "two rooms: bedroom and living room with sofa bed"}},
-    {"n": "Panorama Sea View Suite", "m2": 30, "max": "2", "x": {"ru": "угловой, 4–7 этаж, панорамный вид", "uz": "burchak xona, 4–7 qavat, panoramali manzara", "en": "corner suite, floors 4–7, panoramic view"}},
-    {"n": "Suite", "m2": 62, "max": "2+3 / 3+2", "x": {"ru": "спальня и гостиная, ванна и душ", "uz": "yotoqxona va mehmonxona, vanna va dush", "en": "bedroom and living room, bath and shower"}}
+    {
+     "n": "Villa Room",
+     "m2": 25,
+     "max": "2+1",
+     "x": {
+      "ru": "в двухэтажных виллах, 49 номеров",
+      "uz": "ikki qavatli villalarda, 49 xona",
+      "en": "in two-storey villas, 49 rooms"
+     }
+    },
+    {
+     "n": "Comfort Room",
+     "m2": 25,
+     "max": "2+1",
+     "x": {
+      "ru": "главный корпус, 4–7 этаж",
+      "uz": "asosiy bino, 4–7 qavat",
+      "en": "main building, floors 4–7"
+     }
+    },
+    {
+     "n": "Deluxe Sea View",
+     "m2": 30,
+     "max": "2+1",
+     "x": {
+      "ru": "главный корпус, 4–8 этаж, вид на море",
+      "uz": "asosiy bino, 4–8 qavat, dengiz manzarasi",
+      "en": "main building, floors 4–8, sea view"
+     }
+    },
+    {
+     "n": "Superior Deluxe",
+     "m2": 32,
+     "max": "3+1 / 2+3",
+     "x": {
+      "ru": "1–2 этаж, прямой выход к пляжу",
+      "uz": "1–2 qavat, plyajga to‘g‘ridan-to‘g‘ri chiqish",
+      "en": "floors 1–2, direct beach access"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": 44,
+     "max": "2+2 / 3+1",
+     "x": {
+      "ru": "две комнаты: спальня и гостиная с диваном",
+      "uz": "ikki xona: yotoqxona va divanli mehmonxona",
+      "en": "two rooms: bedroom and living room with sofa bed"
+     }
+    },
+    {
+     "n": "Panorama Sea View Suite",
+     "m2": 30,
+     "max": "2",
+     "x": {
+      "ru": "угловой, 4–7 этаж, панорамный вид",
+      "uz": "burchak xona, 4–7 qavat, panoramali manzara",
+      "en": "corner suite, floors 4–7, panoramic view"
+     }
+    },
+    {
+     "n": "Suite",
+     "m2": 62,
+     "max": "2+3 / 3+2",
+     "x": {
+      "ru": "спальня и гостиная, ванна и душ",
+      "uz": "yotoqxona va mehmonxona, vanna va dush",
+      "en": "bedroom and living room, bath and shower"
+     }
+    }
    ],
-   "inroom": {"ru": "Во всех номерах: кондиционер, ТВ, сейф, фен, балкон, Wi-Fi, халаты и тапочки, чай/кофе", "uz": "Barcha xonalarda: konditsioner, TV, seyf, fen, balkon, Wi-Fi, xalat va shippak, choy/qahva", "en": "All rooms: A/C, TV, safe, hairdryer, balcony, Wi-Fi, robes and slippers, tea/coffee"}
+   "inroom": {
+    "ru": "Во всех номерах: кондиционер, ТВ, сейф, фен, балкон, Wi-Fi, халаты и тапочки, чай/кофе",
+    "uz": "Barcha xonalarda: konditsioner, TV, seyf, fen, balkon, Wi-Fi, xalat va shippak, choy/qahva",
+    "en": "All rooms: A/C, TV, safe, hairdryer, balcony, Wi-Fi, robes and slippers, tea/coffee"
+   },
+   "notes": [
+    {
+     "i": "🏖",
+     "w": false,
+     "ru": "Собственный песчаный пляж отеля",
+     "uz": "Mehmonxonaning o‘z qumli plyaji",
+     "en": "Hotel’s own sandy beach"
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "1-я береговая линия",
+     "uz": "1-qirg‘oq chizig‘i",
+     "en": "First beach line"
+    },
+    {
+     "i": "🪸",
+     "w": true,
+     "ru": "Вход в море только с понтона — маленьким детям неудобно",
+     "uz": "Dengizga faqat ponton orqali kirish — kichik bolalarga noqulay",
+     "en": "Sea entry from pontoon only — not ideal for small children"
+    },
+    {
+     "i": "👨‍👩‍👧",
+     "w": false,
+     "ru": "Подходит для семей: детский клуб и подогреваемый детский бассейн",
+     "uz": "Oilalar uchun mos: bolalar klubi va isitiladigan bolalar hovuzi",
+     "en": "Family-friendly: kids club and heated kids’ pool"
+    }
+   ]
   }
  }
 }

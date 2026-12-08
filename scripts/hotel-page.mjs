@@ -7,6 +7,7 @@ const C = { uae: { ru: 'ОАЭ', uz: 'BAA', en: 'UAE' }, egypt: { ru: 'Егип�
 const UI = {
   back: { ru: '← Все туры', uz: '← Barcha turlar', en: '← All tours' },
   key: { ru: 'Главное об отеле', uz: 'Mehmonxona haqida asosiysi', en: 'Key facts' },
+  notes: { ru: 'Важно знать', uz: 'Bilish muhim', en: 'Good to know' },
   about: { ru: 'Об отеле', uz: 'Mehmonxona haqida', en: 'About the hotel' },
   rooms: { ru: 'Типы номеров', uz: 'Xona turlari', en: 'Room types' },
   m2: { ru: 'м²', uz: 'm²', en: 'm²' }, max: { ru: 'макс.', uz: 'maks.', en: 'max' },
@@ -71,6 +72,7 @@ h1{font:400 clamp(30px,4vw,46px)/1.15 var(--serif);margin:26px 0 6px}.stars{colo
 .cols{display:grid;grid-template-columns:1fr 340px;gap:34px;margin:30px 0}
 .keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 26px}.keys div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:14px;font-weight:600}.keys i{font-style:normal;margin-right:6px}
 h2{font:400 26px var(--serif);margin:28px 0 12px}.desc{font-size:16px;line-height:1.7}
+.notes{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:1fr 1fr;gap:8px}.notes li{background:#eef4ef;border-radius:6px;padding:9px 12px;font-size:14px}.notes li.w{background:#fbf0e0;color:#7a4a10;font-weight:600}.notes i{font-style:normal;margin-right:7px}
 .facts{padding-left:18px;color:var(--muted)}.boxes{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 18px}.box h3{margin:0 0 8px;font-size:16px}.box ul{margin:0;padding-left:18px}.box li{margin:3px 0}
 .paid{display:inline-block;background:#f3ead9;color:#8a5414;border-radius:3px;font-size:11px;font-weight:700;padding:0 5px;margin-left:4px}
@@ -84,7 +86,7 @@ aside .card{position:sticky;top:92px;background:#fff;border:1px solid var(--line
 #tours .t b{font-size:18px;white-space:nowrap}#tours .t small{display:block;color:var(--muted)}#tours .t a{white-space:nowrap}
 .note{font-size:12.5px;color:var(--muted);margin:26px 0}footer{border-top:1px solid var(--line);padding:22px 0 90px;font-size:13px;color:var(--muted)}
 @media (max-width:600px){.back{display:none}.nav{gap:8px}.langs a{padding:6px 5px}}
-@media (max-width:900px){.cols{grid-template-columns:1fr}.gal{height:300px}.keys{grid-template-columns:1fr 1fr}.boxes,.rooms{grid-template-columns:1fr}
+@media (max-width:900px){.notes{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.gal{height:300px}.keys{grid-template-columns:1fr 1fr}.boxes,.rooms{grid-template-columns:1fr}
  .gal.g3,.gal.g4,.gal.g5{grid-template-columns:1fr 1fr}.gal a:nth-child(n+4){display:none}
  aside .card{position:static}.mbar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:8px 10px;background:#fffdf8f2;border-top:1px solid var(--line);z-index:30}.mbar .btn{flex:1;margin:0}}
 @media (min-width:901px){.mbar{display:none}}
@@ -100,6 +102,7 @@ ${gal}
 <div class="cols"><div>
 <h2 style="margin-top:0">${t(UI.key, l)}</h2>
 <div class="keys">${(h.key || []).map(k => `<div><i>${esc(k.i || '•')}</i>${esc(t(k, l))}</div>`).join('')}</div>
+${(h.notes || []).length ? `<h2>${t(UI.notes, l)}</h2><ul class="notes">${h.notes.map(x => `<li class="${x.w ? 'w' : ''}"><i>${esc(x.i || (x.w ? '⚠️' : '✓'))}</i>${esc(t(x, l))}</li>`).join('')}</ul>` : ''}
 <h2>${t(UI.about, l)}</h2><p class="desc">${esc(t(h.desc, l))}</p>
 <ul class="facts">${(h.facts || []).map(f => `<li>${esc(t(f, l))}</li>`).join('')}</ul>
 <div class="boxes">${sec}</div>
