@@ -132,6 +132,27 @@
    "dep": "2026-12-13"
   },
   {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Шарджа",
+    "uz": "Sharja",
+    "en": "Sharjah"
+   },
+   "h": "Sheraton Sharjah Beach Resort & Spa 5★",
+   "d": {
+    "ru": "Вылет 13 декабря 2026 · 5 ночей, перелёт, трансфер, страховка, 2 парка Yas Island в подарок; цена для семьи 2+2 (768 $ с человека); двое взрослых — 950 $ с человека",
+    "uz": "Uchish 2026-yil 13-dekabr · 5 kecha, parvoz, transfer, sug‘urta, Yas Island’dagi 2 ta park sovg‘a; narx 2+2 oila uchun (1 kishiga 768 $); ikki katta — 1 kishiga 950 $",
+    "en": "Departure 13 Dec 2026 · 5 nights, flight, transfer, insurance, 2 Yas Island parks as a gift; price for a family of 2+2 (768 $ per person); two adults — 950 $ per person"
+   },
+   "m": "All Inclusive",
+   "p": "3 070 $",
+   "pp": "fam",
+   "dep": "2026-12-13"
+  },
+  {
    "c": "bali",
    "ph": "bali",
    "fb": "bali",
@@ -646,6 +667,31 @@
    "dep": "2026-12-29"
   },
   {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок, Новый год",
+    "uz": "Fukuok, Yangi yil",
+    "en": "Phu Quoc, New Year"
+   },
+   "h": "Wyndham Grand Phu Quoc",
+   "d": {
+    "ru": "29 декабря 2026 – 6 января 2027 · 8 ночей: 3 в Wyndham Grand Phu Quoc + 5 в Wyndham Garden Grandworld, перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — 3 840 $)",
+    "uz": "2026-yil 29-dekabr – 2027-yil 6-yanvar · 8 kecha: 3 kecha Wyndham Grand Phu Quoc + 5 kecha Wyndham Garden Grandworld, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 840 $)",
+    "en": "29 Dec 2026 – 6 Jan 2027 · 8 nights: 3 at Wyndham Grand Phu Quoc + 5 at Wyndham Garden Grandworld, flight, transfer, insurance; price per person in a double room (for two — 3 840 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 920 $",
+   "pp": "pp",
+   "dep": "2026-12-29"
+  },
+  {
    "c": "uae",
    "ph": "rak",
    "fb": "uae",
@@ -688,6 +734,27 @@
     "en": "meals — ask our manager"
    },
    "p": "3 980 $",
+   "pp": "fam",
+   "dep": "2026-12-31"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Parrotel Beach Resort 5★",
+   "d": {
+    "ru": "31 декабря 2026 – 7 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена для семьи 2+2 (1 180 $ с человека)",
+    "uz": "2026-yil 31-dekabr – 2027-yil 7-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 1 180 $)",
+    "en": "31 Dec 2026 – 7 Jan 2027 · 7 nights, flight, transfer, insurance; price for a family of 2+2 (1 180 $ per person)"
+   },
+   "m": "All Inclusive",
+   "p": "4 720 $",
    "pp": "fam",
    "dep": "2026-12-31"
   },
