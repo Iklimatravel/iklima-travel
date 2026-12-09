@@ -4,6 +4,9 @@ name: hotels-fill
 on:
   schedule:
     - cron: '17 1,5,9,13,17,21 * * *'   # 02:17, 06:17, 10:17, 14:17, 18:17, 22:17 по Ташкенту
+  push:   # запуск при изменении кода заполнялки в рабочей ветке (проверка без доступа к Actions API)
+    branches: [gpt-dev]
+    paths: ['.github/workflows/hotels-fill.yml', 'scripts/hotels_fill.py']
   workflow_dispatch:
     inputs:
       per_run:
@@ -34,7 +37,7 @@ jobs:
           git checkout -- index.html
       - name: Опубликовать
         run: |
-          git add hotels.json hotels_queue.json img/hotels
+          git add hotels.json hotels_queue.json hotels_fill_report.json img/hotels
           if git diff --cached --quiet; then echo "Нечего публиковать"; exit 0; fi
           git -c user.name="IKLIMA hotels bot" -c user.email="iklimatravel@gmail.com" commit -m "hotels: автозаполнение $(TZ=Asia/Tashkent date '+%d.%m.%Y %H:%M')"
           for i in 1 2 3; do git pull --rebase origin gpt-dev && git push origin HEAD:gpt-dev && exit 0; sleep 20; done
