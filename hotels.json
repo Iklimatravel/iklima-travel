@@ -3234,6 +3234,707 @@
     "https://www.yoursunlife.com/media/3hskryqa/sb-premium-suite.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=1370&amp;height=1700&amp;rnd=133092661233100000",
     "https://www.yoursunlife.com/media/txtpysd3/sb_restaurants_bbb-1-1400x2100-027824c2-2b9a-4ffa-ac52-6212a79cf123.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=1370&amp;height=1700&amp;rnd=133809853901130000"
    ]
+  },
+  "parrotel-beach-resort": {
+   "name": "Parrotel Beach Resort",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Набк-Бей, Шарм-эль-Шейх",
+    "uz": "Nabq Bay, Sharm-ash-Shayx",
+    "en": "Nabq Bay, Sharm El Sheikh"
+   },
+   "addr": "Nabq Bay, Sharm El Sheikh",
+   "site": "https://www.parrotelresorts.com/",
+   "match": [
+    "parrotel beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/parrotel-beach-resort-1.jpg",
+    "/img/hotels/parrotel-beach-resort-2.jpg",
+    "/img/hotels/parrotel-beach-resort-3.jpg",
+    "/img/hotels/parrotel-beach-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны, бары, тематические буфеты, итальянские блюда и свежие морепродукты",
+     "uz": "Ovqatlanish: restoranlar, barlar, mavzuli bufetlar, italyan taomlari va yangi dengiz mahsulotlari",
+     "en": "Food: restaurants, bars, themed buffets, Italian specialties, and fresh seafood"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: работает детский клуб",
+     "uz": "Bolalar uchun: bolalar klubi mavjud",
+     "en": "For kids: Kids Club available"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны и отдых: плавательный бассейн, фитнес-центр, спа и массаж",
+     "uz": "Basseynlar va dam olish: suzish havzasi, fitnes markazi, spa va massaj",
+     "en": "Pools and leisure: swimming pool, fitness center, spa and massage"
+    },
+    {
+     "i": "💼",
+     "ru": "Услуги: конференц-зал и прачечная",
+     "uz": "Xizmatlar: majlislar zali va kir yuvish xizmati",
+     "en": "Services: meeting room and laundry service"
+    }
+   ],
+   "desc": {
+    "ru": "Parrotel Beach Resort в Шарм-эль-Шейхе отлично подойдет для семейного отдыха и пар. К услугам гостей плавательный бассейн, спа, фитнес-центр и детский клуб. Разнообразить отдых помогут рестораны с итальянскими блюдами, морепродуктами и тематическими буфетами.",
+    "uz": "Sharm-ash-Shayxdagi Parrotel Beach Resort oilaviy dam olish va juftliklar uchun juda mos keladi. Mehmonlar uchun suzish havzasi, spa, fitnes markazi va bolalar klubi mavjud. Italyan taomlari, dengiz mahsulotlari va mavzuli bufetlar taklif etuvchi restoranlar dam olishingizni yanada boyitadi.",
+    "en": "Parrotel Beach Resort in Sharm El Sheikh is well-suited for family holidays and couples. Guests can enjoy a swimming pool, spa, fitness center, and Kids Club. Restaurants offering Italian specialties, seafood, and themed buffets will enhance your stay."
+   },
+   "facts": [],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны",
+       "uz": "Restoranlar",
+       "en": "Restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Бары",
+       "uz": "Barlar",
+       "en": "Bars",
+       "paid": false
+      },
+      {
+       "ru": "Тематические буфеты",
+       "uz": "Mavzuli bufetlar",
+       "en": "Themed buffets",
+       "paid": false
+      },
+      {
+       "ru": "Итальянские блюда",
+       "uz": "Italyan taomlari",
+       "en": "Italian specialties",
+       "paid": false
+      },
+      {
+       "ru": "Свежие морепродукты",
+       "uz": "Yangi dengiz mahsulotlari",
+       "en": "Fresh seafood",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Плавательный бассейн",
+       "uz": "Suzish havzasi",
+       "en": "Swimming Pool",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitnes markazi",
+       "en": "Fitness Center",
+       "paid": false
+      },
+      {
+       "ru": "Спа и массаж",
+       "uz": "Spa va massaj",
+       "en": "Spa & Massage",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Конференц-зал",
+       "uz": "Majlislar zali",
+       "en": "Meeting Room",
+       "paid": true
+      },
+      {
+       "ru": "Прачечная",
+       "uz": "Kir yuvish xizmati",
+       "en": "Laundry Service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "собственный балкон или терраса",
+      "uz": "shaxsiy balkon yoki terrasa",
+      "en": "private balcony or terrace"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "уютная зона отдыха, частный балкон или терраса",
+      "uz": "qulay dam olish zonasi, shaxsiy balkon yoki terrasa",
+      "en": "cozy seating area, private balcony or terrace"
+     }
+    },
+    {
+     "n": "Premium Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "после ремонта, частный балкон или терраса",
+      "uz": "yangilangan, shaxsiy balkon yoki terrasa",
+      "en": "newly renovated, private balcony or terrace"
+     }
+    },
+    {
+     "n": "Superior Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на Красное море и пышные сады",
+      "uz": "Qizil dengiz va yashil bog'larga manzara",
+      "en": "views of the Red Sea and lush gardens"
+     }
+    },
+    {
+     "n": "Marine Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "частный балкон или терраса, вид на Красное море",
+      "uz": "shaxsiy balkon yoki terrasa, Qizil dengizga manzara",
+      "en": "private balcony or terrace, views of the Red Sea"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "отдельная зона отдыха, частный балкон или терраса",
+      "uz": "alohida dam olish zonasi, shaxsiy balkon yoki terrasa",
+      "en": "separate seating area, private balcony or terrace"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-09",
+   "src": [
+    "https://www.parrotelresorts.com/",
+    "https://www.parrotelresorts.com/hotels/parrotel-beach-resort.html",
+    "https://www.parrotelresorts.com/hotels/parrotel-aquapark-resort.html",
+    "https://www.parrotelresorts.com/images/room/1.jpg",
+    "https://www.parrotelresorts.com/images/room/2.jpg",
+    "https://www.parrotelresorts.com/hotels/images/facilities/2.webp",
+    "https://www.parrotelresorts.com/hotels/images/facilities/8.webp"
+   ]
+  },
+  "lux-grand-baie": {
+   "name": "LUX* Grand Baie",
+   "stars": 5,
+   "c": "mauritius",
+   "city": {
+    "ru": "Гранд-Бэй, Маврикий",
+    "uz": "Grand Baie, Mavrikiy",
+    "en": "Grand Baie, Mauritius"
+   },
+   "addr": "Grand Baie, Mauritius",
+   "site": "https://www.luxresorts.com/en/mauritius/hotel/luxgrandbaie",
+   "match": [
+    "lux* grand baie"
+   ],
+   "imgs": [
+    "/img/hotels/lux-grand-baie-1.jpg",
+    "/img/hotels/lux-grand-baie-2.jpg",
+    "/img/hotels/lux-grand-baie-3.jpg",
+    "/img/hotels/lux-grand-baie-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на северном побережье Маврикия у песчаного полумесяца пляжа.",
+     "uz": "Mehmonxona Mavrikiyning shimoliy sohilida, qumli plyaj yaqinida joylashgan.",
+     "en": "The hotel is located on the northern shores of Mauritius near a crescent of sand beach."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание по системе All-Inclusive, а также рестораны с меню A la Carte и халяльными блюдами.",
+     "uz": "All-Inclusive tizimi, shuningdek A la Carte menyusi va halol taomlar mavjud.",
+     "en": "All-Inclusive package, A la Carte menus, and halal options are available."
+    },
+    {
+     "i": "👶",
+     "ru": "Работают современный детский клуб Play и подростковый клуб Studio 17.",
+     "uz": "Zamonaviy Play bolalar klubi va Studio 17 o'smirlar klubi faoliyat yuritadi.",
+     "en": "Play modern kids club and Studio 17 teens' club are available."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "К услугам гостей несколько бассейнов, включая панорамный бассейн и подогреваемые зоны.",
+     "uz": "Mehmonlar uchun bir nechta basseynlar, jumladan cheksizlik basseyni va isitiladigan hududlar mavjud.",
+     "en": "Several pools are available for guests, including an infinity pool and heated pool areas."
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный отель LUX* Grand Baie на Маврикии отлично подходит для пар, семей и гостей с детьми и подростками. К услугам отдыхающих разнообразные рестораны с халяльными опциями, современные детские и подростковые клубы, а также бассейны и спа-комплекс. Пляж является общественным и располагается на первой линии.",
+    "uz": "Mavrikiydagi 5 yulduzli LUX* Grand Baie mehmonxonasi juftliklar, oilalar va bolali mehmonlar uchun juda mos keladi. Mehmonlarga halol variantlarga ega turli restoranlar, zamonaviy bolalar va o'smirlar klublari, shuningdek basseynlar va spa majmuasi taklif etiladi. Plyaj jamoat joyi bo'lib, birinchi liniyada joylashgan.",
+    "en": "The 5-star LUX* Grand Baie hotel in Mauritius is ideal for couples, families, and guests with children and teens. Guests can enjoy various restaurants with halal options, modern kids and teens clubs, pools, and a spa complex. The beach is public and located on the first line."
+   },
+   "facts": [
+    {
+     "i": "⭐",
+     "ru": "Отель 5 звезд",
+     "uz": "5 yulduzli mehmonxona",
+     "en": "5 star hotel"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж общественный.",
+     "uz": "Plyaj jamoat joyi.",
+     "en": "Beach is public."
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "Отель расположен на 1-й береговой линии.",
+     "uz": "Mehmonxona 1-chi qirg'oq chizig'ida joylashgan.",
+     "en": "The hotel is located on the 1st coastline."
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Имеются подогреваемый бассейн на вилле и подогреваемый бассейн в гидротермальной бане.",
+     "uz": "Villardagi va gidrotermal hammomdagi basseynlar isitiladi.",
+     "en": "Heated villa pool and heated pool in hydrothermal bath journey are available."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Есть детский клуб Play и клуб Studio 17 для подростков от 12 до 17 лет.",
+     "uz": "Play bolalar klubi va 12-17 yoshli o'smirlar uchun Studio 17 klubi mavjud.",
+     "en": "Play kids club and Studio 17 for teens ages 12 to 17 are available."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель семейный, подходит для гостей с детьми.",
+     "uz": "Mehmonxona oilaviy, bolali mehmonlar uchun mos.",
+     "en": "Family friendly hotel."
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "В ресторанах доступны халяльные блюда.",
+     "uz": "Restoranlarda halol taomlar mavjud.",
+     "en": "Halal options are available across our restaurants."
+    },
+    {
+     "i": "💳",
+     "w": false,
+     "ru": "Скрытые сборы отсутствуют.",
+     "uz": "Yashirin to'lovlar yo'q.",
+     "en": "No Hidden Fees."
+    },
+    {
+     "i": "⏰",
+     "w": false,
+     "ru": "Заезд с 14:00, выезд до 11:00.",
+     "uz": "Ro'yxatdan o'tish soat 14:00 dan, chiqish soat 11:00 gacha.",
+     "en": "Check-in from 2:00 PM, Check-out at 11:00 AM."
+    },
+    {
+     "i": "❌",
+     "w": true,
+     "ru": "Бесплатная отмена возможна не позднее чем за 14 дней до заезда; при более поздней отмене или незаезде взимается 100% стоимости.",
+     "uz": "Kelishidan 14 kun oldin bepul bekor qilish mumkin; kechroq bekor qilinsa yoki kelmasa 100% to'lov olinadi.",
+     "en": "Free cancellation up to 14 days prior to arrival; thereafter 100% charged; No-Show 100% charged."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж на северном побережье Маврикия",
+       "uz": "Mavrikiy shimoliy sohilidagi plyaj",
+       "en": "Beach on the northern shores of Mauritius",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан и пляжный клуб Beach Rouge",
+       "uz": "Beach Rouge restorani va plyaj klubi",
+       "en": "Beach Rouge main restaurant & beach club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Пакет All-Inclusive",
+       "uz": "All-Inclusive paketi",
+       "en": "All-Inclusive package",
+       "paid": true
+      },
+      {
+       "ru": "Меню A la Carte",
+       "uz": "A la Carte menyusi",
+       "en": "A la Carte menus",
+       "paid": true
+      },
+      {
+       "ru": "Специализированный японский ресторан AI KISU",
+       "uz": "AI KISU maxsus yapon restorani",
+       "en": "AI KISU Specialty Restaurant & Bar",
+       "paid": true
+      },
+      {
+       "ru": "Халяльные блюда во всех ресторанах",
+       "uz": "Barcha restoranlarda halol taomlar",
+       "en": "Halal options across restaurants",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Play",
+       "uz": "Play bolalar klubi",
+       "en": "Play kids club",
+       "paid": false
+      },
+      {
+       "ru": "Подростковый клуб Studio 17 для возрастов от 12 до 17 лет",
+       "uz": "12 dan 17 yoshgacha bo'lgan o'smirlar uchun Studio 17 klubi",
+       "en": "Studio 17 for teenagers ages 12 to 17",
+       "paid": false
+      },
+      {
+       "ru": "Спа для детей",
+       "uz": "Bolalar uchun spa vaqti",
+       "en": "Spa time for kids",
+       "paid": true
+      },
+      {
+       "ru": "Детское меню",
+       "uz": "Bolalar menyusi",
+       "en": "Kids' menus 2.0",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Инфинити-бассейн на крыше у бара Bisou",
+       "uz": "Bisou tomidagi infiniti basseyni",
+       "en": "Infinity pool at Bisou Rooftop Bar",
+       "paid": false
+      },
+      {
+       "ru": "Подогреваемый бассейн на вилле",
+       "uz": "Villardagi isitiladigan basseyn",
+       "en": "Heated villa pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр LUX* ME",
+       "uz": "LUX* ME spa markazi",
+       "en": "LUX* ME Spa",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатная отмена бронирования",
+       "uz": "Bepul bronni bekor qilish",
+       "en": "Free Cancellation",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "LUX * Junior Suites",
+     "m2": 65,
+     "max": "2 adults & 1 child",
+     "x": {
+      "ru": "Одна спальня, меблированный балкон или терраса, душ с хромотерапией",
+      "uz": "Bir yotoq xonasi, jihozlangan balkon yoki terras, xromatoterapiya dushi",
+      "en": "One bedroom, furnished balcony or terrace, chromotherapy shower"
+     }
+    },
+    {
+     "n": "LUX * Pool Residences",
+     "m2": 180,
+     "max": "4 adults & 2 teens",
+     "x": {
+      "ru": "Две спальни с ванной комнатой, частный подогреваемый бассейн, мини-кухня",
+      "uz": "Ikki yotoq xonasi, shaxsiy isitiladigan basseyn, kichik oshxona",
+      "en": "Two en-suite bedrooms, heated private pool, kitchenette"
+     }
+    },
+    {
+     "n": "LUX * Pool Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла с подогреваемым бассейном",
+      "uz": "Isitiladigan basseynli villa",
+      "en": "Villa with heated pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-09",
+   "src": [
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandbaie",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandbaie/suites-villas",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandbaie/restaurants-bars",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandbaie/wellness-fitness",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandbaie/family",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandbaie/gallery",
+    "https://www.luxresorts.com/media/w4jmrsni/lgb_rooms_banner1.jpg",
+    "https://www.luxresorts.com/media/vglmkejo/lgb_restaurants_banner1.jpg",
+    "https://www.luxresorts.com/media/mxnaza2d/lgb_restaurants_banner2.jpg?width=1920&amp;height=1080&amp;v=1dbcb442c355930",
+    "https://www.luxresorts.com/media/iopbpobf/luxgrandbaie_wellness-fitness_10.jpg?width=1920&amp;height=1080&amp;v=1dbcb44f9ba1c60"
+   ]
+  },
+  "rixos-sungate": {
+   "name": "Rixos Sungate",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Кемер, Анталья, Турция",
+    "uz": "Kemer, Antaliya, Turkiya",
+    "en": "Kemer, Antalya, Turkey"
+   },
+   "addr": "Kemer, Antalya, Turkey",
+   "site": "https://www.rixos.com/hotel-resort/rixos-sungate-land-legends-access",
+   "match": [
+    "rixos sungate"
+   ],
+   "imgs": [
+    "/img/hotels/rixos-sungate-1.jpg",
+    "/img/hotels/rixos-sungate-2.jpg",
+    "/img/hotels/rixos-sungate-3.jpg",
+    "/img/hotels/rixos-sungate-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Концепция «все включено», рестораны и изысканная кухня",
+     "uz": "Barchasi kiritilgan konsepsiyasi, restoranlar va nozik taomlar",
+     "en": "All-inclusive concept, restaurants and refined culinary experiences"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Rixy и два аквапарка, включая детский",
+     "uz": "Rixy bolalar klubi va ikkita akvapark, jumladan bolalar uchun",
+     "en": "Rixy Kids Club and two aquaparks, including one dedicated to children"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Шесть бассейнов на территории",
+     "uz": "Hududda oltita suzish havzasi",
+     "en": "Six swimming pools on site"
+    },
+    {
+     "i": "🎾",
+     "ru": "Спа-центр, фитнес, теннисные корты, боулинг и кинотеатр",
+     "uz": "Spa-markaz, fitness, tennis kortlari, bouling va kinoteatr",
+     "en": "Spa centre, fitness, tennis courts, bowling alley and cinema"
+    }
+   ],
+   "desc": {
+    "ru": "Rixos Sungate — отличный выбор для гостей всех возрастов, пар и семейного отдыха. Отель предлагает богатую концепцию питания, два аквапарка и множество развлечений. Гостей ждут спа-центр, кинотеатр, боулинг и спортивные площадки. Прекрасные условия для активного и комфортного отдыха.",
+    "uz": "Rixos Sungate barcha yoshdagi mehmonlar, juftliklar va oilaviy hordiq uchun ajoyib tanlovdir. Mehmonxona boy ovqatlanish konsepsiyasi, ikkita akvapark va ko'plab ko'ngilochar maskanlarni taklif etadi. Mehmonlarni spa-markaz, kinoteatr, bouling va sport maydonchalari kutmoqda.",
+    "en": "Rixos Sungate is a great choice for guests of all ages, couples and family holidays. The hotel offers a rich dining concept, two aquaparks and plenty of entertainment. Guests will enjoy the spa centre, cinema, bowling alley and sports facilities."
+   },
+   "facts": [],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепция все включено",
+       "uz": "Barchasi kiritilgan konsepsiyasi",
+       "en": "All-inclusive concept",
+       "paid": false
+      },
+      {
+       "ru": "Гастрономия и изысканные кулинарные предложения",
+       "uz": "Gastronomiya va sara tansiq taomlar",
+       "en": "Gastronomy and refined culinary experiences",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Rixy",
+       "uz": "Rixy bolalar klubi",
+       "en": "Rixy Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Детский аквапарк",
+       "uz": "Bolalar akvaparki",
+       "en": "Aquapark dedicated to children",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Havzalar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Шесть плавательных бассейнов",
+       "uz": "Oltita suzish havzasi",
+       "en": "Six swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Два аквапарка",
+       "uz": "Ikkita akvapark",
+       "en": "Two aquaparks",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Anjana Spa",
+       "uz": "Anjana Spa markazi",
+       "en": "Anjana Spa",
+       "paid": false
+      },
+      {
+       "ru": "Кинотеатр",
+       "uz": "Kinoteatr",
+       "en": "Cinema",
+       "paid": false
+      },
+      {
+       "ru": "Боулинг",
+       "uz": "Bouling",
+       "en": "Bowling alley",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness-markaz",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Теннисные корты",
+       "uz": "Tennis kortlari",
+       "en": "Tennis courts",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-09",
+   "src": [
+    "https://www.rixos.com/hotel-resort/rixos-sungate-land-legends-access",
+    "https://www.rixos.com/sites/default/files/2025-08/Rixos_Sungate_General_View_1-min_2.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/RPTekirova_General_2025_4_0_0.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/Rixos%20Downtown%20Antalya_General%20View_2023.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/Belek2.jpg?twic=v1/focus=auto/cover=4:3/resize=175"
+   ]
   }
  },
  "skip": {
@@ -3258,6 +3959,11 @@
   "victoria beachcomber resort & spa": "2026-12-09",
   "rehana royal beach resort": "2026-12-09",
   "lapita, dubai parks and resorts, autograph collection": "2026-12-09",
-  "lux* le morne": "2026-12-09"
+  "lux* le morne": "2026-12-09",
+  "sheraton sharjah beach resort & spa": "2026-12-09",
+  "trou aux biches beachcomber golf resort & spa": "2026-12-09",
+  "dinarobin beachcomber golf resort & spa": "2026-12-09",
+  "экскурсионный тур «великолепный век», отели 4–": "2026-12-09",
+  "экскурсионный тур, отели 4–": "2026-12-09"
  }
 }
