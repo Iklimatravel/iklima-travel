@@ -82,6 +82,31 @@
    "dep": "2026-12-12"
   },
   {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-ash-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Rehana Royal Beach Resort 5★",
+   "d": {
+    "ru": "12–19 декабря 2026 · 7 ночей; цена при 2-местном размещении (за двоих — 1 437 $)",
+    "uz": "2026-yil 12–19-dekabr · 7 kecha; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 437 $)",
+    "en": "12–19 Dec 2026 · 7 nights; price per person in a double room (for two — 1 437 $)"
+   },
+   "m": {
+    "ru": "Ultra All Inclusive",
+    "uz": "Ultra All Inclusive",
+    "en": "Ultra All Inclusive"
+   },
+   "p": "719 $",
+   "pp": "pp",
+   "dep": "2026-12-12"
+  },
+  {
    "c": "uae",
    "ph": "uae",
    "fb": "uae",
@@ -505,6 +530,31 @@
    "fb": "uae",
    "hot": 1,
    "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Elite Byblos Hotel Mall of the Emirates 5★",
+   "d": {
+    "ru": "Вылет 23 декабря 2026 · 5 ночей, 2 парка Абу-Даби в подарок; цена при 2-местном размещении (за двоих — 1 230 $)",
+    "uz": "Uchish 2026-yil 23-dekabr · 5 kecha, Abu-Dabidagi 2 ta park sovg‘a; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 230 $)",
+    "en": "Departure 23 Dec 2026 · 5 nights, 2 Abu Dhabi parks as a gift; price per person in a double room (for two — 1 230 $)"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "615 $",
+   "pp": "pp",
+   "dep": "2026-12-23"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
     "ru": "Дубай, Новый год",
     "uz": "Dubay, Yangi yil",
     "en": "Dubai, New Year"
@@ -544,6 +594,31 @@
    "p": "1 528 $",
    "pp": "pp",
    "dep": "2026-12-26"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Новый год",
+    "uz": "Dubay, Yangi yil",
+    "en": "Dubai, New Year"
+   },
+   "h": "Lapita, Dubai Parks and Resorts, Autograph Collection 5★",
+   "d": {
+    "ru": "Вылет 28 декабря 2026 · 5 ночей, новогодний гала-ужин, парки Motiongate, LEGOLAND Water Park, Real Madrid World; цена для семьи 2+2 (1 395 $ с человека)",
+    "uz": "Uchish 2026-yil 28-dekabr · 5 kecha, Yangi yil gala-kechasi, Motiongate, LEGOLAND Water Park, Real Madrid World parklari; narx 2+2 oila uchun (1 kishiga 1 395 $)",
+    "en": "Departure 28 Dec 2026 · 5 nights, New Year gala dinner, Motiongate, LEGOLAND Water Park, Real Madrid World parks; price for a family of 2+2 (1 395 $ per person)"
+   },
+   "m": {
+    "ru": "завтраки и ужины",
+    "uz": "nonushta va kechki ovqat",
+    "en": "breakfast and dinner"
+   },
+   "p": "5 580 $",
+   "pp": "fam",
+   "dep": "2026-12-28"
   },
   {
    "c": "azer",
