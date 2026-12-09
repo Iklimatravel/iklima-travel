@@ -1631,6 +1631,460 @@
     "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2026/11/marsa26-pool-palms.jpg",
     "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2024/07/reception-4.jpg"
    ]
+  },
+  "stella-di-mare-dubai-marina-hotel": {
+   "name": "Stella Di Mare Dubai Marina Hotel",
+   "stars": 5,
+   "c": "uae",
+   "city": {
+    "ru": "Дубай Марина, Дубай, ОАЭ",
+    "uz": "Dubai Marina, Dubay, BAO",
+    "en": "Dubai Marina, Dubai, UAE"
+   },
+   "addr": "Dubai Marina, Dubai, UAE",
+   "site": "https://stelladimare.com/dubai-marina-hotel/",
+   "match": [
+    "stella di mare dubai marina",
+    "stella di mare dubai marina hotel"
+   ],
+   "imgs": [
+    "/img/hotels/stella-di-mare-dubai-marina-hotel-1.jpg",
+    "/img/hotels/stella-di-mare-dubai-marina-hotel-2.jpg",
+    "/img/hotels/stella-di-mare-dubai-marina-hotel-3.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: общественный JBR Beach в 10 минутах ходьбы (500 метров).",
+     "uz": "Boshqa plyaj: 10 daqiqalik piyoda yo'l (500 metr) masofada joylashgan jamoat JBR Beach.",
+     "en": "Beach: public JBR Beach is a 10-minute walk (500 meters) away."
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до международного аэропорта Дубая — 35 км.",
+     "uz": "Dubay xalqaro aeroportigacha bo'lgan masofa — 35 km.",
+     "en": "Distance to Dubai International Airport is 35 km."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: международный шведский стол, рестораны японской кухни и бары.",
+     "uz": "Ovqatlanish: xalqaro shved stoli, yapon oshxonasi restoranlari va barlar.",
+     "en": "Dining: international buffet, Japanese restaurants, and bars."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский бассейн и услуги няни по запросу.",
+     "uz": "Bolalar uchun: bolalar basseyn va so'rov bo'yicha enaga xizmatlari.",
+     "en": "For children: children's pool and babysitting services upon request."
+    }
+   ],
+   "desc": {
+    "ru": "Отель Stella Di Mare Dubai Marina Hotel 5* отлично подходит для семейного отдыха, пар и деловых поездок. К услугам гостей бассейн с терморегуляцией, спа-центр, несколько ресторанов и баров. Пляж JBR находится в 500 метрах от отеля, а станция метро DMCC расположена всего в полукилометре. Обратите внимание, что пляж является общественным, а отель расположен в городской черте.",
+    "uz": "Stella Di Mare Dubai Marina Hotel 5* mehmonxonasi oilaviy hordiq, juftliklar va ishbilarmonlik safarlari uchun juda mos keladi. Mehmonlar ixtiyorida harorati boshqariladigan basseyn, spa-markaz, bir nechta restoran va barlar mavjud. JBR plyaji mehmonxonadan 500 metr masofada, DMCC metro bekati esa atigi yarim kilometr uzoqlikda joylashgan. Shuni yodda tutingki, plyaj jamoat joyi hisoblanadi va mehmonxona shahar hududida joylashgan.",
+    "en": "Stella Di Mare Dubai Marina Hotel 5* is great for family holidays, couples, and business trips. Guests have access to a temperature-controlled swimming pool, a spa center, several restaurants, and bars. JBR Beach is 500 meters from the hotel, and the DMCC metro station is just half a kilometer away. Please note that the beach is public and the hotel is located in an urban area."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж общественный (JBR Public Beach), расстояние до моря 500 метров (10 минут пешком).",
+     "uz": "Jamoat plyaji (JBR Public Beach), dengizgacha masofa 500 metr (piyoda 10 daqiqa).",
+     "en": "Public beach (JBR Public Beach), distance to the sea 500 meters (10 minutes on foot)."
+    },
+    {
+     "i": "🏙️",
+     "w": true,
+     "ru": "Береговая линия: городской отель.",
+     "uz": "Qirg'oq chizig'i: shahar mehmonxonasi.",
+     "en": "Coastline: city hotel."
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": false,
+     "ru": "Открытый бассейн с системой контроля температуры воды.",
+     "uz": "Suv haroratini nazorat qilish tizimiga ega ochiq hovuz.",
+     "en": "Outdoor swimming pool with water temperature control system."
+    },
+    {
+     "i": "🚇",
+     "w": false,
+     "ru": "Метро рядом: станция DMCC Metro Station в 0.5 км.",
+     "uz": "Yaqin atrofdagi metro: DMCC Metro bekati 0.5 km masofada.",
+     "en": "Nearby metro: DMCC Metro Station 0.5 km away."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории.",
+     "uz": "Hududda bepul Wi-Fi.",
+     "en": "Free Wi-Fi on site."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Подходит для семейного отдыха и пар.",
+     "uz": "Oila va juftliklar uchun mos keladi.",
+     "en": "Suitable for families and couples."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Доступ к общественному пляжу JBR Public Beach",
+       "uz": "Jamoat JBR Public Beach ga kirish imkoniyati",
+       "en": "Access to the public JBR Public Beach",
+       "paid": false
+      },
+      {
+       "ru": "10 минут пешком до пляжа JBR Beach",
+       "uz": "JBR Beach plyajigacha 10 daqiqa piyoda",
+       "en": "10 minutes walk to JBR Beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Международный шведский стол",
+       "uz": "Xalqaro shved stoli",
+       "en": "International buffet",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан La Fontana (международный шведский стол, кулинарные шоу, десерты, тематические ужины)",
+       "uz": "La Fontana restorani (xalqaro shved stoli, oshpazlik shoulari, shirinliklar, mavzuli kechki ovqatlar)",
+       "en": "La Fontana Restaurant (international buffet, cooking shows, desserts, themed dinners)",
+       "paid": false
+      },
+      {
+       "ru": "Японский ресторан HISAYA (суши, рамен, темпура, сябу-сябу, сукияки, говядина Wagyu)",
+       "uz": "HISAYA yapon restorani (sushi, ramen, tempura, shabu-shabu, sukiyaki, Wagyu mol go'shti)",
+       "en": "HISAYA Japanese Restaurant (sushi, ramen, tempura, shabu-shabu, sukiyaki, Wagyu beef)",
+       "paid": false
+      },
+      {
+       "ru": "Лобби-лаундж Orphic (закуски, коктейли)",
+       "uz": "Orphic lobbi-loundji (gazaklar, kokteyllar)",
+       "en": "Orphic Lobby Lounge (snacks, cocktails)",
+       "paid": true
+      },
+      {
+       "ru": "La Veranda (тропическая атмосфера, фирменный кальян)",
+       "uz": "La Veranda (tropik muhit, firma qahvaxonasi / nargila)",
+       "en": "La Veranda (tropical atmosphere, signature shisha)",
+       "paid": true
+      },
+      {
+       "ru": "Бар у бассейна (напитки, закуски, соки, коктейли)",
+       "uz": "Basseyn bo'yidagi bar (ichimliklar, gazaklar, sharbatlar, kokteyllar)",
+       "en": "Pool bar (drinks, snacks, juices, cocktails)",
+       "paid": true
+      },
+      {
+       "ru": "Бар на крыше Headlines Bar (выступления музыкантов)",
+       "uz": "Tomdagi Headlines Bar (musiqachilarning chiqishlari)",
+       "en": "Headlines Bar rooftop bar (live music performances)",
+       "paid": true
+      },
+      {
+       "ru": "Обслуживание номеров (In-Room Dining)",
+       "uz": "Xonaga buyurtma berish (In-Room Dining)",
+       "en": "In-Room Dining",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан 70’s (классические блюда, международное меню, коктейли)",
+       "uz": "70’s restorani (klassik taomlar, xalqaro menyu, kokteyllar)",
+       "en": "70’s Restaurant (classic dishes, international menu, cocktails)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Услуги няни (по запросу)",
+       "uz": "Enaga xizmatlari (so'rov bo'yicha)",
+       "en": "Babysitting services (upon request)",
+       "paid": true
+      },
+      {
+       "ru": "Детский плавательный бассейн",
+       "uz": "Bolalar suzish havzasi",
+       "en": "Children's swimming pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and relaxation"
+     },
+     "items": [
+      {
+       "ru": "Открытый бассейн с контролем температуры",
+       "uz": "Haroratni nazorat qiluvchi ochiq basseyn",
+       "en": "Temperature-controlled outdoor swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Оздоровительный клуб и спа",
+       "uz": "Sog'lomlashtirish klubi va spa",
+       "en": "Health club and spa",
+       "paid": true
+      },
+      {
+       "ru": "Джакузи",
+       "uz": "Jakuzi",
+       "en": "Jacuzzi",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-студия / тренажерный зал",
+       "uz": "Fidnes-studiya / trenajyor zali",
+       "en": "Fitness studio / gym",
+       "paid": false
+      },
+      {
+       "ru": "Вечерние развлекательные программы",
+       "uz": "Kechki ko'ngilochar dasturlar",
+       "en": "Evening entertainment programs",
+       "paid": false
+      },
+      {
+       "ru": "Раздельные сауны, парные и джакузи для мужчин и женщин",
+       "uz": "Erkaklar va ayollar uchun alohida saunalar, bug' xonalari va jakuzi",
+       "en": "Separate saunas, steam rooms, and jacuzzis for men and women",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная частная парковка",
+       "uz": "Bepul xususiy avtoturargoh",
+       "en": "Free private parking",
+       "paid": false
+      },
+      {
+       "ru": "Услуги лимузина",
+       "uz": "Limuzin xizmatlari",
+       "en": "Limousine services",
+       "paid": true
+      },
+      {
+       "ru": "Зарядная станция для электромобилей",
+       "uz": "Elektr avtomobillar uchun quvvatlantirish stansiyasi",
+       "en": "Electric vehicle charging station",
+       "paid": true
+      },
+      {
+       "ru": "Услуги валет-парковки",
+       "uz": "Valet-parkovka xizmatlari",
+       "en": "Valet parking services",
+       "paid": false
+      },
+      {
+       "ru": "Встреча и помощь в аэропорту",
+       "uz": "Aeroportda kutib olish va yordam berish",
+       "en": "Airport meet and assist",
+       "paid": true
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "Kechayu kunduz xonalarga xizmat ko'rsatish",
+       "en": "24-hour room service",
+       "paid": true
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "Kechayu kunduz ishlaydigan qabulxona",
+       "en": "24-hour front desk",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточный консьерж-сервис",
+       "uz": "Kechayu kunduz konsyerj xizmati",
+       "en": "24-hour concierge service",
+       "paid": false
+      },
+      {
+       "ru": "Информация об авиабилетах и бронирование",
+       "uz": "Aviachiptalar haqida ma'lumot va bron qilish",
+       "en": "Airline ticketing information and booking",
+       "paid": true
+      },
+      {
+       "ru": "Обмен валюты",
+       "uz": "Valyuta ayirboshlash",
+       "en": "Currency exchange",
+       "paid": false
+      },
+      {
+       "ru": "Экскурсионное бюро",
+       "uz": "Ekskursiya byurosi",
+       "en": "Tour desk",
+       "paid": true
+      },
+      {
+       "ru": "Сувенирный магазин",
+       "uz": "Suvenir do'koni",
+       "en": "Souvenir shop",
+       "paid": true
+      },
+      {
+       "ru": "Служба работы с гостями",
+       "uz": "Mehmonlar bilan ishlash xizmati",
+       "en": "Guest relations service",
+       "paid": false
+      },
+      {
+       "ru": "Услуги флориста (оформление цветами)",
+       "uz": "Gullar bilan bezatish xizmati (florist xizmatlari)",
+       "en": "Florist services (flower arrangement)",
+       "paid": true
+      },
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes-markaz",
+       "en": "Business center",
+       "paid": true
+      },
+      {
+       "ru": "Многоязычный персонал",
+       "uz": "Ko'p tilli xodimlar",
+       "en": "Multilingual staff",
+       "paid": false
+      },
+      {
+       "ru": "Служба техподдержки",
+       "uz": "Texnik yordam xizmati",
+       "en": "Technical support service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": 40,
+     "max": "3",
+     "x": {
+      "ru": "Вид на город, 1 двуспальная или 2 односпальные кровати",
+      "uz": "Shahar manzarasi, 1 ta ikki kishilik yoki 2 ta bir kishilik yotoq",
+      "en": "City view, 1 double or 2 twin beds"
+     }
+    },
+    {
+     "n": "Deluxe Room Marina View",
+     "m2": 40,
+     "max": "3",
+     "x": {
+      "ru": "Вид на Марину, 1 двуспальная или 2 односпальные кровати",
+      "uz": "Marina manzarasi, 1 ta ikki kishilik yoki 2 ta bir kishilik yotoq",
+      "en": "Marina view, 1 double or 2 twin beds"
+     }
+    },
+    {
+     "n": "Stella Room",
+     "m2": 45,
+     "max": "3",
+     "x": {
+      "ru": "Вид на город, 1 двуспальная кровать",
+      "uz": "Shahar manzarasi, 1 ta ikki kishilik yotoq",
+      "en": "City view, 1 double bed"
+     }
+    },
+    {
+     "n": "Deluxe Suite",
+     "m2": 85,
+     "max": "4",
+     "x": {
+      "ru": "Вид на город, 1 двуспальная кровать",
+      "uz": "Shahar manzarasi, 1 ta ikki kishilik yotoq",
+      "en": "City view, 1 double bed"
+     }
+    },
+    {
+     "n": "Deluxe Suite Marina View",
+     "m2": 85,
+     "max": "4",
+     "x": {
+      "ru": "Вид на Марину, 1 двуспальная кровать",
+      "uz": "Marina manzarasi, 1 ta ikki kishilik yotoq",
+      "en": "Marina view, 1 double bed"
+     }
+    },
+    {
+     "n": "Stella Grand Suite",
+     "m2": 168,
+     "max": "6",
+     "x": {
+      "ru": "Вид на город, 1 двуспальная кровать, комната для дворецкого",
+      "uz": "Shahar manzarasi, 1 ta ikki kishilik yotoq, butler xonasi",
+      "en": "City view, 1 double bed, butler room"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": 110,
+     "max": "4",
+     "x": {
+      "ru": "Вид на город, двуспальная и односпальные кровати",
+      "uz": "Shahar manzarasi, ikki kishilik va bir kishilik yotoqlar",
+      "en": "City view, double and single beds"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-09",
+   "src": [
+    "https://stelladimare.com/dubai-marina-hotel/",
+    "https://stelladimare.com/dubai-marina-hotel/rooms-suites/",
+    "https://stelladimare.com/dubai-marina-hotel/dining/",
+    "https://stelladimare.com/dubai-marina-hotel/facilities-services/",
+    "https://stelladimare.com/dubai-marina-hotel/facilities-services/spa-sports/",
+    "https://stelladimare.com/dubai-marina-hotel/facilities-services/meetings-events/",
+    "https://stelladimare.com/wp-content/uploads/2022/02/Stella_Di_Mare_Dubai_Marina_Pool.jpg",
+    "https://stelladimare.com/wp-content/uploads/2022/02/Stella_Di_Mare_Dubai_Marina_Executive_Suite-1.jpg",
+    "https://stelladimare.com/wp-content/uploads/2022/02/Stella_Di_Mare_Dubai_Marina_Deluxe_uite_City_View_Room.jpg"
+   ]
   }
  },
  "skip": {
@@ -1640,6 +2094,13 @@
   "md hotel": "2026-12-08",
   "holiday inn resort nusa dua": "2026-12-08",
   "gashalti health hotel": "2026-12-08",
-  "cinnamon velifushi maldives": "2026-12-08"
+  "cinnamon velifushi maldives": "2026-12-08",
+  "baron resort sharm el sheikh": "2026-12-09",
+  "rixos radamis": "2026-12-09",
+  "sunrise remal resort": "2026-12-09",
+  "sunrise remal beach resort": "2026-12-09",
+  "fujairah rotana resort & spa": "2026-12-09",
+  "crowne plaza dubai deira": "2026-12-09",
+  "avani ibn battuta dubai": "2026-12-09"
  }
 }

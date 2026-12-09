@@ -1,22 +1,28 @@
 {
- "time": "2026-12-08 22:36 UTC",
+ "time": "2026-12-09 07:58 UTC",
  "model": "gemini-3.5-flash-lite",
  "todo": [
-  "Furaveri Maldives 5★",
-  "Cinnamon Velifushi Maldives 5★",
-  "Cleopatra Luxury Resort 5★",
   "Baron Resort Sharm El Sheikh 5★",
   "Rixos Radamis 5★",
   "Stella Di Mare Dubai Marina 5★",
   "Sunrise Remal Resort 4★",
-  "Sunrise Remal Beach Resort 5★"
+  "Sunrise Remal Beach Resort 5★",
+  "Fujairah Rotana Resort & Spa 5★",
+  "Crowne Plaza Dubai Deira 5★",
+  "Avani Ibn Battuta Dubai 4★"
  ],
- "added": 2,
+ "added": 1,
  "report": [
-  "✅ Furaveri Maldives → /hotels/furaveri-maldives/ (фото: 4)",
-  "⚠️ Cinnamon Velifushi Maldives: официальный сайт не найден",
-  "✅ Cleopatra Luxury Resort Sharm El Sheikh → /hotels/cleopatra-luxury-resort-sharm-el-sheikh/ (фото: 4)",
-  "⏱ лимит времени запуска (9 мин) — остальные в следующий раз"
+  "⚠️ Baron Resort Sharm El Sheikh: ни официального сайта, ни страницы туроператора не найдено",
+  "ℹ️ Rixos Radamis: оценка Booking не найдена — будет проверена позже",
+  "⚠️ Rixos Radamis: проверка не пройдена: key, sections",
+  "ℹ️ Stella Di Mare Dubai Marina: оценка Booking не найдена — будет проверена позже",
+  "✅ Stella Di Mare Dubai Marina Hotel → /hotels/stella-di-mare-dubai-marina-hotel/ (фото: 3)",
+  "⚠️ Sunrise Remal Resort: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Sunrise Remal Beach Resort: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Fujairah Rotana Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Crowne Plaza Dubai Deira: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Avani Ibn Battuta Dubai: ни официального сайта, ни страницы туроператора не найдено"
  ],
  "errors": []
 }
