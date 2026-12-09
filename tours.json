@@ -1,7 +1,31 @@
 {
- "updated": "08.12.2026",
+ "updated": "09.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
+  {
+   "c": "bali",
+   "ph": "bali",
+   "fb": "bali",
+   "hot": 1,
+   "r": {
+    "ru": "Бали + Куала-Лумпур",
+    "uz": "Bali + Kuala-Lumpur",
+    "en": "Bali + Kuala Lumpur"
+   },
+   "h": "Fourteen Roses Beach 3★ + Oasia Suites KL 4★",
+   "d": {
+    "ru": "17–25 января 2027 · 7 ночей, с перелётом",
+    "uz": "2027-yil 17–25-yanvar · 7 kecha, parvoz bilan",
+    "en": "17–25 Jan 2027 · 7 nights, flight incl."
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 600 $",
+   "pp": "pp"
+  },
   {
    "c": "egypt",
    "ph": "egypt",
