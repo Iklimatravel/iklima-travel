@@ -2933,6 +2933,307 @@
     "https://www.yoursunlife.com/media/ic4fm00v/la_pirogue_pool_16.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=1280&amp;height=880&amp;rnd=133059866715030000",
     "https://www.yoursunlife.com/media/nhgfgsug/la_pirogue_rooms_premium_garden_bungalow_1.jpg?center=0.56786402005029646,0.46111806899692587&amp;mode=crop&amp;quality=70&amp;width=1200&amp;height=1200&amp;rnd=133096255264270000"
    ]
+  },
+  "sugar-beach-mauritius": {
+   "name": "Sugar Beach Mauritius",
+   "stars": 5,
+   "c": "mauritius",
+   "city": {
+    "ru": "Флик-ан-Флак, Маврикий",
+    "uz": "Flik-an-Flak, Mavrikiy",
+    "en": "Flic en Flac, Mauritius"
+   },
+   "addr": "Flic en Flac, Mauritius",
+   "site": "https://www.yoursunlife.com/sugarbeachmauritius/",
+   "match": [
+    "sugar beach mauritius"
+   ],
+   "imgs": [
+    "/img/hotels/sugar-beach-mauritius-1.jpg",
+    "/img/hotels/sugar-beach-mauritius-2.jpg",
+    "/img/hotels/sugar-beach-mauritius-3.jpg",
+    "/img/hotels/sugar-beach-mauritius-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж с белым песком длиной 1.5 км",
+     "uz": "Uzunligi 1.5 km bo'lgan oq qumli plyaj",
+     "en": "1.5 km long white sand beach"
+    },
+    {
+     "i": "🍽️",
+     "ru": "7 ресторанов и баров, чайный салон",
+     "uz": "7 ta restoran va bar, choy xonasi",
+     "en": "7 restaurants and bars, tea lounge"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский и подростковый клубы, бассейн для детей",
+     "uz": "Bolalar va o'smirlar klublari, bolalar uchun basseyn",
+     "en": "Kids and teen club, children's swimming pool"
+    },
+    {
+     "i": "🏊",
+     "ru": "2 бассейна, включая зону релакса",
+     "uz": "2 ta basseyn, shu jumladan tinch zona",
+     "en": "2 swimming pools, including a quiet zone pool"
+    },
+    {
+     "i": "📶",
+     "ru": "Бесплатный Wi-Fi на всей территории",
+     "uz": "Budjet bo'ylab bepul Wi-Fi",
+     "en": "Complimentary Wi-Fi"
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный курорт Sugar Beach Mauritius на первой линии отлично подходит для семей и пар. К услугам гостей 238 номеров, протяженный белоснежный пляж, два больших бассейна и семь ресторанов с барами. Для детей предусмотрены бесплатное проживание и питание (до двух детей до 12 лет), а также клубы с развлечениями. Также доступна инфраструктура соседнего курорта La Pirogue.",
+    "uz": "Birinchi qirg'oq chizig'ida joylashgan Sugar Beach Mauritius besh yulduzli kurorti oilalar va juftliklar uchun juda mos keladi. Mehmonlar uchun 238 ta xona, uzun oq qumli plyaj, ikkita katta basseyn va yettita restoran hamda bar mavjud. Bolalar uchun 12 yoshgacha bo'lgan ikki nafar bolaga bepul turar joy va ovqatlanish, shuningdek o'yin-kulgi klublari taqdim etiladi. Shuningdek, qo'shni La Pirogue kurortining infratuzilmasidan foydalanish mumkin.",
+    "en": "The 5-star beachfront resort Sugar Beach Mauritius is ideal for families and couples. It offers 238 rooms, a long white sandy beach, two large swimming pools, and seven restaurants and bars. Children under 12 enjoy free accommodation and meals (up to two children per booking), along with clubs and activities. Guests also have access to the facilities of the sister resort La Pirogue."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 238",
+     "uz": "Xonalar soni: 238",
+     "en": "Rooms total: 238"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный песчаный пляж на первой береговой линии",
+     "uz": "Birinchi qirg'oq chizig'ida o'z qumli plyaji",
+     "en": "Private sandy beach on the first coastline"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель с бесплатным доступом в детский и подростковый клуб",
+     "uz": "Bolalar va o'smirlar klubiga bepul kirish imkoniyatiga ega oilaviy mehmonxona",
+     "en": "Family hotel with free access to kids and teen club"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Бесплатное проживание и питание для 2 детей до 12 лет",
+     "uz": "12 yoshgacha bo'lgan 2 nafar bola uchun bepul turar joy va ovqat",
+     "en": "Free accommodation and meals for 2 children under 12 per booking"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории",
+     "uz": "Hududda bepul Wi-Fi",
+     "en": "Complimentary Wi-Fi"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Белый песчаный пляж длиной 1.5 км",
+       "uz": "1.5 km uzunlikdagi oq qumli plyaj",
+       "en": "1.5 km of white sandy beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "7 ресторанов и баров",
+       "uz": "7 ta restoran va bar",
+       "en": "7 restaurants and bars",
+       "paid": false
+      },
+      {
+       "ru": "Чайный салон",
+       "uz": "Choy xonasi",
+       "en": "Tea lounge",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский и подростковый клубы с активностями",
+       "uz": "Faoliyatlarga boy bolalar va o'smirlar klubi",
+       "en": "Kids and teen club providing activities",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатное проживание и питание для 2 детей до 12 лет",
+       "uz": "12 yoshgacha bo'lgan 2 nafar bola uchun bepul turar joy va ovqat",
+       "en": "Free accommodation and meals for 2 children under 12 per booking",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "2 плавательных бассейна, включая зону релакса",
+       "uz": "2 ta basseyn, shu jumladan tinch zona",
+       "en": "2 swimming pools, including a quiet zone pool",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр и спа-комплекс",
+       "uz": "Fitness markazi va to'liq xizmat ko'rsatuvchi spa",
+       "en": "Fitness centre and full-service spa",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная уборка номеров",
+       "uz": "Kunlik xona tozalash xizmati",
+       "en": "Daily housekeeping service",
+       "paid": false
+      },
+      {
+       "ru": "Доступ ко всем ресторанам и барам курорта La Pirogue",
+       "uz": "La Pirogue kurortining barcha restoran va bariga kirish imkoniyati",
+       "en": "Access to all the restaurants and bars of sister resort La Pirogue",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Sea View Room",
+     "m2": 40,
+     "max": "3 adults or 2 adults and 1 teen (or 1 child)",
+     "x": {
+      "ru": "Корпус Manor House или виллы, 1-2 этаж, вид на море, балкон",
+      "uz": "Manor House yoki villalar, 1-2 qavat, dengiz manzarasi, balkon",
+      "en": "Villa Houses or Manor House, 1st or 2nd floor, sea view, balcony"
+     }
+    },
+    {
+     "n": "Deluxe Beach Front Room",
+     "m2": 40,
+     "max": "3 adults or 2 adults and 1 kids/teens",
+     "x": {
+      "ru": "Вилла, 1 этаж, прямой выход к пляжу, балкон",
+      "uz": "Villa, 1-qavat, plyajga to'g'ridan-to'g'ri chiqish, balkon",
+      "en": "Villa house, 1st floor, direct access to the beach, balcony"
+     }
+    },
+    {
+     "n": "Premium Sea View Room",
+     "m2": 50,
+     "max": "3 adults, or 2 adults and 2 teens/children",
+     "x": {
+      "ru": "Вилла, первый этаж, вид на океан и сад, терраса",
+      "uz": "Villa, birinchi qavat, okean va bog' manzarasi, terasta",
+      "en": "Villa house, ground floor, views of ocean and gardens, terrace"
+     }
+    },
+    {
+     "n": "Premium Beach Front Room",
+     "m2": null,
+     "max": "3 adults, or 2 adults and 2 kids/teens",
+     "x": {
+      "ru": "Первый этаж, прямой выход к пляжу, терраса с видом на море",
+      "uz": "Birinchi qavat, plyajga to'g'ridan-to'g'ri chiqish, dengiz manzarali terasta",
+      "en": "Ground floor, direct access to the beach, terrace with sea views"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": null,
+     "max": "2 adults & 3 teens (or 3 children)",
+     "x": {
+      "ru": "Manor House, балкон или терраса",
+      "uz": "Manor House, balkon yoki terasta",
+      "en": "Manor House, private balcony or terrace"
+     }
+    },
+    {
+     "n": "Premium Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс на первом этаже, вид на сад или море, терраса",
+      "uz": "Birinchi qavatdagi lyuks, bog' yoki dengiz manzarali terasta",
+      "en": "Ground-floor suite, garden or sea view from private terrace"
+     }
+    },
+    {
+     "n": "Premium Disabled Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Номера для гостей с ограниченными возможностями",
+      "uz": "Imkoniyati cheklangan mehmonlar uchun xonalar",
+      "en": "Rooms for disabled guests"
+     }
+    },
+    {
+     "n": "Executive Beach Front Suite",
+     "m2": null,
+     "max": "2 adults",
+     "x": {
+      "ru": "Люкс на первом этаже, прямой выход к пляжу, терраса",
+      "uz": "Birinchi qavatdagi lyuks, plyajga to'g'ridan-to'g'ri chiqish, terasta",
+      "en": "Ground-floor suite, direct access to the beach, terrace"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-09",
+   "src": [
+    "https://www.yoursunlife.com/sugarbeachmauritius/",
+    "https://www.yoursunlife.com/sugarbeachmauritius/de/",
+    "https://www.yoursunlife.com/sugarbeachmauritius/fr/",
+    "https://www.yoursunlife.com/sugarbeachmauritius/the-resort/",
+    "https://www.yoursunlife.com/sugarbeachmauritius/rooms-suites/",
+    "https://www.yoursunlife.com/sugarbeachmauritius/rooms-suites/deluxe-sea-view-room/",
+    "https://www.yoursunlife.com/media/g4jf1asy/sugar_beach_aerial_view_22-2000x1500-3f59d930-902b-421e-a131-aa46cbc30f96.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=1200&amp;height=1200&amp;rnd=133088552802200000",
+    "https://www.yoursunlife.com/media/0gfhtpcq/sb_views_south-pool-5-1400x2100-27bf83e8-c440-4dcc-a649-654e4001c77d.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=1370&amp;height=1700&amp;rnd=133809856174270000",
+    "https://www.yoursunlife.com/media/3hskryqa/sb-premium-suite.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=1370&amp;height=1700&amp;rnd=133092661233100000",
+    "https://www.yoursunlife.com/media/txtpysd3/sb_restaurants_bbb-1-1400x2100-027824c2-2b9a-4ffa-ac52-6212a79cf123.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=1370&amp;height=1700&amp;rnd=133809853901130000"
+   ]
   }
  },
  "skip": {
@@ -2954,6 +3255,9 @@
   "doubletree by hilton resort & spa marjan island": "2026-12-09",
   "mövenpick myth hotel patong": "2026-12-09",
   "canonnier beachcomber golf resort & spa": "2026-12-09",
-  "victoria beachcomber resort & spa": "2026-12-09"
+  "victoria beachcomber resort & spa": "2026-12-09",
+  "rehana royal beach resort": "2026-12-09",
+  "lapita, dubai parks and resorts, autograph collection": "2026-12-09",
+  "lux* le morne": "2026-12-09"
  }
 }

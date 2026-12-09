@@ -1,29 +1,24 @@
 {
- "time": "2026-12-09 11:01 UTC",
+ "time": "2026-12-09 15:12 UTC",
  "model": "gemini-3.5-flash-lite",
  "todo": [
-  "Sharm Grand Plaza 5★",
-  "Graaf Hotel Baku 4★",
-  "DoubleTree by Hilton Resort & Spa Marjan Island 5★",
-  "Novotel Dubai Al Barsha 4★",
-  "Mövenpick Myth Hotel Patong 5★",
-  "Canonnier Beachcomber Golf Resort & Spa 4★",
-  "Victoria Beachcomber Resort & Spa 4★",
-  "La Pirogue 4★"
+  "Rehana Royal Beach Resort 5★",
+  "Lapita, Dubai Parks and Resorts, Autograph Collection 5★",
+  "Sugar Beach Mauritius 5★",
+  "LUX* Le Morne 5★",
+  "Trou aux Biches Beachcomber Golf Resort & Spa 5★",
+  "Dinarobin Beachcomber Golf Resort & Spa 5★",
+  "LUX* Grand Baie 5★",
+  "Экскурсионный тур «Великолепный век», отели 4–5★"
  ],
- "added": 3,
+ "added": 1,
  "report": [
-  "⚠️ Sharm Grand Plaza: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Graaf Hotel Baku: оценка Booking не найдена — будет проверена позже",
-  "✅ Graaf Hotel Baku → /hotels/graaf-hotel-baku/ (фото: 4)",
-  "⚠️ DoubleTree by Hilton Resort & Spa Marjan Island: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Novotel Dubai Al Barsha: оценка Booking не найдена — будет проверена позже",
-  "✅ Novotel Dubai Al Barsha → /hotels/novotel-dubai-al-barsha/ (фото: 0)",
-  "⚠️ Mövenpick Myth Hotel Patong: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Canonnier Beachcomber Golf Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Victoria Beachcomber Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ La Pirogue: оценка Booking не найдена — будет проверена позже",
-  "✅ La Pirogue Mauritius → /hotels/la-pirogue-mauritius/ (фото: 4)"
+  "⚠️ Rehana Royal Beach Resort: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Lapita, Dubai Parks and Resorts, Autograph Collection: ни официального сайта, ни страницы туроператора не найдено",
+  "ℹ️ Sugar Beach Mauritius: оценка Booking не найдена — будет проверена позже",
+  "✅ Sugar Beach Mauritius → /hotels/sugar-beach-mauritius/ (фото: 4)",
+  "⚠️ LUX* Le Morne: Gemini: нет ответа",
+  "⏱ лимит времени запуска (9 мин) — остальные в следующий раз"
  ],
  "errors": []
 }
