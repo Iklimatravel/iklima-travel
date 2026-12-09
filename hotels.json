@@ -432,7 +432,10 @@
     "/img/hotels/elite-byblos-hotel-mall-of-the-emirates-2.jpg",
     "/img/hotels/elite-byblos-hotel-mall-of-the-emirates-3.jpg"
    ],
-   "rating": null,
+   "rating": {
+    "booking": 8.1,
+    "year": 2026
+   },
    "tags": [],
    "key": [
     {
@@ -769,7 +772,11 @@
     "/img/hotels/kandima-maldives-3.jpg",
     "/img/hotels/kandima-maldives-4.jpg"
    ],
-   "rating": null,
+   "rating": {
+    "booking": 8.9,
+    "booking_reviews": 715,
+    "year": 2026
+   },
    "tags": [],
    "key": [
     {
