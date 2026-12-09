@@ -215,6 +215,76 @@ def find_site(name, country, resort):
     return None, None, None
 
 
+OTA_DOMAINS = re.compile(r'kompastour|pegast|tez-tour|anextour|coral\.ru|level\.travel|travelata|poisk\.travel|sunmar|pegas', re.I)
+
+
+def ddg_all(q):
+    """Все ссылки из выдачи DuckDuckGo (без фильтра), для поиска страниц туроператоров и Booking."""
+    try:
+        r = requests.get('https://html.duckduckgo.com/html/', params={'q': q}, headers=UA, timeout=30)
+        if r.status_code != 200:
+            return []
+    except requests.RequestException:
+        return []
+    out = []
+    for m in re.finditer(r'class="result__a"[^>]*href="([^"]+)"', r.text):
+        u = _html.unescape(m.group(1))
+        if 'uddg=' in u:
+            from urllib.parse import parse_qs
+            u = parse_qs(urlparse(u).query).get('uddg', [u])[0]
+        if u not in out:
+            out.append(u)
+    return out[:8]
+
+
+def find_ota(name, resort):
+    """Запасной источник, когда у отеля нет доступного официального сайта: страница отеля у туроператора
+    (Kompas, Pegas и др.). Берём только факты и фото с этой страницы, цены не используем."""
+    toks = name_tokens(name)
+    for q in (f'{name} {resort} kompastour', f'{name} {resort} pegas tour'):
+        for u in ddg_all(q):
+            if not OTA_DOMAINS.search(urlparse(u).netloc):
+                continue
+            h, final = get(u)
+            time.sleep(2)
+            if not h:
+                continue
+            txt = page_text(h).lower()
+            if sum(1 for w in toks if w in txt) >= max(1, (len(toks) + 1) // 2):
+                return final, h
+    return None, None
+
+
+BOOKING_RE = [r'Review score,?\s*(\d{1,2}[.,]\d)', r'Scored\s*(\d{1,2}[.,]\d)', r'Review score\s*(\d{1,2}[.,]\d)']
+
+
+def find_booking_rating(name, resort):
+    """Оценка на Booking из публичной страницы отеля на booking.com (обновляется раз в год)."""
+    toks = name_tokens(name)
+    for q in (f'{name} {resort} booking.com', f'{name} booking.com'):
+        for u in ddg_all(q):
+            if 'booking.com/hotel/' not in u:
+                continue
+            h, final = get(u)
+            time.sleep(2)
+            if not h:
+                continue
+            txt = page_text(h)
+            if sum(1 for w in toks if w in txt.lower()) < max(1, (len(toks) + 1) // 2):
+                continue
+            for pat in BOOKING_RE:
+                m = re.search(pat, txt)
+                if m:
+                    score = float(m.group(1).replace(',', '.'))
+                    if 1 <= score <= 10:
+                        cnt = re.search(r'Based on ([\d,]+)', txt)
+                        out = {'booking': score, 'year': int(time.strftime('%Y')), 'src': final}
+                        if cnt:
+                            out['booking_reviews'] = int(cnt.group(1).replace(',', ''))
+                        return out
+    return None
+
+
 def crawl(home_url, home_html, limit=7):
     """Главная + до limit внутренних страниц про номера, питание, пляж, детей, правила."""
     pages = [(home_url, home_html)]
@@ -255,15 +325,22 @@ FACTS_PROMPT = """Ниже текст с официального сайта о�
 
 def collect_facts(name, country, resort):
     official, url, home = find_site(name, country, resort)
+    ota = False
     if not url:
-        raise ValueError('официальный сайт не найден')
+        url, home = find_ota(name, resort)
+        if not url:
+            raise ValueError('ни официального сайта, ни страницы туроператора не найдено')
+        ota = True
+        official = name
+        log(f'  источник: страница туроператора {url}')
     pages = crawl(url, home)
     text = ''
     for u, h in pages:
         text += f'\n[{u}]\n' + page_text(h)[:9000]
     facts = parse_json(gemini([{'text': FACTS_PROMPT.format(name=official, country=country, resort=resort, text=text[:45000])}], json_out=True, temperature=0.1))
-    facts['official_name'] = official
-    facts['official_site'] = url
+    facts['official_name'] = official or name
+    facts['official_site'] = '' if ota else url
+    facts['ota_source'] = url if ota else ''
     facts['sources'] = [u for u, _ in pages][:8]
     facts['_pages'] = pages
     return facts
@@ -502,6 +579,22 @@ def wanted_hotels(tours, hotels):
     return out
 
 
+def refresh_ratings(hotels, limit=3):
+    """Оценка Booking обновляется раз в год: у отелей без оценки или со старым годом."""
+    year = int(time.strftime('%Y'))
+    todo = [(k, h) for k, h in hotels.items() if not (h.get('rating') or {}).get('booking') or (h.get('rating') or {}).get('year', 0) < year]
+    changed = 0
+    for slug, h in todo[:limit]:
+        if (time.time() - STARTED) / 60 > MAX_MINUTES:
+            break
+        r = find_booking_rating(h.get('name', slug), '')
+        if r:
+            h['rating'] = r
+            changed += 1
+            REPORT.append(f'⭐ Booking {r["booking"]} — {h.get("name", slug)}')
+    return changed
+
+
 def main():
     if not KEY:
         log('GEMINI_API_KEY не задан — пропуск.')
@@ -537,6 +630,7 @@ def main():
         REPORT.append(f'⏸ лимит Gemini исчерпан при пополнении очереди ({str(e)[:100]})')
     json.dump(q, open(QUEUE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     log(f'отелей без страницы: {len(todo)} (за запуск до {PER_RUN})')
+    refresh_ratings(hotels)
     added = 0
     for w in todo:
         if (time.time() - STARTED) / 60 > MAX_MINUTES:
@@ -557,6 +651,9 @@ def main():
                     if u not in urls:
                         urls.append(u)
             imgs, img_src = choose_photos(name, urls, slug)
+            rating = find_booking_rating(name, w['resort'])
+            if not rating:
+                REPORT.append(f'ℹ️ {name}: оценка Booking не найдена — будет проверена позже')
             card = write_card(facts)
             fix_translations(card)
             card = clean(card)
@@ -567,7 +664,7 @@ def main():
             h = {'name': facts.get('official_name') or name, 'stars': stars, 'c': w['c'], 'city': card['city'],
                  'addr': facts.get('address') or '', 'site': facts.get('official_site') or '',
                  'match': sorted({w['key'], nz(facts.get('official_name') or name)}),
-                 'imgs': imgs, 'rating': None, 'tags': card.get('tags') or [], 'key': card['key'], 'desc': card['desc'],
+                 'imgs': imgs, 'rating': rating, 'ota': facts.get('ota_source') or '', 'tags': card.get('tags') or [], 'key': card['key'], 'desc': card['desc'],
                  'facts': card.get('facts') or [], 'notes': card.get('notes') or [], 'sections': card['sections'], 'rooms': card.get('rooms') or [],
                  'inroom': card.get('inroom'), 'auto': time.strftime('%Y-%m-%d'),
                  'src': (facts.get('sources') or [])[:6] + img_src[:6]}
