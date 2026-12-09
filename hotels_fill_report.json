@@ -1,28 +1,29 @@
 {
- "time": "2026-12-09 07:58 UTC",
+ "time": "2026-12-09 11:01 UTC",
  "model": "gemini-3.5-flash-lite",
  "todo": [
-  "Baron Resort Sharm El Sheikh 5★",
-  "Rixos Radamis 5★",
-  "Stella Di Mare Dubai Marina 5★",
-  "Sunrise Remal Resort 4★",
-  "Sunrise Remal Beach Resort 5★",
-  "Fujairah Rotana Resort & Spa 5★",
-  "Crowne Plaza Dubai Deira 5★",
-  "Avani Ibn Battuta Dubai 4★"
+  "Sharm Grand Plaza 5★",
+  "Graaf Hotel Baku 4★",
+  "DoubleTree by Hilton Resort & Spa Marjan Island 5★",
+  "Novotel Dubai Al Barsha 4★",
+  "Mövenpick Myth Hotel Patong 5★",
+  "Canonnier Beachcomber Golf Resort & Spa 4★",
+  "Victoria Beachcomber Resort & Spa 4★",
+  "La Pirogue 4★"
  ],
- "added": 1,
+ "added": 3,
  "report": [
-  "⚠️ Baron Resort Sharm El Sheikh: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Rixos Radamis: оценка Booking не найдена — будет проверена позже",
-  "⚠️ Rixos Radamis: проверка не пройдена: key, sections",
-  "ℹ️ Stella Di Mare Dubai Marina: оценка Booking не найдена — будет проверена позже",
-  "✅ Stella Di Mare Dubai Marina Hotel → /hotels/stella-di-mare-dubai-marina-hotel/ (фото: 3)",
-  "⚠️ Sunrise Remal Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Sunrise Remal Beach Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Fujairah Rotana Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Crowne Plaza Dubai Deira: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Avani Ibn Battuta Dubai: ни официального сайта, ни страницы туроператора не найдено"
+  "⚠️ Sharm Grand Plaza: ни официального сайта, ни страницы туроператора не найдено",
+  "ℹ️ Graaf Hotel Baku: оценка Booking не найдена — будет проверена позже",
+  "✅ Graaf Hotel Baku → /hotels/graaf-hotel-baku/ (фото: 4)",
+  "⚠️ DoubleTree by Hilton Resort & Spa Marjan Island: ни официального сайта, ни страницы туроператора не найдено",
+  "ℹ️ Novotel Dubai Al Barsha: оценка Booking не найдена — будет проверена позже",
+  "✅ Novotel Dubai Al Barsha → /hotels/novotel-dubai-al-barsha/ (фото: 0)",
+  "⚠️ Mövenpick Myth Hotel Patong: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Canonnier Beachcomber Golf Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Victoria Beachcomber Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
+  "ℹ️ La Pirogue: оценка Booking не найдена — будет проверена позже",
+  "✅ La Pirogue Mauritius → /hotels/la-pirogue-mauritius/ (фото: 4)"
  ],
  "errors": []
 }

@@ -2085,6 +2085,854 @@
     "https://stelladimare.com/wp-content/uploads/2022/02/Stella_Di_Mare_Dubai_Marina_Executive_Suite-1.jpg",
     "https://stelladimare.com/wp-content/uploads/2022/02/Stella_Di_Mare_Dubai_Marina_Deluxe_uite_City_View_Room.jpg"
    ]
+  },
+  "graaf-hotel-baku": {
+   "name": "Graaf Hotel Baku",
+   "stars": 4,
+   "c": "azer",
+   "city": {
+    "ru": "Баку, Азербайджан",
+    "uz": "Boku, Ozarbayjon",
+    "en": "Baku, Azerbaijan"
+   },
+   "addr": "",
+   "site": "https://graafhotel.az/",
+   "match": [
+    "graaf hotel baku"
+   ],
+   "imgs": [
+    "/img/hotels/graaf-hotel-baku-1.jpg",
+    "/img/hotels/graaf-hotel-baku-2.jpg",
+    "/img/hotels/graaf-hotel-baku-3.jpg",
+    "/img/hotels/graaf-hotel-baku-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Городской отель",
+     "uz": "Shahar mehmonxonasi",
+     "en": "City hotel"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "Отель открыт в 2012 году, всего 62 номера",
+     "uz": "Mehmonxona 2012-yilda ochilgan, jami 62 ta xona",
+     "en": "Opened in 2012, total 62 rooms"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание включает азербайджанскую и международную кухню",
+     "uz": "Ovqatlanish Ozarbayjon va xalqaro oshxonalarni o'z ichiga oladi",
+     "en": "Dining includes Azerbaijani and international cuisines"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "К услугам гостей крытый бассейн",
+     "uz": "Mehmonlar uchun yopiq basseyn mavjud",
+     "en": "Indoor pool available for guests"
+    },
+    {
+     "i": "💻",
+     "ru": "Доступны бесплатный Wi-Fi и конференц-залы",
+     "uz": "Bepul Wi-Fi va konferentsiya zallari mavjud",
+     "en": "Free Wi-Fi and meeting spaces available"
+    }
+   ],
+   "desc": {
+    "ru": "Graaf Hotel Baku работает с 2012 года и предлагает 62 комфортабельных номера. Отель располагает крытым бассейном, спа-центром и фитнес-залом. Рестораны предлагают блюда азербайджанской и международной кухни. Подходит для пар и гостей, приезжающих с деловыми или туристическими целями.",
+    "uz": "Graaf Hotel Baku 2012-yildan beri ishlaydi va 62 ta qulay xonani taklif etadi. Mehmonxonada yopiq basseyn, SPA markazi va fitness zali mavjud. restoranlar Ozarbayjon va xalqaro oshxona taomlarini taklif qiladi. Juftliklar hamda ish yuzidan yoki sayyohlik maqsadida kelgan mehmonlar uchun mos keladi.",
+    "en": "Graaf Hotel Baku has been operating since 2012 and offers 62 comfortable rooms. The hotel features an indoor pool, SPA center, and fitness room. Restaurants offer Azerbaijani and international cuisines. Suitable for couples and guests traveling for business or leisure."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 2012",
+     "uz": "Ochilgan yili: 2012",
+     "en": "Opened year: 2012"
+    },
+    {
+     "ru": "Количество номеров: 62",
+     "uz": "Xonalar soni: 62",
+     "en": "Number of rooms: 62"
+    }
+   ],
+   "notes": [
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Доступен бесплатный Wi-Fi",
+     "uz": "Bepul Wi-Fi mavjud",
+     "en": "Free Wi-Fi is available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Azerbaijani and international cuisines",
+       "uz": "Ozarbayjon va xalqaro oshxonalar",
+       "en": "Azerbaijani and international cuisines",
+       "paid": false
+      },
+      {
+       "ru": "gem-inspired restaurants and bars",
+       "uz": "gem-ilhomlantirilgan restoranlar va barlar",
+       "en": "gem-inspired restaurants and bars",
+       "paid": false
+      },
+      {
+       "ru": "5Hundred Restaurant",
+       "uz": "5Hundred restorani",
+       "en": "5Hundred Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Zumrud Restaurant",
+       "uz": "Zumrud restorani",
+       "en": "Zumrud Restaurant",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Крытый бассейн",
+       "uz": "Yopiq basseyn",
+       "en": "Indoor pool",
+       "paid": false
+      },
+      {
+       "ru": "SPA",
+       "uz": "SPA",
+       "en": "SPA",
+       "paid": true
+      },
+      {
+       "ru": "Оздоровительный центр",
+       "uz": "Sog'lomlashtirish markazi",
+       "en": "Health center",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес",
+       "uz": "Fitness",
+       "en": "Fitness",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Сейф",
+       "uz": " Seyf",
+       "en": "Safe",
+       "paid": false
+      },
+      {
+       "ru": "Полотенца",
+       "uz": "Sochiqlar",
+       "en": "Towels",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная парковка",
+       "uz": "Bepul avtoturargoh",
+       "en": "Free Parking",
+       "paid": false
+      },
+      {
+       "ru": "Мини-бар",
+       "uz": "Mini bar",
+       "en": "Mini Bar",
+       "paid": true
+      },
+      {
+       "ru": "Трансфер",
+       "uz": "Transfer",
+       "en": "Transfer",
+       "paid": true
+      },
+      {
+       "ru": "Конференц-зал",
+       "uz": "Konferentsiya zali",
+       "en": "Conference Room",
+       "paid": true
+      },
+      {
+       "ru": "Оборудованные места для встреч",
+       "uz": "Jihozlangan uchrashuv joylari",
+       "en": "Fully-equipped meeting spaces",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standart Room with Kingbed",
+     "m2": 24,
+     "max": "1-2 Persons",
+     "x": {
+      "ru": "Королевская кровать",
+      "uz": "Qirollik o'lchamli karavot",
+      "en": "King bed"
+     }
+    },
+    {
+     "n": "Twin Room",
+     "m2": 32,
+     "max": "1-2 Persons",
+     "x": {
+      "ru": "Две отдельные кровати",
+      "uz": "Ikkita alohida karavot",
+      "en": "Twin beds"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 32,
+     "max": "1-2 Persons",
+     "x": {
+      "ru": "Улучшенный номер",
+      "uz": "Deluxe xona",
+      "en": "Deluxe room"
+     }
+    },
+    {
+     "n": "Suit Room",
+     "m2": 50,
+     "max": "1-2 Persons",
+     "x": {
+      "ru": "Номер сьют",
+      "uz": "Lyuks xona",
+      "en": "Suite room"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-09",
+   "src": [
+    "https://graafhotel.az/",
+    "https://graafhotel.az/Upload/1697745458DSC01728.webp",
+    "https://graafhotel.az/Upload/1697745179graaf-standart-kingbed-_3_ (1).webp",
+    "https://graafhotel.com/Upload/16999025697R406793.JPG",
+    "https://graafhotel.az/Upload/16977454587R406621.webp"
+   ]
+  },
+  "novotel-dubai-al-barsha": {
+   "name": "Novotel Dubai Al Barsha",
+   "stars": 4,
+   "c": "uae",
+   "city": {
+    "ru": "Дубай, ОАЭ",
+    "uz": "Dubay, BAO",
+    "en": "Dubai, UAE"
+   },
+   "addr": "Opposite InsuranceMarket Metro Station, Sheikh Zayed Road, Barsha 1, DUBAI, UAE, 450011, POB 450011 DUBAI, United Arab Emirates",
+   "site": "https://all.accor.com/hotel/6535/index.en.shtml",
+   "match": [
+    "novotel dubai al barsha"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Джумейра для отдыха",
+     "uz": "Dam olish uchun Jumeirah plyaji",
+     "en": "Jumeirah Beach for relaxation"
+    },
+    {
+     "i": "✈️",
+     "ru": "Аэропорт DXB в 22 км",
+     "uz": "DXB aeroportigacha 22 km",
+     "en": "DXB Airport is 22 km away"
+    },
+    {
+     "i": "🍽️",
+     "ru": "4 ресторана и бара, включая руфтоп и коктейль-бар",
+     "uz": "4 ta restoran va bar, jumladan tom ustidagi va kokteyl bar",
+     "en": "4 dining venues and bars, including rooftop and cocktail bar"
+    },
+    {
+     "i": "👶",
+     "ru": "Есть детский клуб для семей с детьми",
+     "uz": "Bolali oilalar uchun bolalar klubi mavjud",
+     "en": "Kids Club available for families"
+    }
+   ],
+   "desc": {
+    "ru": "Novotel Dubai Al Barsha — это 4-звездочный отель в Дубае, который отлично подходит для семей и пар, а также для деловых поездок. К услугам гостей бассейн с подогревом, рестораны, тренажерный зал и спа. Отель расположен недалеко от метро и ключевых достопримечательностей города.",
+    "uz": "Novotel Dubai Al Barsha — Dubaydagi 4 yulduzli mehmonxona bo'lib, oilalar, juftliklar va ishbilarmonlar uchun juda mos keladi. Mehmonlarga isitiladigan basseyn, restoranlar, sport zali va spa xizmatlari taqdim etiladi. Mehmonxona metro va asosiy diqqatga sazovor joylarga yaqin joylashgan.",
+    "en": "Novotel Dubai Al Barsha is a 4-star hotel in Dubai, ideal for families, couples, and business travelers. Guests can enjoy a heated pool, restaurants, gym, and spa. The hotel is located close to the metro and key city attractions."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🚇",
+     "w": false,
+     "ru": "Станция метро InsuranceMarket находится в 400 м (5 минут пешком)",
+     "uz": "InsuranceMarket metro bekati 400 m masofada (piyoda 5 daqiqa)",
+     "en": "InsuranceMarket Metro Station is 400 m away (5 min walk)"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Family-friendly hotel"
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": false,
+     "ru": "Имеется бассейн с подогревом на открытом воздухе",
+     "uz": "Ochiq havoda isitiladigan basseyn mavjud",
+     "en": "Heated outdoor pool available"
+    },
+    {
+     "i": "🧸",
+     "w": false,
+     "ru": "Работает детский клуб",
+     "uz": "Bolalar klubi faoliyat yuritadi",
+     "en": "Kids Club is available"
+    },
+    {
+     "i": "🚌",
+     "w": true,
+     "ru": "Услуги трансфера (шаттл) предоставляются за дополнительную плату",
+     "uz": "Transfer (shattl) xizmatlari qo'shimcha haq evaziga taqdim etiladi",
+     "en": "Shuttle services are available at an additional charge"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж Джумейра",
+       "uz": "Jumeyra plyaji",
+       "en": "Jumeirah Beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "4 ресторана и бара (итальянская кухня на крыше, коктейль-бар, бары)",
+       "uz": "4 ta restoran va bar (tom ustida italyan oshxonasi, kokteyl bar, barlar)",
+       "en": "4 dining venues and bars (rooftop Italian dining, cocktail bar, bars)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый бассейн с подогревом",
+       "uz": "Isitiladigan ochiq basseyn",
+       "en": "Heated outdoor pool",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Sport zali",
+       "en": "Gym",
+       "paid": false
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Шаттл (по запросу)",
+       "uz": "Shattl (so'rov bo'yicha)",
+       "en": "Shuttle on call",
+       "paid": false
+      },
+      {
+       "ru": "Шаттл (дополнительная плата)",
+       "uz": "Shattl (qo'shimcha haq evaziga)",
+       "en": "Shuttle Additional charge",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Double Room",
+     "m2": 29,
+     "max": "3 pers. max",
+     "x": {
+      "ru": "Вид на город, угловой номер",
+      "uz": "Shahar manzarasi, burchak xonasi",
+      "en": "City View, Corner Room"
+     }
+    },
+    {
+     "n": "Superior Twin Room",
+     "m2": 29,
+     "max": "3 pers. max",
+     "x": {
+      "ru": "Вид на город, угловой номер",
+      "uz": "Shahar manzarasi, burchak xonasi",
+      "en": "City View, Corner Room"
+     }
+    },
+    {
+     "n": "Superior Special Needs Room",
+     "m2": 29,
+     "max": "3 pers. max",
+     "x": {
+      "ru": "Вид на город, угловой номер, адаптированный номер",
+      "uz": "Shahar manzarasi, burchak xonasi, moslashtirilgan xona",
+      "en": "City View, Corner Room, Accessible room"
+     }
+    },
+    {
+     "n": "Executive Double Room",
+     "m2": 29,
+     "max": "3 pers. max",
+     "x": {
+      "ru": "Вид на город, угловой номер",
+      "uz": "Shahar manzarasi, burchak xonasi",
+      "en": "City View, Corner Room"
+     }
+    },
+    {
+     "n": "Executive Twin Room",
+     "m2": 29,
+     "max": "3 pers. max",
+     "x": {
+      "ru": "Вид на город, угловой номер",
+      "uz": "Shahar manzarasi, burchak xonasi",
+      "en": "City View, Corner Room"
+     }
+    },
+    {
+     "n": "Executive Suite",
+     "m2": 73,
+     "max": "4 pers. max",
+     "x": {
+      "ru": "Вид на океан/море, угловой номер",
+      "uz": "Okean/dengiz manzarasi, burchak xonasi",
+      "en": "Ocean/Sea view, Corner Room"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 48,
+     "max": "4 pers. max",
+     "x": {
+      "ru": "Вид на город, угловой номер",
+      "uz": "Shahar manzarasi, burchak xonasi",
+      "en": "City View, Corner Room"
+     }
+    },
+    {
+     "n": "One-Bedroom Suite",
+     "m2": 70,
+     "max": "4 pers. max",
+     "x": {
+      "ru": "Вид на город, угловой номер",
+      "uz": "Shahar manzarasi, burchak xonasi",
+      "en": "City View, Corner Room"
+     }
+    },
+    {
+     "n": "Two-Bedroom Suite",
+     "m2": 135,
+     "max": "6 pers. max",
+     "x": {
+      "ru": "Вид на город, угловой номер",
+      "uz": "Shahar manzarasi, burchak xonasi",
+      "en": "City View, Corner Room"
+     }
+    },
+    {
+     "n": "Three-Bedroom Suite",
+     "m2": 220,
+     "max": "8 pers. max",
+     "x": {
+      "ru": "Вид на город, угловой номер",
+      "uz": "Shahar manzarasi, burchak xonasi",
+      "en": "City View, Corner Room"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-09",
+   "src": [
+    "https://all.accor.com/hotel/6535/index.en.shtml"
+   ]
+  },
+  "la-pirogue-mauritius": {
+   "name": "La Pirogue Mauritius",
+   "stars": 4,
+   "c": "mauritius",
+   "city": {
+    "ru": "Флик-ан-Флак, Маврикий",
+    "uz": "Flik-en-Flak, Mavrikiy",
+    "en": "Flic en Flac, Mauritius"
+   },
+   "addr": "Flic en Flac, Mauritius",
+   "site": "https://www.yoursunlife.com/lapiroguemauritius/",
+   "match": [
+    "la pirogue",
+    "la pirogue mauritius"
+   ],
+   "imgs": [
+    "/img/hotels/la-pirogue-mauritius-1.jpg",
+    "/img/hotels/la-pirogue-mauritius-2.jpg",
+    "/img/hotels/la-pirogue-mauritius-3.jpg",
+    "/img/hotels/la-pirogue-mauritius-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Белый песчаный пляж и бирюзовая лагуна.",
+     "uz": "Oq qumli plyaj va turkuaz laguna.",
+     "en": "White sandy beach and turquoise lagoon."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Традиционные маврикийские блюда, свежие морепродукты и вино-бар Van Der Stel.",
+     "uz": "An'anaviy Mavrikiy taomlari, yangi dengiz mahsulotlari va Van Der Stel vinobari.",
+     "en": "Traditional Mauritian dishes, fresh seafood, and Van Der Stel Wine Bar."
+    },
+    {
+     "i": "👶",
+     "ru": "Детские клубы Sunlife и семейные предложения для детей и подростков до 17 лет.",
+     "uz": "Sunlife bolalar klublari va 17 yoshgacha bo'lgan bolalar hamda o'smirlar uchun oilaviy takliflar.",
+     "en": "Sunlife kids clubs and family offers for children and teenagers up to 17 years old."
+    },
+    {
+     "i": "🛎️",
+     "ru": "Всего 248 номеров, бесплатный Wi-Fi и круглосуточный дворецкий.",
+     "uz": "Jami 248 ta xona, bepul Wi-Fi va kecha-kunduz ishlaydigan butler xizmati.",
+     "en": "A total of 248 rooms, complimentary Wi-Fi, and 24/7 butler service."
+    }
+   ],
+   "desc": {
+    "ru": "Отель La Pirogue Mauritius 4* расположен на побережье Флик-ан-Флак и отлично подходит для пар и семей с детьми. Гостей ждут белый песчаный пляж, бирюзовая лагуна и 248 номеров. К услугам отдыхающих разнообразное питание, детские клубы и активный отдых, включая дайвинг и плавание с дельфинами.",
+    "uz": "La Pirogue Mauritius 4* mehmonxonasi Flik-en-Flak qirg'og'ida joylashgan bo'lib, juftliklar va bolali oilalar uchun juda mos keladi. Mehmonlarni oq qumli plyaj, turkuaz laguna va 248 ta xona kutmoqda. Dam oluvchilar uchun turli xil ovqatlanish, bolalar klublari hamda dayving va delfinlar bilan suzish kabi faol hordiq turlari mavjud.",
+    "en": "La Pirogue Mauritius 4* is located on the Flic en Flac coast and is ideal for couples and families with children. Guests will enjoy a white sandy beach, turquoise lagoon, and 248 rooms. The hotel offers diverse dining, kids clubs, and activities including diving and swimming with dolphins."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 248",
+     "uz": "Xonalar soni: 248",
+     "en": "Number of rooms: 248"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж, 1-я линия",
+     "uz": "Xususiy plyaj, 1-chi liniya",
+     "en": "Private beach, 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Family hotel"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi (Complimentary Wi-Fi)",
+     "uz": "Bepul Wi-Fi (Complimentary Wi-Fi)",
+     "en": "Complimentary Wi-Fi"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Белый песчаный пляж",
+       "uz": "Oq qumli plyaj",
+       "en": "White sandy beach",
+       "paid": false
+      },
+      {
+       "ru": "Бирюзовая лагуна",
+       "uz": "Turkuaz laguna",
+       "en": "Turquoise lagoon",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Традиционные маврикийские блюда",
+       "uz": "An'anaviy Mavrikiy taomlari",
+       "en": "Traditional Mauritian dishes",
+       "paid": false
+      },
+      {
+       "ru": "Свежие морепродукты",
+       "uz": "Yangi dengiz mahsulotlari",
+       "en": "Fresh seafood",
+       "paid": false
+      },
+      {
+       "ru": "Сытные карри",
+       "uz": "To'yimli karri taomlari",
+       "en": "Hearty curries",
+       "paid": false
+      },
+      {
+       "ru": "Вино-бар Van Der Stel",
+       "uz": "Van Der Stel vinobari",
+       "en": "Van Der Stel Wine Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Два лучших детских клуба Sunlife на острове",
+       "uz": "Orolning eng yaxshi ikkita Sunlife bolalar klubi",
+       "en": "Two of the best Sunlife kids clubs on the island",
+       "paid": false
+      },
+      {
+       "ru": "Семейное предложение для детей и подростков до 17 лет",
+       "uz": "17 yoshgacha bo'lgan bolalar va o'smirlar uchun oilaviy taklif",
+       "en": "Family Offer for child and/or teenager up to 17 years old",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynek va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Рыбалка",
+       "uz": "Baliq ovlash",
+       "en": "Fishing",
+       "paid": false
+      },
+      {
+       "ru": "Дайвинг",
+       "uz": "Dayving",
+       "en": "Diving",
+       "paid": false
+      },
+      {
+       "ru": "Наблюдение за дельфинами",
+       "uz": "Delfinlarni kuzatish",
+       "en": "Dolphin watching",
+       "paid": false
+      },
+      {
+       "ru": "Плавание с дельфинами",
+       "uz": "Delfinlar bilan suzish",
+       "en": "Swimming with dolphins",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная уборка номеров",
+       "uz": "Har kuni xonalarni tozalash xizmati",
+       "en": "Daily housekeeping service",
+       "paid": false
+      },
+      {
+       "ru": "Эксклюзивные услуги дворецкого",
+       "uz": "Maxsus butler xizmati",
+       "en": "Exclusive butler service",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточный личный дворецкий",
+       "uz": "Kecha-kunduz shaxsiy butler xizmati",
+       "en": "24/7 private butler service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Garden Bungalow",
+     "m2": 25,
+     "max": "2",
+     "x": {
+      "ru": "вид на кокосовую рощу, первый этаж",
+      "uz": "kokos yong'og'i to'qayiga manzara, birinchi qavat",
+      "en": "coconut grove view, ground-floor"
+     }
+    },
+    {
+     "n": "Premium Garden Bungalow",
+     "m2": 25,
+     "max": "2",
+     "x": {
+      "ru": "вид на океан, полуотдельный, кокосовая роща",
+      "uz": "okeanga manzara, yarim alohida, kokos yong'og'i to'qayi",
+      "en": "ocean view, semi-detached, coconut grove"
+     }
+    },
+    {
+     "n": "Beach Pavilion",
+     "m2": 35,
+     "max": "2",
+     "x": {
+      "ru": "вид на лагуну и океан, первый этаж, шагах от пляжа",
+      "uz": "laguna va okeanga manzara, birinchi qavat, plyajdan bir necha qadam",
+      "en": "lagoon and ocean view, ground-floor, steps from beach"
+     }
+    },
+    {
+     "n": "Garden Family Bungalow",
+     "m2": 50,
+     "max": "4",
+     "x": {
+      "ru": "вид на тропические сады, две соединенные комнаты, для семьи из четырех человек",
+      "uz": "tropik bog'larga manzara, ikkita ulangan xona, to'rt kishilik oila uchun",
+      "en": "tropical gardens view, two connecting rooms, family of four"
+     }
+    },
+    {
+     "n": "Duke of Edinburgh Suite",
+     "m2": 78,
+     "max": "2",
+     "x": {
+      "ru": "люкс, отдельная гостиная зона, частная беседка на пляже, услуги дворецкого",
+      "uz": "lyuks, alohida yashash xonasi, plyajda shaxsiy besetka, butler xizmati",
+      "en": "suite, separate living space, private gazebo on beach, butler service"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-09",
+   "src": [
+    "https://www.yoursunlife.com/lapiroguemauritius/",
+    "https://www.yoursunlife.com/lapiroguemauritius/rooms-suites/",
+    "https://www.yoursunlife.com/lapiroguemauritius/rooms-suites/garden-bungalow/",
+    "https://www.yoursunlife.com/lapiroguemauritius/rooms-suites/premium-garden-bungalow/",
+    "https://www.yoursunlife.com/lapiroguemauritius/rooms-suites/beach-pavilion/",
+    "https://www.yoursunlife.com/lapiroguemauritius/rooms-suites/garden-family-bungalow/",
+    "https://www.yoursunlife.com/media/xg2jkxwn/la_pirogue_beach_14.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=1200&amp;height=1200&amp;rnd=133092899067900000",
+    "https://www.yoursunlife.com/media/kx4bxfkz/la_pirogue_pool_26.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=950&amp;height=850&amp;rnd=133059866725030000",
+    "https://www.yoursunlife.com/media/ic4fm00v/la_pirogue_pool_16.jpg?anchor=center&amp;mode=crop&amp;quality=70&amp;width=1280&amp;height=880&amp;rnd=133059866715030000",
+    "https://www.yoursunlife.com/media/nhgfgsug/la_pirogue_rooms_premium_garden_bungalow_1.jpg?center=0.56786402005029646,0.46111806899692587&amp;mode=crop&amp;quality=70&amp;width=1200&amp;height=1200&amp;rnd=133096255264270000"
+   ]
   }
  },
  "skip": {
@@ -2101,6 +2949,11 @@
   "sunrise remal beach resort": "2026-12-09",
   "fujairah rotana resort & spa": "2026-12-09",
   "crowne plaza dubai deira": "2026-12-09",
-  "avani ibn battuta dubai": "2026-12-09"
+  "avani ibn battuta dubai": "2026-12-09",
+  "sharm grand plaza": "2026-12-09",
+  "doubletree by hilton resort & spa marjan island": "2026-12-09",
+  "mövenpick myth hotel patong": "2026-12-09",
+  "canonnier beachcomber golf resort & spa": "2026-12-09",
+  "victoria beachcomber resort & spa": "2026-12-09"
  }
 }
