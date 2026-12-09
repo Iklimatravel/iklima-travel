@@ -1027,7 +1027,10 @@
     "/img/hotels/furaveri-maldives-3.jpg",
     "/img/hotels/furaveri-maldives-4.jpg"
    ],
-   "rating": null,
+   "rating": {
+    "booking": 9.3,
+    "year": 2026
+   },
    "tags": [
     {
      "ru": "1-я линия",
@@ -1345,7 +1348,10 @@
     "/img/hotels/cleopatra-luxury-resort-sharm-el-sheikh-3.jpg",
     "/img/hotels/cleopatra-luxury-resort-sharm-el-sheikh-4.jpg"
    ],
-   "rating": null,
+   "rating": {
+    "booking": 9.2,
+    "year": 2026
+   },
    "tags": [],
    "key": [
     {
