@@ -4527,6 +4527,351 @@
     "https://papillon.com.tr/wp-content/uploads/2026/12/papillon-villas/pv-deluxe-salon-800.jpg",
     "https://papillon.com.tr/wp-content/uploads/2026/12/papillon-villas/pv-deluxe-yatak-800.jpg"
    ]
+  },
+  "sharm-bride-aqua-resort-spa": {
+   "name": "Sharm Bride Aqua Resort & Spa",
+   "stars": 4,
+   "c": "egypt",
+   "city": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm al-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "addr": "",
+   "site": "https://sharmbride.com/",
+   "match": [
+    "sharm bride aqua resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/sharm-bride-aqua-resort-spa-1.jpg",
+    "/img/hotels/sharm-bride-aqua-resort-spa-2.jpg",
+    "/img/hotels/sharm-bride-aqua-resort-spa-3.jpg",
+    "/img/hotels/sharm-bride-aqua-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: Ras Gamila Beach в районе Al-Montazah",
+     "uz": "Plyaj: Al-Montazaxdagi Ras Gamila Beach",
+     "en": "Beach: Ras Gamila Beach in Al-Montazah"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: All Inclusive и рестораны",
+     "uz": "Ovqatlanish: All Inclusive va restoranlar",
+     "en": "Food: All Inclusive and restaurants"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Для детей: 2 детских бассейна и аквапарк",
+     "uz": "Bolalar uchun: 2 ta bolalar havzasi va akvapark",
+     "en": "For kids: 2 children's pools and water park"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны: большой инфинити-бассейн (1500 м2) с зимним подогревом",
+     "uz": "Basseynlar: qishda isitiladigan katta infinity basseyn (1500 m2)",
+     "en": "Pools: large infinity pool (1500 m2) heated in winter"
+    }
+   ],
+   "desc": {
+    "ru": "Sharm Bride Aqua Resort & Spa 4* предлагает 213 номеров и отлично подходит для семейного и парного отдыха. К услугам гостей аквапарк, большой инфинити-бассейн площадью 1500 м2, спа-центр и тренажерный зал. Питание организовано по системе All Inclusive. Обратите внимание, что британский бар 'Jive Pub' работает за дополнительную плату.",
+    "uz": "Sharm Bride Aqua Resort & Spa 4* 213 ta xonani taklif etadi va oilaviy hamda juftliklar uchun juda mos keladi. Mehmonlar uchun akvapark, 1500 m2 maydonli katta infinity basseyn, spa markazi va trenajyor zali mavjud. Ovqatlanish All Inclusive tizimi asosida tashkil etilgan. Britancha 'Jive Pub' bari qo'shimcha haq evaziga ishlashini e'tiborga oling.",
+    "en": "Sharm Bride Aqua Resort & Spa 4* offers 213 rooms and is great for family and couple holidays. Guests can enjoy a water park, a large 1500 m2 infinity pool, a spa center, and a gym. Meals are arranged on an All Inclusive basis. Please note that the British bar 'Jive Pub' is available with a charge."
+   },
+   "facts": [
+    {
+     "ru": "Всего номеров: 213",
+     "uz": "Jami xonalar: 213",
+     "en": "Total rooms: 213"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🌡️",
+     "w": false,
+     "ru": "Бассейны с подогревом в зимний период с декабря по февраль",
+     "uz": "Qishda dekabrdan fevralgacha basseynlar isitiladi",
+     "en": "Pools are heated at winter from December Till February"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Ras Gamila Beach в районе Al-Montazah",
+       "uz": "Al-Montazaxdagi Ras Gamila Beach",
+       "en": "Ras Gamila Beach in Al-Montazah",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Формула All Inclusive",
+       "uz": "All Inclusive formulasi",
+       "en": "All Inclusive Formula",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан: международная кухня (шведский стол) — завтрак, обед, ужин",
+       "uz": "Asosiy restoran: xalqaro taomlar (shved stoli) — nonushta, tushlik, kechki ovqat",
+       "en": "Main Restaurant: International Food (Buffet Style) - Breakfast - Lunch-Dinner",
+       "paid": false
+      },
+      {
+       "ru": "Eltekia Bar & Restaurant",
+       "uz": "Eltekia Bar & Restaurant",
+       "en": "Eltekia Bar & Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Уютный бар у бассейна",
+       "uz": "Qulay basseyn bari",
+       "en": "Cozy Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Бар у релакс-бассейна",
+       "uz": "Dam olish basseyni yonidagi bar",
+       "en": "Relax Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Британский бар 'Jive Pub'",
+       "uz": "Britancha 'Jive Pub' bari",
+       "en": "British Bar 'Jive Pub'",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Два детских бассейна",
+       "uz": "Ikkita bolalar basseyni",
+       "en": "Two children pools",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Один большой инфинити-бассейн 1500 м2",
+       "uz": "Bitta katta 1500 m2 infinity basseyn",
+       "en": "One large infinity pool 1500 m2",
+       "paid": false
+      },
+      {
+       "ru": "Бассейны с подогревом зимой с декабря по февраль",
+       "uz": "Qishda dekabrdan fevralgacha isitiladigan basseynlar",
+       "en": "Pools are heated at winter from December Till February",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aqua Park",
+       "paid": false
+      },
+      {
+       "ru": "Мини-футбол",
+       "uz": "Mini futbol",
+       "en": "Mini Football",
+       "paid": false
+      },
+      {
+       "ru": "Волейбол",
+       "uz": "Voleybol",
+       "en": "Volley Ball",
+       "paid": false
+      },
+      {
+       "ru": "Бильярд",
+       "uz": "Bilyard",
+       "en": "Billiard",
+       "paid": false
+      },
+      {
+       "ru": "Пинг-понг",
+       "uz": " Ping-pong",
+       "en": "Ping Pong",
+       "paid": false
+      },
+      {
+       "ru": "Дартс",
+       "uz": "Darts",
+       "en": "Darts",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр красоты и здоровья",
+       "uz": "Go'zallik va salomatlik spa markazi",
+       "en": "Beauty and Wellness Spa",
+       "paid": false
+      },
+      {
+       "ru": "Оздоровительный клуб",
+       "uz": "Sog'lomlashtirish klubi",
+       "en": "Health club",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajyor zali",
+       "en": "Gymnasium",
+       "paid": false
+      },
+      {
+       "ru": "Сауна",
+       "uz": " Sauna",
+       "en": "Sauna",
+       "paid": false
+      },
+      {
+       "ru": "Паровая комната",
+       "uz": "Bug' xonasi",
+       "en": "Steam room",
+       "paid": false
+      },
+      {
+       "ru": "Процедурные кабинеты",
+       "uz": "Muolaja xonalari",
+       "en": "Treatment rooms",
+       "paid": false
+      },
+      {
+       "ru": "Массаж",
+       "uz": "Massaj",
+       "en": "Massage",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая баня",
+       "uz": "Turk hammami",
+       "en": "Turkish bath",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness Center",
+       "paid": false
+      },
+      {
+       "ru": "Джакузи",
+       "uz": "Jakuzi",
+       "en": "Jacuzzi",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "WIFI",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "One bedroom family room (apartment)",
+     "m2": 30,
+     "max": null,
+     "x": {
+      "ru": "Вид на город",
+      "uz": "Shahar manzarasi",
+      "en": "City View"
+     }
+    },
+    {
+     "n": "standard garden view rooms",
+     "m2": 30,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "superior pool view rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн и главную дорогу",
+      "uz": "Basseyn va asosiy yo'l manzarasi",
+      "en": "Pool view and Main road view"
+     }
+    },
+    {
+     "n": "Two bedroom family room (apartment)",
+     "m2": 30,
+     "max": null,
+     "x": {
+      "ru": "Вид на город",
+      "uz": "Shahar manzarasi",
+      "en": "City View"
+     }
+    },
+    {
+     "n": "promo rooms",
+     "m2": 120,
+     "max": null,
+     "x": {
+      "ru": "1 кровать King-size, вид на город",
+      "uz": "1 ta King-size yotoq, shahar manzarasi",
+      "en": "1 King Bed, City View"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-10",
+   "src": [
+    "https://sharmbride.com/",
+    "https://sharmbride.com/our-rooms/",
+    "https://sharmbride.com/rooms/",
+    "https://sharmbride.com/accommodation/promo-rooms/",
+    "https://sharmbride.com/accommodation/standard-garden-view-rooms/",
+    "https://i0.wp.com/sharmbride.com/wp-content/uploads/revslider/video-media/WhatsApp-Video-2023-04-18-at-13_2.jpeg?fit=1024%2C576&amp;ssl=1",
+    "https://i0.wp.com/sharmbride.com/wp-content/uploads/2023/04/IMG_20230110_115531-scaled.jpg?ssl=1",
+    "https://i0.wp.com/sharmbride.com/wp-content/uploads/2023/04/TA7_7608-scaled.jpg?ssl=1",
+    "https://i0.wp.com/sharmbride.com/wp-content/uploads/2023/04/TA7_7387-scaled.jpg?resize=700%2C466&#038;ssl=1"
+   ]
   }
  },
  "skip": {
@@ -4562,6 +4907,9 @@
   "swandor hotels & resorts cam ranh": "2026-12-10",
   "crystal waterworld aqua": "2026-12-10",
   "crystal tat beach pearl": "2026-12-10",
-  "armas gul beach": "2026-12-10"
+  "armas gul beach": "2026-12-10",
+  "md hotel by gewan": "2026-12-10",
+  "amara comfort resort": "2026-12-10",
+  "rixos sharm el sheikh": "2026-12-10"
  }
 }

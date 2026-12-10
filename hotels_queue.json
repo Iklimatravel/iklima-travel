@@ -1,4 +1,122 @@
 {
- "queue": [],
- "resorts_done": []
+ "queue": [
+  {
+   "raw": "Rixos Sharm El Sheikh",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Rixos Premium Seagate",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Sunrise Arabian Beach Resort",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Sunrise Montemare Resort",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Four Seasons Resort Sharm El Sheikh",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Steigenberger Alcazar",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Albatros Palace Sharm",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Pickalbatros Moderna Aqua Park",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Baron Resort Sharm El Sheikh",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Nubian Village",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Nubian Island",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Coral Sea Water World",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Coral Sea Sensatori",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Jaz Fanara Resort",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Savoy Sharm El Sheikh",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Sierra Sharm El Sheikh",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Sentido Reef Oasis Senses Resort",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Reef Oasis Beach Resort",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Xperience Kiroseiz Park Land",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Sharm El Sheikh Marriott Resort",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Novotel Sharm El Sheikh",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Domina Coral Bay Oasis",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  },
+  {
+   "raw": "Movenpick Resort Sharm El Sheikh",
+   "c": "egypt",
+   "resort": "Шарм-эль-Шейх"
+  }
+ ],
+ "resorts_done": [
+  "egypt|Шарм-эль-Шейх"
+ ]
 }
