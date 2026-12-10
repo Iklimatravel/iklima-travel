@@ -5,10 +5,11 @@
 страницы, собирает факты (Gemini + Google Search), фото с официального сайта отеля, пишет карточку на RU/UZ/EN
 своими словами и проверяет её. Ничего не публикует сам: коммит и push делает workflow.
 
-Переменные окружения: GEMINI_API_KEY (секрет репозитория), HOTELS_PER_RUN (по умолчанию 8).
+Переменные окружения: GEMINI_API_KEY (секрет репозитория), HOTELS_PER_RUN (по умолчанию 12), HOTELS_WORKERS (параллельно, по умолчанию 3).
 Только бесплатный тариф Gemini: если лимит исчерпан (429) — скрипт останавливается и продолжит в следующую ночь.
 """
-import base64, io, json, os, re, sys, time, unicodedata
+import base64, io, json, os, re, sys, threading, time, unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlparse
 
 import requests
@@ -16,7 +17,8 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = os.environ.get('GEMINI_API_KEY', '').strip()
-PER_RUN = int(os.environ.get('HOTELS_PER_RUN', '8'))
+PER_RUN = int(os.environ.get('HOTELS_PER_RUN', '12'))
+WORKERS = int(os.environ.get('HOTELS_WORKERS', '3'))  # параллельных отелей внутри одного запуска
 # лимит времени на запуск: бесплатные минуты GitHub Actions (≈2000/мес) при 6 запусках в день
 MAX_MINUTES = float(os.environ.get('HOTELS_MAX_MINUTES', '9'))
 STARTED = time.time()
@@ -93,6 +95,24 @@ def model():
     raise QuotaExhausted('у всех бесплатных моделей исчерпан лимит')
 
 
+_THR = threading.Lock()
+_NEXT = [0.0]
+
+
+def throttle_gemini():
+    """Общий интервал между запросами к Gemini для всех параллельных потоков (лимит бесплатного тарифа)."""
+    with _THR:
+        now = time.time()
+        slot = max(now, _NEXT[0])
+        _NEXT[0] = slot + PAUSE
+    if slot > now:
+        time.sleep(slot - now)
+
+
+STATE = threading.RLock()
+STOP = threading.Event()
+
+
 def gemini(parts, *, search=False, json_out=False, temperature=0.3):
     body = {'contents': [{'role': 'user', 'parts': parts}], 'generationConfig': {'temperature': temperature}}
     if search:
@@ -103,7 +123,7 @@ def gemini(parts, *, search=False, json_out=False, temperature=0.3):
     while tries < 8:
         tries += 1
         m = model()
-        time.sleep(PAUSE)
+        throttle_gemini()
         r = requests.post(f'{API}/models/{m}:generateContent', headers={'x-goog-api-key': KEY}, json=body, timeout=180)
         if r.status_code == 429:
             msg = r.text[:600]
@@ -549,7 +569,14 @@ def refill_queue(q, known):
         tag = f'{c}|{resort}'
         if tag in q['resorts_done']:
             continue
-        names = parse_json(gemini([{'text': DISCOVER_PROMPT.format(resort=resort)}], json_out=True, temperature=0.1)).get('hotels') or []
+        try:
+            names = parse_json(gemini([{'text': DISCOVER_PROMPT.format(resort=resort)}], json_out=True, temperature=0.1)).get('hotels') or []
+        except QuotaExhausted:
+            raise
+        except Exception as e:  # битый JSON от модели: пропускаем курорт, он попадёт в следующий запуск не будет
+            REPORT.append(f'ℹ️ курорт {resort}: список не разобран ({str(e)[:80]})')
+            q['resorts_done'].append(tag)
+            return True
         have = known | {nz(x['raw']) for x in q['queue']}
         for n in names:
             if isinstance(n, str) and 3 < len(n) < 90 and nz(n) not in have:
@@ -631,11 +658,11 @@ def main():
     json.dump(q, open(QUEUE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     log(f'отелей без страницы: {len(todo)} (за запуск до {PER_RUN})')
     refresh_ratings(hotels)
-    added = 0
-    for w in todo:
-        if (time.time() - STARTED) / 60 > MAX_MINUTES:
-            REPORT.append(f'⏱ лимит времени запуска ({MAX_MINUTES:g} мин) — остальные в следующий раз')
-            break
+
+    def process(w):
+        done = [0]
+        if STOP.is_set() or (time.time() - STARTED) / 60 > MAX_MINUTES:
+            return 0
         name = re.sub(r'\s*\d?\s*★', '', w['raw']).strip()
         log(f'\n=== {name} ({w["c"]}, {w["resort"]})')
         try:
@@ -668,20 +695,32 @@ def main():
                  'facts': card.get('facts') or [], 'notes': card.get('notes') or [], 'sections': card['sections'], 'rooms': card.get('rooms') or [],
                  'inroom': card.get('inroom'), 'auto': time.strftime('%Y-%m-%d'),
                  'src': (facts.get('sources') or [])[:6] + img_src[:6]}
-            hotels[slug] = h
-            skip.pop(w['key'], None)
-            q['queue'] = [x for x in q['queue'] if nz(x['raw']) != w['key']]
-            json.dump(q, open(QUEUE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-            added += 1
-            REPORT.append(f'✅ {h["name"]} → /hotels/{slug}/ (фото: {len(imgs)})')
-            json.dump(data, open(hpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            with STATE:
+                hotels[slug] = h
+                skip.pop(w['key'], None)
+                q['queue'] = [x for x in q['queue'] if nz(x['raw']) != w['key']]
+                json.dump(q, open(QUEUE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                done[0] = 1
+                REPORT.append(f'✅ {h["name"]} → /hotels/{slug}/ (фото: {len(imgs)})')
+                json.dump(data, open(hpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         except QuotaExhausted as e:
             REPORT.append(f'⏸ лимит Gemini на сегодня исчерпан — продолжу завтра ({str(e)[:120]})')
-            break
+            STOP.set()
         except Exception as e:
             REPORT.append(f'⚠️ {name}: {str(e)[:200]}'.replace(KEY, '***') if KEY else f'⚠️ {name}: {str(e)[:200]}')
-            skip[w['key']] = today
-            json.dump(data, open(hpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            with STATE:
+                skip[w['key']] = today
+                json.dump(data, open(hpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        return done[0]
+
+    added = 0
+    with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+        for got in ex.map(process, todo):
+            added += got
+    if (time.time() - STARTED) / 60 > MAX_MINUTES:
+        REPORT.append(f'⏱ лимит времени запуска ({MAX_MINUTES:g} мин) — остальные в следующий раз')
+    json.dump(q, open(QUEUE_FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(data, open(hpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     summary = f'Добавлено отелей: {added}\n' + '\n'.join(REPORT)
     # безопасный отчёт о запуске (без ключа) — его видно в репозитории
     rep = {'time': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), 'model': _MODEL, 'todo': [w['raw'] for w in todo], 'added': added,

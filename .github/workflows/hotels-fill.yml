@@ -29,7 +29,7 @@ jobs:
       - name: Заполнить отели
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          HOTELS_PER_RUN: ${{ github.event.inputs.per_run || '8' }}
+          HOTELS_PER_RUN: ${{ github.event.inputs.per_run || '12' }}
         run: python3 scripts/hotels_fill.py
       - name: Проверить сборку
         run: |
