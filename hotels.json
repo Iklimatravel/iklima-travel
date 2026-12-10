@@ -4872,6 +4872,1002 @@
     "https://i0.wp.com/sharmbride.com/wp-content/uploads/2023/04/TA7_7608-scaled.jpg?ssl=1",
     "https://i0.wp.com/sharmbride.com/wp-content/uploads/2023/04/TA7_7387-scaled.jpg?resize=700%2C466&#038;ssl=1"
    ]
+  },
+  "reef-oasis-beach-resort": {
+   "name": "Reef Oasis Beach Resort",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Шарм-эль-Шейх, Египет",
+    "uz": "Sharm al-Shayx, Misr",
+    "en": "Sharm El Sheikh, Egypt"
+   },
+   "addr": "Marine Sports Street, Hadbet Um El Sied, 46619 Sharm El Sheikh, Egypt",
+   "site": "https://www.reefoasisresorts.com/",
+   "match": [
+    "reef oasis beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/reef-oasis-beach-resort-1.jpg",
+    "/img/hotels/reef-oasis-beach-resort-2.jpg",
+    "/img/hotels/reef-oasis-beach-resort-3.jpg",
+    "/img/hotels/reef-oasis-beach-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж песчаный с видом на риф Темпл, отличный коралловый мир",
+     "uz": "Temple reef manzarali qumli plyaj, yaxshi marjonlar",
+     "en": "Sandy beach overlooking Temple Reef with good corals"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до международного аэропорта Шарм-эль-Шейха — около 14-16 км",
+     "uz": "Sharm al-Shayx xalqaro aeroportigacha masofa — taxminan 14-16 km",
+     "en": "Distance to Sharm El Sheikh International Airport is about 14-16 km"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание по системе Все включено и различные рестораны",
+     "uz": "All Inclusive ovqatlanish tizimi va turli restoranlar mavjud",
+     "en": "All Inclusive meal plan and various restaurants available"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей работает детский клуб и аквапарк",
+     "uz": "Bolalar uchun bolalar klubi va akvapark ishlaydi",
+     "en": "Kids' club and water park are available for children"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Reef Oasis Beach Resort подходит для семейного отдыха и пар. К услугам гостей собственный пляж, аквапарк, бассейны, рестораны и разнообразные развлечения. Обратите внимание, что аквапарк будет закрыт на реновацию с 10 января по 28 февраля 2027 года.",
+    "uz": "Reef Oasis Beach Resort oilaviy hordiq va juftliklar uchun mos keladi. Mehmonlar ixtiyorida xususiy plyaj, akvapark, basseynlar, restoranlar va turli ko'ngilochar maskanlar mavjud. E'tibor bering, akvapark 2027-yil 10-yanvardan 28-fevralgacha ta'mirlash uchun yopiladi.",
+    "en": "Reef Oasis Beach Resort is suitable for families and couples. Guests can enjoy a private beach, water park, pools, restaurants, and various entertainment options. Please note that the water park will be closed for renovations from January 10 to February 28, 2027."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж",
+     "uz": "Xususiy plyaj",
+     "en": "Private beach"
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "1-я береговая линия",
+     "uz": "1-chi qirg'oq chizig'i",
+     "en": "1st beach line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy hordiq uchun mos keladi",
+     "en": "Family hotel"
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в лобби и некоторых общественных зонах",
+     "uz": "Bepul Wi-Fi lobbi va ba'zi umumiy zonalarda mavjud",
+     "en": "Free Wi-Fi in Lobby and some public areas"
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Размещение с домашними животными не допускается",
+     "uz": "Uy hayvonlari bilan kelish taqiqlanadi",
+     "en": "Pets are not allowed"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Песчаный пляж с видом на риф Темпл",
+       "uz": "Temple reef manzarali qumli plyaj",
+       "en": "Sandy beach overlooking Temple Reef",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Все включено",
+       "uz": "All Inclusive",
+       "en": "All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан Cibum (интернациональный шведский стол)",
+       "uz": "Cibum asosiy restorani (xalqaro shved stoli)",
+       "en": "Cibum main Restaurant (International Buffet)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан MoonLight (классическая кухня и рыбное меню)",
+       "uz": "MoonLight restorani (klassik oshxona va baliq menyusi)",
+       "en": "MoonLight Restaurant (Classical cuisine and Fish Menu)",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Ginza Lounge (азиатское меню a la carte)",
+       "uz": "Ginza Lounge restorani (osiyofcha a la carte)",
+       "en": "Ginza Lounge Restaurant (Asian A la Carte)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids’ Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "10 плавательных бассейнов",
+       "uz": "10 ta suv havzasi",
+       "en": "10 swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aqua Park",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр (массаж, сауна)",
+       "uz": "Spa markazi (massaj, sauna)",
+       "en": "Spa Centre (Massage, Sauna)",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг-центр",
+       "uz": "Dayving markazi",
+       "en": "Diving Centre",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi в лобби и некоторых общественных зонах",
+       "uz": "Lobbi va ba'zi umumiy zonalarda bepul Wi-Fi",
+       "en": "Free Wifi in Lobby and some public areas",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер от/до аэропорта",
+       "uz": "Aeroport transferi",
+       "en": "Airport Shuttle",
+       "paid": true
+      },
+      {
+       "ru": "Прачечная и химчистка",
+       "uz": "Kir yuvish va kimyoviy tozalash",
+       "en": "Laundry and Dry Cleaning",
+       "paid": true
+      },
+      {
+       "ru": "Услуги консьержа и камера хранения багажа",
+       "uz": "Konsyerj xizmati va yuk saqlash kamerasi",
+       "en": "Concierge Service and Luggage Storage",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "SUPERIOR GARDEN",
+     "m2": 35,
+     "max": "2",
+     "x": {
+      "ru": "Центральное расположение (корпуса 3000 и 4000), вид на сад, балкон",
+      "uz": "Markaziy joylashuv (3000 va 4000 binolar), bog' manzarasi, balkon",
+      "en": "Central location (3000 and 4000 building), Garden View, balcony"
+     }
+    },
+    {
+     "n": "SUPERIOR POOL",
+     "m2": 35,
+     "max": "2",
+     "x": {
+      "ru": "Центральное расположение (корпуса 3000 и 4000), вид на бассейн, балкон или терраса",
+      "uz": "Markaziy joylashuv (3000 va 4000 binolar), basseyn manzarasi, balkon yoki terrasa",
+      "en": "Central location (3000 and 4000 building), Pool View, balcony or terrace"
+     }
+    },
+    {
+     "n": "DELUXE GARDEN VIEW ROOM",
+     "m2": 40,
+     "max": "3",
+     "x": {
+      "ru": "Вид на сад, балкон или терраса",
+      "uz": "Bog' manzarasi, balkon yoki terrasa",
+      "en": "Garden View, balcony or terrace"
+     }
+    },
+    {
+     "n": "DEKUXE POOL VIEW ROOM",
+     "m2": 40,
+     "max": "3",
+     "x": {
+      "ru": "Вид на бассейн, балкон или терраса",
+      "uz": "Basseyn manzarasi, balkon yoki terrasa",
+      "en": "Pool View, balcony or terrace"
+     }
+    },
+    {
+     "n": "DELUXE SEA VIEW ROOM",
+     "m2": 40,
+     "max": "3",
+     "x": {
+      "ru": "Вид на море, балкон или терраса",
+      "uz": "Dengiz manzarasi, balkon yoki terrasa",
+      "en": "Sea View, balcony or terrace"
+     }
+    },
+    {
+     "n": "ROYAL SUITE",
+     "m2": 90,
+     "max": "4",
+     "x": {
+      "ru": "Вид на сад, бассейн и море, балкон или терраса, частный бассейн для корпусов люкс",
+      "uz": "Bog', basseyn va dengiz manzarasi, balkon yoki terrasa, lyuks binolari uchun xususiy basseyn",
+      "en": "Garden, Pool and Sea View, balcony or terrace, private swimming pool for suites buildings"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-10",
+   "src": [
+    "https://www.reefoasisresorts.com/",
+    "https://www.reefoasisresorts.com/reef-oasis-beach-resorts",
+    "https://www.reefoasisresorts.com/reef-oasis-beach-resorts-rooms",
+    "https://www.reefoasisresorts.com/reef-oasis-beach-resorts-restaurants",
+    "https://www.reefoasisresorts.com/reef-oasis-beach-resorts-offers",
+    "https://www.reefoasisresorts.com/reef-oasis-beach-resorts-gallery",
+    "https://irp.cdn-website.com/672c5cde/dms3rep/multi/opt/Beach+6-956ce697-846h.jpg",
+    "https://irp.cdn-website.com/672c5cde/dms3rep/multi/opt/Blue+Bay-1001w.JPG",
+    "https://irp.cdn-website.com/672c5cde/dms3rep/multi/opt/DSC_8929-5c5bbf61-846h.jpg",
+    "https://irp.cdn-website.com/672c5cde/dms3rep/multi/opt/DSC07955-HDR-bf87ca88-648h.jpg"
+   ]
+  },
+  "movenpick-resort-sharm-el-sheikh": {
+   "name": "Movenpick Resort Sharm El Sheikh",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Наама-Бей, Шарм-эль-Шейх, Египет",
+    "uz": "Naama Bay, Sharm al-Shayx, Misr",
+    "en": "Naama Bay, Sharm El Sheikh, Egypt"
+   },
+   "addr": "Naama Bay, 46619, SHARM EL SHEIKH, Egypt",
+   "site": "https://movenpick.accor.com/en/hotels/sharm-el-sheikh/B4L5.html",
+   "match": [
+    "movenpick resort sharm el sheikh"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: 5 частных пляжей, теплая бирюзовая вода и разноцветные рыбки.",
+     "uz": "Boshqa xususiyatlar: 5 ta xususiy plyaj, iliq firuza suvlar va rang-barang baliqlar.",
+     "en": "Beach: five private beaches, warm turquoise waters, and colourful fishes."
+    },
+    {
+     "i": "✈️",
+     "ru": "Аэропорт: всего 11 км (6.8 миль) от отеля.",
+     "uz": "Aeroport: mezbondan atigi 11 km (6.8 milya) masofada.",
+     "en": "Airport: 11 km (6.8 miles) from the hotel."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны и бары, включая восточную кухню, индийский ресторан и ежедневный ритуал шоколада.",
+     "uz": "Ovqatlanish: restoranlar va barlar, jumladan sharqona taomlar, hind restorani va kundalik shokolad marosimi.",
+     "en": "Food: restaurants and bars including oriental cuisine, Indian restaurant, and daily chocolate hour."
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейны: бассейн на территории и подогреваемый частный бассейн в дуплекс-виллах.",
+     "uz": "Basseinlar: hududda basseyn va dupleks villalarda isitiladigan xususiy basseyn.",
+     "en": "Pools: pool and heated private pool in duplex villas."
+    }
+   ],
+   "desc": {
+    "ru": "Отель 5 звезд в Шарм-эль-Шейхе отлично подойдет для пар и семейного отдыха. К услугам гостей 298 номеров, рестораны и бары с разнообразной кухней, а также пять частных пляжей. Удобное расположение позволяет быстро добраться до аэропорта — всего 11 километров.",
+    "uz": "Sharm al-Shayxdagi 5 yulduzli mehmonxona juftliklar va oilaviy dam olish uchun juda mos keladi. Mehmonlarga 298 ta xona, turli oshxonaga ega restoran va barlar hamda beshta xususiy plyaj taqdim etiladi. Qulay joylashuvi aeroportga borishni tezlashtiradi — atigi 11 kilometr.",
+    "en": "A 5-star resort in Sharm El Sheikh perfectly suited for couples and families. Guests can enjoy 298 rooms, multiple restaurants and bars with diverse dining options, and five private beaches. The convenient location ensures a short 11-kilometer trip to the airport."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный (5 частных пляжей).",
+     "uz": "Plyaj: xususiy (5 ta xususiy plyaj).",
+     "en": "Beach: private (five private beaches)."
+    },
+    {
+     "i": "📏",
+     "w": false,
+     "ru": "Береговая линия: 1-я линия.",
+     "uz": "Qirg'oq chizig'i: 1-chi liniya.",
+     "en": "Line: 1st line."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos.",
+     "en": "Family-friendly hotel."
+    },
+    {
+     "i": "🌱",
+     "w": false,
+     "ru": "Экологический сертификат: Green Globe Certified.",
+     "uz": "Ekologik sertifikat: Green Globe Certified.",
+     "en": "Eco-certification: Green Globe Certified."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "5 частных пляжей",
+       "uz": "5 ta xususiy plyaj",
+       "en": "Five private beaches",
+       "paid": false
+      },
+      {
+       "ru": "Теплая бирюзовая вода",
+       "uz": "Iliq firuza suvlar",
+       "en": "Warm turquoise waters",
+       "paid": false
+      },
+      {
+       "ru": "Разноцветные рыбки",
+       "uz": "Rang-barang baliqlar",
+       "en": "Colourful fishes",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны и бары",
+       "uz": "Restoran va barlar",
+       "en": "Restaurants and bars",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан EL KABABGY (восточная атмосфера, изысканные блюда)",
+       "uz": "EL KABABGY restorani (sharqona muhit, sara taomlar)",
+       "en": "EL KABABGY (oriental atmosphere, fine dining meals)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан RANGOLI (индийские блюда, мясо и морепродукты из тандыра, нааны и роти)",
+       "uz": "RANGOLI restorani (hindcha taomlar, tandir go'shti va dengiz mahsulotlari)",
+       "en": "RANGOLI (Indian restaurant, traditional Indian dishes, tandoor meat and seafood)",
+       "paid": false
+      },
+      {
+       "ru": "Шоколадный час (ежедневный ритуал с шоколадными угощениями)",
+       "uz": "Shokolad soati (shokoladli shirinliklar bilan kundalik marosim)",
+       "en": "Chocolate hour (daily ritual of chocolate treats)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseinlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн",
+       "uz": "Basseyn",
+       "en": "Pool",
+       "paid": false
+      },
+      {
+       "ru": "Подогреваемый частный бассейн (в дуплекс-виллах)",
+       "uz": "Isitiladigan xususiy basseyn (dupleks villalarda)",
+       "en": "Heated private pool (in duplex villas)",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр / тренажерный зал",
+       "uz": "Fitness markazi / zal",
+       "en": "Fitness centre / fitness room",
+       "paid": false
+      },
+      {
+       "ru": "Спорт и отдых",
+       "uz": "Sport va dam olish",
+       "en": "Sports & Leisure",
+       "paid": false
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free WiFi",
+       "paid": false
+      },
+      {
+       "ru": "Парковка (открытая парковка на 35 мест)",
+       "uz": "Avtoturargoh (35 ta ochiq turargoh joyi)",
+       "en": "Parking included (35 Parking spaces, Outdoor parking)",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Classic Queen - Partial Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Частичный вид на море, арабесковый стиль",
+      "uz": "Dengizga qisman ko'rinish, arabesk uslubi",
+      "en": "Partial sea view, arabesque style"
+     }
+    },
+    {
+     "n": "Classic Twin - Partial Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Раздельные кровати, частичный вид на море, балкон",
+      "uz": "Alohida o'rinlar, dengizga qisman ko'rinish, balkon",
+      "en": "Twin beds, partial sea views, balcony"
+     }
+    },
+    {
+     "n": "Deluxe Queen Bed Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Современный интерьер в арабском стиле, двуспальная кровать, французский балкон",
+      "uz": "Zamonaviy interyer, ikki kishilik o'rin, fransuzcha balkon",
+      "en": "Modern Arabic-inspired interior, queen-size bed, French balcony"
+     }
+    },
+    {
+     "n": "Deluxe Twin Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Современный интерьер, раздельные кровати, французский балкон",
+      "uz": "Zamonaviy interyer, alohida o'rinlar, fransuzcha balkon",
+      "en": "Modern interior, twin beds, French balcony"
+     }
+    },
+    {
+     "n": "Superior Queen Bed Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Просторный номер, двуспальная кровать, меблированный балкон с частичным видом на море",
+      "uz": "Keng xona, ikki kishilik o'rin, dengizga qisman ko'rinishli jihozlangan balkon",
+      "en": "Spacious room, queen-size bed, furnished balcony with partial sea views"
+     }
+    },
+    {
+     "n": "Superior Twin Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Просторный номер, раздельные кровати, меблированный балкон с частичным видом на море",
+      "uz": "Keng xona, alohida o'rinlar, dengizga qisman ko'rinishli jihozlangan balkon",
+      "en": "Spacious room, twin beds, furnished balcony with partial sea views"
+     }
+    },
+    {
+     "n": "Superior Queen Bed Sea View Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Просторный номер, двуспальная кровать, балкон с полным видом на море",
+      "uz": "Keng xona, ikki kishilik o'rin, dengizga to'liq ko'rinishli balkon",
+      "en": "Spacious room, queen-size bed, balcony with full sea views"
+     }
+    },
+    {
+     "n": "Superior Twin Sea View Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Просторный номер, раздельные кровати, балкон с полным видом на море",
+      "uz": "Keng xona, alohida o'rinlar, dengizga to'liq ko'rinishli balkon",
+      "en": "Spacious room, twin beds, balcony with full sea views"
+     }
+    },
+    {
+     "n": "Comfort Queen Ground Floor Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Первый этаж, двуспальная кровать, балкон со столом и стульями",
+      "uz": "Birinchi qavat, ikki kishilik o'rin, stol-stul qo'yilgan balkon",
+      "en": "Ground floor, queen-size bed, balcony with table and chairs"
+     }
+    },
+    {
+     "n": "Comfort Twin Ground Floor Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Первый этаж, раздельные кровати, балкон со столом и стульями",
+      "uz": "Birinchi qavat, alohida o'rinlar, stol-stul qo'yilgan balkon",
+      "en": "Ground floor, twin beds, balcony with table and chairs"
+     }
+    },
+    {
+     "n": "Executive Suite 1 King Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Спальня с king-size кроватью, гостиная и столовая, джакузи",
+      "uz": "King-size o'rinli yotoqxona, mehmonxona va oshxona zona, jakuzi",
+      "en": "King bedroom, living and dining areas, Jacuzzi"
+     }
+    },
+    {
+     "n": "Duplex Villa - Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "3 спальни, комната для няни, кухня, частный подогреваемый бассейн, вид на сад",
+      "uz": "3 ta yotoqxona, enaga xonasi, oshxona, isitiladigan xususiy basseyn, bog' manzarasi",
+      "en": "3 bedrooms, nanny's room, kitchenette, private heated pool, garden view"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Сейф в номере, ЖК-телевизор, бесплатный Wi-Fi (в отдельных типах номеров)",
+    "uz": "Xonadagi seyf, LCD televizor, bepul Wi-Fi (ayrim xona turlarida)",
+    "en": "In-room safe deposit, LCD TV, free WiFi (in selected room types)"
+   },
+   "auto": "2026-12-10",
+   "src": [
+    "https://movenpick.accor.com/en/hotels/sharm-el-sheikh/B4L5.html"
+   ]
+  },
+  "domina-coral-bay-hotel-resort-spa-casino": {
+   "name": "Domina Coral Bay Hotel, Resort, Spa & Casino",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm al-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "addr": "Sharm El Sheikh",
+   "site": "https://www.dominacoralbay.com/",
+   "match": [
+    "domina coral bay hotel, resort, spa & casino",
+    "domina coral bay oasis"
+   ],
+   "imgs": [
+    "/img/hotels/domina-coral-bay-hotel-resort-spa-casino-1.jpg",
+    "/img/hotels/domina-coral-bay-hotel-resort-spa-casino-2.jpg",
+    "/img/hotels/domina-coral-bay-hotel-resort-spa-casino-3.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi qator",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственная полоса 1,8 км с 3 платформами и соленым озером",
+     "uz": "Plyaj: 3 ta platforma va sho‘r ko‘lga ega 1,8 km lik xususiy qism",
+     "en": "Beach: private 1.8 km area with 3 platforms and a salt lake"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расположение: аэропорт в нескольких километрах",
+     "uz": "Joylashuvi: aeroportdan bir necha kilometr uzoqlikda",
+     "en": "Location: a few kilometers from the airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны и бары на территории",
+     "uz": "Ovqatlanish: hududda restoran va barlar mavjud",
+     "en": "Dining: restaurants and bars on site"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: работает мини-клуб",
+     "uz": "Bolalar uchun: mini-klub faoliyat yuritadi",
+     "en": "For kids: mini-club is available"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Domina Coral Bay Hotel, Resort, Spa & Casino идеально подходит для пар и семейного отдыха. К услугам гостей огромная территория площадью 1 кв. км, рестораны, бары, спа-комплекс и казино. Пляжная зона включает три плавучие платформы, соленое озеро и золотой песок. Отель предлагает множество развлечений, включая шоу-программы и дайвинг.",
+    "uz": "Domina Coral Bay Hotel, Resort, Spa & Casino mehmonxonasi juftliklar va oilaviy hordiq uchun mos keladi. Mehmonlar uchun 1 kv. km hudud, restoranlar, barlar, spa majmuasi va kazino mavjud. Plyaj zonasida uchta suzuvchi platforma, sho‘r ko‘l va oltin qum bor. Mehmonxona shou-dasturlar va dayving kabi ko‘plab ko‘ngilochar tadbirlarni taklif etadi.",
+    "en": "Domina Coral Bay Hotel, Resort, Spa & Casino is ideal for couples and family holidays. Guests can enjoy a huge 1 sq. km area, restaurants, bars, a spa complex, and a casino. The beach area features three floating platforms, a salt lake, and golden sand. The hotel offers plenty of entertainment, including show programs and diving."
+   },
+   "facts": [
+    {
+     "ru": "Площадь территории: 1 000 000 кв.м",
+     "uz": "Hududi maydoni: 1 000 000 kv.m",
+     "en": "Area: 1,000,000 sq.m"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Plyaj: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "📏",
+     "w": false,
+     "ru": "Береговая линия: 1",
+     "uz": "Qirg‘oq chizig‘i: 1",
+     "en": "Beach line: 1"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель",
+     "uz": "Oila uchun mehmonxona",
+     "en": "Family hotel"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб: есть",
+     "uz": "Bolalar klubi: mavjud",
+     "en": "Kids club: available"
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Домашние животные приветствуются",
+     "uz": "Uy hayvonlari xush kelibsiz",
+     "en": "Pets are welcome"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Частная пляжная полоса длиной 1,8 км",
+       "uz": "1,8 km uzunlikdagi xususiy plyaj chizig‘i",
+       "en": "Private beach line 1.8 km long",
+       "paid": false
+      },
+      {
+       "ru": "3 плавучие платформы",
+       "uz": "3 ta suzuvchi platforma",
+       "en": "3 floating platforms",
+       "paid": false
+      },
+      {
+       "ru": "Эксклюзивное соленое озеро",
+       "uz": "Eksklyuziv sho‘r ko‘l",
+       "en": "Exclusive salt lake",
+       "paid": false
+      },
+      {
+       "ru": "Длинные пляжи с золотым песком",
+       "uz": "Oltin qumli uzun plyajlar",
+       "en": "Long golden sand beaches",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны",
+       "uz": "Restoranlar",
+       "en": "Restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Бары",
+       "uz": "Barlar",
+       "en": "Bars",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Мини-клуб",
+       "uz": "Mini-klub",
+       "en": "Mini-club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны (Prestige, Harem, Sultan, Aquamarine)",
+       "uz": "Basseynlar (Prestige, Harem, Sultan, Aquamarine)",
+       "en": "Pools (Prestige, Harem, Sultan, Aquamarine)",
+       "paid": false
+      },
+      {
+       "ru": "The Beach Luxury Club",
+       "uz": "The Beach Luxury Club",
+       "en": "The Beach Luxury Club",
+       "paid": false
+      },
+      {
+       "ru": "Elisir Thalasso & Spa",
+       "uz": "Elisir Thalasso & Spa",
+       "en": "Elisir Thalasso & Spa",
+       "paid": false
+      },
+      {
+       "ru": "Cleopatra Dinner Show",
+       "uz": "Cleopatra Dinner Show",
+       "en": "Cleopatra Dinner Show",
+       "paid": false
+      },
+      {
+       "ru": "Cleopatra Desert Dinner Show",
+       "uz": "Cleopatra Desert Dinner Show",
+       "en": "Cleopatra Desert Dinner Show",
+       "paid": false
+      },
+      {
+       "ru": "The Desert Arena",
+       "uz": "The Desert Arena",
+       "en": "The Desert Arena",
+       "paid": false
+      },
+      {
+       "ru": "Aladin Casino",
+       "uz": "Aladin Casino",
+       "en": "Aladin Casino",
+       "paid": false
+      },
+      {
+       "ru": "Diving Center (дайвинг, снорклинг)",
+       "uz": "Diving Center (dayving, snorkling)",
+       "en": "Diving Center (diving, snorkeling)",
+       "paid": false
+      },
+      {
+       "ru": "D Sports (активности)",
+       "uz": "D Sports (faolliklar)",
+       "en": "D Sports (activities)",
+       "paid": false
+      },
+      {
+       "ru": "Nightlife",
+       "uz": "Nightlife",
+       "en": "Nightlife",
+       "paid": false
+      },
+      {
+       "ru": "Анимация и спорт",
+       "uz": "Animatsiya va sport",
+       "en": "Animation and sport",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Доступные для всех структуры",
+       "uz": "Bamma uchun qulay tuzilmalar",
+       "en": "Structures accessible to all",
+       "paid": false
+      },
+      {
+       "ru": "Номера для гостей с ограниченными возможностями",
+       "uz": "Imkoniyati cheklangan mehmonlar uchun xonalar",
+       "en": "Rooms for guests with disabilities",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Prestige",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид piscina e vista mare",
+      "uz": "piscina e vista mare ko‘rinishi",
+      "en": "piscina e vista mare view"
+     }
+    },
+    {
+     "n": "Harem",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "vista piscina",
+      "uz": "vista piscina ko‘rinishi",
+      "en": "vista piscina view"
+     }
+    },
+    {
+     "n": "Harem Junior Suite",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Elisir Twin",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Sultan",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Pool e Vista Mare",
+      "uz": "Pool e Vista Mare ko‘rinishi",
+      "en": "Pool e Vista Mare view"
+     }
+    },
+    {
+     "n": "King’s Lake",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Aquamarine",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Beach e Aquamarine Pool",
+      "uz": "Beach e Aquamarine Pool ko‘rinishi",
+      "en": "Beach e Aquamarine Pool view"
+     }
+    },
+    {
+     "n": "Bellavista",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Oasis",
+     "m2": null,
+     "max": null,
+     "x": null
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-10",
+   "src": [
+    "https://www.dominacoralbay.com/",
+    "https://www.domina.it/wp-content/uploads/sites/360/2023/01/DC-F-EXTRA-DRONE-31.jpg",
+    "https://www.domina.it/wp-content/uploads/sites/360/2021/11/The-beach.1.jpg",
+    "https://www.domina.it/wp-content/uploads/sites/360/2024/10/Spa-2.jpg"
+   ]
   }
  },
  "skip": {
@@ -4922,6 +5918,15 @@
   "coral sea sensatori": "2026-12-10",
   "coral sea water world": "2026-12-10",
   "jaz fanara resort": "2026-12-10",
-  "nubian village": "2026-12-10"
+  "nubian village": "2026-12-10",
+  "savoy sharm el sheikh": "2026-12-10",
+  "sierra sharm el sheikh": "2026-12-10",
+  "sentido reef oasis senses resort": "2026-12-10",
+  "xperience kiroseiz park land": "2026-12-10",
+  "novotel sharm el sheikh": "2026-12-10",
+  "sharm el sheikh marriott resort": "2026-12-10",
+  "sunrise crystal bay resort -grand select": "2026-12-10",
+  "sunrise mamlouk palace resort": "2026-12-10",
+  "steigenberger al dau beach hotel": "2026-12-10"
  }
 }

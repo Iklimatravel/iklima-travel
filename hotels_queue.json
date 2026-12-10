@@ -86,11 +86,6 @@
    "resort": "Шарм-эль-Шейх"
   },
   {
-   "raw": "Reef Oasis Beach Resort",
-   "c": "egypt",
-   "resort": "Шарм-эль-Шейх"
-  },
-  {
    "raw": "Xperience Kiroseiz Park Land",
    "c": "egypt",
    "resort": "Шарм-эль-Шейх"
@@ -106,17 +101,133 @@
    "resort": "Шарм-эль-Шейх"
   },
   {
-   "raw": "Domina Coral Bay Oasis",
+   "raw": "Steigenberger Al Dau Beach Hotel",
    "c": "egypt",
-   "resort": "Шарм-эль-Шейх"
+   "resort": "Хургада"
   },
   {
-   "raw": "Movenpick Resort Sharm El Sheikh",
+   "raw": "Sunrise Crystal Bay Resort -Grand Select",
    "c": "egypt",
-   "resort": "Шарм-эль-Шейх"
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Sunrise Mamlouk Palace Resort",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Sunrise Royal Makadi Resort",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Sunrise Holidays Resort",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Pickalbatros White Beach Resort - Hurghada",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Pickalbatros Palace Hurghada",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Pickalbatros Jungle Aqua Park - Neverland",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Pickalbatros Aqua Park Resort - Hurghada",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Pickalbatros Dana Beach Resort",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Jaz Aquamarine Resort",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Titanic Palace",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Titanic Beach Spa & Aqua Park",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Desert Rose Resort",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Albatros Blu Resort",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Meraki Resort Hurghada",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Stella Di Mare Beach Resort & Spa Makadi Bay",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Cleopatra Luxury Resort Makadi Bay",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Serenity Makadi Beach",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Siva Grand Beach",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Grand Resort",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Grand Makadi",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Baron Palace Sahl Hasheesh",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Old Palace Resort Sahl Hasheesh",
+   "c": "egypt",
+   "resort": "Хургада"
+  },
+  {
+   "raw": "Premier Le Reve Hotel & Spa Sahl Hasheesh",
+   "c": "egypt",
+   "resort": "Хургада"
   }
  ],
  "resorts_done": [
-  "egypt|Шарм-эль-Шейх"
+  "egypt|Шарм-эль-Шейх",
+  "egypt|Хургада"
  ]
 }
