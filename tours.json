@@ -1296,6 +1296,31 @@
    "dep": "2027-02-01"
   },
   {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 0,
+   "r": {
+    "ru": "Хайнань, Санья",
+    "uz": "Xaynan, Sanya",
+    "en": "Hainan, Sanya"
+   },
+   "h": "Harman Resort Hotel Sanya 5★",
+   "d": {
+    "ru": "Вылет 1 февраля 2027 · 8 ночей (7+1), перелёт из Ташкента; цена при 2-местном размещении (за двоих — 1 852 $)",
+    "uz": "Uchish 2027-yil 1-fevral · 8 kecha (7+1), Toshkentdan parvoz; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 852 $)",
+    "en": "Departure 1 Feb 2027 · 8 nights (7+1), flight from Tashkent; price per person in a double room (for two — 1 852 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "926 $",
+   "pp": "pp",
+   "dep": "2027-02-01"
+  },
+  {
    "c": "vietnam",
    "ph": "vietnam",
    "fb": "vietnam",

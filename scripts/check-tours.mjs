@@ -22,7 +22,7 @@ const opt = Object.fromEntries(args.filter(a => a.startsWith('--')).map(a => { c
 const file = args.find(a => !a.startsWith('--')) || 'tours.json';
 
 const LANGS = ['ru', 'uz', 'en'];
-const COUNTRIES = ['uae', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bali', 'azer', 'cruise', 'mauritius', 'qatar'];
+const COUNTRIES = ['uae', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bali', 'azer', 'cruise', 'mauritius', 'qatar', 'china'];
 const PHOTOS = ['uae', 'rak', 'egypt', 'maldives', 'turkey', 'thai', 'vietnam', 'bali', 'cruise', 'baku', 'mauritius'];
 const FALLBACKS = [...COUNTRIES, 'custom'];
 const MONTHS = { 'январ': 0, 'феврал': 1, 'март': 2, 'апрел': 3, 'ма': 4, 'июн': 5, 'июл': 6, 'август': 7, 'сентябр': 8, 'октябр': 9, 'ноябр': 10, 'декабр': 11 };
