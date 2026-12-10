@@ -1,32 +1,7 @@
 {
- "updated": "09.12.2026",
+ "updated": "10.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай Марина",
-    "uz": "Dubay Marina",
-    "en": "Dubai Marina"
-   },
-   "h": "Rove Dubai Marina 3★",
-   "d": {
-    "ru": "Вылет 11 декабря 2026 · 6 ночей, вылет из Ташкента; цена при 2-местном размещении (за двоих — 1 740 $)",
-    "uz": "Uchish 2026-yil 11-dekabr · 6 kecha, Toshkentdan uchish; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 740 $)",
-    "en": "Departure 11 Dec 2026 · 6 nights, departing from Tashkent; price based on double occupancy (for two — 1 740 $)"
-   },
-   "m": {
-    "ru": "Завтраки",
-    "uz": "Nonushta",
-    "en": "Breakfast"
-   },
-   "p": "870 $",
-   "pp": "pp",
-   "dep": "2026-12-11"
-  },
   {
    "c": "turkey",
    "ph": "turkey",
@@ -576,6 +551,31 @@
    "fb": "uae",
    "hot": 1,
    "r": {
+    "ru": "Дубай Марина",
+    "uz": "Dubay Marina",
+    "en": "Dubai Marina"
+   },
+   "h": "Stella Di Mare Dubai Marina 5★",
+   "d": {
+    "ru": "Вылет 23 декабря 2026 · 5 ночей, 2 парка Абу-Даби в подарок; цена при 2-местном размещении (за двоих — 1 470 $)",
+    "uz": "Uchish 2026-yil 23-dekabr · 5 kecha, Abu-Dabidagi 2 ta park sovg‘a; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 470 $)",
+    "en": "Departure 23 Dec 2026 · 5 nights, 2 Abu Dhabi parks as a gift; price per person in a double room (for two — 1 470 $)"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "735 $",
+   "pp": "pp",
+   "dep": "2026-12-23"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
     "ru": "Дубай, Новый год",
     "uz": "Dubay, Yangi yil",
     "en": "Dubai, New Year"
@@ -888,6 +888,31 @@
    "dep": "2027-01-05"
   },
   {
+   "c": "thai",
+   "ph": "thai",
+   "fb": "custom",
+   "hot": 1,
+   "r": {
+    "ru": "Пхукет: Карон + Патонг",
+    "uz": "Puket: Karon + Patong",
+    "en": "Phuket: Karon + Patong"
+   },
+   "h": "Karon Village 3★ + Jiraporn Hill Resort 3★",
+   "d": {
+    "ru": "10–24 января 2027 · 14 ночей (Карон 4 + Патонг 10), перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — от 3 520 $)",
+    "uz": "2027-yil 10–24-yanvar · 14 kecha (Karon 4 + Patong 10), parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 520 $ dan)",
+    "en": "10–24 Jan 2027 · 14 nights (Karon 4 + Patong 10), flight, transfer, insurance; price per person in a double room (for two — from 3 520 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "от 1 760 $",
+   "pp": "pp",
+   "dep": "2027-01-10"
+  },
+  {
    "c": "mauritius",
    "ph": "mauritius",
    "fb": "custom",
@@ -1169,6 +1194,27 @@
    "p": "1 049 $",
    "pp": "pp",
    "dep": "2027-02-01"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 0,
+   "r": {
+    "ru": "Камрань (Нячанг)",
+    "uz": "Kamran (Nyachang)",
+    "en": "Cam Ranh (Nha Trang)"
+   },
+   "h": "Swandor Hotels & Resorts Cam Ranh 5★",
+   "d": {
+    "ru": "Вылет 23 марта 2027 · 7 ночей, перелёт из Ташкента; цена для семьи 2+2 (1 328 $ с человека)",
+    "uz": "Uchish 2027-yil 23-mart · 7 kecha, Toshkentdan parvoz; narx 2+2 oila uchun (1 kishiga 1 328 $)",
+    "en": "Departure 23 Mar 2027 · 7 nights, flight from Tashkent; price for a family of 2+2 (1 328 $ per person)"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "5 311 $",
+   "pp": "fam",
+   "dep": "2027-03-23"
   },
   {
    "c": "thai",
