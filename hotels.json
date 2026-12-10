@@ -5868,6 +5868,354 @@
     "https://www.domina.it/wp-content/uploads/sites/360/2021/11/The-beach.1.jpg",
     "https://www.domina.it/wp-content/uploads/sites/360/2024/10/Spa-2.jpg"
    ]
+  },
+  "desert-rose-resort-hurghada": {
+   "name": "Desert Rose Resort Hurghada",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Хургада, Египет",
+    "uz": "Hurgada, Misr",
+    "en": "Hurghada, Egypt"
+   },
+   "addr": "Hurghada, Egypt",
+   "site": "https://www.desertrose.com/",
+   "match": [
+    "desert rose resort",
+    "desert rose resort hurghada"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж, лагуна и выход к Красному морю на 1-й линии",
+     "uz": "1-chi liniyada xususiy qumli plyaj, laguna va Qizil dengizga chiqish",
+     "en": "Private sandy beach, lagoon, and Red Sea beachfront on the 1st line"
+    },
+    {
+     "i": "✈️",
+     "ru": "Дорога до международного аэропорта Хургады занимает всего 10 минут",
+     "uz": "Hurgada xalqaro aeroportigacha atigi 10 daqiqalik yo'l",
+     "en": "Hurghada International Airport is only 10 minutes away"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция питания «все включено» и рестораны с французской, мексиканской и морепродуктами",
+     "uz": "«Barchasi kiritilgan» ovqatlanish konsepsiyasi hamda fransuz, meksika va dengiz mahsulotlari restoranlari",
+     "en": "All-inclusive dining concept with French, Mexican, and seafood restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей работают аквапарк, мини-диско, кинотеатр и творческие занятия",
+     "uz": "Bolalar uchun akvapark, mini-disko, kino va ijodiy mashg'ulotlar mavjud",
+     "en": "An aqua park, mini disco, kids cinema, and arts & crafts are available for kids"
+    }
+   ],
+   "desc": {
+    "ru": "Desert Rose Resort Hurghada отлично подойдет для семейного отдыха и романтических поездок пар. На огромной территории с 870 номерами вас ждут собственный пляж, аквапарк и разнообразные рестораны. Отель находится всего в 10 минутах от аэропорта и предлагает множество развлечений для взрослых и детей.",
+    "uz": "Desert Rose Resort Hurghada oilaviy dam olish va juftliklar uchun ajoyib tanlov. 870 ta xonaga ega ulkan hududda xususiy plyaj, akvapark va turli xil restoranlar mavjud. Mehmonxona aeroportdan atigi 10 daqiqalik masofada joylashgan bo'lib, kattalar va bolalar uchun ko'plab ko'ngilochar tadbirlarni taklif etadi.",
+    "en": "Desert Rose Resort Hurghada is great for family holidays and romantic couples' trips. On a vast area with 870 rooms, you will find a private beach, an aqua park, and various restaurants. The hotel is located just 10 minutes from the airport and offers plenty of entertainment for adults and kids."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель имеет собственный пляж на 1-й береговой линии",
+     "uz": "Mehmonxona 1-chi qirg'oq chizig'ida o'zining xususiy plyajiga ega",
+     "en": "The hotel has a private beach on the 1st coastline"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха с детьми",
+     "uz": "Mehmonxona bolali oilalar uchun juda mos keladi",
+     "en": "The hotel is great for family holidays with children"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в определенных номерах и зонах",
+     "uz": "Bepul Wi-Fi ayrim xonalar va zonalarda mavjud",
+     "en": "Free WiFi is available in specific rooms and areas"
+    },
+    {
+     "i": "🌍",
+     "w": false,
+     "ru": "Отель имеет сертификат Travelife Gold Certification",
+     "uz": "Mehmonxona Travelife Gold sertifikatiga ega",
+     "en": "The hotel holds Travelife Gold Certification"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Песчаный пляж",
+       "uz": "Qumli plyaj",
+       "en": "Sandy Beach",
+       "paid": false
+      },
+      {
+       "ru": "Лагуна",
+       "uz": "Laguna",
+       "en": "Lagoon",
+       "paid": false
+      },
+      {
+       "ru": "Выход к Красному морю",
+       "uz": "Qizil dengiz sohili",
+       "en": "Red Sea beachfront",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Все включено",
+       "uz": "Barchasi kiritilgan",
+       "en": "All-inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Le Bistro (французская кухня)",
+       "uz": "Le Bistro restorani (fransuz oshxonasi)",
+       "en": "Le Bistro (French dining)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Rancherо (мексиканская кухня)",
+       "uz": "Ranchero restorani (meksika oshxonasi)",
+       "en": "Ranchero (Mexican cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Del Mar (морепродукты)",
+       "uz": "Del Mar restorani (dengiz mahsulotlari)",
+       "en": "Del Mar (seafood)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан The Palm (шведский стол)",
+       "uz": "The Palm restorani (shved stoli)",
+       "en": "The Palm (open buffet)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский кинотеатр",
+       "uz": "Bolalar kinoteatri",
+       "en": "Kids Cinema",
+       "paid": false
+      },
+      {
+       "ru": "Мини-диско",
+       "uz": "Mini-disko",
+       "en": "Mini Disco",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aqua Park",
+       "paid": false
+      },
+      {
+       "ru": "Творческие занятия",
+       "uz": "Ijodiy mashg'ulotlar",
+       "en": "Arts & Crafts",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "3 бассейна",
+       "uz": "3 ta basseyn",
+       "en": "3 Pools",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн Zaitouna",
+       "uz": "Zaitouna basseyni",
+       "en": "Zaitouna Pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": true
+      },
+      {
+       "ru": "Торговый центр",
+       "uz": "Savdo markazi",
+       "en": "Shopping Center",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi (в определенных номерах и зонах)",
+       "uz": "Bepul Wi-Fi (ayrim xonalar va zonalarda)",
+       "en": "Free WiFi (in specific rooms/areas mentioned)",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная клиника",
+       "uz": "24/7 klinika",
+       "en": "24/7 Clinic",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard Room",
+     "m2": 32,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад, бассейн или пляж, душ, сейф",
+      "uz": "Bog', basseyn yoki plyaj manzarasi, dush, seyf",
+      "en": "Garden, pool or beachfront views, walk-in shower, safe box"
+     }
+    },
+    {
+     "n": "Superior Room",
+     "m2": 32,
+     "max": null,
+     "x": {
+      "ru": "Реновированный, вид на сад или бассейн, бесплатный Wi-Fi",
+      "uz": "Ta'mirlangan, bog' yoki basseyn manzarasi, bepul Wi-Fi",
+      "en": "Renovated, garden or pool views, free WiFi"
+     }
+    },
+    {
+     "n": "Standard Beachfront Room",
+     "m2": 32,
+     "max": null,
+     "x": {
+      "ru": "Вид на лагуну и пляж, ванна, сейф",
+      "uz": "Laguna va plyaj manzarasi, vanna, seyf",
+      "en": "Lagoon and beachfront views, bathtub, safe box"
+     }
+    },
+    {
+     "n": "Premium Room",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад или бассейн, халат и тапочки, бесплатный Wi-Fi",
+      "uz": "Bog' yoki basseyn manzarasi, xalat va shippak, bepul Wi-Fi",
+      "en": "Garden or pool views, bathrobe & slippers, free WiFi"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 45,
+     "max": null,
+     "x": {
+      "ru": "Диван-кровать, бесплатный Wi-Fi, душ",
+      "uz": "Divan-krovat, bepul Wi-Fi, dush",
+      "en": "Sofa bed, free WiFi, walk-in shower"
+     }
+    },
+    {
+     "n": "Standard Beachfront Suite",
+     "m2": 64,
+     "max": null,
+     "x": {
+      "ru": "Вид на лагуну и пляж, прямой выход к береговой линии",
+      "uz": "Laguna va plyaj manzarasi, sohiga to'g'ridan-to'g'ri chiqish",
+      "en": "Lagoon and beach views, direct shore access"
+     }
+    },
+    {
+     "n": "Deluxe Suite",
+     "m2": 103,
+     "max": null,
+     "x": {
+      "ru": "Главная спальня с ванной и гардеробной, гостиная зона, бесплатный Wi-Fi",
+      "uz": "Vanna va kiyinish xonasiga ega yotoqxona, yashash zonasi, bepul Wi-Fi",
+      "en": "Master bedroom with en-suite bathroom and dressing room, living area, free WiFi"
+     }
+    },
+    {
+     "n": "Grand Deluxe Suite",
+     "m2": 150,
+     "max": null,
+     "x": {
+      "ru": "Главная спальня и трепель-комната, гостиная зона, ванна, бесплатный Wi-Fi",
+      "uz": "Asosiy yotoqxona va uch kishilik xona, yashash zonasi, vanna, bepul Wi-Fi",
+      "en": "Master bedroom and triple room, living area, bathtub, free WiFi"
+     }
+    },
+    {
+     "n": "Beachfront Villa",
+     "m2": 300,
+     "max": null,
+     "x": {
+      "ru": "3 спальни, частный сад, террасы, вид на море и лагуну, холодильник, микроволновка",
+      "uz": "3 ta yotoqxona, xususiy bog', terasalar, dengiz manzarasi, muzlatgich",
+      "en": "3 ensuite bedrooms, private gardens, terraces, sea views, fridge, microwave"
+     }
+    },
+    {
+     "n": "Accessible Room",
+     "m2": 32,
+     "max": null,
+     "x": {
+      "ru": "Специально оборудованный номер с поручнями в ванной",
+      "uz": "Vannaxonada tutqichlar bilan jihozlangan maxsus xona",
+      "en": "Accessible room with bathroom rails"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-10",
+   "src": [
+    "https://www.desertrose.com/",
+    "https://www.desertrose.com/rooms",
+    "https://www.desertrose.com/restaurants",
+    "https://www.desertrose.com/activities",
+    "https://www.desertrose.com/about"
+   ]
   }
  },
  "skip": {
@@ -5927,6 +6275,17 @@
   "sharm el sheikh marriott resort": "2026-12-10",
   "sunrise crystal bay resort -grand select": "2026-12-10",
   "sunrise mamlouk palace resort": "2026-12-10",
-  "steigenberger al dau beach hotel": "2026-12-10"
+  "steigenberger al dau beach hotel": "2026-12-10",
+  "sunrise holidays resort": "2026-12-10",
+  "sunrise royal makadi resort": "2026-12-10",
+  "pickalbatros white beach resort - hurghada": "2026-12-10",
+  "pickalbatros palace hurghada": "2026-12-10",
+  "pickalbatros jungle aqua park - neverland": "2026-12-10",
+  "pickalbatros aqua park resort - hurghada": "2026-12-10",
+  "pickalbatros dana beach resort": "2026-12-10",
+  "jaz aquamarine resort": "2026-12-10",
+  "titanic palace": "2026-12-10",
+  "titanic beach spa & aqua park": "2026-12-10",
+  "albatros blu resort": "2026-12-10"
  }
 }
