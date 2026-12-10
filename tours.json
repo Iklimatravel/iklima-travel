@@ -128,6 +128,31 @@
    "dep": "2026-12-13"
   },
   {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-ash-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Sharm Bride Aqua Resort & Spa 4★",
+   "d": {
+    "ru": "Вылет 13 декабря 2026 · 7 ночей; цена при 2-местном размещении (за двоих — 1 098 $)",
+    "uz": "Uchish 2026-yil 13-dekabr · 7 kecha; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 098 $)",
+    "en": "Departure 13 Dec 2026 · 7 nights; price per person in a double room (for two — 1 098 $)"
+   },
+   "m": {
+    "ru": "Всё включено",
+    "uz": "Hammasi ichida",
+    "en": "All inclusive"
+   },
+   "p": "549 $",
+   "pp": "pp",
+   "dep": "2026-12-13"
+  },
+  {
    "c": "bali",
    "ph": "bali",
    "fb": "bali",
@@ -567,6 +592,31 @@
     "en": "meals — ask our manager"
    },
    "p": "735 $",
+   "pp": "pp",
+   "dep": "2026-12-23"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "MD Hotel by Gewan 4★",
+   "d": {
+    "ru": "Вылет 23 декабря 2026 · 6 ночей, 6 экскурсий; цена при 2-местном размещении (за двоих — 1 880 $)",
+    "uz": "Uchish 2026-yil 23-dekabr · 6 kecha, 6 ta ekskursiya; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 880 $)",
+    "en": "Departure 23 Dec 2026 · 6 nights, 6 excursions; price per person in a double room (for two — 1 880 $)"
+   },
+   "m": {
+    "ru": "Завтраки",
+    "uz": "Nonushta",
+    "en": "Breakfast"
+   },
+   "p": "940 $",
    "pp": "pp",
    "dep": "2026-12-23"
   },
