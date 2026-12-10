@@ -1,25 +1,37 @@
 {
- "time": "2026-12-10 15:09 UTC",
+ "time": "2026-12-10 15:54 UTC",
  "model": "gemini-3.5-flash-lite",
  "todo": [
-  "Sharm Bride Aqua Resort & Spa 4★",
-  "MD Hotel by Gewan 4★",
-  "Amara Comfort Resort 5★",
-  "Rixos Sharm El Sheikh",
   "Rixos Premium Seagate",
   "Sunrise Arabian Beach Resort",
   "Sunrise Montemare Resort",
-  "Four Seasons Resort Sharm El Sheikh"
+  "Four Seasons Resort Sharm El Sheikh",
+  "Steigenberger Alcazar",
+  "Albatros Palace Sharm",
+  "Pickalbatros Moderna Aqua Park",
+  "Nubian Village",
+  "Nubian Island",
+  "Coral Sea Water World",
+  "Coral Sea Sensatori",
+  "Jaz Fanara Resort"
  ],
- "added": 1,
+ "added": 0,
  "report": [
-  "ℹ️ Sharm Bride Aqua Resort & Spa: оценка Booking не найдена — будет проверена позже",
-  "✅ Sharm Bride Aqua Resort & Spa → /hotels/sharm-bride-aqua-resort-spa/ (фото: 4)",
-  "⚠️ MD Hotel by Gewan: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Amara Comfort Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Rixos Sharm El Sheikh: оценка Booking не найдена — будет проверена позже",
-  "⚠️ Rixos Sharm El Sheikh: проверка не пройдена: desc, key, sections",
-  "⏱ лимит времени запуска (9 мин) — остальные в следующий раз"
+  "⚠️ Sunrise Montemare Resort: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Sunrise Arabian Beach Resort: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Four Seasons Resort Sharm El Sheikh: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Albatros Palace Sharm: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Pickalbatros Moderna Aqua Park: ни официального сайта, ни страницы туроператора не найдено",
+  "ℹ️ Steigenberger Alcazar: оценка Booking не найдена — будет проверена позже",
+  "⚠️ Steigenberger Alcazar: проверка не пройдена: sections",
+  "ℹ️ Nubian Village: оценка Booking не найдена — будет проверена позже",
+  "ℹ️ Rixos Premium Seagate: оценка Booking не найдена — будет проверена позже",
+  "⚠️ Rixos Premium Seagate: проверка не пройдена: desc, key, sections",
+  "⚠️ Nubian Island: Expecting ',' delimiter: line 1 column 11432 (char 11431)",
+  "⚠️ Coral Sea Sensatori: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Coral Sea Water World: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Jaz Fanara Resort: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Nubian Village: проверка не пройдена: key"
  ],
  "errors": []
 }
