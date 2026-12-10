@@ -3935,6 +3935,598 @@
     "https://www.rixos.com/sites/default/files/2025-08/Rixos%20Downtown%20Antalya_General%20View_2023.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
     "https://www.rixos.com/sites/default/files/2025-08/Belek2.jpg?twic=v1/focus=auto/cover=4:3/resize=175"
    ]
+  },
+  "rixos-park-belek": {
+   "name": "Rixos Park Belek",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Белек, Турция",
+    "uz": "Belek, Turkiya",
+    "en": "Belek, Turkey"
+   },
+   "addr": "Turkey, Belek",
+   "site": "https://www.rixos.com/hotel-resort/rixos-park-belek",
+   "match": [
+    "rixos park belek"
+   ],
+   "imgs": [
+    "/img/hotels/rixos-park-belek-1.jpg",
+    "/img/hotels/rixos-park-belek-2.jpg",
+    "/img/hotels/rixos-park-belek-3.jpg",
+    "/img/hotels/rixos-park-belek-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Питание: Все включено",
+     "uz": "Ovqatlanish: Hammasi kiritilgan",
+     "en": "Food: All-Inclusive"
+    },
+    {
+     "i": "🚌",
+     "ru": "Есть трансфер в The Land of Legends",
+     "uz": "The Land of Legends ga transfer mavjud",
+     "en": "Shuttle service to The Land of Legends available"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Подходит для семейного отдыха",
+     "uz": "Oila bilan dam olish uchun mos",
+     "en": "Suitable for family holidays"
+    }
+   ],
+   "desc": {
+    "ru": "Rixos Park Belek — отель в Белеке, идеально подходящий для семейного отдыха. К услугам гостей система питания «Все включено» и удобный трансфер в парк развлечений The Land of Legends. Здесь созданы комфортные условия для спокойного и приятного отдыха всей семьей.",
+    "uz": "Rixos Park Belek — Belekdagi mehmonxona bo'lib, oilaviy dam olish uchun juda mos keladi. Mehmonlarga All-Inclusive ovqatlanish tizimi va The Land of Legends ko'ngilochar bog'iga qulay transfer taqdim etiladi. Bu yerda oila bilan tinch va yoqimli hordiq chiqarish uchun sharoitlar yaratilgan.",
+    "en": "Rixos Park Belek is a hotel in Belek ideal for family vacations. Guests can enjoy All-Inclusive dining and a convenient shuttle service to The Land of Legends theme park. It offers a comfortable environment for a relaxing family getaway."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель ориентирован на семейный отдых.",
+     "uz": "Mehmonxona oilaviy dam olishga mo'ljallangan.",
+     "en": "The hotel is family-oriented."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "All-Inclusive",
+       "uz": "All-Inclusive",
+       "en": "All-Inclusive",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Трансфер в The Land of Legends",
+       "uz": "The Land of Legends ga transfer",
+       "en": "Shuttle service to The Land of Legends",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-10",
+   "src": [
+    "https://www.rixos.com/hotel-resort/rixos-park-belek",
+    "https://www.rixos.com/sites/default/files/2025-08/Rixos%20Downtown%20Antalya_General%20View_2023.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/RPTekirova_General_2025_4_0_0.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/Rixos_Sungate_General_View_1-min_2.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/Belek2.jpg?twic=v1/focus=auto/cover=4:3/resize=175"
+   ]
+  },
+  "papillon-ayscha-resort-spa": {
+   "name": "Papillon Ayscha Resort & Spa",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Белек, Турция",
+    "uz": "Belek, Turkiya",
+    "en": "Belek, Turkey"
+   },
+   "addr": "Belek, Turkey",
+   "site": "https://papillon.com.tr/",
+   "match": [
+    "papillon ayscha resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/papillon-ayscha-resort-spa-1.jpg",
+    "/img/hotels/papillon-ayscha-resort-spa-2.jpg",
+    "/img/hotels/papillon-ayscha-resort-spa-3.jpg",
+    "/img/hotels/papillon-ayscha-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный песчаный пляж с зонами отдыха и баром",
+     "uz": "Sohil: dam olish zonalari va bariga ega xususiy qumli sohil",
+     "en": "Beach: private sandy beach with relaxation areas and a bar"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны A'la Carte, шведский стол и детское меню",
+     "uz": "Ovqatlanish: A'la Carte restoranlar, shved stoli va bolalar menyusi",
+     "en": "Dining: A'la Carte restaurants, buffet and children's menu"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: Papy Kids World, детский клуб, бассейн и детский буфет",
+     "uz": "Bolalar uchun: Papy Kids World, bolalar klubi, basseyn va bolalar bufeti",
+     "en": "For kids: Papy Kids World, kids club, pool and kids buffet"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны: открытый, крытый, аквапарк и бассейны для вилл",
+     "uz": "Basseynlar: ochiq, yopiq, akvapark va villalar uchun basseynlar",
+     "en": "Pools: outdoor, indoor, aqua park and villa pools"
+    }
+   ],
+   "desc": {
+    "ru": "Papillon Ayscha Resort & Spa расположен в турецком Белеке и отлично подходит для семейного и парного отдыха. К услугам гостей аквапарк, разнообразные рестораны, спа-центр и клубы для детей и подростков. Наслаждайтесь комфортом на собственном пляже и в современных номерах или виллах.",
+    "uz": "Papillon Ayscha Resort & Spa Turkiyaning Belek shahrida joylashgan bo'lib, oilaviy va juftlikdam olish uchun juda mos keladi. Mehmonlar uchun akvapark, turli xil restoranlar, spa-markaz va bolalar hamda o'smirlar uchun klublar mavjud. Xususiy sohil va zamonaviy xonalarda yoki villalarda qulaylikdan bahramand bo'ling.",
+    "en": "Papillon Ayscha Resort & Spa is located in Belek, Turkey, and is great for family and couple vacations. Guests have access to an aqua park, various restaurants, a spa center, and clubs for kids and teens. Enjoy comfort on the private beach and in modern rooms or villas."
+   },
+   "facts": [
+    {
+     "i": "⭐",
+     "ru": "Отель 5 звезд",
+     "uz": "5 yulduzli mehmonxona",
+     "en": "5-star hotel"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель: подходит для семей с детьми",
+     "uz": "Oila uchun mehmonxona: bolali oilalar uchun mos keladi",
+     "en": "Family hotel: suitable for families with children"
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Sohil: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Аквапарк: есть (Aqua Park)",
+     "uz": "Akvapark: mavjud (Aqua Park)",
+     "en": "Aqua park: available (Aqua Park)"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб: есть (Papy Kids Club)",
+     "uz": "Bolalar klubi: mavjud (Papy Kids Club)",
+     "en": "Kids club: available (Papy Kids Club)"
+    },
+    {
+     "i": "🌡️",
+     "w": true,
+     "ru": "Подогрев бассейнов: бассейны с подогревом предусмотрены только для вилл (Özel ısıtmalı havuz)",
+     "uz": "Basseynlarni isitish: isitiladigan basseynlar faqat villalar uchun mo'ljallangan",
+     "en": "Pool heating: heated pools are provided only for villas"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Wi-Fi: есть",
+     "uz": "Wi-Fi: mavjud",
+     "en": "Wi-Fi: available"
+    },
+    {
+     "i": "✨",
+     "w": false,
+     "ru": "Зона Adult Comfort Zone: создана специально для взрослых гостей (тихие зоны, бассейны, пляж и рестораны)",
+     "uz": "Adult Comfort Zone: kattalar mehmonlar uchun maxsus yaratilgan tinchlik zonalari va xizmatlar",
+     "en": "Adult Comfort Zone: tranquility areas created exclusively for adult guests"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Sohil",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляжные зоны",
+       "uz": "Sohil zonalari",
+       "en": "Beach areas",
+       "paid": false
+      },
+      {
+       "ru": "Зоны для пляжного волейбола",
+       "uz": "Plej voleybol zonalari",
+       "en": "Beach volleyball areas",
+       "paid": false
+      },
+      {
+       "ru": "Beach Bar",
+       "uz": "Beach Bar",
+       "en": "Beach Bar",
+       "paid": false
+      },
+      {
+       "ru": "Beach Snack",
+       "uz": "Beach Snack",
+       "en": "Beach Snack",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Gastro Journey",
+       "uz": "Gastro Journey",
+       "en": "Gastro Journey",
+       "paid": false
+      },
+      {
+       "ru": "Концепция Origin Chef",
+       "uz": "Origin Chef konsepsiyasi",
+       "en": "Origin Chef concept",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны A'la Carte",
+       "uz": "A'la Carte restoranlar",
+       "en": "A'la Carte restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Pa & Co Coffee House",
+       "uz": "Pa & Co Coffee House",
+       "en": "Pa & Co Coffee House",
+       "paid": false
+      },
+      {
+       "ru": "Детский буфет Ayscha",
+       "uz": "Ayscha bolalar bufeti",
+       "en": "Ayscha Kids Buffet",
+       "paid": false
+      },
+      {
+       "ru": "Coral",
+       "uz": "Coral",
+       "en": "Coral",
+       "paid": false
+      },
+      {
+       "ru": "Mikado",
+       "uz": "Mikado",
+       "en": "Mikado",
+       "paid": false
+      },
+      {
+       "ru": "Safran",
+       "uz": "Safran",
+       "en": "Safran",
+       "paid": false
+      },
+      {
+       "ru": "Viccola",
+       "uz": "Viccola",
+       "en": "Viccola",
+       "paid": false
+      },
+      {
+       "ru": "Taco",
+       "uz": "Taco",
+       "en": "Taco",
+       "paid": false
+      },
+      {
+       "ru": "Disco Bar",
+       "uz": "Disco Bar",
+       "en": "Disco Bar",
+       "paid": false
+      },
+      {
+       "ru": "Lobi Bar",
+       "uz": "Lobi Bar",
+       "en": "Lobi Bar",
+       "paid": false
+      },
+      {
+       "ru": "Martini Bar",
+       "uz": "Martini Bar",
+       "en": "Martini Bar",
+       "paid": false
+      },
+      {
+       "ru": "Pool Bar",
+       "uz": "Pool Bar",
+       "en": "Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Wine Cellar",
+       "uz": "Wine Cellar",
+       "en": "Wine Cellar",
+       "paid": false
+      },
+      {
+       "ru": "Select A La Carte Snack",
+       "uz": "Select A La Carte Snack",
+       "en": "Select A La Carte Snack",
+       "paid": false
+      },
+      {
+       "ru": "Safran A La Carte Snack (+16 Adult)",
+       "uz": "Safran A La Carte Snack (+16 Yosh)",
+       "en": "Safran A La Carte Snack (+16 Adult)",
+       "paid": false
+      },
+      {
+       "ru": "Harmony Patisserie",
+       "uz": "Harmony Patisserie",
+       "en": "Harmony Patisserie",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Papy Kids World (детский клуб, программы лояльности, спорт, футбол, карнавал)",
+       "uz": "Papy Kids World (bolalar klubi, sport akademiyasi, futbol turniri, karnaval)",
+       "en": "Papy Kids World (kids club, sports, football tournament, carnival)",
+       "paid": false
+      },
+      {
+       "ru": "Kids Spa (03-11 лет)",
+       "uz": "Kids Spa (03-11 Yosh)",
+       "en": "Kids Spa (03-11 Years)",
+       "paid": false
+      },
+      {
+       "ru": "Papy Teen SPA (12-16 лет)",
+       "uz": "Papy Teen SPA (12-16 Yosh)",
+       "en": "Papy Teen SPA (12-16 Years)",
+       "paid": false
+      },
+      {
+       "ru": "Крытый детский бассейн",
+       "uz": "Yopiq bolalar havzasi",
+       "en": "Indoor Kids Pool",
+       "paid": false
+      },
+      {
+       "ru": "Открытый детский бассейн",
+       "uz": "Ochiq bolalar havzasi",
+       "en": "Children's pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Крытый бассейн и джакузи",
+       "uz": "Yopiq basseyn va jakuzi",
+       "en": "Indoor Pool and Jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "Главный открытый бассейн и джакузи",
+       "uz": "Asosiy ochiq basseyn va jakuzi",
+       "en": "Main Pool and Outdoor Jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aqua Park",
+       "paid": false
+      },
+      {
+       "ru": "Бассейны для вилл",
+       "uz": "Villa basseynlari",
+       "en": "Villa pools",
+       "paid": false
+      },
+      {
+       "ru": "Fit Club (йога, пилатес, фитнес)",
+       "uz": "Fit Club (yoga, pilates, fitnes)",
+       "en": "Fit Club (yoga, pilates, fitness)",
+       "paid": false
+      },
+      {
+       "ru": "Спортивные площадки (тенис, футбол, волейбол)",
+       "uz": "Sport maydonchalari (tennis, futbol, voleybol)",
+       "en": "Sports courts (tennis, football, volleyball)",
+       "paid": false
+      },
+      {
+       "ru": "Reborn Spa & Wellness (хамам, массаж, уход)",
+       "uz": "Reborn Spa & Wellness (hammom, massaj, parvarish)",
+       "en": "Reborn Spa & Wellness (hammam, massage, care)",
+       "paid": false
+      },
+      {
+       "ru": "Шоу и вечеринки",
+       "uz": "Shou va kechalar",
+       "en": "Shows and parties",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет / Wi-Fi",
+       "uz": "Simsiz internet / Wi-Fi",
+       "en": "Wireless internet / Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной",
+       "uz": "Kir yuvish xizmati",
+       "en": "Laundry service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior & Club odalar",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Modern çizgilere sahip",
+      "uz": "Zamonaviy chiziqlarga ega",
+      "en": "Modern design"
+     }
+    },
+    {
+     "n": "Select Family Suiteler",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Geniş ailelere konfor sağlayan",
+      "uz": "Katta oilalarga qulaylik taqdim etuvchi",
+      "en": "Providing comfort for large families"
+     }
+    },
+    {
+     "n": "Luxury Pool Suiteler",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Lüksü kişisel alanla birleştiren",
+      "uz": "Hashamatni shaxsiy makon bilan birlashtiruvchi",
+      "en": "Combining luxury with personal space"
+     }
+    },
+    {
+     "n": "Deluxe Villa",
+     "m2": 175,
+     "max": "6+1",
+     "x": {
+      "ru": "Özel ısıtmalı havuz, 3 yatak odası, 3 banyo, bahçe içinde",
+      "uz": "Maxsus isitiladigan basseyn, 3 yotoq xonasi, 3 vanna xonasi, bog' ichida",
+      "en": "Private heated pool, 3 bedrooms, 3 bathrooms, in a garden"
+     }
+    },
+    {
+     "n": "Grand Family Villa",
+     "m2": 425,
+     "max": "10",
+     "x": {
+      "ru": "5 yatak odası, 5 banyo, 2 katlı",
+      "uz": "5 yotoq xonasi, 5 vanna xonasi, 2 qavatli",
+      "en": "5 bedrooms, 5 bathrooms, 2 floors"
+     }
+    },
+    {
+     "n": "Presidential Villa",
+     "m2": 403,
+     "max": "10",
+     "x": {
+      "ru": "Deniz-havuz manzarası, 5 yatak odası, sauna, jakuzi",
+      "uz": "Dengiz-basseyn manzarasi, 5 yotoq xonasi, sauna, jakuzi",
+      "en": "Sea-pool view, 5 bedrooms, sauna, jacuzzi"
+     }
+    },
+    {
+     "n": "Standart Room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Handicap Room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Executive Room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Family Room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Connection Family Room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Select Family Suite",
+     "m2": null,
+     "max": null,
+     "x": null
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-10",
+   "src": [
+    "https://papillon.com.tr/",
+    "https://papillon.com.tr/ayscha/papillon-villas/",
+    "https://papillon.com.tr/wp-content/uploads/2026/12/papillon-villas/pv-pres-dis-1600.jpg",
+    "https://papillon.com.tr/wp-content/uploads/2026/12/papillon-villas/pv-pres-havuz-deniz-1600.jpg",
+    "https://papillon.com.tr/wp-content/uploads/2026/12/papillon-villas/pv-deluxe-salon-800.jpg",
+    "https://papillon.com.tr/wp-content/uploads/2026/12/papillon-villas/pv-deluxe-yatak-800.jpg"
+   ]
   }
  },
  "skip": {
@@ -3964,6 +4556,12 @@
   "trou aux biches beachcomber golf resort & spa": "2026-12-09",
   "dinarobin beachcomber golf resort & spa": "2026-12-09",
   "экскурсионный тур «великолепный век», отели 4–": "2026-12-09",
-  "экскурсионный тур, отели 4–": "2026-12-09"
+  "экскурсионный тур, отели 4–": "2026-12-09",
+  "karon village": "2026-12-10",
+  "jiraporn hill resort": "2026-12-10",
+  "swandor hotels & resorts cam ranh": "2026-12-10",
+  "crystal waterworld aqua": "2026-12-10",
+  "crystal tat beach pearl": "2026-12-10",
+  "armas gul beach": "2026-12-10"
  }
 }

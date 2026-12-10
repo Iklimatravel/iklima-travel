@@ -1,29 +1,28 @@
 {
- "time": "2026-12-09 18:35 UTC",
+ "time": "2026-12-10 10:59 UTC",
  "model": "gemini-3.5-flash-lite",
  "todo": [
-  "Sheraton Sharjah Beach Resort & Spa 5★",
-  "Parrotel Beach Resort 5★",
-  "Trou aux Biches Beachcomber Golf Resort & Spa 5★",
-  "Dinarobin Beachcomber Golf Resort & Spa 5★",
-  "LUX* Grand Baie 5★",
-  "Экскурсионный тур «Великолепный век», отели 4–5★",
-  "Экскурсионный тур, отели 4–5★",
-  "Rixos Sungate 5★"
+  "Karon Village 3★",
+  "Jiraporn Hill Resort 3★",
+  "Swandor Hotels & Resorts Cam Ranh 5★",
+  "Rixos Park Belek 5★",
+  "Crystal Waterworld Aqua 5★",
+  "Crystal Tat Beach Pearl 5★",
+  "Armas Gul Beach 5★",
+  "Papillon Ayscha Resort & Spa 5★"
  ],
- "added": 3,
+ "added": 2,
  "report": [
-  "⚠️ Sheraton Sharjah Beach Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Parrotel Beach Resort: оценка Booking не найдена — будет проверена позже",
-  "✅ Parrotel Beach Resort → /hotels/parrotel-beach-resort/ (фото: 4)",
-  "⚠️ Trou aux Biches Beachcomber Golf Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Dinarobin Beachcomber Golf Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ LUX* Grand Baie: оценка Booking не найдена — будет проверена позже",
-  "✅ LUX* Grand Baie → /hotels/lux-grand-baie/ (фото: 4)",
-  "⚠️ Экскурсионный тур «Великолепный век», отели 4–: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Экскурсионный тур, отели 4–: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Rixos Sungate: оценка Booking не найдена — будет проверена позже",
-  "✅ Rixos Sungate → /hotels/rixos-sungate/ (фото: 4)"
+  "⚠️ Karon Village: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Jiraporn Hill Resort: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Swandor Hotels & Resorts Cam Ranh: ни официального сайта, ни страницы туроператора не найдено",
+  "ℹ️ Rixos Park Belek: оценка Booking не найдена — будет проверена позже",
+  "✅ Rixos Park Belek → /hotels/rixos-park-belek/ (фото: 4)",
+  "⚠️ Crystal Waterworld Aqua: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Crystal Tat Beach Pearl: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Armas Gul Beach: ни официального сайта, ни страницы туроператора не найдено",
+  "ℹ️ Papillon Ayscha Resort & Spa: оценка Booking не найдена — будет проверена позже",
+  "✅ Papillon Ayscha Resort & Spa → /hotels/papillon-ayscha-resort-spa/ (фото: 4)"
  ],
  "errors": []
 }
