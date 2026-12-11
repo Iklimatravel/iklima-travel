@@ -406,16 +406,6 @@
    "resort": "Эль-Гуна"
   },
   {
-   "raw": "Captain's Inn",
-   "c": "egypt",
-   "resort": "Эль-Гуна"
-  },
-  {
-   "raw": "Fanadir Hotel",
-   "c": "egypt",
-   "resort": "Эль-Гуна"
-  },
-  {
    "raw": "Turtle's Inn",
    "c": "egypt",
    "resort": "Эль-Гуна"
@@ -459,6 +449,131 @@
    "raw": "El Gouna Nubian Villas",
    "c": "egypt",
    "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Pickalbatros Oasis Port Ghalib",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Pickalbatros Sands Port Ghalib",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Pickalbatros Palace Port Ghalib",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Jaz Grand Marsa Alam",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Jaz Maraya Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Jaz Solaya Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Jaz Lamaya Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Jaz Dar El Madina",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Resta Grand Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Sunrise Marina Resort Port Ghalib",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Three Corners Equinox Beach Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Three Corners Fayrouz Plaza Beach Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Three Corners Sea Beach Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Hilton Marsa Alam Nubian Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Steigenberger Coraya Beach",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Concorde Moreen Beach Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Sentido Reef Oasis Suakin Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Novotel Marsa Alam Beach Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Royal Tulip Beach Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Brayka Bay Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Royal Brayka Beach Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Marina Lodge at Port Ghalib",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "LTI Akassia Beach Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Casa Blue Resort",
+   "c": "egypt",
+   "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Aurora Bay Resort Marsa Alam",
+   "c": "egypt",
+   "resort": "Марса-Алам"
   }
  ],
  "resorts_done": [
@@ -466,6 +581,7 @@
   "egypt|Хургада",
   "egypt|Макади-Бей",
   "egypt|Сома-Бей и Сахл-Хашиш",
-  "egypt|Эль-Гуна"
+  "egypt|Эль-Гуна",
+  "egypt|Марса-Алам"
  ]
 }

@@ -10383,6 +10383,547 @@
     "https://www.elgouna.com/hotels/ali-pasha-hotel/dining",
     "https://www.elgouna.com/hotels/ali-pasha-hotel/gallery"
    ]
+  },
+  "captain-s-inn-el-gouna": {
+   "name": "Captain's Inn El Gouna",
+   "stars": 3,
+   "c": "egypt",
+   "city": {
+    "ru": "Эль-Гуна, Египет",
+    "uz": "El Guna, Misr",
+    "en": "El Gouna, Egypt"
+   },
+   "addr": "Abu Tig Marina, El Gouna, Egypt",
+   "site": "https://www.elgouna.com/hotels/captains-inn",
+   "match": [
+    "captain's inn",
+    "captain's inn el gouna"
+   ],
+   "imgs": [
+    "/img/hotels/captain-s-inn-el-gouna-1.jpg",
+    "/img/hotels/captain-s-inn-el-gouna-2.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Marina Beach Club в 400-500 метрах, бесплатный вход для гостей",
+     "uz": "Marina Beach Club plyaji 400-500 metr masofada, mehmonlar uchun kirish bepul",
+     "en": "Marina Beach Club is 400-500 meters away, complimentary access for guests"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание «Bed & Breakfast», а также рестораны Yamas и Tap South",
+     "uz": "'Bed & Breakfast' ovqatlanishi, shuningdek Yamas va Tap South restoranlari mavjud",
+     "en": "Bed & Breakfast meal plan available, plus Yamas and Tap South restaurants"
+    },
+    {
+     "i": "🏊",
+     "ru": "Доступ к зимним подогреваемым бассейнам в соседних отелях Ali Pasha и Mosaique",
+     "uz": "Qo'shni Ali Pasha va Mosaique mehmonxonalaridagi qishda isitiladigan basseynlardan foydalanish imkoniyati",
+     "en": "Access to winter-heated pools at neighboring Ali Pasha and Mosaique hotels"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Отель подходит для семейного отдыха и пар",
+     "uz": "Mehmonxona oilaviy dam olish va juftliklar uchun mos keladi",
+     "en": "The hotel is suitable for family holidays and couples"
+    }
+   ],
+   "desc": {
+    "ru": "Уютный трехзвездочный отель Captain's Inn на 48 номеров расположен в живописном районе Abu Tig Marina в Эль-Гуне. Он отлично подходит для пар, семей с детьми, а также любителей кайтсёрфинга и дайвинга. Гостям предлагается проживание с завтраками, доступ к пляжу Marina Beach Club и бассейнам соседних отелей. Обратите внимание, что еда и напитки на пляже оплачиваются отдельно.",
+    "uz": "El Gunadagi Abu Tig Marina hududida joylashgan 48 xonali qulay uch yulduzli Captain's Inn mehmonxonasi. U juftliklar, bolali oilalar, shuningdek kaytserfing va dayving ishqibozlari uchun juda mos keladi. Mehmonlarga nonushta bilan turar joy, Marina Beach Club plyajiga va qo'shni mehmonxonalar basseynlariga kirish taklif etiladi. E'tibor bering, plyajdagi ovqat va ichimliklar qo'shimcha haq to'lanadi.",
+    "en": "The cozy 3-star Captain's Inn with 48 rooms is located in the scenic Abu Tig Marina area of El Gouna. It is great for couples, families with children, as well as kitesurfing and diving enthusiasts. Guests are offered accommodation with breakfast, access to Marina Beach Club and pools at nearby hotels. Please note that food and drinks at the beach are charged extra."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Всего 48 номеров",
+     "uz": "Jami 48 ta xona",
+     "en": "Total 48 rooms"
+    },
+    {
+     "i": "⭐",
+     "ru": "Категория отеля: 3 звезды",
+     "uz": "Mehmonxona toifasi: 3 yulduz",
+     "en": "Hotel category: 3 stars"
+    }
+   ],
+   "notes": [
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в номерах.",
+     "uz": "Xonalarda bepul Wi-Fi mavjud.",
+     "en": "FREE Wi-Fi is available in rooms."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Песчаный пляж Marina Beach Club в 400-500 метрах с шезлонгами, зонтами и полотенцами",
+       "uz": "Marina Beach Club qumli plyaji 400-500 metr masofada, shezlonglar, soyabonlar va sochiqlar bilan",
+       "en": "Marina Beach Club sandy beach 400-500 meters away with sun loungers, umbrellas, and towels"
+      },
+      {
+       "ru": "Бесплатный вход на пляж Marina Beach Club для гостей отеля",
+       "uz": "Mehmonxona mehmonlari uchun Marina Beach Club plyajiga bepul kirish",
+       "en": "Complimentary access to Marina Beach Club for hotel guests",
+       "paid": false
+      },
+      {
+       "ru": "Еда и напитки на пляже оплачиваются дополнительно",
+       "uz": "Plyajdagi ovqat va ichimliklar qo'shimcha haq to'lanadi",
+       "en": "Food and drinks at beach outlets for an extra charge",
+       "paid": true
+      },
+      {
+       "ru": "Доступ в Moods Restaurant and Beach Club платный",
+       "uz": "Moods Restaurant and Beach Club ga kirish pullik",
+       "en": "Access to Moods Restaurant and Beach Club is chargeable",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Питание «Bed & Breakfast» (завтраки)",
+       "uz": "'Bed & Breakfast' ovqatlanishi (nonushta)",
+       "en": "Bed & Breakfast meal plan"
+      },
+      {
+       "ru": "Ресторан Yamas с блюдами средиземноморской, греческой и турецкой кухни",
+       "uz": "O'rta yer dengizi, yunon va turk taomlari taqdim etiladigan Yamas restorani",
+       "en": "Yamas Restaurant with Mediterranean-inspired, Greek, and Turkish dishes"
+      },
+      {
+       "ru": "Бар и гриль Tap South в американском стиле",
+       "uz": "Amerika uslubidagi Tap South bar va grili",
+       "en": "American-style Tap South bar and grill"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский развлекательный центр Cheeky Monkeys неподалеку",
+       "uz": "Yaqin atrofda Cheeky Monkeys bolalar ko'ngilochar markazi",
+       "en": "Cheeky Monkeys Kids Amusement Centre nearby"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Доступ к зимнему подогреваемому бассейну в соседнем отеле Ali Pasha Hotel",
+       "uz": "Qo'shni Ali Pasha Hotel mehmonxonasidagi qishda isitiladigan basseynga kirish",
+       "en": "Access to the winter-heated swimming pool at the neighbouring Ali Pasha Hotel"
+      },
+      {
+       "ru": "Доступ к бассейну в близлежащем отеле Mosaique Hotel",
+       "uz": "Yaqin atrofdagi Mosaique Hotel basseyniga kirish",
+       "en": "Access to the pool at the nearby Mosaique Hotel"
+      },
+      {
+       "ru": "Услуги кайтсёрфинга, дайвинга и снорклинга в центрах неподалеку",
+       "uz": "Yaqin atrofdagi markazlarda kaytserfing, dayving va snorkling xizmatlari",
+       "en": "Kitesurfing, diving and snorkelling services at nearby centres"
+      },
+      {
+       "ru": "Гольф-поля на курорте",
+       "uz": "Kurortdagi golf maydonlari",
+       "en": "Golf courses at the resort"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Салон красоты на территории (парикмахерские услуги, маникюр, педикюр)",
+       "uz": "Hududda go'zallik saloni (sartaroshxona, manikyur, pedikyur)",
+       "en": "Beauty salon onsite (hairdressing, manicures, pedicures)",
+       "paid": true
+      },
+      {
+       "ru": "Услуги лимузина и проката автомобилей",
+       "uz": "Limuzin va avtomobil ijarasi xizmatlari",
+       "en": "Limousine and car rental services",
+       "paid": true
+      },
+      {
+       "ru": "Медицинские услуги в больнице Эль-Гуны",
+       "uz": "El Guna shifoxonasida tibbiy xizmatlar",
+       "en": "Medical services at El Gouna Hospital",
+       "paid": true
+      },
+      {
+       "ru": "Бесплатный Wi-Fi в номерах",
+       "uz": "Xonalarda bepul Wi-Fi",
+       "en": "FREE Wi-Fi in rooms",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard Room",
+     "m2": 16,
+     "max": "2+1",
+     "x": {
+      "ru": "Двуспальная или две односпальные кровати, балкон или окно с видом на внутренний двор или улицы марины, тропический душ",
+      "uz": "Katta yoki ikkita alohida karavot, hovliga yoki marina ko'chalariga qaraydigan balkon yoki deraza, yomg'irli dush",
+      "en": "King-size or twin beds, balcony or window overlooking the courtyard or marina side streets, rain shower"
+     }
+    },
+    {
+     "n": "Superior Marina View Room",
+     "m2": 16,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на марину и яхты, двуспальная или две односпальные кровати, тропический душ",
+      "uz": "Marina va yaxtalarga manzarasi, katta yoki ikkita alohida karavot, yomg'irli dush",
+      "en": "Marina and yacht view, king-size or twin beds, rain shower"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 30,
+     "max": "3+1",
+     "x": {
+      "ru": "Гостиная зона с диваном, двуспальная кровать, вид на марину, тропический душ",
+      "uz": "Divanli o'tish xonasi, katta karavot, marina manzarasi, yomg'irli dush",
+      "en": "Sitting area with a sofa, king-size bed, marina view, rain shower"
+     }
+    },
+    {
+     "n": "Captain's Suite",
+     "m2": 55,
+     "max": "4+1",
+     "x": {
+      "ru": "Верхний этаж, просторная терраса на крыше с панорамным видом, две двуспальные кровати, гостиная",
+      "uz": "Yuqori qavat, panoramali manzarali keng tom teras, ikkita katta karavot, yashash xonasi",
+      "en": "Top-floor, spacious rooftop terrace with panoramic views, two king-size beds, living room"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://www.elgouna.com/hotels/captains-inn",
+    "https://www.elgouna.com/hotels/captains-inn/facilities",
+    "https://www.elgouna.com/hotels/captains-inn/rooms",
+    "https://www.elgouna.com/hotels/captains-inn/dining",
+    "https://www.elgouna.com/hotels/captains-inn/gallery",
+    "https://cms.elgouna.com/api/media/file/1703167857-c6687697.webp",
+    "https://www.elgouna.com/api/proxy-image?url=https%3A%2F%2Fcms.elgouna.com%2Fapi%2Fmedia%2Ffile%2FTurtles_Inn_Yamas_El_Gouna_4x3.webp&amp;w=3840&amp;q=75"
+   ]
+  },
+  "fanadir-hotel-el-gouna": {
+   "name": "Fanadir Hotel El Gouna",
+   "stars": 4,
+   "c": "egypt",
+   "city": {
+    "ru": "Эль-Гуна, Египет",
+    "uz": "El-Guna, Misr",
+    "en": "El Gouna, Egypt"
+   },
+   "addr": "Marina El Gouna, El Gouna, Egypt",
+   "site": "https://www.elgouna.com/hotels/fanadir-hotel",
+   "match": [
+    "fanadir hotel",
+    "fanadir hotel el gouna"
+   ],
+   "imgs": [
+    "/img/hotels/fanadir-hotel-el-gouna-1.jpg",
+    "/img/hotels/fanadir-hotel-el-gouna-2.jpg",
+    "/img/hotels/fanadir-hotel-el-gouna-3.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Marina Beach Club в 400 м с бесплатным доступом, вход в море: мелкая вода",
+     "uz": "Marina Beach Club plyaji 400 metr masofada, bepul kirish, dengizga kirish qismi: sayoz suv",
+     "en": "Marina Beach Club at 400 m with free access, sea entry: shallow waters"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Тип питания: завтрак и ужин или завтраки (континентальное меню)",
+     "uz": "Ovqatlanish turi: nonushta (kontinental menyu)",
+     "en": "Meal plan: bed and breakfast with continental breakfast menu"
+    },
+    {
+     "i": "👶",
+     "ru": "Условия для детей: есть детская зона для плавания",
+     "uz": "Bolalar uchun sharoitlar: bolalar cho'milish havzasi mavjud",
+     "en": "Kids facilities: children's swimming pool available"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны: взрослый бассейн с подогревом зимой и виды на марину",
+     "uz": "Basseynlar: qishda isitiladigan kattalar uchun basseyn va marina manzarasi",
+     "en": "Pools: adult swimming pool heated in winter with marina views"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего 17 номеров для комфортного отдыха пар и семей",
+     "uz": "Jami 17 ta xona juftliklar va oilalar uchun",
+     "en": "Total of 17 rooms for couples and families"
+    }
+   ],
+   "desc": {
+    "ru": "Fanadir Hotel El Gouna отлично подойдет для пар и семейного отдыха. К услугам гостей 17 номеров, бассейны, рестораны и бесплатный доступ на пляж Marina Beach Club в 400 метрах. Обратите внимание, что доступ на пляж Moods Restaurant and Beach Club является платным.",
+    "uz": "Fanadir Hotel El Gouna juftliklar va oilaviy dam olish uchun mos keladi. Mehmonlar uchun 17 ta xona, basseynlar, restoranlar va 400 metr masofadagi Marina Beach Club plyajiga bepul kirish mavjud. E'tibor bering, Moods Restaurant and Beach Club plyajiga kirish pulli.",
+    "en": "Fanadir Hotel El Gouna is great for couples and families. It offers 17 rooms, pools, restaurants, and free access to Marina Beach Club 400 meters away. Please note that access to Moods Restaurant and Beach Club is chargeable."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж общественный (Marina Beach Club в 400 м, бесплатный доступ для гостей)",
+     "uz": "Plyaj jamoat joyi (400 metr masofadagi Marina Beach Club, mehmonlar uchun bepul kirish)",
+     "en": "Public beach (Marina Beach Club at 400 m, free access for guests)"
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "Вход в море: мелкая вода (shallow waters)",
+     "uz": "Dengizga kirish qismi: sayoz suv (shallow waters)",
+     "en": "Sea entry: shallow waters"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Взрослый и детский бассейны подогреваются зимой",
+     "uz": "Kattalar va bolalar basseynlari qishda isitiladi",
+     "en": "Adult and children swimming pools are heated during winter"
+    },
+    {
+     "i": "👨‍👩‍👧",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха с детьми",
+     "uz": "Mehmonxona bolali oilalar uchun mos keladi",
+     "en": "Family-friendly hotel"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Доступ на пляж Moods Restaurant and Beach Club, посещение LA7 Gym оплачиваются отдельно",
+     "uz": "Moods Restaurant and Beach Club plyajiga kirish va LA7 Gym xizmatlari alohida to'lanadi",
+     "en": "Access to Moods Restaurant and Beach Club and LA7 Gym visits are chargeable"
+    },
+    {
+     "i": "⏰",
+     "w": false,
+     "ru": "Ранний заезд и поздний выезд предоставляются при наличии возможности",
+     "uz": "Erta kirish va kech chiqish imkoniyati mavjudligiga qarab taqdim etiladi",
+     "en": "Early check-in and late check-out are upon availability"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Marina Beach Club (бесплатный доступ для гостей Fanadir Hotel, шезлонги, зонты и ветрозащитные экраны, в 400 метрах)",
+       "uz": "Marina Beach Club (Fanadir Hotel mehmonlari uchun bepul kirish, shezlonglar, soyabonlar va shamoldan himoya, 400 metr masofada)",
+       "en": "Marina Beach Club (free access for Fanadir Hotel guests, sun beds, umbrellas, and windshields, 400 metres away)",
+       "paid": false
+      },
+      {
+       "ru": "Moods Restaurant and Beach Club (доступ на пляж платный)",
+       "uz": "Moods Restaurant and Beach Club (plyajga kirish pulli)",
+       "en": "Moods Restaurant and Beach Club (beach access is chargeable)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "План питания «проживание с завтраком» с континентальным меню",
+       "uz": "Kontinental nonushta bilan “nonushta kiritilgan” ovqatlanish rejasi",
+       "en": "Bed and breakfast meal plan with a continental breakfast menu",
+       "paid": false
+      },
+      {
+       "ru": "As Sammak (морепродукты Красного моря и Средиземноморья, заказ по меню, еда в номер)",
+       "uz": "As Sammak (Qizil dengiz va O'rta er dengizi dengiz mahsulotlari, menyu bo'yicha buyurtma, xonaga buyurtma berish)",
+       "en": "As Sammak (Red Sea and Mediterranean seafood, à la carte dining, in-room dining)",
+       "paid": true
+      },
+      {
+       "ru": "Mer Bey Restaurant в отеле Mosaique (ливанская кухня, завтрак, обед и ужин)",
+       "uz": "Mosaique mehmonxonasidagi Mer Bey Restaurant (livan taomlari, nonushta, tushlik va kechki ovqat)",
+       "en": "Mer Bey Restaurant at Mosaique Hotel (Lebanese cuisine, breakfast, lunch, and dinner)",
+       "paid": true
+      },
+      {
+       "ru": "Ozon Pool Bar (закуски, освежающие напитки, бар в бассейне)",
+       "uz": "Ozon Pool Bar (gazaklar, salqin ichimliklar, basseyn ichidagi bar)",
+       "en": "Ozon Pool Bar (snacks, refreshing drinks, in-pool bar)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский бассейн (затененный бассейн для детей в отеле Mosaique, с подогревом зимой)",
+       "uz": "Bolalar suzish havzasi (Mosaique mehmonxonasida soya qilingan, qishda isitiladigan bolalar havzasi)",
+       "en": "Kids swimming pool (shaded pool for kids, located at Mosaique Hotel, heated during the winter)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Взрослый бассейн (с подогревом зимой, с видом на марину)",
+       "uz": "Kattalar uchun suzish havzasi (qishda isitiladigan, marina manzarali)",
+       "en": "Adult swimming pool (heated during winter, with marina views)",
+       "paid": false
+      },
+      {
+       "ru": "Два бассейна в соседнем отеле Mosaique",
+       "uz": "Mosaique qo'shni mehmonxonasida ikkita basseyn",
+       "en": "Two pools at sister hotel Mosaique",
+       "paid": false
+      },
+      {
+       "ru": "Настольные игры и уголок обмена книгами",
+       "uz": "Stol o'yinlari va kitob almashish burchagi",
+       "en": "Board games and book exchange corner",
+       "paid": false
+      },
+      {
+       "ru": "Кайтсерфинг (центры неподалеку: Element Watersports, Kite Family и др.)",
+       "uz": "Kaytsorfing (yaqin atrofdagi markazlar: Element Watersports, Kite Family va boshqalar)",
+       "en": "Kitesurfing (nearby centers include Element Watersports, Kite Family, etc.)",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг и снорклинг (центры Dream Team Divers, Orca Dive Club и др.)",
+       "uz": "Dayving va snorkeling (Dream Team Divers, Orca Dive Club va boshqa markazlar)",
+       "en": "Diving & snorkelling (centers include Dream Team Divers, Orca Dive Club, etc.)",
+       "paid": true
+      },
+      {
+       "ru": "LA7 Gym в Abu Tig Marina (тренажеры Technogym, фитнес-классы, спа)",
+       "uz": "Abu Tig Marinadagi LA7 Gym (Technogym trenajyorlari, fitnes darslari, spa)",
+       "en": "LA7 Gym at Abu Tig Marina (Technogym equipment, fitness classes, a spa)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Общие зоны и удобства с отелем Mosaique",
+       "uz": "Mosaique mehmonxonasi bilan umumiy hududlar va qulayliklar",
+       "en": "Shared facilities with Mosaique Hotel",
+       "paid": false
+      },
+      {
+       "ru": "Доступны номера для гостей с ограниченными физическими возможностями",
+       "uz": "Imkoniyati cheklangan mehmonlar uchun xonalar mavjud",
+       "en": "Accessible rooms available",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": 35,
+     "max": "2+1",
+     "x": {
+      "ru": "1 кровать кинг-сайз или 2 односпальные, вид на бассейн и внутренний двор, терраса или балкон, душ. Есть модифицированные номера для гостей на креслах-колясках с прямым доступом к бассейну.",
+      "uz": "1 ta qirollik yoki 2 ta bir kishilik yotoq, basseyn va hovli manzarasi, terras yoki balkon, dush. Nogironlar aravachasidagi mehmonlar uchun basseyniga to'g'ridan-to'g'ri kirish imkoniyati bor xonalar mavjud.",
+      "en": "1 king bed or 2 twin beds, pool and courtyard views, private terrace or balcony, rain shower. Modified rooms for wheelchair users with direct pool access available."
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 40,
+     "max": "3+1",
+     "x": {
+      "ru": "Одна кровать кинг-сайз, зона отдыха с диваном, письменный стол, балкон или терраса с видом на бассейн.",
+      "uz": "Bir ta qirollik yotoq, divanli dam olish zonasi, yozuv stoli, basseyn manzarali balkon yoki terras.",
+      "en": "One king bed, lounge area with a sofa, writing desk, private balcony or terrace overlooking the pool."
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://www.elgouna.com/hotels/fanadir-hotel",
+    "https://www.elgouna.com/hotels/fanadir-hotel/facilities",
+    "https://www.elgouna.com/hotels/fanadir-hotel/rooms",
+    "https://www.elgouna.com/hotels/fanadir-hotel/dining",
+    "https://www.elgouna.com/hotels/fanadir-hotel/gallery",
+    "https://cms.elgouna.com/api/media/file/1704849279-89892a08.webp",
+    "https://cms.elgouna.com/api/media/file/Fanadir_Hotel___El_Gouna___Pool_02.webp",
+    "https://www.elgouna.com/api/proxy-image?url=https%3A%2F%2Fcms.elgouna.com%2Fapi%2Fmedia%2Ffile%2FFanadir_Hotel_El_Gouna_Pool_Deck_4x3.webp&amp;w=3840&amp;q=75"
+   ]
   }
  },
  "skip": {
@@ -10500,6 +11041,16 @@
   "labranda club paradisio": "2026-12-11",
   "dawlina hotel": "2026-12-11",
   "panorama bungalows resort el gouna": "2026-12-11",
-  "three corners fayrouz plaza": "2026-12-11"
+  "three corners fayrouz plaza": "2026-12-11",
+  "turtle's inn": "2026-12-11",
+  "arena inn": "2026-12-11",
+  "downton inn": "2026-12-11",
+  "mosaique hotel el gouna": "2026-12-11",
+  "marina star hotel": "2026-12-11",
+  "sultana resort": "2026-12-11",
+  "villa rihana": "2026-12-11",
+  "pickalbatros oasis port ghalib": "2026-12-11",
+  "rihana resort el gouna": "2026-12-11",
+  "el gouna nubian villas": "2026-12-11"
  }
 }
