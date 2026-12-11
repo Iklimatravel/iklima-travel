@@ -6216,6 +6216,593 @@
     "https://www.desertrose.com/activities",
     "https://www.desertrose.com/about"
    ]
+  },
+  "cleopatra-luxury-resort-makadi-bay": {
+   "name": "Cleopatra Luxury Resort Makadi Bay",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Макади-Бей, Хургада, Египет",
+    "uz": "Makadi-Bey, Xurgada, Misr",
+    "en": "Makadi Bay, Hurghada, Egypt"
+   },
+   "addr": "Makadi Bay, On the Red Sea coast, south of Hurghada, along Safaga Road",
+   "site": "https://www.cleopatraluxuryhotels.com",
+   "match": [
+    "cleopatra luxury resort makadi bay"
+   ],
+   "imgs": [
+    "/img/hotels/cleopatra-luxury-resort-makadi-bay-1.jpg",
+    "/img/hotels/cleopatra-luxury-resort-makadi-bay-2.jpg",
+    "/img/hotels/cleopatra-luxury-resort-makadi-bay-3.jpg",
+    "/img/hotels/cleopatra-luxury-resort-makadi-bay-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: Первая линия на побережье Красного моря в Макади-Бей.",
+     "uz": "Plyaj: Qizil dengiz sohilida, Makadi-Beyda 1-liniya.",
+     "en": "Beach: First line on the Red Sea coast in Makadi Bay."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: Рестораны Soko (шведский стол), Vista Mare (итальянская кухня) и Waterfront.",
+     "uz": "Ovqatlanish: Soko bufeti, Vista Mare italyan restorani va Waterfront restorani.",
+     "en": "Dining: Soko buffet, Vista Mare Italian dining, and Waterfront Restaurant."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Для детей: Детский клуб и детские бассейны.",
+     "uz": "Bolalar uchun: Bolalar klubi va bolalar basseynlari.",
+     "en": "For kids: Kids' Club and children's pools."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны: 8 открытых бассейнов с подогревом в зимнее время.",
+     "uz": "Basseynlar: Qishda suvini isitish imkoniyati bor 8 ta ochiq basseyn.",
+     "en": "Pools: Eight outdoor pools with winter pool heating."
+    }
+   ],
+   "desc": {
+    "ru": "Cleopatra Luxury Resort Makadi Bay 5* расположен на первой линии Красного моря южнее Хургады. Отель отлично подходит для семейного отдыха и пар, предлагая просторные семейные номера, детские бассейны и клуб. К услугам гостей восемь открытых бассейнов, спа-центр Cleo Spa, теннис, дайвинг и водные виды спорта. Разнообразить досуг можно в ресторанах с итальянской кухней и шведским столом.",
+    "uz": "Cleopatra Luxury Resort Makadi Bay 5* Xurgadaning janubida, Qizil dengiz sohilida joylashgan. Mehmonxona oilalar va juftliklar uchun mos kelib, keng oilaviy xonalar, bolalar basseynlari va klubini taklif etadi. Mehmonlar uchun sakkizta ochiq basseyn, Cleo Spa markazi, tennis, dayving va suv sporti turlari mavjud.",
+    "en": "Cleopatra Luxury Resort Makadi Bay 5* is located on the Red Sea coast south of Hurghada. The hotel is ideal for families and couples, offering spacious family rooms, children's pools, and a kids' club. Guests can enjoy eight outdoor pools, Cleo Spa, tennis, diving, and water sports."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия на Красном море.",
+     "uz": "Xususiy plyaj, Qizil dengiz bo'yidagi 1-liniya.",
+     "en": "Private beach, first coastline on the Red Sea."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха с детьми.",
+     "uz": "Mehmonxona bolali oilalar uchun mos keladi.",
+     "en": "The hotel is suitable for family holidays."
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": false,
+     "ru": "В зимний период предлагается подогрев бассейнов.",
+     "uz": "Qish mavsumida basseynlarni isitish taklif etiladi.",
+     "en": "Pool heating is offered in winter."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж на первой линии Красного моря",
+       "uz": "Qizil dengiz bo'yidagi 1-liniyada xususiy plyaj",
+       "en": "Private beach on the first line of the Red Sea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Soko (шведский стол)",
+       "uz": "Soko restorani (bufet)",
+       "en": "Soko buffet",
+       "paid": false
+      },
+      {
+       "ru": "Итальянский ресторан Vista Mare",
+       "uz": "Vista Mare italyan restorani",
+       "en": "Vista Mare Italian dining",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Waterfront",
+       "uz": "Waterfront restorani",
+       "en": "Waterfront Restaurant",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids' Club",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны",
+       "uz": "Bolalar basseynlari",
+       "en": "Children's pools",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "8 открытых бассейнов",
+       "uz": "8 ta ochiq basseyn",
+       "en": "Eight outdoor pools",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Cleo Spa",
+       "uz": "Cleo Spa markazi",
+       "en": "Cleo Spa",
+       "paid": true
+      },
+      {
+       "ru": "Теннис",
+       "uz": "Tennis",
+       "en": "Tennis",
+       "paid": true
+      },
+      {
+       "ru": "Стрельба из лука",
+       "uz": "Kamondan otish",
+       "en": "Archery",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг и водные виды спорта",
+       "uz": "Dayving va suv sporti turlari",
+       "en": "Diving and water sports",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "King Room with Pool View",
+     "m2": 35,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на бассейн / Балкон",
+      "uz": "Basseyn manzarasi / Balkon",
+      "en": "Pool view / Balcony"
+     }
+    },
+    {
+     "n": "Premium Deluxe Sea View",
+     "m2": 35,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Вид на море / Балкон / Терраса",
+      "uz": "Dengiz manzarasi / Balkon / Terrassa",
+      "en": "Sea view / Balcony / Terrace"
+     }
+    },
+    {
+     "n": "Premium Deluxe Room",
+     "m2": 35,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Вид на сад / Балкон / Терраса",
+      "uz": "Bog' manzarasi / Balkon / Terrassa",
+      "en": "Garden view / Balcony / Terrace"
+     }
+    },
+    {
+     "n": "Premium Deluxe Beach Front Room",
+     "m2": 35,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Пляжная зона / Вид на море / Балкон / Терраса",
+      "uz": "Plyaj bo'yi / Dengiz manzarasi / Balkon / Terrassa",
+      "en": "Beachfront / sea view / Balcony / Terrace"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": 77,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Вид на сад и бассейн / Балкон / Терраса",
+      "uz": "Bog' va basseyn manzarasi / Balkon / Terrassa",
+      "en": "Garden view / Pool view / Balcony / Terrace"
+     }
+    },
+    {
+     "n": "Junior Suite with Sea View",
+     "m2": 65,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Вид на море / Балкон / Терраса",
+      "uz": "Dengiz manzarasi / Balkon / Terrassa",
+      "en": "Sea view / Balcony / Terrace"
+     }
+    },
+    {
+     "n": "Executive Suite",
+     "m2": 95,
+     "max": "3 adults, 2 children",
+     "x": {
+      "ru": "Вид на море и бассейн / Балкон / Терраса",
+      "uz": "Dengiz va basseyn manzarasi / Balkon / Terrassa",
+      "en": "Sea and pool views / Balcony / Terrace"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://www.cleopatraluxuryhotels.com",
+    "https://www.cleopatraluxuryhotels.com/privacy-policy/",
+    "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-luxury-resort-sharm-sheikh/recreation-activities/beach/",
+    "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-luxury-resort-makadi-bay/activities/watersport-activities/",
+    "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-sidi-heneish/dining/",
+    "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-luxury-resort-sharm-adults-only/activities/swimming-pools/",
+    "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2026/11/03-20261030-16-16-DJI_0325.jpg",
+    "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2023/11/Cleopatra-Luxury-Sharm-EL-Shiekh.jpg",
+    "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2023/11/Cleopatra-Luxury-Resort-NorthCoast.jpg",
+    "https://www.cleopatraluxuryhotels.com/wp-content/uploads/sites/55/2024/07/reception-4.jpg"
+   ]
+  },
+  "old-palace-resort-sahl-hasheesh": {
+   "name": "Old Palace Resort Sahl Hasheesh",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Сахль-Хашиш, Хургада, Египет",
+    "uz": "Sahl Xashish, Xurgada, Misr",
+    "en": "Sahl Hasheesh, Hurghada, Egypt"
+   },
+   "addr": "Sahl Hasheesh, Hurghada, Red Sea, Egypt",
+   "site": "https://oldpalaceresort.com/en/",
+   "match": [
+    "old palace resort sahl hasheesh"
+   ],
+   "imgs": [
+    "/img/hotels/old-palace-resort-sahl-hasheesh-1.jpg",
+    "/img/hotels/old-palace-resort-sahl-hasheesh-2.jpg",
+    "/img/hotels/old-palace-resort-sahl-hasheesh-3.jpg",
+    "/img/hotels/old-palace-resort-sahl-hasheesh-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж на 1-й линии, протяженностью 200 метров",
+     "uz": "1-chi liniyada 200 metrli xususiy qumli plyaj",
+     "en": "Private 200-meter sandy beach on the 1st line"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта составляет 18 км",
+     "uz": "Aeroportgacha masofa 18 km",
+     "en": "Distance to the airport is 18 km"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Основной ресторан с шведским столом и два ресторана À la carte",
+     "uz": "Shved stoli asosiy restorani va ikkita A la carte restorani",
+     "en": "Main buffet restaurant and two A la carte restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб, игровая зона и детский уголок у бассейна",
+     "uz": "Bolalar klubi, o'yin maydonchasi va basseyn yonida bolalar burchagi",
+     "en": "Kids club, play area, and kids pool area"
+    }
+   ],
+   "desc": {
+    "ru": "Old Palace Resort Sahl Hasheesh 5* расположен на первой линии в Египте и отлично подходит для семей и пар. Отель предлагает полностью песчаный пляж с удобным заходом в воду и деревянным настилом для гостей на инвалидных колясках. К услугам гостей бассейна, рестораны, бары и разнообразные развлечения. Обратите внимание: с 22 ноября 2025 года на 60 дней запланированы работы по покраске фасада.",
+    "uz": "Old Palace Resort Sahl Hasheesh 5* Misrda birinchi liniyada joylashgan bo'lib, oilalar va juftliklar uchun juda mos keladi. Mehmonxona suvga qulay kirish va nogironlar aravachasidagi mehmonlar uchun yog'och yo'lakli to'liq qumli plyajni taklif etadi. Mehmonlar ixtiyorida basseynlar, restoranlar, barlar va turli xil ko'ngilochar tadbirlar mavjud. E'tibor bering: 2025 yil 22 noyaberdan boshlab 60 kun davomida fasadni bo'yash ishlari rejalashtirilgan.",
+    "en": "Old Palace Resort Sahl Hasheesh 5* is located on the first line in Egypt and is great for families and couples. The hotel offers a fully sandy beach with effortless water access and a wooden walkway for wheelchair users. Guests can enjoy swimming pools, restaurants, bars, and various entertainments. Please note: facade painting works are scheduled for 60 days starting from November 22nd, 2025."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный песчаный пляж на 1-й береговой линии",
+     "uz": "1-chi qirg'oq chizig'ida xususiy qumli plyaj",
+     "en": "Private sandy beach on the 1st coastline"
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "Удобный и легкий вход в кристально чистую бирюзовую воду Красного моря",
+     "uz": "Qizil dengizning tiniq firuza suviga qulay va oson kirish",
+     "en": "Effortless access to the crystal-clear turquoise water of the Red Sea"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Имеется один бассейн с подогревом и открытым джакузи",
+     "uz": "Isitiladigan bitta basseyn va ochiq jakuzi mavjud",
+     "en": "One heated pool with outdoor jacuzzi is available"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Доступен детский клуб для отдыха с детьми",
+     "uz": "Bolalar bilan dam olish uchun bolalar klubi mavjud",
+     "en": "Kids club is available"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в большинстве зон отеля, включая номера",
+     "uz": "Bepul Wi-Fi xonalar va mehmonxona hududining ko'p qismida mavjud",
+     "en": "Free Wi-Fi covering all the majority of the hotel's areas including the rooms"
+    },
+    {
+     "i": "🐾",
+     "w": false,
+     "ru": "Возможно размещение с домашними животными в номерах Family Room / Chalet",
+     "uz": "Family Room / Chalet xonalarida uy hayvonlari bilan joylashish mumkin",
+     "en": "Pets Friendly in Family Room / Chalet"
+    },
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "С 22 ноября 2025 года запланированы работы по покраске фасада ориентировочно на 60 дней",
+     "uz": "2025 yil 22 noyaberdan boshlab taxminan 60 kun davomida fasadni bo'yash ishlari rejalashtirilgan",
+     "en": "Façade painting works starting from November 22nd, 2025, with an estimated duration of 60 days"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж длиной 200 метров",
+       "uz": "Uzunligi 200 metr bo'lgan xususiy qumli plyaj",
+       "en": "200 meter long, sandy beach",
+       "paid": false
+      },
+      {
+       "ru": "Деревянный настил для доступа на берег на инвалидных колясках",
+       "uz": "Nogironlar aravachasidagi mehmonlar uchun qirg'oqqa olib boruvchi yog'och yo'lak",
+       "en": "Wooden walkway leading directly to the shoreline for wheelchair users",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Главный ресторан международной кухни (шведский стол)",
+       "uz": "Xalqaro oshxona asosiy restorani (shved stoli)",
+       "en": "Main restaurant serving International Cuisine (Buffet)",
+       "paid": false
+      },
+      {
+       "ru": "Итальянский ресторан La Cucina (по меню)",
+       "uz": "La Cucina italyan restorani (menyu bo'yicha)",
+       "en": "La Cucina A’ la Carte Restaurant (Italian Cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Бразильский ресторан Poncho (по меню)",
+       "uz": "Poncho braziliya restorani (menyu bo'yicha)",
+       "en": "Poncho A’ la Carte Restaurant (Brazilian Cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров круглосуточно",
+       "uz": "Xonalarga xizmat ko'rsatish 24 soat",
+       "en": "24 hours room service",
+       "paid": true
+      },
+      {
+       "ru": "4 бара и ночной клуб",
+       "uz": "4 ta bar va tungi klub",
+       "en": "4 bars and night club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб и игровая зона с активностями",
+       "uz": "Bolalar klubi va ko'plab faoliyatlarga ega o'yin maydonchasi",
+       "en": "Kids club and kids area with a lot of activities",
+       "paid": false
+      },
+      {
+       "ru": "Детская зона у бассейна",
+       "uz": "Basseyn yonidagi bolalar maydonchasi",
+       "en": "Kids area at the swimming pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Два плавательных бассейна, олимпийский бассейн и бассейн с подогревом и джакузи",
+       "uz": "Ikkita basseyn, olimpiya basseyni va ochiq jakuzili isitiladigan basseyn",
+       "en": "Two swimming pools, Olympic swimming pool and heated pool with outdoor jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр и спа-салон",
+       "uz": "Fitness markazi va spa markazi",
+       "en": "Fitness Centre and Spa & Wellness Centre",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi в номерах и на большей части территории",
+       "uz": "Xonalarda va hududning ko'p qismida bepul Wi-Fi",
+       "en": "Free Wi-Fi covering all the majority of the hotel's areas including the rooms",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр и конференц-зал",
+       "uz": "Biznes markaz va majlislar zali",
+       "en": "Business Center & Internet, Meeting room",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard Room",
+     "m2": 37,
+     "max": "3 Persons",
+     "x": {
+      "ru": "Вид на сад, king или twin кровати",
+      "uz": "Bog' manzarasi, king yoki twin krovatlar",
+      "en": "Garden view, King or Twin Beds"
+     }
+    },
+    {
+     "n": "Superior Room",
+     "m2": 37,
+     "max": "3 Persons",
+     "x": {
+      "ru": "Вид на бассейн или боковой вид на море",
+      "uz": "Basseyn yoki dengizga yon tomonlama manzara",
+      "en": "Pool or Side Sea View"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 47,
+     "max": "4 Persons",
+     "x": {
+      "ru": "Вид на море, прямой доступ к олимпийскому бассейну и пляжу",
+      "uz": "Dengiz manzarasi, olimpiya basseyniga va plyajga to'g'ridan-to'g'ri kirish",
+      "en": "Sea View, direct access to the Olympic swimming pool and to the beach"
+     }
+    },
+    {
+     "n": "Family Room / Chalet (Pets Friendly)",
+     "m2": 53,
+     "max": "4 Persons",
+     "x": {
+      "ru": "Размещение с домашними животными, вид на сад или бассейн",
+      "uz": "Uy hayvonlari bilan joylashish, bog' yoki basseyn manzarasi",
+      "en": "Pets Friendly, Pool or Garden View"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 53,
+     "max": "4 Persons",
+     "x": {
+      "ru": "Отдельная гостиная и обеденная зона",
+      "uz": "Alohida yashash va ovqatlanish xonasi",
+      "en": "Separate living and dining area"
+     }
+    },
+    {
+     "n": "Grand Suite",
+     "m2": 68,
+     "max": "5 Persons",
+     "x": {
+      "ru": "Роскошная спальня с гидромассажной ванной",
+      "uz": "Gidromassajli vannaga ega hashamatli yotoq xonasi",
+      "en": "Luxurious bedroom with a whirlpool"
+     }
+    },
+    {
+     "n": "Deluxe Suite",
+     "m2": 68,
+     "max": "5 Persons",
+     "x": {
+      "ru": "Вид на море, king и twin кровати",
+      "uz": "Dengiz manzarasi, king va twin krovatlar",
+      "en": "Sea View, King Bed & Twin Beds"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://oldpalaceresort.com/en/",
+    "https://oldpalaceresort.com/en/about-us/",
+    "https://oldpalaceresort.com/en/accommodation/",
+    "https://oldpalaceresort.com/en/accommodation/rooms/",
+    "https://oldpalaceresort.com/en/accommodation/suites/",
+    "https://oldpalaceresort.com/en/dining/",
+    "https://oldpalaceresort.com/images/uploads/Hurghada-Old-Palace-Resort-old-palace-resort-superior-room-202518123240796.jpg",
+    "https://oldpalaceresort.com/images/uploads/Hurghada-Old-Palace-Resort-old-palace-resort-superior-room-202518123240765.jpg",
+    "https://oldpalaceresort.com/images/uploads/Hurghada-Old-Palace-Resort-old-palace-resort-deluxe-room-202518125935288.jpg",
+    "https://oldpalaceresort.com/images/uploads/Hurghada-Old-Palace-Resort-old-palace-resort-grand-suite-20222011740520.jpg"
+   ]
   }
  },
  "skip": {
@@ -6286,6 +6873,16 @@
   "jaz aquamarine resort": "2026-12-10",
   "titanic palace": "2026-12-10",
   "titanic beach spa & aqua park": "2026-12-10",
-  "albatros blu resort": "2026-12-10"
+  "albatros blu resort": "2026-12-10",
+  "meraki resort hurghada": "2026-12-11",
+  "stella di mare beach resort & spa makadi bay": "2026-12-11",
+  "siva grand beach": "2026-12-11",
+  "grand resort": "2026-12-11",
+  "serenity makadi beach": "2026-12-11",
+  "baron palace sahl hasheesh": "2026-12-11",
+  "premier le reve hotel & spa sahl hasheesh": "2026-12-11",
+  "grand makadi": "2026-12-11",
+  "jaz makadi oasis resort": "2026-12-11",
+  "serenity fun city makadi": "2026-12-11"
  }
 }

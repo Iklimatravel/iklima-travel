@@ -181,11 +181,6 @@
    "resort": "Хургада"
   },
   {
-   "raw": "Cleopatra Luxury Resort Makadi Bay",
-   "c": "egypt",
-   "resort": "Хургада"
-  },
-  {
    "raw": "Serenity Makadi Beach",
    "c": "egypt",
    "resort": "Хургада"
@@ -211,18 +206,109 @@
    "resort": "Хургада"
   },
   {
-   "raw": "Old Palace Resort Sahl Hasheesh",
+   "raw": "Premier Le Reve Hotel & Spa Sahl Hasheesh",
    "c": "egypt",
    "resort": "Хургада"
   },
   {
-   "raw": "Premier Le Reve Hotel & Spa Sahl Hasheesh",
+   "raw": "Serenity Fun City Makadi",
    "c": "egypt",
-   "resort": "Хургада"
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Jaz Makadi Oasis Resort",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Jaz Makadi Saraya Resort",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Jaz Makadi Star & Resort",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Jaz Aquaviva",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Jaz Makadi Gardens",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Labranda Makadi Garden",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Labranda Royal Makadi",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Steigenberger Makadi",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Fort Arabesque Resort Spa & Villas",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Makadi Palace",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Sunwing Waterworld Makadi",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Prima Life Makadi",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Stella Di Mare Gardens Resort & Spa Makadi Bay",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Stella Beach Resort & Spa Makadi Bay",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "TUI BLUE Makadi",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Sunrise Garden Beach Resort",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Albatros Aqua Park Hurghada",
+   "c": "egypt",
+   "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Pickalbatros White Beach Resort",
+   "c": "egypt",
+   "resort": "Макади-Бей"
   }
  ],
  "resorts_done": [
   "egypt|Шарм-эль-Шейх",
-  "egypt|Хургада"
+  "egypt|Хургада",
+  "egypt|Макади-Бей"
  ]
 }
