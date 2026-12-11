@@ -8887,6 +8887,1502 @@
    "src": [
     "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
    ]
+  },
+  "the-three-corners-rihana-resort": {
+   "name": "The Three Corners Rihana Resort",
+   "stars": 4,
+   "c": "egypt",
+   "city": {
+    "ru": "Хургада, Эль-Гуна, Марса-Алам, Порт-Галиб, Эль-Набаа, Египет",
+    "uz": "Hurgada, El-Guna, Marsa-Alam, Port-Galib, El-Nabaa, Misr",
+    "en": "Hurghada, El Gouna, Marsa Alam, Port Ghalib, El Nabaak, Egypt"
+   },
+   "addr": "Египет (Хургада, Эль-Гуна, Марса-Алам, Порт-Галиб, ЭЛЬ-Набаа)",
+   "site": "https://threecorners.com",
+   "match": [
+    "the three corners rihana resort",
+    "three corners rihana resort"
+   ],
+   "imgs": [
+    "/img/hotels/the-three-corners-rihana-resort-1.jpg",
+    "/img/hotels/the-three-corners-rihana-resort-2.jpg",
+    "/img/hotels/the-three-corners-rihana-resort-3.jpg",
+    "/img/hotels/the-three-corners-rihana-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Аквапарк",
+     "uz": "Akvapark",
+     "en": "Water park"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж с коралловыми рифами, пологий вход и доступ через пирс",
+     "uz": "Marjon riflari bo'lgan xususiy qumli plyaj, qiyalik bilan kirish va pirs orqali kirish",
+     "en": "Private sandy beach with coral reefs, gradual entry and pier access"
+    },
+    {
+     "i": "✈️",
+     "ru": "Аэропорт Марса-Алам находится в 5 км от отеля Fayrouz Plaza Beach Resort",
+     "uz": "Marsa-Alam aeroporti Fayrouz Plaza Beach Resort mehmonxonasidan 5 km uzoqlikda joylashgan",
+     "en": "Marsa Alam Airport is 5 km from Fayrouz Plaza Beach Resort"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе All Inclusive со шведским столом и ресторанами а ля карт",
+     "uz": "Shved stoli va a la carte restoranlari bilan All Inclusive tizimi asosida ovqatlanish",
+     "en": "All Inclusive dining with buffet and a la carte restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Работает детский клуб Trixie Kids Club, есть детские бассейны и аквапарк",
+     "uz": "Trixie Kids Club bolalar klubi ishlaydi, bolalar basseynlari va akvapark mavjud",
+     "en": "Trixie Kids Club operates, children's pools and water park available"
+    }
+   ],
+   "desc": {
+    "ru": "The Three Corners Rihana Resort отлично подойдет для семей с детьми и пар, которые ищут активный отдых у Красного моря. К услугам гостей собственный пляж, аквапарк, рестораны и разнообразные развлечения. Обратите внимание, что вход в море доступен как с пологих участков, так и через пирс, а некоторые услуги и SPA-центр оплачиваются отдельно.",
+    "uz": "The Three Corners Rihana Resort Qizil dengiz bo'yida faol dam olishni qidirayotgan oilalar va juftliklar uchun juda mos keladi. Mehmonlar ixtiyorida xususiy plyaj, akvapark, restoranlar va turli xil ko'ngilocharlar mavjud. Dengizga kirish qiyalik joylardan ham, pirs orqali ham amalga oshirilishini, ba'zi xizmatlar va SPA markazi alohida to'lanishini inobatga oling.",
+    "en": "The Three Corners Rihana Resort is great for families with children and couples looking for active recreation by the Red Sea. Guests have access to a private beach, water park, restaurants and various entertainments. Please note that sea entry is available both from gradual areas and via a pier, and some services and the SPA center are paid separately."
+   },
+   "facts": [
+    {
+     "i": "📅",
+     "ru": "Год открытия: 1987",
+     "uz": "Ochilgan yili: 1987",
+     "en": "Opened in: 1987"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего номеров: 3000",
+     "uz": "Jami xonalar: 3000",
+     "en": "Total rooms: 3000"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "У отеля собственный пляж на первой береговой линии",
+     "uz": "Mehmonxonaning birinchi qirg'oq chizig'ida o'zining xususiy plyaji bor",
+     "en": "The hotel has its own private beach on the first coastline"
+    },
+    {
+     "i": "🌊",
+     "w": true,
+     "ru": "Вход в море пологий или через пирс",
+     "uz": "Dengizga kirish qiyalik yoki pirs orqali",
+     "en": "Sea entry is gradual or via a pier"
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": false,
+     "ru": "В зимний период в бассейнах есть подогрев",
+     "uz": "Qish mavsumida basseynlarda isitish tizimi mavjud",
+     "en": "Pools are heated during the winter period"
+    },
+    {
+     "i": "🛝",
+     "w": false,
+     "ru": "На территории есть аквапарк и водные горки",
+     "uz": "Hududda akvapark va suv slaydlari mavjud",
+     "en": "There is a water park and water slides on site"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Работает детский клуб Trixie Kids Club",
+     "uz": "Trixie Kids Club bolalar klubi ishlaydi",
+     "en": "Trixie Kids Club operates"
+    },
+    {
+     "i": "🚗",
+     "w": true,
+     "ru": "Трансфер из/в аэропорт предоставляется за дополнительную плату",
+     "uz": "Aeroportga/aeroportdan transfer qo'shimcha haq evaziga taqdim etiladi",
+     "en": "Airport transfer is provided at an additional cost"
+    },
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "В отеле есть эксклюзивная зона только для взрослых 16+",
+     "uz": "Mehmonxonada faqat 16+ kattalar uchun eksklyuziv zona mavjud",
+     "en": "The hotel has an exclusive adults-only area 16+"
+    },
+    {
+     "i": "🍸",
+     "w": false,
+     "ru": "Алкоголь доступен в барах и ресторанах",
+     "uz": "Spirtli ichimliklar barlar va restoranlarda mavjud",
+     "en": "Alcohol is available in bars and restaurants"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Wi-Fi предоставляется бесплатно на всей территории и в номерах",
+     "uz": "Wi-Fi butun hududda va xonalarda bepul taqdim etiladi",
+     "en": "Wi-Fi is provided free of charge throughout the area and in rooms"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляжи с мягким песком и гладкой галькой, длинный пляж",
+       "uz": "Yumshoq qum va silliq shag'alli plyajlar, uzun plyaj",
+       "en": "Soft sand and smooth pebble beaches, long beach",
+       "paid": false
+      },
+      {
+       "ru": "Прямой доступ к морю и коралловые рифы",
+       "uz": "Dengizga to'g'ridan-to'g'ri kirish va marjon riflari",
+       "en": "Direct access to the sea and coral reefs",
+       "paid": false
+      },
+      {
+       "ru": "Пирс, облегчающий доступ к зонам для плавания и сноркелинга",
+       "uz": "Suzish va snorkeling zonalarga kirishni osonlashtiradigan pirs",
+       "en": "Pier facilitating access to swimming and snorkeling areas",
+       "paid": false
+      },
+      {
+       "ru": "Шезлонги, зонтики и полотенца на пляже",
+       "uz": "Plyajda shezlonglar, soyabonlar va sochiqlar",
+       "en": "Sun loungers, umbrellas and towels on the beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "All Inclusive (все включено) и шведский стол",
+       "uz": "All Inclusive (barchasi kiritilgan) va shved stoli",
+       "en": "All Inclusive and buffet",
+       "paid": false
+      },
+      {
+       "ru": "Тематические ужины, рестораны и бары",
+       "uz": "Tematik kechki ovqatlar, restoranlar va barlar",
+       "en": "Themed dinners, restaurants and bars",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны а ля карт с бельгийской, итальянской, местной, рыбной, веганской или вегетарианской кухней",
+       "uz": "Belgiya, italyan, mahalliy, baliq, vegan yoki vegetarian oshxonali a la carte restoranlari",
+       "en": "A la carte restaurants with Belgian, Italian, local, fish, vegan or vegetarian cuisine",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Trixie Kids Club с профессиональной многоязычной командой аниматоров",
+       "uz": "Professional ko'p tilli animatorlar jamoasiga ega Trixie Kids Club",
+       "en": "Trixie Kids Club with a professional multilingual animation team",
+       "paid": false
+      },
+      {
+       "ru": "Детские мероприятия: аквагрим, декоративно-прикладное искусство, спорт, игры",
+       "uz": "Bolalar tadbirlari: akvagrim, amaliy san'at, sport, o'yinlar",
+       "en": "Children's activities: face painting, arts and crafts, sports, games",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны, игровая зона, игровая площадка и аквапарк",
+       "uz": "Bolalar basseynlari, o'yin zonasi, o'yin maydonchasi va akvapark",
+       "en": "Children's pools, play area, playground and water park",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Большие плавательные бассейны и бассейны с подогревом зимой",
+       "uz": "Katta suzish basseynlari va qishda isitiladigan basseynlar",
+       "en": "Large swimming pools and heated pools in winter",
+       "paid": false
+      },
+      {
+       "ru": "Эксклюзивная зона только для взрослых 16+ (Soleil Pool)",
+       "uz": "Faqat 16+ kattalar uchun eksklyuziv zona (Soleil Pool)",
+       "en": "Exclusive adults-only area 16+ (Soleil Pool)",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал (Gym) и анимационная команда",
+       "uz": "Trenajyor zali (Gym) va animatsiya jamoasi",
+       "en": "Gym and animation team",
+       "paid": false
+      },
+      {
+       "ru": "SPA-центр (парная, сауна, джакузи)",
+       "uz": "SPA markazi (bug' xonasi, sauna, jakuzi)",
+       "en": "SPA center (steam room, sauna, jacuzzi)",
+       "paid": true
+      },
+      {
+       "ru": "Массаж и косметические процедуры",
+       "uz": "Massaj va kosmetik muolajalar",
+       "en": "Massage and cosmetic treatments",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг, сноркелинг, кайтсерфинг и виндсерфинг",
+       "uz": "Dayving, snorkeling, kaytserfing va vindsferfing",
+       "en": "Diving, snorkeling, kitesurfing and windsurfing",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi во всех номерах и общественных зонах",
+       "uz": "Barcha xonalarda va jamoat joylarida bepul Wi-Fi",
+       "en": "Free Wi-Fi in all rooms and public areas",
+       "paid": false
+      },
+      {
+       "ru": "Магазины, торговая улица и конференц-залы",
+       "uz": "Do'konlar, savdo ko'chasi va konferents-zallar",
+       "en": "Shops, shopping street and conference rooms",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт",
+       "uz": "Aeroportdan/aeroportga transfer",
+       "en": "Airport transfer",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Junior Water Park / Standard / Premium / Comfort / Superior / Family / Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Номера с видом на море или сад, есть коннект-номера и номера для людей с ограниченными возможностями",
+      "uz": "Dengiz yoki bog' manzarali xonalar, konnekt-xonalar va imkoniyati cheklangan shaxslar uchun xonalar mavjud",
+      "en": "Rooms with sea or garden view, connect rooms and rooms for people with disabilities available"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://threecorners.com",
+    "https://threecorners.com/faq",
+    "https://threecorners.com/red-sea/sunny-beach-resort/",
+    "https://threecorners.com/red-sea/fayrouz-plaza-beach-resort/",
+    "https://threecorners.com/red-sea/sea-beach-resort/",
+    "https://threecorners.com/red-sea/equinox-beach-resort/",
+    "https://threecorners.com/wp-content/uploads/2023/01/Ocean-View-Sea-scaled.jpg",
+    "https://threecorners.com/wp-content/uploads/2023/01/TTCOV-for-web_-Terraces-4-1.jpg",
+    "https://threecorners.com/wp-content/uploads/2023/05/Premium-Room-16-scaled.jpg",
+    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_redsea_holiday_allinclusive_resort_hotel_main-5.jpg"
+   ]
+  },
+  "casa-cook-el-gouna": {
+   "name": "Casa Cook El Gouna",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Эль-Гуна, Египет",
+    "uz": "El Guna, Misr",
+    "en": "El Gouna, Egypt"
+   },
+   "addr": "El Gouna, Egypt",
+   "site": "https://casacook.com/our-hotels/casa-cook-el-gouna/",
+   "match": [
+    "casa cook el gouna"
+   ],
+   "imgs": [
+    "/img/hotels/casa-cook-el-gouna-1.jpg",
+    "/img/hotels/casa-cook-el-gouna-2.jpg",
+    "/img/hotels/casa-cook-el-gouna-3.jpg",
+    "/img/hotels/casa-cook-el-gouna-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный песчаный пляж.",
+     "uz": "Plyaj: xususiy qumli plyaj.",
+     "en": "Beach: private sand beach."
+    },
+    {
+     "i": "✈️",
+     "ru": "До аэропорта: 42 км от международного аэропорта Хургады.",
+     "uz": "Aeroportgacha: Xurgada xalqaro aeroportigacha 42 km.",
+     "en": "To the airport: 42 km from Hurghada International Airport."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: предлагаются форматы Bed & Breakfast и Half Board.",
+     "uz": "Ovqatlanish: Bed & Breakfast va Half Board variantlari mavjud.",
+     "en": "Food: Bed & Breakfast and Half Board options are offered."
+    },
+    {
+     "i": "👥",
+     "ru": "Концепция: отель только для взрослых от 16 лет.",
+     "uz": "Konsepsiya: faqat 16 yoshdan oshgan kattalar uchun.",
+     "en": "Concept: adults only hotel for 16+."
+    }
+   ],
+   "desc": {
+    "ru": "Отель Casa Cook El Gouna расположен в египетском курорте Эль-Гуна и подходит для спокойного отдыха пар и путешественников-одиночек. К услугам гостей 129 номеров, собственный пляж, несколько бассейнов и спа-комплекс. Обратите внимание, что отель принимает гостей только старше 16 лет. До аэропорта Хургады 42 километра.",
+    "uz": "Casa Cook El Gouna mehmonxonasi Misrning El Guna kurortida joylashgan bo'lib, juftliklar va yolg'iz sayohatchilar uchun mos keladi. Mehmonlarda 129 ta xona, xususiy plyaj, bir nechta basseyn va spa markazi mavjud. Shuni yodda tutingki, mehmonxona faqat 16 yoshdan oshgan mehmonlarni qabul qiladi. Xurgada aeroportigacha 42 kilometr.",
+    "en": "Casa Cook El Gouna is located in El Gouna, Egypt, and is suitable for couples and solo travelers. The property features 129 rooms, a private beach, multiple pools, and a spa. Please note that the hotel is strictly adults-only for guests 16 and older. Hurghada Airport is 42 km away."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 129",
+     "uz": "Xonalar soni: 129",
+     "en": "Number of rooms: 129"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Отель только для взрослых (принимаются гости от 16 лет).",
+     "uz": "Mehmonxona faqat kattalar uchun (16 yoshdan oshgan mehmonlar qabul qilinadi).",
+     "en": "Adults only hotel (guests 16+ are accepted)."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный.",
+     "uz": "Plyaj: xususiy.",
+     "en": "Beach: private."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Wi-Fi доступен на территории.",
+     "uz": "Wi-Fi mavjud.",
+     "en": "Wi-Fi is available."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж",
+       "uz": "Xususiy plyaj",
+       "en": "Private beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Bed & Breakfast",
+       "uz": "Bed & Breakfast",
+       "en": "Bed & Breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Half Board",
+       "uz": "Half Board",
+       "en": "Half Board",
+       "paid": false
+      },
+      {
+       "ru": "Kitchen Club",
+       "uz": "Kitchen Club",
+       "en": "Kitchen Club",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан местной, ближневосточной, арабской и средиземноморской кухни",
+       "uz": "Mahalliy, Yaqin Sharq, arab va O'rta yer dengizi taomlari restorani",
+       "en": "Middle Eastern, Arabic, Mediterranean and locally inspired cuisine",
+       "paid": false
+      },
+      {
+       "ru": "2 бара (включая бар на пляже)",
+       "uz": "2 ta bar (jumladan plyaj barlari)",
+       "en": "2 bars (beachside bar)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "3 открытых бассейна",
+       "uz": "3 ta ochiq basseyn",
+       "en": "3 outdoor swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Общий бассейн для номеров swim-up и junior suites",
+       "uz": "Swim-up va junior suite xonalari uchun umumiy basseyn",
+       "en": "Shared pool for swim-up suites and junior suites",
+       "paid": false
+      },
+      {
+       "ru": "Частный бассейн для вилл",
+       "uz": "Villas uchun xususiy basseyn",
+       "en": "Private pool for villas",
+       "paid": false
+      },
+      {
+       "ru": "Собственный спа-центр с хаммамом, саунами и процедурами",
+       "uz": "Hamom, sauna va muolajali xususiy spa markazi",
+       "en": "Spa with hammam, saunas and holistic therapies",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajyor zali",
+       "en": "Gym",
+       "paid": false
+      },
+      {
+       "ru": "Занятия йогой и пилатесом",
+       "uz": "Yoga va pilates mashg'ulotlari",
+       "en": "Yoga and Pilates sessions",
+       "paid": false
+      },
+      {
+       "ru": "Водные виды спорта и кайтбординг",
+       "uz": "Suv sporti turlari va kaytboarding",
+       "en": "Watersports and kiteboarding",
+       "paid": true
+      },
+      {
+       "ru": "Экскурсии и туры (Хургада, пустыня)",
+       "uz": "Ekskursiyalar va turlar (Xurgada, cho'l)",
+       "en": "Tours and excursions (Hurghada, desert)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Мини-бар",
+       "uz": "Mini-bar",
+       "en": "Mini-bar",
+       "paid": true
+      },
+      {
+       "ru": "Питьевая вода Brita в номере",
+       "uz": "Xonada Brita ichimlik suvi",
+       "en": "Brita filtered water in room",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Swim-up Junior Suite King",
+     "m2": 42,
+     "max": "2",
+     "x": {
+      "ru": "Вид на сад, прямой выход к общему бассейну, кровать king-size",
+      "uz": "Bog' manzarasi, umumiy basseyn zonasiga to'g'ridan-to'g'ri chiqish, king-size o'lchamli karavot",
+      "en": "Garden View, direct access to a shared pool, king-size bed"
+     }
+    },
+    {
+     "n": "Deluxe Swim-up Junior Suite Twin",
+     "m2": 42,
+     "max": "2",
+     "x": {
+      "ru": "Вид на сад, прямой выход к общему бассейну, две односпальные кровати",
+      "uz": "Bog' manzarasi, umumiy basseyn zonasiga to'g'ridan-to'g'ri chiqish, ikkita bir kishilik karavot",
+      "en": "Garden View, direct access to a shared pool, twin beds"
+     }
+    },
+    {
+     "n": "Solo Select – Deluxe Room",
+     "m2": null,
+     "max": "1",
+     "x": {
+      "ru": "Для одного гостя",
+      "uz": "Yolg'iz sayohatchi uchun",
+      "en": "Solo traveler"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 39,
+     "max": "2",
+     "x": {
+      "ru": "Вид на сад, кровать king-size",
+      "uz": "Bog' manzarasi, king-size o'lchamli karavot",
+      "en": "Garden View, king-size bed"
+     }
+    },
+    {
+     "n": "Deluxe Sea View",
+     "m2": 39,
+     "max": "2",
+     "x": {
+      "ru": "Вид на море, кровать king-size",
+      "uz": "Dengiz manzarasi, king-size o'lchamli karavot",
+      "en": "Sea View, king-size bed"
+     }
+    },
+    {
+     "n": "Premium King Terrace Sea View",
+     "m2": 48,
+     "max": "2",
+     "x": {
+      "ru": "Вид на море, терраса на крыше, кровать king-size",
+      "uz": "Dengiz manzarasi, tom tepasidagi terrasa, king-size o'lchamli karavot",
+      "en": "Sea View, roof terrace, king-size bed"
+     }
+    },
+    {
+     "n": "Premium Room Twin",
+     "m2": 48,
+     "max": "2",
+     "x": {
+      "ru": "Вид на горы / пустыню и сад, номер на крыше, две односпальные кровати",
+      "uz": "Tog'/cho'l va bog' manzarasi, tom tepasidagi xona, ikkita bir kishilik karavot",
+      "en": "Mountain View / desert and garden views, rooftop room, twin beds"
+     }
+    },
+    {
+     "n": "Junior Suite King",
+     "m2": 42,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн / море, прямой выход к общему бассейну, кровать king-size",
+      "uz": "Basseyn/dengiz manzarasi, umumiy basseyn zonasiga to'g'ridan-to'g'ri chiqish, king-size o'lchamli karavot",
+      "en": "Pool View / Sea View, direct access to a shared pool, king-size bed"
+     }
+    },
+    {
+     "n": "Junior Suite Twin",
+     "m2": 42,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн / море, прямой выход к общему бассейну, две односпальные кровати",
+      "uz": "Basseyn/dengiz manzarasi, umumiy basseyn zonasiga to'g'ridan-to'g'ri chiqish, ikkita bir kishilik karavot",
+      "en": "Pool View / Sea View, direct access to a shared pool, twin beds"
+     }
+    },
+    {
+     "n": "Two Bedroom Villa",
+     "m2": 83,
+     "max": "4",
+     "x": {
+      "ru": "Вид на море / бассейн, две спальни, частный бассейн",
+      "uz": "Dengiz/basseyn manzarasi, ikkita yotoq xonasi, xususiy basseyn",
+      "en": "Sea View / Pool View, two bedrooms, private pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://casacook.com/our-hotels/casa-cook-el-gouna/",
+    "https://casacook.com/our-hotels/casa-cook-el-gouna/amenities/",
+    "https://casacook.com/our-hotels/casa-cook-el-gouna/restaurant-bar/",
+    "https://casacook.com/our-hotels/casa-cook-el-gouna/location/",
+    "https://casacook.com/our-hotels/casa-cook-el-gouna/gallery/",
+    "https://casacook.com/our-hotels/casa-cook-el-gouna/wellness/",
+    "https://casacook.com/wp-content/uploads/2025/08/Casa-Cook-Rhodes_by_Georg-Roske_23_LowRes.webp",
+    "https://casacook.com/wp-content/uploads/2025/06/5K3A1383-1-scaled.jpg",
+    "https://busyrooms.cdnserver.net/bnccdn/rooms/51117-Deluxe-Swim-up-Junior-Suite-King/original/Casa-Cook-El-Gouna-Deluxe%20Swim-up%20Junior%20Suite-18.jpg",
+    "https://busyrooms.cdnserver.net/bnccdn/rooms/51110-Solo-Traveller-Experience-/original/drz_casa-cook-elgouna_1744.jpg"
+   ]
+  },
+  "the-three-corners-ocean-view-hotel": {
+   "name": "The Three Corners Ocean View Hotel",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Марса-Алам, Египет",
+    "uz": "Marsa-Alam, Misr",
+    "Marsa Alam, Egypt": "Marsa Alam, Egypt",
+    "en": "Marsa Alam, Egypt"
+   },
+   "addr": "El Gouna / Hurghada / Port Ghalib, Marsa Alam, Red Sea, Egypt",
+   "site": "https://threecorners.com",
+   "match": [
+    "the three corners ocean view hotel",
+    "three corners ocean view hotel"
+   ],
+   "imgs": [
+    "/img/hotels/the-three-corners-ocean-view-hotel-1.jpg",
+    "/img/hotels/the-three-corners-ocean-view-hotel-2.jpg",
+    "/img/hotels/the-three-corners-ocean-view-hotel-3.jpg",
+    "/img/hotels/the-three-corners-ocean-view-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Аэропорт Марса-Алам находится в 5 км от отеля (Fayrouz Plaza Beach Resort)",
+     "uz": "Marsa-Alam aeroporti 5 km masofada joylashgan",
+     "en": "Marsa Alam Airport is 5 km away"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Система «Все включено» и тематические ужины в ресторанах",
+     "uz": "«Barchasi kiritilgan» tizimi va tematik keki ovqatlar",
+     "en": "All inclusive system and themed dinners"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Trixie, бассейны и водные горки",
+     "uz": "Trixie bolalar klubi, basseynlar va suv slaydlari",
+     "en": "Trixie Kids Club, pools and water slides"
+    }
+   ],
+   "desc": {
+    "ru": "Отель отлично подходит для семей с детьми и пар, которые ищут активный отдых у Красного моря. К услугам гостей питание «все включено», бассейны с водными горками и собственный пляж. Обратите внимание: вход в море осуществляется через пирс или с берега.",
+    "uz": "Mehmonxona Qizil dengiz bo'g'ozida faol hordiq chiqarishni istaydigan oilalar va juftliklar uchun juda mos keladi. Mehmonlarga «hamma narsa kiritilgan» ovqatlanish, suv slaydlari bo'lgan basseynlar va xususiy plyaj taqdim etiladi. E'tibor bering: dengizga kirish piyrs yoki qirg'oq orqali amalga oshiriladi.",
+    "en": "The hotel is great for families with children and couples looking for an active holiday by the Red Sea. Guests are offered all-inclusive dining, swimming pools with water slides, and a private beach. Please note: entry into the sea is via a pier or from the shore."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🌊",
+     "w": true,
+     "ru": "Вход в море осуществляется через пирс или с берега.",
+     "uz": "Dengizga kirish piyrs yoki qirg'oq orqali amalga oshiriladi",
+     "en": "Entry into the sea is via a pier or from the shore"
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Первая береговая линия, собственный пляж.",
+     "uz": "Birinchi qirg'oq chizig'i, xususiy plyaj.",
+     "en": "First coastline, private beach."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi во всех номерах и общественных зонах.",
+     "uz": "Barcha xonalar va jamoat joylarida bepul Wi-Fi.",
+     "en": "Free Wi-Fi in all rooms and public areas."
+    },
+    {
+     "i": "🌡️",
+     "w": false,
+     "ru": "Бассейны с подогревом работают в зимний период.",
+     "uz": "Isitiladigan basseynlar qish mavsumida ishlaydi.",
+     "en": "Heated pools operate during the winter period."
+    },
+    {
+     "i": "🧸",
+     "w": false,
+     "ru": "Есть детский клуб Trixie Kids Club и детский аквапарк.",
+     "uz": "Trixie Kids Club bolalar klubi va bolalar akvaparki mavjud.",
+     "en": "Trixie Kids Club and children's water park are available."
+    },
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "В некоторых зонах (например, Soleil Pool) действует ограничение 16+ только для взрослых.",
+     "uz": "Ba'zi zonalarda (masalan, Soleil Pool) faqat kattalar uchun 16+ cheklovi amal qiladi.",
+     "en": "Certain areas (e.g. Soleil Pool) have a 16+ adults-only restriction."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж с пирсом",
+       "uz": "Piyrsli xususiy plyaj",
+       "en": "Private beach with a pier",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Все включено",
+       "uz": "Barchasi kiritilgan",
+       "en": "All inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Шведский стол со сменой тематических ужинов",
+       "uz": "Tematik kechki ovqatlar bilan shved stoli",
+       "en": "Buffet with changing themed dinners",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Trixie Kids Club с командой аниматоров",
+       "uz": "Animatorlar jamoasiga ega Trixie Kids Club",
+       "en": "Trixie Kids Club with animation team",
+       "paid": false
+      },
+      {
+       "ru": "Детские игровые зоны и бассейны с горками",
+       "uz": "Bolalar o'yin zonalari va slaydlari bor basseynlar",
+       "en": "Kids play areas and pools with slides",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытые бассейны и аквапарк",
+       "uz": "Ochiq basseynlar va akvapark",
+       "en": "Outdoor pools and water park",
+       "paid": false
+      },
+      {
+       "ru": "Бассейны с подогревом в зимний период",
+       "uz": "Qish mavsumida isitiladigan basseynlar",
+       "en": "Heated pools in winter",
+       "paid": false
+      },
+      {
+       "ru": "Зона бассейна только для взрослых (от 16 лет)",
+       "uz": "Faqat kattalar uchun basseyn zonasi (16 yoshdan)",
+       "en": "Adults-only pool area (16+)",
+       "paid": false
+      },
+      {
+       "ru": "Дайвинг-центр",
+       "uz": "Dayving-markaz",
+       "en": "Diving center",
+       "paid": true
+      },
+      {
+       "ru": "SPA-центр",
+       "uz": "SPA-markaz",
+       "en": "SPA center",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi во всех номерах и зонах",
+       "uz": "Barcha xonalar va zonalarda bepul Wi-Fi",
+       "en": "Free Wi-Fi in all rooms and areas",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт",
+       "uz": "Aeroportga/dan transfer",
+       "en": "Airport transfer",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Premium Room / Comfort Room / Superior Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "С видом на море или сад, есть семейные номера и для молодоженов",
+      "uz": "Dengiz yoki bog' manzarali, oilaviy xonalar mavjud",
+      "en": "Sea or garden view, family rooms available"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://threecorners.com",
+    "https://threecorners.com/faq",
+    "https://threecorners.com/red-sea/sunny-beach-resort/",
+    "https://threecorners.com/red-sea/fayrouz-plaza-beach-resort/",
+    "https://threecorners.com/red-sea/sea-beach-resort/",
+    "https://threecorners.com/red-sea/equinox-beach-resort/",
+    "https://threecorners.com/wp-content/uploads/2023/01/Ocean-View-Sea-scaled.jpg",
+    "https://threecorners.com/wp-content/uploads/2023/01/TTCOV-for-web_-Terraces-4-1.jpg",
+    "https://threecorners.com/wp-content/uploads/2023/05/Premium-Room-16-scaled.jpg",
+    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_redsea_holiday_allinclusive_resort_hotel_main-5.jpg"
+   ]
+  },
+  "ancient-sands-golf-resort-and-residences": {
+   "name": "Ancient Sands Golf Resort and Residences",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Эль-Гуна, Египет",
+    "uz": "El-Guna, Misr",
+    "en": "El Gouna, Egypt"
+   },
+   "addr": "El Gouna, Egypt",
+   "site": "https://www.elgouna.com/hotels/ancient-sands",
+   "match": [
+    "ancient sands golf resort and residences"
+   ],
+   "imgs": [
+    "/img/hotels/ancient-sands-golf-resort-and-residences-1.jpg",
+    "/img/hotels/ancient-sands-golf-resort-and-residences-2.jpg",
+    "/img/hotels/ancient-sands-golf-resort-and-residences-3.jpg",
+    "/img/hotels/ancient-sands-golf-resort-and-residences-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Marina Beach Club в 400 метрах с бесплатным доступом и трансфером каждый час",
+     "uz": "Marina Beach Club plyaji 400 metr masofada, bepul kirish va har soatda transfer mavjud",
+     "en": "Marina Beach Club at 400 meters with complimentary access and hourly shuttle"
+    },
+    {
+     "i": "🍳",
+     "ru": "Питание от завтраков до все включено с местным алкоголем и международной кухней",
+     "uz": "Nonushtadan tortib 'barchasi kiritilgan' (all-inclusive)gacha ovqatlanish, mahalliy alkogol va xalqaro taomlar",
+     "en": "Dining options from breakfast to all-inclusive with local alcohol and international cuisine"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "5 открытых бассейнов, включая 2 инфинити и 3 с зимним подогревом",
+     "uz": "5 ta ochiq basseyn, shu jumladan 2 ta cheksiz (infinity) va 3 tasi qishda isitiladi",
+     "en": "5 outdoor pools including 2 infinity pools and 3 heated in winter"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего 138 номеров, включая просторные апартаменты и виллы с кухнями",
+     "uz": "Jami 138 ta xona, shu jumladan oshxona bilan jihozlangan keng xonadonlar va villalar",
+     "en": "Total of 138 rooms including spacious apartments and villas with kitchens"
+    }
+   ],
+   "desc": {
+    "ru": "Курортный отель Ancient Sands Golf Resort and Residences прекрасно подходит для пар и семейного отдыха. К услугам гостей просторные номера, виллы и апартаменты, несколько бассейнов и развитая инфраструктура для игры в гольф и расслабления. До пляжа можно легко добраться на бесплатном трансфере, который курсирует каждый час. Отель расположен в живописном районе Эль-Гуна на Красном море.",
+    "uz": "Ancient Sands Golf Resort and Residences kurort mehmonxonasi juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlarga keng xonalar, villalar va xonadonlar, bir nechta basseynlar hamda golf va dam olish uchun yaxshi infratuzilma taqdim etiladi. Har soatda qatnovchi bepul transfer yordamida plyajga oson borish mumkin. Mehmonxona Qizil dengiz bo'yidagi manzarali El-Guna tumanida joylashgan.",
+    "en": "Ancient Sands Golf Resort and Residences is a great resort for couples and families. Guests can enjoy spacious rooms, villas and apartments, multiple pools, and facilities for golf and relaxation. The beach is easily accessible via a complimentary shuttle running every hour. The hotel is located in the scenic area of El Gouna on the Red Sea."
+   },
+   "facts": [
+    {
+     "ru": "Всего номеров: 138",
+     "uz": "Xonalar soni: 138 ta",
+     "en": "Total rooms: 138"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🚐",
+     "w": false,
+     "ru": "Для гостей организован бесплатный шаттл-сервис до пляжа каждый час",
+     "uz": "Mehmonlar uchun har soatda plyajga bepul avtobus (shuttle) qatnovi tashkil etilgan",
+     "en": "Shuttle service is provided for guests every hour to the beach"
+    },
+    {
+     "i": "🏊",
+     "w": true,
+     "ru": "Только 3 из 5 бассейнов подогреваются в зимние месяцы",
+     "uz": "Qish oylarida 5 ta basseydan faqat 3 tasi isitiladi",
+     "en": "Three of the pools are heated during winter months"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На всей территории предоставляется бесплатный Wi-Fi",
+     "uz": "Butun hududda bepul Wi-Fi taqdim etiladi",
+     "en": "FREE Wi-Fi available"
+    },
+    {
+     "i": "🌱",
+     "w": false,
+     "ru": "Отель имеет сертификат Green Star Hotel за устойчивый туризм",
+     "uz": "Mehmonxona barqaror turizm uchun Green Star Hotel sertifikatiga ega",
+     "en": "Green Star Hotel certified for sustainable tourism"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Marina Beach Club в центре Абу Тиг Марина на Красном море",
+       "uz": "Qizil dengizdagi Abu Tig Marina markazida joylashgan Marina Beach Club",
+       "en": "Marina Beach Club located in the heart of Abu Tig Marina on the Red Sea",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатный доступ на пляж в 400 метрах от отеля",
+       "uz": "Mehmonxonadan 400 metr uzoqlikdagi plyajga bepul kirish",
+       "en": "Complimentary beach access 400 metres from the hotel",
+       "paid": false
+      },
+      {
+       "ru": "Шезлонги под зонтиками и потрясающий вид на марину и яхты",
+       "uz": " Soyabon ostidagi shezlonglar va marina hamda yaxtalarning ajoyib manzarasi",
+       "en": "Sunbeds under umbrellas and stunning views of the marina and yachts",
+       "paid": false
+      },
+      {
+       "ru": "Меню закусок в баночках (food jars) и напитки на пляже",
+       "uz": "Bankadagi gazaklar menyusi (food jars) va plyajda ichimliklar",
+       "en": "Food jars menu with delicious snacks and beverage selections",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак или возможность выбрать полупансион и все включено",
+       "uz": "Nonushta yoki yarim pansion va barchasi kiritilgan (all-inclusive) rejimiga o'tish imkoniyati",
+       "en": "Bed & breakfast basis, with option to upgrade to half-board and all-inclusive meal plans",
+       "paid": false
+      },
+      {
+       "ru": "Все включено: шведский стол в Dunes, закуски в Piazza и Marina Beach Bar, напитки в барах",
+       "uz": "Barchasi kiritilgan: Dunes restoranida bufet, Piazza va Marina Beach Bar'da gazaklar, barlarda ichimliklar",
+       "en": "All-inclusive option available: buffet breakfast, lunch and dinner at Dunes, snacks, and beverages",
+       "paid": false
+      },
+      {
+       "ru": "Блюда ближневосточной, международной, итальянской, вегетарианской и веганской кухни",
+       "uz": "Yaqin Sharq, xalqaro, italyan, vegetarian va vegan taomlari",
+       "en": "Middle Eastern, international, Italian, vegetarian and vegan options",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "5 открытых бассейнов, включая 2 инфинити-бассейна с видом на Эль-Гуну",
+       "uz": "5 ta ochiq basseyn, shu jumladan El-Gunaga qaraydigan 2 ta cheksiz basseyn",
+       "en": "5 outdoor pools spread across the resort, including 2 infinity pools with views over El Gouna",
+       "paid": false
+      },
+      {
+       "ru": "3 бассейна с подогревом в зимний период",
+       "uz": "Qish mavsumida isitiladigan 3 ta basseyn",
+       "en": "3 pools are heated during winter months",
+       "paid": false
+      },
+      {
+       "ru": "18-луночное чемпионское поле для гольфа с тренировочной зоной",
+       "uz": "Mashg'ulot maydonchasi bo'lgan 18 o'rali chempionat golf maydoni",
+       "en": "18-hole championship golf course with driving range",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр 7 Ciel Spa: турецкая баня, сауна, джакузи, массаж",
+       "uz": "7 Ciel Spa markazi: turk hammomi, sauna, jakuzi, massaj",
+       "en": "7 Ciel Spa: Turkish bath, sauna, indoor Jacuzzi, massages",
+       "paid": true
+      },
+      {
+       "ru": "Тренажерный зал World Gym El Gouna с кардио и силовыми тренажерами",
+       "uz": "Kardio va kuch ishlatish trenajyorlari bo'lgan World Gym El Gouna sport zali",
+       "en": "World Gym El Gouna with cardio and weight machines",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная анимация: йога, аквааэробка, живая музыка и танцы",
+       "uz": "Kunlik ko'ngilochar dastur: yoga, akva-aerobika, jonli musiqa va raqslar",
+       "en": "Daily entertainment program: yoga, aqua gym, live music, dance performances",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi на территории",
+       "uz": "Hududda bepul Wi-Fi",
+       "en": "FREE Wi-Fi available",
+       "paid": false
+      },
+      {
+       "ru": "Ежечасный трансфер на пляж для гостей",
+       "uz": "Mehmonlar uchun har soatda plyajga qatnovchi transfer",
+       "en": "Shuttle service provided for guests every hour to the beach",
+       "paid": false
+      },
+      {
+       "ru": "Аренда лимузинов и автомобилей",
+       "uz": "Limuzin va avtomobillarni ijaraga berish",
+       "en": "Limousine and car rental services",
+       "paid": true
+      },
+      {
+       "ru": "Медицинское обслуживание в госпитале Эль-Гуны",
+       "uz": "El-Guna gospitalida tibbiy xizmatlar",
+       "en": "Medical services at El Gouna Hospital",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": 33,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на гольф-поле, сад или бассейн; кровати king или twin плюс дополнительная кровать",
+      "uz": "Golf maydoni, bog' yoki basseyn manzarasi; king yoki twin o'rinlar va qo'shimcha krovat",
+      "en": "Golf course, garden, or pool view, king or twin beds plus extra bed"
+     }
+    },
+    {
+     "n": "Ancient Sands Suite",
+     "m2": 56,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на бассейн или гольф-поле, кухня, гостиная зона, терраса или балкон",
+      "uz": "Basseyn yoki golf maydoni manzarasi, oshxona, yashash xonasi, terassa yoki balkon",
+      "en": "Pool or golf course view, kitchen, living space, terrace or balcony"
+     }
+    },
+    {
+     "n": "Exclusive One-Bedroom Apartment",
+     "m2": 77,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на сады, бассейн или гольф-поле, гостиная зона открытой планировки, кухня",
+      "uz": "Bog'lar, basseyn yoki golf maydoni manzarasi, ochiq rejali yashash maydoni, oshxona",
+      "en": "Gardens, pool, or golf course view, open-plan living area, fully equipped kitchen"
+     }
+    },
+    {
+     "n": "Two-Bedroom Apartment",
+     "m2": 100,
+     "max": "4+2",
+     "x": {
+      "ru": "2 спальни, кухня, 2 террасы, стиральная и посудомоечная машины",
+      "uz": "2 ta yotoq xonasi, oshxona, 2 ta terassa, kir yuvish va idish yuvish mashinalari",
+      "en": "Two bedrooms, open kitchen, two terraces, washing machine, dishwasher"
+     }
+    },
+    {
+     "n": "Three-Bedroom Apartment",
+     "m2": 152,
+     "max": "6+2",
+     "x": {
+      "ru": "3 спальни, 3 ванные комнаты, полностью оборудованная кухня, гостиная",
+      "uz": "3 ta yotoq xonasi, 3 ta hammom, to'liq jihozlangan oshxona, yashash xonasi",
+      "en": "3 bedrooms, 3 bathrooms, fully-equipped kitchen, living room"
+     }
+    },
+    {
+     "n": "Two-Bedroom Townhouse",
+     "m2": 135,
+     "max": "4+2",
+     "x": {
+      "ru": "3 этажа, панорамная терраса на крыше, кухня на первом этаже, патио с обеденным столом",
+      "uz": "3 qavat, panjarali tom terasasi, birinchi qavatda oshxona, ovqatlanish stoli bor patio",
+      "en": "Three floors, panoramic rooftop terrace, ground-floor kitchen, patio with dining table"
+     }
+    },
+    {
+     "n": "Exclusive Two-Bedroom Golf and Lagoon View Villa",
+     "m2": 140,
+     "max": "4+2",
+     "x": {
+      "ru": "Вид на лагуны и гольф-поле, личный мини-бассейн (plunge pool), терраса на крыше, кухня",
+      "uz": "Lagunalar va golf maydoni manzarasi, shaxsiy kichik basseyn, tom terasasi, oshxona",
+      "en": "Lagoon or golf course view, private plunge pool, rooftop terrace, indoor kitchen"
+     }
+    },
+    {
+     "n": "Three-Bedroom Golf and Lagoon View Villa",
+     "m2": 190,
+     "max": "6+2",
+     "x": {
+      "ru": "3 спальни, 3 ванные комнаты, частный бассейн, кухня, зоны отдыха в помещении и на улице",
+      "uz": "3 ta yotoq xonasi, 3 ta hammom, xususiy basseyn, oshxona, ichki va tashqi dam olish zonalari",
+      "en": "3 bedrooms, 3 bathrooms, private pool, kitchen, indoor and outdoor social space"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://www.elgouna.com/hotels/ancient-sands",
+    "https://www.elgouna.com/hotels/ancient-sands/facilities",
+    "https://www.elgouna.com/hotels/ancient-sands/rooms",
+    "https://www.elgouna.com/hotels/ancient-sands/dining",
+    "https://www.elgouna.com/hotels/ancient-sands/gallery",
+    "https://cms.elgouna.com/api/media/file/1703032135-b54b518b.webp",
+    "https://www.elgouna.com/api/proxy-image?url=https%3A%2F%2Fcms.elgouna.com%2Fapi%2Fmedia%2Ffile%2FAncient_Sands_Piazza_Restaurant_4x3.webp&amp;w=3840&amp;q=75",
+    "https://www.elgouna.com/api/proxy-image?url=https%3A%2F%2Fcms.elgouna.com%2Fapi%2Fmedia%2Ffile%2F1717421787-ccf2917a.webp&amp;w=3840&amp;q=75",
+    "https://www.elgouna.com/api/proxy-image?url=https%3A%2F%2Fcms.elgouna.com%2Fapi%2Fmedia%2Ffile%2F1706302928-dc0cb810.webp&amp;w=3840&amp;q=75"
+   ]
+  },
+  "ali-pasha-hotel-el-gouna": {
+   "name": "Ali Pasha Hotel El Gouna",
+   "stars": 4,
+   "c": "egypt",
+   "city": {
+    "ru": "Эль-Гуна, Египет",
+    "uz": "El-Guna, Misr",
+    "en": "El Gouna, Egypt"
+   },
+   "addr": "Abu Tig Marina, El Gouna, Egypt",
+   "site": "https://www.elgouna.com/hotels/ali-pasha-hotel",
+   "match": [
+    "ali pasha hotel",
+    "ali pasha hotel el gouna"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Marina Beach Club в 400 метрах с бесплатным входом для гостей",
+     "uz": "Marina Beach Club mehmonlar uchun bepul kirish imkoniyati bilan 400 metr masofada",
+     "en": "Marina Beach Club is 400 meters away with free access for guests"
+    },
+    {
+     "i": "🍳",
+     "ru": "Питание по системе «завтрак включен» и рестораны а ля карт",
+     "uz": "Nonushta kiritilgan ovqatlanish rejimi va a la carte restoranlar",
+     "en": "Bed & breakfast meal plan and à la carte restaurants"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Два бассейна с подогревом в зимний период",
+     "uz": "Qishda isitiladigan ikkita basseyn",
+     "en": "Two pools heated during the winter"
+    },
+    {
+     "i": "🏨",
+     "ru": "Уютный бутик-отель на 41 номер для спокойного отдыха",
+     "uz": "Tinch hordiq uchun 41 ta xonadan iborat qulay butik-mehmonxona",
+     "en": "Cozy boutique hotel with 41 rooms for a relaxing stay"
+    }
+   ],
+   "desc": {
+    "ru": "Ali Pasha Hotel El Gouna отлично подойдет для пар и семейного отдыха. К услугам гостей 41 комфортабельный номер, бассейны с зимним подогревом и рестораны с международной и азиатской кухней. До пляжа Marina Beach Club всего 400 метров. Обратите внимание, что отель расположен не на первой линии, а услуги массажного салона оплачиваются отдельно.",
+    "uz": "Ali Pasha Hotel El Gouna juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlar ixtiyorida 41 ta qulay xona, qishda isitiladigan basseynlar hamda xalqaro va osiyo taomlarini taklif etuvchi restoranlar mavjud. Marina Beach Club plyajigacha atigi 400 metr. Mehmonxona birinchi liniyada joylashmagani va massaj xizmatlari alohida to'lanishini e'tiborga oling.",
+    "en": "Ali Pasha Hotel El Gouna is great for couples and families. Guests can enjoy 41 comfortable rooms, pools heated in winter, and restaurants serving international and Asian cuisine. Marina Beach Club is just 400 meters away. Please note that the hotel is not on the beachfront, and massage treatments are charged individually."
+   },
+   "facts": [
+    {
+     "i": "🛏️",
+     "ru": "Всего 41 номер",
+     "uz": "Jami 41 ta xona",
+     "en": "Total of 41 rooms"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж городской (Marina Beach Club), расположен в 400 метрах от отеля",
+     "uz": "Shahar plyaji (Marina Beach Club), mehmonxonadan 400 metr masofada joylashgan",
+     "en": "City beach (Marina Beach Club) located 400 meters from the hotel"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в номерах категорий Suite",
+     "uz": "Bepul Wi-Fi Suite toifasidagi xonalarda mavjud",
+     "en": "FREE Wi-Fi is available in suites"
+    },
+    {
+     "i": "💆",
+     "w": true,
+     "ru": "Услуги и процедуры в массажном салоне оплачиваются отдельно",
+     "uz": "Massaj salonidagi xizmatlar va muolajalar alohida to'lanadi",
+     "en": "Treatments at the massage parlour are charged individually"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Бассейны отеля подогреваются в зимний период",
+     "uz": "Mehmonxona basseynlari qish mavsumida isitiladi",
+     "en": "Hotel pools are heated during the winter"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для отдыха с детьми и для пар",
+     "uz": "Mehmonxona bolali oilalar va juftliklar uchun mos keladi",
+     "en": "The hotel is suitable for families and couples"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляжный клуб Marina Beach Club в 400 метрах между двумя бассейнами Марина",
+       "uz": "Marina Beach Club plyaji ikkita Marina havzasi orasida 400 metr masofada",
+       "en": "Marina Beach Club is 400 meters away between the two Marina basins"
+      },
+      {
+       "ru": "Оборудован шезлонгами, зонтами и ветрозащитными экранами",
+       "uz": "Shezlonuslar, soyabonlar va shamoldan himoya qiluvchi vositalar bilan jihozlangan",
+       "en": "Equipped with sun beds, umbrellas and windshields"
+      },
+      {
+       "ru": "Бесплатный вход для гостей отеля",
+       "uz": "Mehmonxona mehmonlari uchun bepul kirish",
+       "en": "Free-of-charge beach access for hotel guests"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Питание: завтрак включен",
+       "uz": "Ovqatlanish: nonushta kiritilgan",
+       "en": "Bed & breakfast meal plan",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан на территории с международными и местными завтраками (а ля карт)",
+       "uz": "Hududdagi restoranda xalqaro va mahalliy nonushtalar (a la carte)",
+       "en": "On-site restaurant serving diverse breakfast options",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Tandoor с северо-индийской и азиатской кухней (обед и ужин а ля карт)",
+       "uz": "Shimoliy Hindiston va Osiyo taomlarini taklif etuvchi Tandoor restorani",
+       "en": "Tandoor Restaurant specializing in North Indian and Asian cuisine",
+       "paid": true
+      },
+      {
+       "ru": "Бар с напитками, классическими коктейлями и винами",
+       "uz": "Ichimliklar, klassik va sarhil vino tarqatuvchi bar",
+       "en": "On-site bar serving drinks and fine wines",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Два бассейна с подогревом в зимний период",
+       "uz": "Qishda isitiladigan ikkita basseyn",
+       "en": "Two pools heated during the winter",
+       "paid": false
+      },
+      {
+       "ru": "Водный спорт, развлечения и спа рядом с отелем в Эль-Гуне",
+       "uz": "El-Gunadagi mehmonxona yaqinida suv sporti va spa xizmatlari",
+       "en": "Water sports and spas nearby in El Gouna",
+       "paid": false
+      },
+      {
+       "ru": "Массажный салон с сауной и сеансами массажа",
+       "uz": "Sauna va massaj xizmatlarini o'z ichiga olgan massaj saloni",
+       "en": "Massage parlour with sauna and massage treatments",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi (в номерах Junior Suite и Ali Pasha Suite)",
+       "uz": "Bepul Wi-Fi (Junior Suite va Ali Pasha Suite xonalarida)",
+       "en": "FREE Wi-Fi available in Junior Suite and Ali Pasha Suite",
+       "paid": false
+      },
+      {
+       "ru": "Поездки по Эль-Гуне на местных тук-туках",
+       "uz": "El-Guna bo'ylab mahalliy tuk-tuklarda harakatlanish",
+       "en": "Getting around El Gouna easily by tuk-tuks",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": 28,
+     "max": "2+1",
+     "x": {
+      "ru": "Одна двуспальная или две односпальные кровати, вид на бассейн или сад, встроенный диван",
+      "uz": "Bitta ikki kishilik yoki ikkita yagona kishilik karavot, basseyn yoki bog' manzarasi",
+      "en": "One King Bed or Two twin beds, pool or garden view, built-in sofa"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 41,
+     "max": "3+1",
+     "x": {
+      "ru": "Одна двуспальная кровать, зона отдыха, терраса на первом этаже с видом на бассейн или внутренний двор",
+      "uz": "Bitta ikki kishilik karavot, dam olish zonasi, hovuz yoki hovliga qaragan birinchi qavatdagi terrasa",
+      "en": "One King Bed, lounge area, ground-floor terrace with pool or courtyard view"
+     }
+    },
+    {
+     "n": "Ali Pasha Suite",
+     "m2": 49,
+     "max": "3+1",
+     "x": {
+      "ru": "Одна двуспальная кровать, гостиная зона с диваном, вид на сады или бассейн",
+      "uz": "Bitta ikki kishilik karavot, divanli mehmonxona zonasi, bog' yoki hovuz manzarasi",
+      "en": "One King Bed, living area with sofa, views of gardens or pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://www.elgouna.com/hotels/ali-pasha-hotel",
+    "https://www.elgouna.com/hotels/ali-pasha-hotel/facilities",
+    "https://www.elgouna.com/hotels/ali-pasha-hotel/rooms",
+    "https://www.elgouna.com/hotels/ali-pasha-hotel/dining",
+    "https://www.elgouna.com/hotels/ali-pasha-hotel/gallery"
+   ]
   }
  },
  "skip": {
@@ -8997,6 +10493,13 @@
   "sunrise crystal bay resort": "2026-12-11",
   "titanic beach spa & aquapark": "2026-12-11",
   "sheraton miramar resort el gouna": "2026-12-11",
-  "breakers diving & surfing lodge soma bay": "2026-12-11"
+  "breakers diving & surfing lodge soma bay": "2026-12-11",
+  "cook's club el gouna": "2026-12-11",
+  "steigenberger golf resort el gouna": "2026-12-11",
+  "three corners rihana inn": "2026-12-11",
+  "labranda club paradisio": "2026-12-11",
+  "dawlina hotel": "2026-12-11",
+  "panorama bungalows resort el gouna": "2026-12-11",
+  "three corners fayrouz plaza": "2026-12-11"
  }
 }
