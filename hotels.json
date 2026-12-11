@@ -6803,6 +6803,464 @@
     "https://oldpalaceresort.com/images/uploads/Hurghada-Old-Palace-Resort-old-palace-resort-deluxe-room-202518125935288.jpg",
     "https://oldpalaceresort.com/images/uploads/Hurghada-Old-Palace-Resort-old-palace-resort-grand-suite-20222011740520.jpg"
    ]
+  },
+  "fort-arabesque-resort-spa-villas": {
+   "name": "Fort Arabesque Resort Spa & Villas",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Макади Бэй, Красное море",
+    "uz": "Makadi Bey, Qizil dengiz",
+    "city": "Makadi Bay, Red Sea",
+    "en": "Makadi Bay, Red Sea"
+   },
+   "addr": "Makadi Bay, Red Sea",
+   "site": "https://www.fortarabesque.com/",
+   "match": [
+    "fort arabesque resort spa & villas"
+   ],
+   "imgs": [
+    "/img/hotels/fort-arabesque-resort-spa-villas-1.jpg",
+    "/img/hotels/fort-arabesque-resort-spa-villas-2.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: All included",
+     "uz": "Ovqatlanish: All included",
+     "en": "Food: All included"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб (4–12 лет)",
+     "uz": "Bolalar uchun: bolalar klubi (4–12 yosh)",
+     "en": "For kids: kids' club (4–12 yrs)"
+    }
+   ],
+   "desc": {
+    "ru": "Fort Arabesque Resort Spa & Villas расположен на первой линии в Макади Бэй и отлично подходит для пар и семейного отдыха. К услугам гостей собственный пляж, разнообразные рестораны и бары по системе All included, а также бассейны. В отеле есть специальные зоны только для взрослых и детские клубы.",
+    "uz": "Fort Arabesque Resort Spa & Villas Makadi Beyda birinchi liniyada joylashgan bo'lib, juftliklar va oilaviy dam olish uchun juda mos keladi. Mehmonlar uchun xususiy plyaj, All included tizimidagi turli xil restoran va barlar, shuningdek basseynlar mavjud. Mehmonxonada faqat kattalar uchun maxsus zonalar va bolalar klublari mavjud.",
+    "en": "Fort Arabesque Resort Spa & Villas is located on the beachfront in Makadi Bay and is great for couples and family holidays. Guests can enjoy a private beach, various restaurants and bars on an All included basis, and pools. The hotel features adults-only areas and kids' clubs."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Plyaj: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "📏",
+     "w": false,
+     "ru": "Береговая линия: 1",
+     "uz": "Qirg'oq liniyasi: 1",
+     "en": "Line: 1"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб для детей от 4 до 12 лет",
+     "uz": "4 yoshdan 12 yoshgacha bo'lgan bolalar uchun bolalar klubi",
+     "en": "Kids club for children from 4 to 12 years old"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "The hotel is suitable for family holidays"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Прямой выход к пляжу",
+       "uz": "Plyajga to'g'ridan-to'g'ri chiqish",
+       "en": "Direct Beach Access",
+       "paid": false
+      },
+      {
+       "ru": "Зарезервированные пляжные кабаны",
+       "uz": "Zaxiralangan plyaj kabinalari",
+       "en": "Reserved Beach Cabanas",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный гриль-бар Oriental Grill",
+       "uz": "Oriental Grill plyaj bar-grili",
+       "en": "Beachfront Oriental Grill Beach Bar",
+       "paid": false
+      },
+      {
+       "ru": "Греческий ресторан и морепродукты Mastika",
+       "uz": "Mastika yunon restorani va dengiz mahsulotlari",
+       "en": "Beachfront Greek & Seafood Mastika",
+       "paid": false
+      },
+      {
+       "ru": "Мексиканский бар Luuma",
+       "uz": "Luuma Meksika bari",
+       "en": "Beachfront Mexican Bar Luuma",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный бар Sottovento",
+       "uz": "Sottovento plyaj bari",
+       "en": "Beachfront Beach Bar Sottovento",
+       "paid": false
+      },
+      {
+       "ru": "Кальян-бар Nirvana",
+       "uz": "Nirvana kalyan-bari",
+       "en": "Beachfront Nirvana Shisha-Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Все включено",
+       "uz": "Barchasi kiritilgan",
+       "en": "All included",
+       "paid": false
+      },
+      {
+       "ru": "Клубный ресторан The Villas International À la Carte Club 159",
+       "uz": "The Villas International À la Carte Club 159 klub restorani",
+       "en": "The Villas International À la Carte Club 159",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Fine Dining Pavilion",
+       "uz": "Fine Dining Pavilion restorani",
+       "en": "The Villas Fine Dining Pavilion",
+       "paid": false
+      },
+      {
+       "ru": "Пиццерия и паста La Piazza",
+       "uz": "La Piazza pitseriya va pastasi",
+       "en": "Beach Resort Pizza & Pasta La Piazza",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан шведского стола",
+       "uz": "Asosiy shved stoli restorani",
+       "en": "Beach Resort International Buffet Beach Resort Main Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Азиатский ресторан фьюжн",
+       "uz": "Osiyo fյուzn restoraւi",
+       "en": "Asian fusion restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Мексиканский ресторан La Cantina",
+       "uz": "La Cantina Meksika restorani",
+       "en": "West Bay Mexican La Cantina",
+       "paid": false
+      },
+      {
+       "ru": "Французская кондитерская Le Bec Sucré",
+       "uz": "Le Bec Sucré frantsuz qandolatchilik uyi",
+       "en": "West Bay French Patisserie Le Bec Sucré",
+       "paid": false
+      },
+      {
+       "ru": "Лобби-бар West Bay",
+       "uz": "West Bay lobbi-bari",
+       "en": "West Bay Lobby Bar",
+       "paid": false
+      },
+      {
+       "ru": "Лобби-бар Red Rocks",
+       "uz": "Red Rocks lobbi-bari",
+       "en": "Beach Resort Lobby Bar Red Rocks",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб (4–12 лет)",
+       "uz": "Bolalar klubi (4–12 yosh)",
+       "en": "Kids’ Club (4–12 yrs)",
+       "paid": false
+      },
+      {
+       "ru": "Специальные удобства для младенцев",
+       "uz": "Chaqaloqlar uchun maxsus qulayliklar",
+       "en": "Special Baby Amenities",
+       "paid": false
+      },
+      {
+       "ru": "Дневные и вечерние развлечения",
+       "uz": "Kunduzgi va kechki ko'ngilochar dasturlar",
+       "en": "Day & Night Entertainment",
+       "paid": false
+      },
+      {
+       "ru": "Детский клуб Forte's",
+       "uz": "Forte's bolalar klubi",
+       "en": "Children — Forte's Kids Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools & Leisure"
+     },
+     "items": [
+      {
+       "ru": "Несколько бассейнов",
+       "uz": "Bir nechta basseynlar",
+       "en": "Multiple Pools",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн с выходом из номера (Swim-up)",
+       "uz": "Xonadan chiqish imkoniyati bor basseyn (Swim-up)",
+       "en": "Swim-up Pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн Jungle Pool",
+       "uz": "Jungle Pool basseyni",
+       "en": "Jungle Pool",
+       "paid": false
+      },
+      {
+       "ru": "Сноркелинг и водные виды спорта",
+       "uz": "Snorkeling va suv sporti turlari",
+       "en": "Snorkel vibrant reefs, dive into thrilling water sports",
+       "paid": false
+      },
+      {
+       "ru": "Теннис и падл на частных кортах",
+       "uz": "Xususiy kortlarda tennis va paddl",
+       "en": "Match on private courts (Tennis & Paddle)",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр (тайские терапевты, открытый павильон)",
+       "uz": "Spa-markaz (tay terapevtlari, ochiq pavilyon)",
+       "en": "The Spa At Fort Arabesque (Thai therapists, indoor sanctuaries, open-air pavilion)",
+       "paid": false
+      },
+      {
+       "ru": "Скидка 15% на спа",
+       "uz": "Spaga 15% chegirma",
+       "en": "15% Discount on Spa",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высоскоростной Wi-Fi",
+       "uz": "Yuqori tezlikdagi Wi-Fi",
+       "en": "High-speed Wifi",
+       "paid": false
+      },
+      {
+       "ru": "Частная регистрация заезда",
+       "uz": "Shaxsiy ro'yxatdan o'tish",
+       "en": "Private Check-In",
+       "paid": false
+      },
+      {
+       "ru": "Экспресс-регистрация заезда / выезда",
+       "uz": "Tezkor ro'yxatdan o'tish / chiqish",
+       "en": "Express check-in / check-out",
+       "paid": false
+      },
+      {
+       "ru": "Персонализированный сервис",
+       "uz": "Shaxsiylashtirilgan xizmat",
+       "en": "Personalized Service",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajyor zali",
+       "en": "Gym",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Swim-up One Bedroom Villa",
+     "m2": 55,
+     "max": "2 Pax",
+     "x": {
+      "ru": "Вип-виллы / 1 кровать King / Бассейн Swim-up / Только для взрослых",
+      "uz": "Villas / 1 ta King o'lchamli to'shak / Swim-up basseyn / Faqat kattalar uchun",
+      "en": "The Villas / 1 King Size Bed / Swim-up Pool / Adults-only escape"
+     }
+    },
+    {
+     "n": "Swim-up Seaview One Bedroom Villa",
+     "m2": 61,
+     "max": null,
+     "x": {
+      "ru": "Вип-виллы / 1 кровать King / Бассейн и вид на море / Самая высокая точка курорта",
+      "uz": "Villas / 1 ta King o'lchamli to'shak / Swim-up va dengiz manzarasi / Kurortning eng baland nuqtasi",
+      "en": "The Villas / 1 King Size Bed / Swim-up & Seaview / Resort's highest point"
+     }
+    },
+    {
+     "n": "Swim-up Two-Bedroom Villa",
+     "m2": 91,
+     "max": "4 Pax",
+     "x": {
+      "ru": "Вип-виллы / 2 кровати King / Бассейн Swim-up / Первый этаж",
+      "uz": "Villas / 2 ta King o'lchamli to'shak / Swim-up basseyn / Birinchi qavat",
+      "en": "The Villas / 2 King Size Beds / Swim-up Pool / Ground floor"
+     }
+    },
+    {
+     "n": "Superior Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжный курорт / 1 кровать King или 2 односпальные / Вид на море",
+      "uz": "Beach Resort / 1 ta King yoki 2 ta yagona to'shak / Dengiz manzarasi",
+      "en": "The Beach Resort / 1 King Size or 2 Single Beds / Seaview"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжный курорт / 1 кровать King + 1 односпальная / Боковой вид на море",
+      "uz": "Beach Resort / 1 ta King + 1 ta yagona to'shak / Yon tomondan dengiz manzarasi",
+      "en": "The Beach Resort / 1 King Size + 1 Single Bed / Side Seaview"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжный курорт / 1 двуспальная + 1 односпальная / Вид на сад / Первый этаж",
+      "uz": "Beach Resort / 1 ta ikki kishilik + 1 ta yagona to'shak / Bog' manzarasi / Birinchi qavat",
+      "en": "The Beach Resort / 1 Double Bed + 1 Single Bed / Garden View / Ground floor"
+     }
+    },
+    {
+     "n": "Family Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжный курорт / 1 кровать King + двухъярусная кровать / Вид на море / Главное здание",
+      "uz": "Beach Resort / 1 ta King + ikki qavatli to'shak / Dengiz manzarasi / Asosiy bino",
+      "en": "The Beach Resort / 1 King Size + Bunk Beds / Seaview / Main building"
+     }
+    },
+    {
+     "n": "Grand Family Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжный курорт / 1 кровать King + 2 односпальные / Вид на сад",
+      "uz": "Beach Resort / 1 ta King + 2 ta yagona to'shak / Bog' manzarasi",
+      "en": "The Beach Resort / 1 King Size + 2 Single Beds / Garden View"
+     }
+    },
+    {
+     "n": "Apartment Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжный курорт / 1 кровать King + 2 односпальные / Панорамный вид на море",
+      "uz": "Beach Resort / 1 ta King + 2 ta yagona to'shak / Panoramali dengiz manzarasi",
+      "en": "The Beach Resort / 1 King Size + 2 Single Beds / Panoramic Seaview"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжный курорт / 1 кровать King / Вид на море",
+      "uz": "Beach Resort / 1 ta King o'lchamli to'shak / Dengiz manzarasi",
+      "en": "The Beach Resort / 1 King Size Bed / Seaview"
+     }
+    },
+    {
+     "n": "Duplex Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжный курорт / 1 кровать King / Вид на море / Два уровня",
+      "uz": "Beach Resort / 1 ta King o'lchamli to'shak / Dengiz manzarasi / Ikki qavatli",
+      "en": "The Beach Resort / 1 King Size Bed / Seaview / Two level"
+     }
+    },
+    {
+     "n": "Presidential Suite",
+     "m2": 114,
+     "max": null,
+     "x": {
+      "ru": "Пляжный курорт / 1 кровать King / Панорамный вид на море / Верхний этаж",
+      "uz": "Beach Resort / 1 ta King o'lchamli to'shak / Panoramali dengiz manzarasi / Yuqori qavat",
+      "en": "The Beach Resort / 1 King Size Bed / Panoramic Seaview / Top floor"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://www.fortarabesque.com/",
+    "https://www.fortarabesque.com/dining",
+    "https://www.fortarabesque.com/gallery",
+    "https://www.fortarabesque.com/resorts/the-villas",
+    "https://www.fortarabesque.com/resorts/the-beach-resort",
+    "https://www.fortarabesque.com/accommodation/swim-up-one-bedroom-villa",
+    "https://backend.fortarabesque.com/uploads/fort_arabesque_beach_resort_aerial_beach_view_ceb0ccfac3.webp",
+    "https://backend.fortarabesque.com/uploads/The_Vllas_b4f68a21bc.webp"
+   ]
   }
  },
  "skip": {
@@ -6883,6 +7341,17 @@
   "premier le reve hotel & spa sahl hasheesh": "2026-12-11",
   "grand makadi": "2026-12-11",
   "jaz makadi oasis resort": "2026-12-11",
-  "serenity fun city makadi": "2026-12-11"
+  "serenity fun city makadi": "2026-12-11",
+  "jaz aquaviva": "2026-12-11",
+  "jaz makadi star & resort": "2026-12-11",
+  "jaz makadi saraya resort": "2026-12-11",
+  "jaz makadi gardens": "2026-12-11",
+  "labranda makadi garden": "2026-12-11",
+  "labranda royal makadi": "2026-12-11",
+  "steigenberger makadi": "2026-12-11",
+  "makadi palace": "2026-12-11",
+  "prima life makadi": "2026-12-11",
+  "stella di mare gardens resort & spa makadi bay": "2026-12-11",
+  "sunwing waterworld makadi": "2026-12-11"
  }
 }
