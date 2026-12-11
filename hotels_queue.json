@@ -356,11 +356,6 @@
    "resort": "Сома-Бей и Сахл-Хашиш"
   },
   {
-   "raw": "Albatros Sea World Marsa Alam",
-   "c": "egypt",
-   "resort": "Сома-Бей и Сахл-Хашиш"
-  },
-  {
    "raw": "Sunrise Crystal Bay Resort",
    "c": "egypt",
    "resort": "Сома-Бей и Сахл-Хашиш"
@@ -371,15 +366,131 @@
    "resort": "Сома-Бей и Сахл-Хашиш"
   },
   {
-   "raw": "Sindbad Club",
+   "raw": "Sheraton Miramar Resort El Gouna",
    "c": "egypt",
-   "resort": "Сома-Бей и Сахл-Хашиш"
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Steigenberger Golf Resort El Gouna",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Casa Cook El Gouna",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Cook's Club El Gouna",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Three Corners Rihana Resort",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Three Corners Rihana Inn",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Three Corners Ocean View Hotel",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Three Corners Fayrouz Plaza",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Ancient Sands Golf Resort and Residences",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Labranda Club Paradisio",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Dawlina Hotel",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Panorama Bungalows Resort El Gouna",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Ali Pasha Hotel",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Captain's Inn",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Fanadir Hotel",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Turtle's Inn",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Arena Inn",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Downton Inn",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Rihana Resort El Gouna",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Sultana Resort",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Mosaique Hotel El Gouna",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Marina Star Hotel",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "Villa Rihana",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
+  },
+  {
+   "raw": "El Gouna Nubian Villas",
+   "c": "egypt",
+   "resort": "Эль-Гуна"
   }
  ],
  "resorts_done": [
   "egypt|Шарм-эль-Шейх",
   "egypt|Хургада",
   "egypt|Макади-Бей",
-  "egypt|Сома-Бей и Сахл-Хашиш"
+  "egypt|Сома-Бей и Сахл-Хашиш",
+  "egypt|Эль-Гуна"
  ]
 }

@@ -7813,6 +7813,1080 @@
     "https://assets.hrewards.com/assets/jpg.xxlarge_SHR_Hurghada_Beach_Hotel_Rooms_viewsuite_bed_room_9a0f1204b1.jpg?optimize",
     "https://assets.hrewards.com/assets/jpg.xxlarge_560_SHR_ALDAU_Beach_Art_Loft_Suite_108a7f8d9b.jpg?optimize"
    ]
+  },
+  "sindbad-club": {
+   "name": "Sindbad Club",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Хургада, Египет",
+    "uz": "Hurgada, Misr",
+    "en": "Hurghada, Egypt"
+   },
+   "addr": "Hurghada, Red Sea, Egypt",
+   "site": "https://sindbadclub.com/",
+   "match": [
+    "sindbad club"
+   ],
+   "imgs": [
+    "/img/hotels/sindbad-club-1.jpg",
+    "/img/hotels/sindbad-club-2.jpg",
+    "/img/hotels/sindbad-club-3.jpg",
+    "/img/hotels/sindbad-club-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж с шезлонгами и возможностью для сноркелинга",
+     "uz": "Shor kelish va snorkeling uchun sharoitlari bor xususiy plyaj",
+     "en": "Private beach with loungers and snorkelling opportunities"
+    },
+    {
+     "i": "✈️",
+     "ru": "Всего в нескольких минутах от аэропорта",
+     "uz": "Aeroportdan bir necha daqiqalik masofada",
+     "en": "Just moments from the airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция «все включено», рестораны и бары",
+     "uz": "Barchasi kiritilgan (all-inclusive) konsepsiyasi, restoran va barlar",
+     "en": "All-inclusive concept, restaurants and bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб и бассейн с горками",
+     "uz": "Bolalar klubi va slaydlarga ega bolalar havzasi",
+     "en": "Kids Club and children's pool with slides"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Sindbad Club идеально подходит для семейного отдыха и пар. К услугам гостей собственный пляж, аквапарк с горками, разнообразные рестораны и бассейны. Отличное место для комфортного и яркого отдыха в Хургаде.",
+    "uz": "Sindbad Club mehmonxonasi oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonlar ixtiyorida xususiy plyaj, slaydli akvapark, turli xil restoranlar va basseynlar mavjud. Hurgadada qulay va maroqli hordiq chiqarish uchun ajoyib joy.",
+    "en": "Sindbad Club hotel is ideal for family holidays and couples. Guests have access to a private beach, aqua park with slides, various restaurants, and pools. A great place for a comfortable and vibrant vacation in Hurghada."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж",
+     "uz": "Xususiy plyaj",
+     "en": "Private beach"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Бесплатный аквапарк на территории",
+     "uz": "Hududda bepul akvapark",
+     "en": "Free aqua park in the hotel"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб работает ежедневно с 10:00 до 16:00",
+     "uz": "Bolalar klubi har kuni soat 10:00 dan 16:00 gacha ishlaydi",
+     "en": "Kids Club is open daily from 10:00 am to 4:00 pm"
+    },
+    {
+     "i": "🌡️",
+     "w": false,
+     "ru": "Подогреваемый детский бассейн",
+     "uz": "Isitiladigan bolalar basseyni",
+     "en": "Heated children's pool"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Доступен Wi-Fi",
+     "uz": "Wi-Fi mavjud",
+     "en": "WI-FI Access available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж с шезлонгами",
+       "uz": "Shezlonglarga ega xususiy plyaj",
+       "en": "Private beach with loungers",
+       "paid": false
+      },
+      {
+       "ru": "Сноркелинг у рифа",
+       "uz": "Rif yonida snorkeling",
+       "en": "Reef-side snorkelling",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Все включено",
+       "uz": "Barchasi kiritilgan",
+       "en": "All-inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Два буфет-ресторана и три специализированных ресторана",
+       "uz": "Ikkita bufet restorani va uchta maxsus restoran",
+       "en": "Two buffet restaurants and three specialty restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Кафе и бары",
+       "uz": "Kafelar va barlar",
+       "en": "Cafés and bars",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб с анимацией и творчеством",
+       "uz": "Animatsiya va ijodiy mashg'ulotlarga ega bolalar klubi",
+       "en": "Kids Club with animation and crafts",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн с горками и игровой зоной",
+       "uz": "Slaydlar va o'yin zonasiga ega bolalar basseyni",
+       "en": "Children's pool with slides and play area",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Шесть бассейнов и бесплатный аквапарк",
+       "uz": "Oltita basseyn va bepul akvapark",
+       "en": "Six pools and free aqua park",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр с хаммамом, сауной и тренажерным залом",
+       "uz": "Hammam, sauna va trenajyor zaliga ega spa-markaz",
+       "en": "Spa with hammam, sauna, and gym",
+       "paid": false
+      },
+      {
+       "ru": "Теннисные корты, бильярд, пинг-понг и волейбол",
+       "uz": "Tennis kortlari, bilyard, ping-pong va voleybol",
+       "en": "Tennis courts, billiards, ping-pong, and volleyball",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi доступ",
+       "uz": "Wi-Fi ulanish",
+       "en": "WI-FI Access",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Family Suite",
+     "m2": 79,
+     "max": "up to six people",
+     "x": {
+      "ru": "2 спальни, гостиная, ванная, балкон",
+      "uz": "2 ta yotoq xona, mehmonxona, vanna, balkon",
+      "en": "2 bedrooms, living room, bathroom, balcony"
+     }
+    },
+    {
+     "n": "Superior Family Suite",
+     "m2": 59,
+     "max": "up to six people",
+     "x": {
+      "ru": "2 соединенные комнаты, ванная, балкон",
+      "uz": "2 ta tutash xona, vanna, balkon",
+      "en": "2 connected rooms, bathroom, balcony"
+     }
+    },
+    {
+     "n": "Premium Family Suite",
+     "m2": 57,
+     "max": "up to four people",
+     "x": {
+      "ru": "У аквапарка, 2 соединенные комнаты, балкон",
+      "uz": "Akvapark yaqinida, 2 ta tutash xona, balkon",
+      "en": "Near Aqua Park, 2 connected rooms, balcony"
+     }
+    },
+    {
+     "n": "Deluxe Family Room",
+     "m2": 41,
+     "max": null,
+     "x": {
+      "ru": "Первый этаж, вид на сад или бассейн, балкон",
+      "uz": "Birinchi qavat, bog' yoki basseyn manzarasi, balkon",
+      "en": "Ground floor, pool or garden view, balcony"
+     }
+    },
+    {
+     "n": "Superior Family Room",
+     "m2": 36,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн или аквапарк, балкон",
+      "uz": "Basseyn yoki akvapark manzarasi, balkon",
+      "en": "Pool or Aqua Park view, balcony"
+     }
+    },
+    {
+     "n": "Premium Family Room",
+     "m2": 42,
+     "max": null,
+     "x": {
+      "ru": "Рядом с аквапарком, балкон",
+      "uz": "Akvapark yaqinida, balkon",
+      "en": "Near the Aqua Park, balcony"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 34,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн или аквапарк, балкон",
+      "uz": "Basseyn yoki akvapark manzarasi, balkon",
+      "en": "Pool or Aqua Park views, balcony"
+     }
+    },
+    {
+     "n": "Superior Room",
+     "m2": 31,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн, балкон",
+      "uz": "Basseyn manzarasi, balkon",
+      "en": "Pool views, balcony"
+     }
+    },
+    {
+     "n": "Premium Room",
+     "m2": 37,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад, балкон",
+      "uz": "Bog' manzarasi, balkon",
+      "en": "Garden views, balcony"
+     }
+    },
+    {
+     "n": "Classic Room",
+     "m2": 28,
+     "max": null,
+     "x": {
+      "ru": "Верхний этаж, вид на аквапарк или сад, без балкона",
+      "uz": "Yuqori qavat, akvapark yoki bog' manzarasi, balkonsiz",
+      "en": "Higher floor, view of aqua park or garden, no balcony"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Минибар, сейф, фен, чайник",
+    "uz": "Minibar, seyf, fen, choynak",
+    "en": "Minibar, safe box, hairdryer, kettle"
+   },
+   "auto": "2026-12-11",
+   "src": [
+    "https://sindbadclub.com/",
+    "https://sindbadclub.com/signature-suites",
+    "https://sindbadclub.com/family-rooms",
+    "https://sindbadclub.com/iconic-rooms",
+    "https://sindbadclub.com/dining",
+    "https://sindbadclub.com/restaurants",
+    "https://sindbadclub.com/images/beach-3-12334445-1500.jpg",
+    "https://sindbadclub.com/images/wellness-suite-room-2-4032d4c8.jpg",
+    "https://sindbadclub.com/images/superior-family-suite-view-71ef60f5.jpg",
+    "https://sindbadclub.com/images/image-asset-6s5dp5jt.jpg"
+   ]
+  },
+  "albatros-sea-world-marsa-alam": {
+   "name": "Albatros Sea World Marsa Alam",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Марса-Алам, Египет",
+    "uz": "Marsa-Alam, Misr",
+    "en": "Marsa Alam, Egypt"
+   },
+   "addr": "Pickalbatros Sea World, Al Owina, El Qoseir, Red Sea Governorate 1931530, Egypt",
+   "site": "https://www.pickalbatros.com/sea-world-resort-marsa-alam",
+   "match": [
+    "albatros sea world marsa alam"
+   ],
+   "imgs": [
+    "/img/hotels/albatros-sea-world-marsa-alam-1.jpg",
+    "/img/hotels/albatros-sea-world-marsa-alam-2.jpg",
+    "/img/hotels/albatros-sea-world-marsa-alam-3.jpg",
+    "/img/hotels/albatros-sea-world-marsa-alam-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Аквапарк",
+     "uz": "Akvapark",
+     "en": "Aquapark"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный песчаный пляж длиной 900 метров с пирсом.",
+     "uz": "Plyaj: 900 metrlik o‘zining qumli plyaji va pirs mavjud.",
+     "en": "Beach: 900-meter private sandy beach with a jetty."
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта Марса-Алам — 60 км.",
+     "uz": "Marsa-Alam xalqaro aeroportigacha masofa – 60 km.",
+     "en": "Distance to Marsa Alam International Airport is 60 km."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе «все включено».",
+     "uz": "Ovqatlanish «hammasi kiritilgan» tizimi asosida.",
+     "en": "All-inclusive dining concept."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: клуб ALBA, детские бассейны и аквапарк.",
+     "uz": "Bolalar uchun: ALBA klubi, bolalar basseynlari va akvapark.",
+     "en": "For kids: ALBA kids club, kids pools, and aqua park."
+    },
+    {
+     "i": "🏊",
+     "ru": "На территории 26 бассейнов и аквапарки для детей и взрослых.",
+     "uz": "Hududda 26 ta basseyn hamda bolalar va kattalar uchun akvaparklar bor.",
+     "en": "There are 26 pools and aqua parks for adults and kids."
+    }
+   ],
+   "desc": {
+    "ru": "Albatros Sea World Marsa Alam — отличный пятизвездочный курорт для семейного отдыха и пар, расположенный на первой береговой линии Красного моря. К услугам гостей огромная территория площадью 380 000 кв.м с 26 бассейнами, аквапарками, множеством ресторанов и баров. Для детей работает клуб ALBA и различные развлекательные программы. Обратите внимание, что трансфер из аэропорта оплачивается отдельно.",
+    "uz": "Albatros Sea World Marsa Alam — Qizil dengizning birinchi qirg‘og‘ida joylashgan, oilaviy dam olish va juftliklar uchun ajoyib besh yulduzli kurort. Mehmonlar uchun 26 ta basseyn, akvaparklar, ko‘plab restoran va barlar mavjud bo‘lgan 380 000 kv.m katta hudud taqdim etiladi. Bolalar uchun ALBA klubi va turli ko‘ngilochar dasturlar ishlaydi. Aeroportdan transfer qo‘shimcha haq evaziga amalga oshirilishini unutmang.",
+    "en": "Albatros Sea World Marsa Alam is an excellent 5-star resort for families and couples, located on the first coastline of the Red Sea. Guests can enjoy a vast 380,000 sqm area with 26 pools, aqua parks, and numerous restaurants and bars. The ALBA kids club and various activities are available for children. Please note that airport transfer is available with extra fees."
+   },
+   "facts": [
+    {
+     "i": "📐",
+     "ru": "Площадь территории: 380 000 кв.м",
+     "uz": "Hududi maydoni: 380 000 kv.m",
+     "en": "Area: 380,000 sqm"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "При регистрации заезда родителям необходимо предъявить свидетельство о рождении детей.",
+     "uz": "Ro‘yxatdan o‘tish vaqtida ota-onalardan bolalarning tug‘ilganlik haqidagi guvohnomasini taqdim etish so‘raladi.",
+     "en": "Parents are kindly requested to provide the birth certificate of their children during check-in."
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "Для посещения ресторанов A la carte и «шведский стол» требуется предварительное бронирование.",
+     "uz": "A la carte va shved stoli restoranlariga borish uchun oldindan bron qilish talab etiladi.",
+     "en": "Reservations are required for A la carte and open buffet options."
+    },
+    {
+     "i": "✈️",
+     "w": true,
+     "ru": "Трансфер из аэропорта в отель предоставляется за дополнительную плату.",
+     "uz": "Aeroportdan mehmonxonagacha transfer qo‘shimcha haq evaziga taqdim etiladi.",
+     "en": "Transportation from airport to the hotel with extra fees."
+    },
+    {
+     "i": "❌",
+     "w": true,
+     "ru": "При отмене менее чем за 72 часа до заезда взимается штраф за одну ночь (кроме случаев с медицинской справкой).",
+     "uz": "Kelish sanasidan 72 soat oldin bekor qilinganda bir kechalik jarima olinadi (tibbiy ma'lumotnoma bundan mustasno).",
+     "en": "One night cancellation fee will be applied if the cancellation is done 72 hours before arrival date, unless an approved medical insurance was certificate forwarded to the hotel."
+    },
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "В случае незаезда взимается плата за 2 ночи (или за весь период проживания в пиковый сезон).",
+     "uz": "Kelmagan taqdirda avtomatik ravishda 2 kecha uchun to‘lov olinadi (pik mavsumda to‘liq qolish narxi olinadi).",
+     "en": "In case of no show 02-nights-charge will be automatically applied (full stay will be charged during peak period)."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж протяженностью 900 метров с пирсом",
+       "uz": "Pirsga ega 900 metrlik o‘zining qumli plyaji",
+       "en": "900-meter private sandy beach with a jetty",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный клуб с закусками и напитками",
+       "uz": "Gazaklar va ichimliklar beriladigan plyaj klubi",
+       "en": "Beach club with light snacks and beverages",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный тренажерный зал",
+       "uz": "Plyaj sport zali",
+       "en": "Beach Gym",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепция «все включено»",
+       "uz": "«Hammasi kiritilgan» konsepsiyasi",
+       "en": "All-inclusive concept",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны: East & West, L'Asiatique, Soprano, Zum Kaiser, Culina",
+       "uz": "Restoranlar: East & West, L'Asiatique, Soprano, Zum Kaiser, Culina",
+       "en": "Restaurants: East & West, L'Asiatique, Soprano, Zum Kaiser, Culina",
+       "paid": false
+      },
+      {
+       "ru": "Бары и кафе: Food Court, Beach Club, Red Sky Bar, Lobby Bar, Aqua Park Bar, White Bar, Columbus Bar, Sports Cafe, Olympus Bar",
+       "uz": "Bar va kafelar: Food Court, Beach Club, Red Sky Bar, Lobby Bar, Aqua Park Bar, White Bar, Columbus Bar, Sports Cafe, Olympus Bar",
+       "en": "Bars & Cafes: Food Court, Beach Club, Red Sky Bar, Lobby Bar, Aqua Park Bar, White Bar, Columbus Bar, Sports Cafe, Olympus Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб ALBA с дневными и вечерними мероприятиями",
+       "uz": "Kunduzgi va kechki tadbirlarga ega ALBA bolalar klubi",
+       "en": "ALBA Kids Club with day and evening activities",
+       "paid": false
+      },
+      {
+       "ru": "Детский аквапарк",
+       "uz": "Bolalar akvaparki",
+       "en": "Kids Aqua Park",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "26 бассейнов",
+       "uz": "26 ta basseyn",
+       "en": "26 pools",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк для взрослых",
+       "uz": "Kattalar uchun akvapark",
+       "en": "Adults Aqua Park",
+       "paid": false
+      },
+      {
+       "ru": "Подогреваемый бассейн",
+       "uz": "Isitiladigan basseyn",
+       "en": "Heated Pool",
+       "paid": false
+      },
+      {
+       "ru": "Сноркелинг, мини-гольф, VR 360, падел-корт",
+       "uz": "Snorkeling, mini-golf, VR 360, padel korti",
+       "en": "Snorkeling, mini golf, VR 360 Experience, padel court",
+       "paid": false
+      },
+      {
+       "ru": "Спа-процедуры, сауна, салон красоты",
+       "uz": "Spa muolajalari, sauna, go‘zallik saloni",
+       "en": "Spa treatments, sauna, beauty salon",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "24 soat ishlaydigan qabulxona",
+       "en": "24-hour Front Desk Service",
+       "paid": false
+      },
+      {
+       "ru": "Камера хранения багажа, сейф",
+       "uz": "Bagaj saqlash xonasi, seyf",
+       "en": "Luggage Storage, safe",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал, парковка",
+       "uz": "Sport zali, avtoturargoh",
+       "en": "Gym, outdoor parking",
+       "paid": false
+      },
+      {
+       "ru": "Прачечная",
+       "uz": "Kir yuvish xizmati",
+       "en": "Laundry Service",
+       "paid": true
+      },
+      {
+       "ru": "Обмен валюты, врач по вызову",
+       "uz": "Valyuta ayirboshlash, chaqiruv bo‘yicha shifokor",
+       "en": "Currency Exchange, Doctor on Call",
+       "paid": true
+      },
+      {
+       "ru": "Трансфер из аэропорта",
+       "uz": "Aeroportdan transfer",
+       "en": "Transportation from airport to the hotel",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room with Garden View",
+     "m2": 47,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog‘ manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "Deluxe Room with Pool View",
+     "m2": 47,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Basseyn manzarasi",
+      "en": "Pool View"
+     }
+    },
+    {
+     "n": "Deluxe Room with Sea View",
+     "m2": 47,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea View"
+     }
+    },
+    {
+     "n": "Deluxe Room with Beach Front",
+     "m2": 47,
+     "max": null,
+     "x": {
+      "ru": "Пляжная зона",
+      "uz": "Plyaj oldi qismi",
+      "en": "Beach Front"
+     }
+    },
+    {
+     "n": "Family Room Pool View",
+     "m2": 70,
+     "max": null,
+     "x": {
+      "ru": "Семейный, вид на бассейн",
+      "uz": "Oila uchun, basseyn manzarasi",
+      "en": "Family Room, Pool View"
+     }
+    },
+    {
+     "n": "Family Room Sea View",
+     "m2": 70,
+     "max": null,
+     "x": {
+      "ru": "Семейный, вид на море",
+      "uz": "Oila uchun, dengiz manzarasi",
+      "en": "Family Room, Sea View"
+     }
+    },
+    {
+     "n": "Family Room Swim Up",
+     "m2": 70,
+     "max": null,
+     "x": {
+      "ru": "Семейный, выход к бассейну",
+      "uz": "Oila uchun, basseynga chiqish imkoniyati",
+      "en": "Family Room, Swim-Up Access"
+     }
+    },
+    {
+     "n": "Family Room Beach Front",
+     "m2": 70,
+     "max": null,
+     "x": {
+      "ru": "Семейный, у пляжа",
+      "uz": "Oila uchun, plyaj oldida",
+      "en": "Family Room, Beach Front"
+     }
+    },
+    {
+     "n": "Junior Suite Pool View",
+     "m2": 60,
+     "max": null,
+     "x": {
+      "ru": "Люкс, вид на бассейн",
+      "uz": "Lyuks, basseyn manzarasi",
+      "en": "Junior Suite, Pool View"
+     }
+    },
+    {
+     "n": "Junior Suite Sea View",
+     "m2": 60,
+     "max": null,
+     "x": {
+      "ru": "Люкс, вид на море",
+      "uz": "Lyuks, dengiz manzarasi",
+      "en": "Junior Suite, Sea View"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://www.pickalbatros.com/sea-world-resort-marsa-alam",
+    "https://www.pickalbatros.com/sea-world-resort-marsa-alam/rooms-suites",
+    "https://www.pickalbatros.com/sea-world-resort-marsa-alam/restaurants-bars",
+    "https://www.pickalbatros.com/sea-world-resort-marsa-alam/gallery",
+    "https://www.pickalbatros.com/sea-world-resort-marsa-alam/activities-entertainment",
+    "https://www.pickalbatros.com/sea-world-resort-marsa-alam/services-and-facilities",
+    "https://image-tc.galaxy.tf/wijpeg-8cb22du9130xbxrxqdmpenmey/drone-overviews-13.jpg?width=1920",
+    "https://image-tc.galaxy.tf/wijpeg-da2r7thng3fbvapym2su32de8/junior-suite-pool-view-1.jpg?width=1920",
+    "https://image-tc.galaxy.tf/wijpeg-c61npt3vthdop2fm9nwl7e2lr/deluxe-room-beach-front-1.jpg?rotate=0&crop=0%2C13%2C1920%2C1263&width=1920",
+    "https://image-tc.galaxy.tf/wijpeg-5y4xntxfc3xl2f9bddxg68u20/soprano-restaurant.jpg?width=1920"
+   ]
+  },
+  "movenpick-resort-spa-el-gouna": {
+   "name": "Mövenpick Resort & Spa El Gouna",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Эль-Гуна, Хургада, Египет",
+    "uz": "El Guna, Xurgada, Misr",
+    "en": "El Guna, Hurghada, Egypt"
+   },
+   "addr": "El Gouna, Red Sea, Po Box 72, 84511, Hurghada, Egypt",
+   "site": "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html",
+   "match": [
+    "movenpick resort & spa el gouna",
+    "mövenpick resort & spa el gouna"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "5 звезд",
+     "uz": "5 yulduzli",
+     "en": "5 stars"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж",
+     "uz": "Xususiy plyaj",
+     "en": "Own exclusive beachfront"
+    },
+    {
+     "ru": "Расстояние до аэропорта 26.1 км",
+     "uz": "Aeroportgacha masofa 26.1 km",
+     "en": "Distance to airport 26.1 km"
+    },
+    {
+     "ru": "5 ресторанов и баров",
+     "uz": "5 ta restoran va bar",
+     "en": "5 restaurants and bars"
+    },
+    {
+     "ru": "Услуги для детей",
+     "uz": "Bolalar uchun xizmatlar",
+     "en": "Kids services"
+    }
+   ],
+   "desc": {
+    "ru": "5-звездочный курорт Mövenpick Resort & Spa El Gouna идеально подходит для пар и семейного отдыха. К услугам гостей собственный пляж, 3 бассейна, разнообразные рестораны и условия для детей. Отель предлагает 420 номеров и множество вариантов досуга.",
+    "uz": "Mövenpick Resort & Spa El Gouna 5 yulduzli kurorti juftliklar va oilaviy dam olish uchun juda mos keladi. Mehmonlar uchun xususiy plyaj, 3 ta basseyn, turli xil restoranlar va bolalar uchun sharoitlar mavjud. Mehmonxona 420 ta xona va ko'plab dam olish imkoniyatlarini taqdim etadi.",
+    "en": "The 5-star Mövenpick Resort & Spa El Gouna is ideal for couples and family holidays. Guests can enjoy an exclusive beachfront, 3 pools, various restaurants, and kids facilities. The hotel offers 420 rooms and multiple leisure options."
+   },
+   "facts": [
+    {
+     "ru": "Всего 420 номеров",
+     "uz": "Jami 420 ta xona",
+     "en": "Total 420 rooms"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж",
+     "uz": "Xususiy plyaj",
+     "en": "Own beach"
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "Береговая линия: 1",
+     "uz": "Soht chizig'i: 1",
+     "en": "Beach line: 1"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Подходит для семейного отдыха",
+     "uz": "Oilaviy dam olish uchun mos",
+     "en": "Family friendly"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный эксклюзивный пляж",
+       "uz": "Xususiy eksklyuziv plyaj",
+       "en": "Own exclusive beachfront",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Palavrion",
+       "uz": "Palavrion",
+       "en": "Palavrion",
+       "paid": false
+      },
+      {
+       "ru": "El Sayadin",
+       "uz": "El Sayadin",
+       "en": "El Sayadin",
+       "paid": false
+      },
+      {
+       "ru": "Oasis Restaurant & Bar",
+       "uz": "Oasis Restaurant & Bar",
+       "en": "Oasis Restaurant & Bar",
+       "paid": false
+      },
+      {
+       "ru": "Lagoon Restaurant & Bar",
+       "uz": "Lagoon Restaurant & Bar",
+       "en": "Lagoon Restaurant & Bar",
+       "paid": false
+      },
+      {
+       "ru": "Gallery Bar",
+       "uz": "Gallery Bar",
+       "en": "Gallery Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Специальные зоны и творческие мероприятия для детей",
+       "uz": "Bolalar uchun maxsus zonalar va ijodiy tadbirlar",
+       "en": "Dedicated spaces and creative activities for youngest travellers",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "3 бассейна",
+       "uz": "3 ta basseyn",
+       "en": "3 swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Кайтсерфинг",
+       "uz": "Kaytserfing",
+       "en": "Kitesurfing",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг",
+       "uz": "Dayving",
+       "en": "Diving",
+       "paid": true
+      },
+      {
+       "ru": "Гольф",
+       "uz": "Golf",
+       "en": "Golf",
+       "paid": true
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Включенная парковка",
+       "uz": "Kiritilgan avtoturargoh",
+       "en": "Parking included",
+       "paid": false
+      },
+      {
+       "ru": "Открытая парковка",
+       "uz": "Ochiq avtoturargoh",
+       "en": "Outdoor parking",
+       "paid": false
+      },
+      {
+       "ru": "Конференц-залы и уникальные площадки",
+       "uz": "Anjumanlar zallari va noyob maydonchalar",
+       "en": "Meeting rooms and unique venues",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Classic Twin",
+     "m2": 40,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на сад, терраса",
+      "uz": "Bog' manzarasi, terrasa",
+      "en": "Garden View, terrace"
+     }
+    },
+    {
+     "n": "Classic King",
+     "m2": 40,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на сад, терраса",
+      "uz": "Bog' manzarasi, terrasa",
+      "en": "Garden View, terrace"
+     }
+    },
+    {
+     "n": "Deluxe King Lagoon View",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Вид на лагуну",
+      "uz": "Laguna manzarasi",
+      "en": "Lagoon View"
+     }
+    },
+    {
+     "n": "Deluxe Twin Lagoon View",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Вид на лагуну",
+      "uz": "Laguna manzarasi",
+      "en": "Lagoon View"
+     }
+    },
+    {
+     "n": "Deluxe King Sea View",
+     "m2": null,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea View"
+     }
+    },
+    {
+     "n": "Deluxe Twin Sea View",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, балкон или терраса",
+      "uz": "Dengiz manzarasi, balkon yoki terrasa",
+      "en": "Sea View, balcony or terrace"
+     }
+    },
+    {
+     "n": "Family room lagoon view",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "Двухуровневый номер, вид на лагуну",
+      "uz": "Ikki qavatli xona, laguna manzarasi",
+      "en": "Duplex room, Lagoon View"
+     }
+    },
+    {
+     "n": "Deluxe Suite Sea View",
+     "m2": 72,
+     "max": null,
+     "x": {
+      "ru": "Вид на море или лагуну",
+      "uz": "Dengiz yoki laguna manzarasi",
+      "en": "Sea or lagoon views"
+     }
+    },
+    {
+     "n": "Family Suite Sea view",
+     "m2": 112,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, две спальни, гостиная",
+      "uz": "Dengiz manzarasi, ikkita yotoq xonasi, yashash xonasi",
+      "en": "Sea View, two bedrooms, living room"
+     }
+    },
+    {
+     "n": "Presidential Suite Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, частный бассейн",
+      "uz": "Dengiz manzarasi, xususiy basseyn",
+      "en": "Sea View, private pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+   ]
   }
  },
  "skip": {
@@ -7914,6 +8988,15 @@
   "sunrise romance resort sahl hasheesh": "2026-12-11",
   "tropitel sahl hasheesh": "2026-12-11",
   "amarina abu soma resort & aquapark": "2026-12-11",
-  "sheraton soma bay resort": "2026-12-11"
+  "sheraton soma bay resort": "2026-12-11",
+  "the cascades golf resort, spa & thalasso": "2026-12-11",
+  "movenpick resort soma bay": "2026-12-11",
+  "premier le reve hotel & spa": "2026-12-11",
+  "palm royale resort soma bay": "2026-12-11",
+  "premier romance boutique hotel": "2026-12-11",
+  "sunrise crystal bay resort": "2026-12-11",
+  "titanic beach spa & aquapark": "2026-12-11",
+  "sheraton miramar resort el gouna": "2026-12-11",
+  "breakers diving & surfing lodge soma bay": "2026-12-11"
  }
 }
