@@ -7261,6 +7261,558 @@
     "https://backend.fortarabesque.com/uploads/fort_arabesque_beach_resort_aerial_beach_view_ceb0ccfac3.webp",
     "https://backend.fortarabesque.com/uploads/The_Vllas_b4f68a21bc.webp"
    ]
+  },
+  "caribbean-world-soma-bay": {
+   "name": "Caribbean World Soma Bay",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Сома-Бей, Египет",
+    "uz": "Soma-Bey, Misr",
+    "en": "Soma Bay, Egypt"
+   },
+   "addr": "",
+   "site": "https://caribbeanworldresorts.com/",
+   "match": [
+    "caribbean world soma bay"
+   ],
+   "imgs": [
+    "/img/hotels/caribbean-world-soma-bay-1.jpg",
+    "/img/hotels/caribbean-world-soma-bay-2.jpg",
+    "/img/hotels/caribbean-world-soma-bay-3.jpg",
+    "/img/hotels/caribbean-world-soma-bay-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi qator",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Аквапарк",
+     "uz": "Akvapark",
+     "en": "Aqua Park"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на 1-й линии и имеет собственный чистый пляж.",
+     "uz": "Mehmonxona 1-chi qatorda joylashgan bo‘lib, o‘zining toza plyajiga ega.",
+     "en": "The hotel is located on the 1st line with a pristine private beach."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание включает рестораны и местное вино.",
+     "uz": "Turfa xil ovqatlanish restoranlar va mahalliy vinnilarni o‘z ichiga oladi.",
+     "en": "Diverse dining includes restaurants and local wines."
+    },
+    {
+     "i": "🌊",
+     "ru": "На территории есть мини-аквапарк, инфинити-бассейн и водные виды спорта.",
+     "uz": "Hududda mini-akvapark, cheksiz haysat (infiniti) havzasi va suv sporti turlari mavjud.",
+     "en": "The territory features a mini aqua park, infinity pool, and water sports."
+    }
+   ],
+   "desc": {
+    "ru": "Caribbean World Soma Bay отлично подходит для семей и любителей активного отдыха. Гостей ждет чистый пляж, аквапарк, рестораны и яркая развлекательная программа.",
+    "uz": "Caribbean World Soma Bay oilalar va faol dam olishni sevuvchilar uchun juda mos keladi. Mehmonlarni toza plyaj, akvapark, restoranlar va qiziqarli ko‘ngilochar dastur kutmoqda.",
+    "en": "Caribbean World Soma Bay is great for families and thrill-seekers. Guests will enjoy a pristine beach, aqua park, restaurants, and vibrant entertainment."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель имеет собственный пляж на 1-й береговой линии.",
+     "uz": "Mehmonxona 1-chi qirg‘oq chizig‘ida o‘zining xususiy plyajiga ega.",
+     "en": "The hotel has its own beach on the 1st coastline."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель ориентирован на семейный отдых.",
+     "uz": "Mehmonxona oilaviy dam olishga mo‘ljallangan.",
+     "en": "The hotel is family-oriented."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный чистый пляж",
+       "uz": "Xususiy toza plyaj",
+       "en": "Pristine private beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны и изысканная гастрономия",
+       "uz": "Restoranlar va tansiq taomlar",
+       "en": "Restaurants and exquisite gastronomy",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Havzalar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Мини-аквапарк и инфинити-бассейн",
+       "uz": "Mini-akvapark va infiniti havzasi",
+       "en": "Mini Aqua Park and infinity pool",
+       "paid": false
+      },
+      {
+       "ru": "Водные виды спорта, дайвинг и серфинг",
+       "uz": "Suv sporti turlari, dayving va serfing",
+       "en": "Water sports, diving, and surfing",
+       "paid": false
+      },
+      {
+       "ru": "Спа с омолаживающим массажем",
+       "uz": "Yoshartiruvchi massajga ega spa",
+       "en": "Spa with rejuvenating massages",
+       "paid": true
+      },
+      {
+       "ru": "Живые шоу и вечерние программы",
+       "uz": "Jonli shoular va kechki dasturlar",
+       "en": "Live shows and evening programs",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Rooms & Suites",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на Красное море",
+      "uz": "Qizil dengiz manzarasi",
+      "en": "Red Sea views"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://caribbeanworldresorts.com/",
+    "https://caribbeanworldresorts.com/wp-content/uploads/2025/02/Beach-Overview-2.jpg",
+    "https://caribbeanworldresorts.com/wp-content/uploads/2025/02/Carribian-drone-9_result-scaled.webp",
+    "https://caribbeanworldresorts.com/wp-content/uploads/2025/02/Pool-outdoor-5.jpg",
+    "https://caribbeanworldresorts.com/wp-content/uploads/2025/02/Guest-room-7.jpg"
+   ]
+  },
+  "steigenberger-aldau-beach-hotel": {
+   "name": "Steigenberger Aldau Beach Hotel",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Хургада, Египет",
+    "uz": "Hurgada, Misr",
+    "en": "Hurghada, Egypt"
+   },
+   "addr": "Youssif Afifi Road Hurghada Red Sea Egypt",
+   "site": "https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada",
+   "match": [
+    "steigenberger aldau beach hotel"
+   ],
+   "imgs": [
+    "/img/hotels/steigenberger-aldau-beach-hotel-1.jpg",
+    "/img/hotels/steigenberger-aldau-beach-hotel-2.jpg",
+    "/img/hotels/steigenberger-aldau-beach-hotel-3.jpg",
+    "/img/hotels/steigenberger-aldau-beach-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный мелкопесчаный пляж.",
+     "uz": "Xususiy mayda qumli plyaj.",
+     "en": "Private fine sandy beach."
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта — 6,0 км.",
+     "uz": "Aeroportgacha masofa — 6,0 km.",
+     "en": "Distance to airport is 6.0 km."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция Steigenberger Luxury All Inclusive и рестораны.",
+     "uz": "Steigenberger Luxury All Inclusive konsepsiyasi va restoranlar.",
+     "en": "Steigenberger Luxury All Inclusive concept and restaurants."
+    },
+    {
+     "i": "👶",
+     "ru": "Работает детский клуб для детей.",
+     "uz": "Bolalar uchun Kids Club ishlaydi.",
+     "en": "Kids Club available for children."
+    }
+   ],
+   "desc": {
+    "ru": "5-звездочный отель Steigenberger Aldau Beach Hotel в Хургаде отлично подходит для семей и пар. К услугам гостей собственный песчаный пляж, аква-центр, спа-комплекс, поле для гольфа и 400 комфортабельных номеров. До аэропорта всего 6 км.",
+    "uz": "Hurgadadagi 5 yulduzli Steigenberger Aldau Beach Hotel oilalar va juftliklar uchun juda mos keladi. Mehmonlar ixtiyorida xususiy qumli plyaj, akva-markaz, spa majmuasi, golf maydoni va 400 ta qulay xona mavjud. Aeroportgacha atigi 6 km.",
+    "en": "The 5-star Steigenberger Aldau Beach Hotel in Hurghada is ideal for families and couples. It offers a private sandy beach, aqua center, spa complex, golf course, and 400 comfortable rooms. The airport is only 6 km away."
+   },
+   "facts": [
+    {
+     "ru": "Всего номеров: 400",
+     "uz": "Jami xonalar: 400",
+     "en": "Total rooms: 400"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, 1-я береговая линия.",
+     "uz": "Piyaj xususiy, 1-qirg'oq liniyasi.",
+     "en": "Hotel's own beach, 1st line."
+    },
+    {
+     "i": "🏊",
+     "w": true,
+     "ru": "Бассейны с подогревом зимой: детский, джакузи и с морской водой.",
+     "uz": "Qishda isitiladigan basseynlar: bolalar, jakuzi va dengiz suvli basseyn.",
+     "en": "Pools heated in winter: kids pool, whirlpool, salt water pool."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Работает детский клуб Kids Club.",
+     "uz": "Kids Club bolalar klubi mavjud.",
+     "en": "Kids Club available."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен бесплатный высокоскоростной Wi-Fi.",
+     "uz": "Hududda bepul yuqori tezlikdagi Wi-Fi mavjud.",
+     "en": "Free high-speed WLAN available."
+    },
+    {
+     "i": "♿",
+     "w": false,
+     "ru": "Оборудованы номера и пандусы для гостей с ограниченными возможностями.",
+     "uz": "Imkoniyati cheklangan mehmonlar uchun xonalar va panduslar mavjud.",
+     "en": "Rooms and ramps for guests with walking disabilities available."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный мелкопесчаный пляж",
+       "uz": "Xususiy mayda qumli plyaj",
+       "en": "Private fine sandy beach"
+      },
+      {
+       "ru": "Центр водных видов спорта и дайвинга",
+       "uz": "Suv sporti va dayving markazi",
+       "en": "Water sports and diving center"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Steigenberger Luxury All Inclusive",
+       "uz": "Steigenberger Luxury All Inclusive",
+       "en": "Steigenberger Luxury All Inclusive"
+      },
+      {
+       "ru": "Рестораны и бары: Alex Beach Club, Tamarind, Bwala, Tanga, Ukumbi Café, Karibu-Lobby-Lounge, Dewan (кальян-бар)",
+       "uz": "Restoran va barlar: Alex Beach Club, Tamarind, Bwala, Tanga, Ukumbi Café, Karibu-Lobby-Lounge, Dewan (shisha bar)",
+       "en": "Restaurants and bars: Alex Beach Club, Tamarind, Bwala, Tanga, Ukumbi Café, Karibu-Lobby-Lounge, Dewan (shisha bar)"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Kids Club",
+       "uz": "Kids Club bolalar klubi",
+       "en": "Kids Club"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый бассейн площадью 5000 кв.м с каналом с течением",
+       "uz": "5000 kv.m ochiq basseyn va oqim kanali",
+       "en": "5,000-square-meter pool landscape with current channel"
+      },
+      {
+       "ru": "Основной бассейн (без подогрева)",
+       "uz": "Asosiy ochiq basseyn (isitilmaydi)",
+       "en": "Main Pool Outdoor, not heated"
+      },
+      {
+       "ru": "Детский бассейн (с подогревом зимой)",
+       "uz": "Bolalar basseyni (qishda isitiladi)",
+       "en": "Kids Pool Outdoor, heated in winter"
+      },
+      {
+       "ru": "Джакузи в спа (с морской водой, с подогревом зимой)",
+       "uz": "Spadagi jakuzi (dengiz suvi, qishda isitiladi)",
+       "en": "Whirlpool in Spa, salt water, heated in winter"
+      },
+      {
+       "ru": "Бассейн с морской водой (с подогревом зимой)",
+       "uz": "Dengiz suvli basseyn (qishda isitiladi)",
+       "en": "Salt Water Pool Outdoor, heated in winter"
+      },
+      {
+       "ru": "Pure Spa с хаммамом, сауной и массажем",
+       "uz": "Hammom, sauna va massajli Pure Spa",
+       "en": "Pure Spa with Hamam, sauna, massages"
+      },
+      {
+       "ru": "9-луночное поле для гольфа",
+       "uz": "9 o‘rali golf maydoni",
+       "en": "9-hole golf course"
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness center"
+      },
+      {
+       "ru": "Ежедневная живая музыка и анимация",
+       "uz": "Har kuni jonli musiqa va ko'ngilochar dastur",
+       "en": "Daily live music and entertainment program"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный высокоскоростной Wi-Fi",
+       "uz": "Bepul yuqori tezlikdagi Wi-Fi",
+       "en": "Free high-speed WLAN"
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "24 soatlik xona xizmati",
+       "en": "24-hour room service"
+      },
+      {
+       "ru": "Бесплатная парковка на территории",
+       "uz": "Hududda bepul avtoturargoh",
+       "en": "Parking facilities directly at the hotel free of charge"
+      },
+      {
+       "ru": "Услуга лимузина (35 евро в одну сторону)",
+       "uz": "Limuzin xizmati (bir tomonlama 35 yevro)",
+       "en": "Limousine service: 35,- € (one way)",
+       "paid": true
+      },
+      {
+       "ru": "Трансфер (15 евро с человека в одну сторону)",
+       "uz": "Shuttle xizmati (bir kishi uchun bir tomonlama 15 yevro)",
+       "en": "Shuttle service: 15,- € per person (one way)",
+       "paid": true
+      },
+      {
+       "ru": "Конференц-центр ALDAU",
+       "uz": "ALDAU xalqaro anjumanlar markazi",
+       "en": "ALDAU International Conference Center"
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Suite Garden-/Pool View",
+     "m2": 50,
+     "max": "3",
+     "x": {
+      "ru": "Вид на сад или бассейн",
+      "uz": "Bog‘ yoki basseyn manzarasi",
+      "en": "Garden or pool view"
+     }
+    },
+    {
+     "n": "Family Suite",
+     "m2": 55,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад, бассейн или море",
+      "uz": "Bog‘, basseyn yoki dengiz manzarasi",
+      "en": "Garden, pool or sea view"
+     }
+    },
+    {
+     "n": "Elite family Suite",
+     "m2": 55,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, бесплатный интернет и спа",
+      "uz": "Dengiz manzarasi, bepul internet va spa",
+      "en": "Sea view, free internet and spa access"
+     }
+    },
+    {
+     "n": "Superior Suite",
+     "m2": 50,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Deluxe Suite",
+     "m2": 142,
+     "max": null,
+     "x": {
+      "ru": "Отдельная гостиная, два балкона на Красное море",
+      "uz": "Alohida yashash xonasi, Qizil dengizga qaragan ikkita balkon",
+      "en": "Separate living room, two balconies open onto the Red Sea"
+     }
+    },
+    {
+     "n": "The View Suite",
+     "m2": 100,
+     "max": null,
+     "x": {
+      "ru": "Спальня, открытая ванная с джакузи, терраса",
+      "uz": "Yotoqxona, jakuzili ochiq vanna xonasi, terrasa",
+      "en": "Large bedroom, open bathroom with Jacuzzi, private terrace"
+     }
+    },
+    {
+     "n": "Signature Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на Красное море",
+      "uz": "Qizil dengiz manzarasi",
+      "en": "View over the Red Sea"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 74,
+     "max": null,
+     "x": {
+      "ru": "Панорама Красного моря",
+      "uz": "Qizil dengiz panoramasi",
+      "en": "Panorama of the Red Sea"
+     }
+    },
+    {
+     "n": "Elite Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на гольф и море, бесплатный мини-бар и спа",
+      "uz": "Golf va dengiz manzarasi, bepul minibar va spa",
+      "en": "Golf course and sea view, free minibar and spa"
+     }
+    },
+    {
+     "n": "Art Luxury Suites with jacuzzi",
+     "m2": 72,
+     "max": null,
+     "x": {
+      "ru": "4-й этаж, частичный вид на море и поле для гольфа",
+      "uz": "4-qavat, dengiz va golf maydoniga qisman manzara",
+      "en": "Fourth floor, partial views over Red Sea and golf course"
+     }
+    },
+    {
+     "n": "Art Luxury Suite",
+     "m2": null,
+     "max": "2",
+     "x": {
+      "ru": "Для взрослых, 4-й этаж, частичный вид на море и гольф",
+      "uz": " Kattalar uchun, 4-qavat, qisman dengiz va golf manzarasi",
+      "en": "Adults-oriented, fourth floor, partial view over Red Sea and golf"
+     }
+    },
+    {
+     "n": "Art Loft Suite",
+     "m2": 56,
+     "max": null,
+     "x": {
+      "ru": "Двухуровневый номер на 5-м этаже",
+      "uz": "5-qavatdagi dupleks xona",
+      "en": "Fifth floor duplex suite"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-11",
+   "src": [
+    "https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada",
+    "https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada/deals",
+    "https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada/restaurant-bar",
+    "https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada/meeting-event",
+    "https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada/wellness-spa",
+    "https://hrewards.com/en/steigenberger-aldau-beach-hotel-hurghada/location-direction",
+    "https://assets.hrewards.com/assets/jpg.xxlarge_560_SHR_ALDAU_Beach_Pool_Landscape_d3a10fe730.jpg?optimize",
+    "https://assets.hrewards.com/assets/jpg.xxlarge_SHR_Al_Dau_Beach_rooms_Superior_Suite_48cdec197e.jpg?optimize",
+    "https://assets.hrewards.com/assets/jpg.xxlarge_SHR_Hurghada_Beach_Hotel_Rooms_viewsuite_bed_room_9a0f1204b1.jpg?optimize",
+    "https://assets.hrewards.com/assets/jpg.xxlarge_560_SHR_ALDAU_Beach_Art_Loft_Suite_108a7f8d9b.jpg?optimize"
+   ]
   }
  },
  "skip": {
@@ -7352,6 +7904,16 @@
   "makadi palace": "2026-12-11",
   "prima life makadi": "2026-12-11",
   "stella di mare gardens resort & spa makadi bay": "2026-12-11",
-  "sunwing waterworld makadi": "2026-12-11"
+  "sunwing waterworld makadi": "2026-12-11",
+  "stella beach resort & spa makadi bay": "2026-12-11",
+  "tui blue makadi": "2026-12-11",
+  "sunrise garden beach resort": "2026-12-11",
+  "albatros aqua park hurghada": "2026-12-11",
+  "pickalbatros white beach resort": "2026-12-11",
+  "sahl hasheesh pyramisa beach resort": "2026-12-11",
+  "sunrise romance resort sahl hasheesh": "2026-12-11",
+  "tropitel sahl hasheesh": "2026-12-11",
+  "amarina abu soma resort & aquapark": "2026-12-11",
+  "sheraton soma bay resort": "2026-12-11"
  }
 }

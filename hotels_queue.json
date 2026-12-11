@@ -299,11 +299,87 @@
    "raw": "Pickalbatros White Beach Resort",
    "c": "egypt",
    "resort": "Макади-Бей"
+  },
+  {
+   "raw": "Sahl Hasheesh Pyramisa Beach Resort",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Sunrise Romance Resort Sahl Hasheesh",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Tropitel Sahl Hasheesh",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Amarina Abu Soma Resort & Aquapark",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Sheraton Soma Bay Resort",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "The Cascades Golf Resort, Spa & Thalasso",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Movenpick Resort Soma Bay",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Breakers Diving & Surfing Lodge Soma Bay",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Palm Royale Resort Soma Bay",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Premier Le Reve Hotel & Spa",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Premier Romance Boutique Hotel",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Albatros Sea World Marsa Alam",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Sunrise Crystal Bay Resort",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Titanic Beach Spa & Aquapark",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
+  },
+  {
+   "raw": "Sindbad Club",
+   "c": "egypt",
+   "resort": "Сома-Бей и Сахл-Хашиш"
   }
  ],
  "resorts_done": [
   "egypt|Шарм-эль-Шейх",
   "egypt|Хургада",
-  "egypt|Макади-Бей"
+  "egypt|Макади-Бей",
+  "egypt|Сома-Бей и Сахл-Хашиш"
  ]
 }
