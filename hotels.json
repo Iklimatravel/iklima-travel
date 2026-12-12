@@ -13117,6 +13117,338 @@
     "https://www.delphinhotel.com/uploads/c0/c0c27d25a20f7d3caf4b4dd0f322c67af9ba0c8ed9be0c9f68aa93b92aaac0ef/3143-960.jpg",
     "https://www.delphinhotel.com/uploads/2f/2f22406c4d444f874714bc95c9d1a9c01ce385ca919f83f57bf4885ef122a571/3156-960.jpg"
    ]
+  },
+  "liberty-hotels-lara": {
+   "name": "Liberty Hotels Lara",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Лара",
+    "uz": "Antaliya, Lara",
+    "en": "Antalya, Lara"
+   },
+   "addr": "Antalya, Lara",
+   "site": "https://www.libertyhotels.com/oteller/liberty-lara/",
+   "match": [
+    "liberty hotels lara"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж на первой береговой линии.",
+     "uz": "Birinchi qirg‘oq chizig‘ida o‘zining xususiy plyaji.",
+     "en": "Private beach on the first coastline."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция питания «Все включено» и большой выбор ресторанов.",
+     "uz": "“All Inclusive” ovqatlanish konsepsiyasi va keng turdagi restoranlar.",
+     "en": "All Inclusive meal concept and a wide selection of restaurants."
+    },
+    {
+     "i": "👶",
+     "ru": "Есть детский клуб Libby & Berty, детский бассейн и игровая зона.",
+     "uz": "Libby & Berty bolalar klubi, bolalar havzasi va o‘yin zonalari mavjud.",
+     "en": "Libby & Berty kids club, kids pool and play area available."
+    },
+    {
+     "i": "🏊",
+     "ru": "Открытый, закрытый и детский бассейны.",
+     "uz": "Ochiq, yopiq va bolalar basseynlari.",
+     "en": "Outdoor, indoor and children's pools."
+    }
+   ],
+   "desc": {
+    "ru": "Отличный пятизвездочный отель для семейного отдыха и пар в Анталье (Лара). Гостям предлагается концепция «Все включено», собственный пляж на первой линии, рестораны с местной и международной кухней, а также разнообразные бассейны и детский клуб. Обратите внимание, что некоторые услуги, такие как спа-процедуры, массаж и услуги доктора, предоставляются за дополнительную плату.",
+    "uz": "Antaliya (Lara) shahrida oilaviy hordiq va juftliklar uchun ajoyib besh yulduzli mehmonxona. Mehmonlarga “All Inclusive” konsepsiyasi, birinchi liniyadagi xususiy plyaj, mahalliy va xalqaro oshxona restoranlari, shuningdek turli hovuzlar va bolalar klubi taklif etiladi. Shuni yodda tutingki, spa muolajalari, massaj va shifokor xizmatlari kabi ayrim qulayliklar qo‘shimcha haq evaziga taqdim etiladi.",
+    "en": "An excellent five-star hotel for family vacations and couples in Antalya (Lara). Guests are offered the All Inclusive concept, a private beach on the first line, restaurants with local and international cuisine, as well as various pools and a kids club. Please note that some services such as spa treatments, massage, and doctor services are provided for an extra fee."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель имеет собственный пляж на первой береговой линии.",
+     "uz": "Mehmonxona birinchi qirg‘oq chizig‘ida o‘zining xususiy plyajiga ega.",
+     "en": "The hotel has a private beach on the first coastline."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi.",
+     "en": "The hotel is great for family holidays."
+    },
+    {
+     "i": "🍸",
+     "w": false,
+     "ru": "Алкогольные напитки доступны в ресторанах и барах отеля.",
+     "uz": "Alkogolli ichimliklar mehmonxona restoranlari va barlarida mavjud.",
+     "en": "Alcoholic drinks are available in the hotel's restaurants and bars."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Услуги доктора, пиллинг в хаммаме, спа и салон красоты, а также парикмахерская оплачиваются отдельно.",
+     "uz": "Shifokor xizmatlari, hammomdagi tozalash (kese), spa va go‘zallik markazi xizmatlari, shuningdek sartaroshxona qo‘shimcha haq to‘lanadi.",
+     "en": "Doctor services, peeling in the hammam, spa and beauty center services, and the hairdresser are paid separately."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж",
+       "uz": "Xususiy plyaj",
+       "en": "Private beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Her Şey Dahil",
+       "uz": "Her Şey Dahil",
+       "en": "All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Nysa Uzak Doğu Restoranı (аля карт, азиатская кухня)",
+       "uz": "Nysa Uzak Doğu Restoranı (alakart, Osiyo oshxonasi)",
+       "en": "Nysa Uzak Doğu Restaurant (A la carte, Asian cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Pınara Türk Restoranı (шведский стол, турецкая кухня)",
+       "uz": "Pınara Türk Restoranı (shved stoli, turk oshxonasi)",
+       "en": "Pınara Türk Restaurant (buffet, Turkish cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Balbura İtalyan Restoran (итальянская кухня)",
+       "uz": "Balbura İtalyan Restoran (italiyan oshxonasi)",
+       "en": "Balbura Italian Restaurant (Italian cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "BBQ Alakart Restoran (барбекю)",
+       "uz": "BBQ Alakart Restoran (barbekyu)",
+       "en": "BBQ A la carte Restaurant (barbecue)",
+       "paid": false
+      },
+      {
+       "ru": "Sarpedon Balık Restoranı (морепродукты)",
+       "uz": "Sarpedon Balık Restoranı (dengiz mahsulotlari)",
+       "en": "Sarpedon Fish Restaurant (seafood)",
+       "paid": false
+      },
+      {
+       "ru": "Myra Ana Restoran (шведский стол, турецкая и мировая кухня, есть вегетарианские, безглютеновые и безлактозные опции)",
+       "uz": "Myra Ana Restoran (shved stoli, turk va jahon oshxonasi, vegetarian, glyutensiz va laktozasiz variantlar mavjud)",
+       "en": "Myra Main Restaurant (buffet, Turkish and world cuisine, vegetarian, gluten-free and lactose-free options available)",
+       "paid": false
+      },
+      {
+       "ru": "Kalynda Snack House (пицца, гезлеме)",
+       "uz": "Kalynda Snack House (pitsa, go‘zleme)",
+       "en": "Kalynda Snack House (pizza, gözleme)",
+       "paid": false
+      },
+      {
+       "ru": "Бары: Apollon Bar, Gagai Lobby Bar, Patara Beach Bar, Tlos Bar, Lukka Chill Out Bar",
+       "uz": " Barlar: Apollon Bar, Gagai Lobby Bar, Patara Beach Bar, Tlos Bar, Lukka Chill Out Bar",
+       "en": "Bars: Apollon Bar, Gagai Lobby Bar, Patara Beach Bar, Tlos Bar, Lukka Chill Out Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Libby & Berty Kids Club (мини-клуб, игры, анимация, детские шоу)",
+       "uz": "Libby & Berty Kids Club (mini-klub, o‘yinlar, shoular)",
+       "en": "Libby & Berty Kids Club (mini club, games, shows)",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн",
+       "uz": "Bolalar basseyni",
+       "en": "Children's pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый бассейн",
+       "uz": "Ochiq hovuz",
+       "en": "Outdoor pool",
+       "paid": false
+      },
+      {
+       "ru": "Крытый бассейн",
+       "uz": "Yopiq suzish havzasi",
+       "en": "Indoor swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Сауна",
+       "uz": "Sauna",
+       "en": "Sauna",
+       "paid": false
+      },
+      {
+       "ru": "Комнаты отдыха",
+       "uz": "Dam olish xonalari",
+       "en": "Relaxation rooms",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес",
+       "uz": "Fitness",
+       "en": "Fitness",
+       "paid": false
+      },
+      {
+       "ru": "Турецкий хаммам (вход бесплатный, пиллинг платно)",
+       "uz": "Turk hammomi (kirish bepul, tana tozalash pulli)",
+       "en": "Turkish Hammam (free entrance, peeling paid)",
+       "paid": false
+      },
+      {
+       "ru": "Живая музыка (в Лукка Баре 2 дня)",
+       "uz": "Jonli musiqa (Lukka Bar'da 2 kun)",
+       "en": "Live music (at Lukka Bar for 2 days)",
+       "paid": false
+      },
+      {
+       "ru": "Массажи (рефлексология, камни, шиацу, шоколад, Бали, Тайланд, аюрведа)",
+       "uz": "Massajlar (refleksoterapiya, tosh, shiatsu, shokolad, Bali, Tayland, ayurveka)",
+       "en": "Massages (reflexology, stones, shiatsu, chocolate, Bali, Thailand, ayurveda)",
+       "paid": true
+      },
+      {
+       "ru": "Уход за телом (тропический пилинг, аромамассажи, лимфодренажный, антицеллюлитный, G5, водорослевая ванна)",
+       "uz": "Tana parvarishi (tropik peeling, aroma massaj, limfodrenaj, anticellulite, G5, suv o‘tlari vannasi)",
+       "en": "Body treatments (tropical peeling, aroma massage, lymphatic, anticellulite, G5, seaweed bath)",
+       "paid": true
+      },
+      {
+       "ru": "Уход за лицом и спа-услуги",
+       "uz": "Yuz parvarishi va spa xizmatlari",
+       "en": "Facial care and spa services",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Доктор",
+       "uz": "Shifokor",
+       "en": "Doctor",
+       "paid": true
+      },
+      {
+       "ru": "Услуги парикмахера",
+       "uz": "Sartaroshxona",
+       "en": "Hairdresser",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Ekonomik Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "эконом-номер",
+      "uz": "ekonom xona",
+      "en": "economy room"
+     }
+    },
+    {
+     "n": "Standart Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "декорирован изящной мебелью",
+      "uz": "nafis mebellar bilan bezatilgan",
+      "en": "decorated with elegant furniture"
+     }
+    },
+    {
+     "n": "Geniş Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "просторный номер",
+      "uz": "keng xona",
+      "en": "spacious room"
+     }
+    },
+    {
+     "n": "Aile Odası",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "две комнаты с межкомнатной дверью, отдельная гостиная и зона отдыха",
+      "uz": "eshik bilan ajratilgan ikkita xona, alohida yashash xonasi va dam olish burchagi mavjud",
+      "en": "two rooms connected by a door, separate living room and seating area"
+     }
+    },
+    {
+     "n": "Dublex Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "двухуровневый номер",
+      "uz": "ikki qavatli xona",
+      "en": "duplex room"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-12",
+   "src": [
+    "https://www.libertyhotels.com/oteller/liberty-lara/",
+    "https://www.libertyhotels.com/oteller/liberty-lara/restoran-barlar/",
+    "https://www.libertyhotels.com/oteller/liberty-lara/libby-berty-kids-club/",
+    "https://www.libertyhotels.com/oteller/liberty-lara/spa-wellbeing/"
+   ]
   }
  },
  "skip": {
@@ -13274,6 +13606,17 @@
   "royal wings hotel": "2026-12-12",
   "titanic beach lara": "2026-12-12",
   "royal holiday palace": "2026-12-12",
-  "royal seginus": "2026-12-12"
+  "royal seginus": "2026-12-12",
+  "barut lara": "2026-12-12",
+  "limak lara deluxe hotel & resort": "2026-12-12",
+  "aska lara resort & spa": "2026-12-12",
+  "ic hotels green palace": "2026-12-12",
+  "sherwood exclusive lara": "2026-12-12",
+  "swandor hotels & resorts topkapi palace": "2026-12-12",
+  "swandor hotels & resorts kremlin palace": "2026-12-12",
+  "miracle resort hotel": "2026-12-12",
+  "melas lara hotel": "2026-12-12",
+  "baia lara hotel": "2026-12-12",
+  "concorde de luxe resort": "2026-12-12"
  }
 }
