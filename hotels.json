@@ -12133,6 +12133,990 @@
    "src": [
     "https://pearl-resorts.com/"
    ]
+  },
+  "delphin-be-grand-resort": {
+   "name": "Delphin Be Grand Resort",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья (Лара), Турция",
+    "uz": "Antaliya (Lara), Turkiya",
+    "en": "Antalya (Lara), Turkey"
+   },
+   "addr": "Лара, Муратпаша / Анталья / Турция",
+   "site": "https://www.delphinhotel.com/ru/delphin-be-grand-resort",
+   "match": [
+    "delphin be grand resort"
+   ],
+   "imgs": [
+    "/img/hotels/delphin-be-grand-resort-1.jpg",
+    "/img/hotels/delphin-be-grand-resort-2.jpg",
+    "/img/hotels/delphin-be-grand-resort-3.jpg",
+    "/img/hotels/delphin-be-grand-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi qirg‘oq",
+     "en": "1st coastline"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Аквапарк",
+     "uz": "Akvapark",
+     "en": "Aquapark"
+    }
+   ],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта составляет 10 км",
+     "uz": "Aeroportgacha bo‘lgan masofa 10 km",
+     "en": "Distance to the airport is 10 km"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе «Ультра всё включено» и 8 ресторанов а-ля карт",
+     "uz": "«Ultra barchasi kiritilgan» tizimi va 8 ta a-la-kart restorani",
+     "en": "Ultra All Inclusive dining and 8 à la carte restaurants"
+    },
+    {
+     "i": "🧸",
+     "ru": "Для детей: мини-клуб (4–12 лет), аквапарк, луна-парк и парк динозавров",
+     "uz": "Bolalar uchun: mini-klub (4–12 yosh), akvapark, lunapark va dinozavrlar parki",
+     "en": "For kids: mini-club (4-12 years), aquapark, luna park and dinosaur park"
+    }
+   ],
+   "desc": {
+    "ru": "Delphin Be Grand Resort — это масштабный пятизвездочный отель на первой береговой линии в районе Лара, идеально подходящий для комфортного отдыха семей и пар. К услугам гостей огромная зеленая территория площадью 112 000 кв.м, 837 номеров, развитая инфраструктура с аквапарком, бассейнами и разнообразными ресторанами. Обратите внимание, что посещение некоторых а-ля карт ресторанов, спа-процедур, боулинга и игрового салона оплачивается отдельно.",
+    "uz": "Delphin Be Grand Resort — Lara tumanida joylashgan, oilalar va juftliklar uchun qulay dam olishga mo‘ljallangan besh yulduzli yirik mehmonxona. Mehmonlar ixtiyorida 112 000 kv.m maydondagi katta yashil hudud, 837 ta xona, akvapark, basseynlar va turli restoranlar mavjud. E'tibor bering, ayrim a-la-kart restoranlari, SPA muolajalari, bouling va o'yin zoni qo'shimcha haq evaziga to'lanadi.",
+    "en": "Delphin Be Grand Resort is a large five-star hotel on the first coastline in Lara, ideal for a comfortable vacation for families and couples. Guests have access to a huge green area of 112,000 sq.m, 837 rooms, developed infrastructure with an aquapark, pools, and various restaurants. Please note that visiting some à la carte restaurants, spa treatments, bowling, and the game room is paid separately."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия, расстояние до моря 0 метров",
+     "uz": "Xususiy plyaj, birinchi qirg‘oq chizig‘i, dengizgacha masofa 0 metr",
+     "en": "Private beach, first coastline, distance to the sea 0 meters"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi",
+     "en": "The hotel is great for family holidays"
+    },
+    {
+     "i": "🛝",
+     "w": false,
+     "ru": "Имеется аквапарк Aqua Serenity с горками для взрослых и детей",
+     "uz": "Kattalar va bolalar uchun slaydlari bo'lgan Aqua Serenity akvaparki mavjud",
+     "en": "There is Aqua Serenity aquapark with slides for adults and children"
+    },
+    {
+     "i": "🧸",
+     "w": false,
+     "ru": "Работает мини-клуб для детей возрастом 4–12 лет, а также луна-парк и парк динозавров",
+     "uz": "4–12 yoshdagi bolalar uchun mini-klub, shuningdek lunapark va dinozavrlar parki ishlaydi",
+     "en": "Mini-club for children aged 4–12 years old, luna park and dinosaur park are available"
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": true,
+     "ru": "В высокий сезон Relax Pool предназначен исключительно для гостей от 15 лет",
+     "uz": "Yuqori mavsumda Relax Pool faqat 15 yoshdan oshgan mehmonlar uchun mo'ljallangan",
+     "en": "In high season, the Relax Pool is intended exclusively for guests aged 15 and over"
+    },
+    {
+     "i": "🚬",
+     "w": true,
+     "ru": "Курение в номерах строго запрещено",
+     "uz": "Xonalarda chekish qat'iyan taqiqlanadi",
+     "en": "Smoking in rooms is strictly prohibited"
+    },
+    {
+     "i": "🗣️",
+     "w": false,
+     "ru": "В мини-клубе есть аниматоры, говорящие на русском языке",
+     "uz": "Mini-klubda rus tilida gaplashuvchi animatorlar mavjud",
+     "en": "There are Russian-speaking animators in the mini-club"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Посещение ресторанов Stenella Teppanyaki и Stenella Steak, а также SPA-услуги (массаж, пилинг, джакузи), телефон, боулинг и игровой салон оплачиваются отдельно",
+     "uz": "Stenella Teppanyaki va Stenella Steak restoranlariga tashrif buyurish, shuningdek SPA xizmatlari (massaj, peeling, jakuzi), telefon, bouling va o'yin zoni alohida to'lanadi",
+     "en": "Visiting Stenella Teppanyaki and Stenella Steak restaurants, as well as SPA services (massage, peeling, jacuzzi), telephone, bowling and game room are paid separately"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Беспроводной интернет (Wi-Fi) предоставляется бесплатно во всех типах номеров",
+     "uz": "Simsiz internet (Wi-Fi) barcha turdagi xonalarda bepul taqdim etiladi",
+     "en": "Wireless internet (Wi-Fi) is provided free of charge in all room types"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Песчаный пляж Лара",
+       "uz": "Lara qumli plyaji",
+       "en": "Lara sandy beach",
+       "paid": false
+      },
+      {
+       "ru": "Первая береговая линия Лары",
+       "uz": "Laraning birinchi qirg‘oq chizig‘i",
+       "en": "First coastline of Lara",
+       "paid": false
+      },
+      {
+       "ru": "0 м до пляжа Лара",
+       "uz": "Lara plyajigacha 0 metr",
+       "en": "0 m to Lara beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ультра всё включено",
+       "uz": "Ultra barchasi kiritilgan",
+       "en": "Ultra All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан (шведский стол от завтрака до ужина, 7 залов и детский буфет)",
+       "uz": "Asosiy restoran (nonushtadan kechki ovqatgacha shved stoli, 7 ta zal va bolalar bufeti)",
+       "en": "Main restaurant (buffet from breakfast to dinner, 7 halls and children's buffet)",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны а-ля карт: итальянская, мексиканская, дальневосточная, средиземноморская, османская и ливанская кухни, а также морепродукты и суши",
+       "uz": "A-la-kart restoranlari: italyan, meksikan, uzoq sharq, o'rta yer dengizi, usmonli va livan oshxonalari, shuningdek dengiz mahsulotlari va sushi",
+       "en": "A la carte restaurants: Italian, Mexican, Far Eastern, Mediterranean, Ottoman and Lebanese cuisines, as well as seafood and sushi",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатное посещение каждого из восьми ресторанов а-ля карт по одному разу за время проживания (по предварительному бронированию)",
+       "uz": "Yashash davomida sakkizta a-la-kart restoranining har biriga bir martadan bepul tashrif buyurish (oldindan bron qilish sharti bilan)",
+       "en": "Free visit to each of the eight à la carte restaurants once during the stay (by prior reservation)",
+       "paid": false
+      },
+      {
+       "ru": "Посещение Stenella Teppanyaki и Stenella Steak",
+       "uz": "Stenella Teppanyaki va Stenella Steak ga tashrif buyurish",
+       "en": "Visiting Stenella Teppanyaki and Stenella Steak",
+       "paid": true
+      },
+      {
+       "ru": "Бары в разных зонах отеля",
+       "uz": "Mehmonxonaning turli zonalaridagi barlar",
+       "en": "Bars in different areas of the hotel",
+       "paid": false
+      },
+      {
+       "ru": "Кондитерская",
+       "uz": "Qandolat do‘koni",
+       "en": "Pastry shop",
+       "paid": false
+      },
+      {
+       "ru": "Ночной буфет / варианты позднего ужина",
+       "uz": "Tungi bufet / kechki ovqat variantlari",
+       "en": "Night buffet / late dinner options",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Мини-клуб для детей 4–12 лет",
+       "uz": "4–12 yoshdagi bolalar uchun mini-klub",
+       "en": "Mini-club for children 4–12 years old",
+       "paid": false
+      },
+      {
+       "ru": "Детский буфет в главном ресторане",
+       "uz": "Asosiy restoranda bolalar bufeti",
+       "en": "Children's buffet in the main restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк с водными горками для детей",
+       "uz": "Bolalar uchun suv slaydlari bo'lgan akvapark",
+       "en": "Aquapark with water slides for children",
+       "paid": false
+      },
+      {
+       "ru": "Водные игровые площадки для малышей",
+       "uz": "Kichkintoylar uchun suv o'yin maydonchalari",
+       "en": "Water playgrounds for toddlers",
+       "paid": false
+      },
+      {
+       "ru": "Луна-парк",
+       "uz": "Lunapark",
+       "en": "Luna park",
+       "paid": false
+      },
+      {
+       "ru": "Парк динозавров",
+       "uz": "Dinozavrlar parki",
+       "en": "Dinosaur park",
+       "paid": false
+      },
+      {
+       "ru": "Мини-дискотека",
+       "uz": "Mini-diskoteka",
+       "en": "Mini-disco",
+       "paid": false
+      },
+      {
+       "ru": "Детский кинотеатр",
+       "uz": "Bolalar kinoteatri",
+       "en": "Children's cinema",
+       "paid": false
+      },
+      {
+       "ru": "Аниматоры, говорящие на турецком, английском, немецком и русском языках",
+       "uz": "Turk, ingliz, nemis va rus tillarida gaplashuvchi animatorlar",
+       "en": "Animators speaking Turkish, English, German and Russian",
+       "paid": false
+      },
+      {
+       "ru": "Детская кровать (опционально/по запросу)",
+       "uz": "Bolalar karavati (so‘rov bo‘yicha)",
+       "en": "Baby cot (optional/upon request)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Полуолимпийский бассейн",
+       "uz": "Yarim olimpiya basseyni",
+       "en": "Semi-olympic pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейны для активного отдыха",
+       "uz": "Faol hordiq uchun basseynlar",
+       "en": "Pools for active recreation",
+       "paid": false
+      },
+      {
+       "ru": "Крытый бассейн",
+       "uz": "Yopiq basseyn",
+       "en": "Indoor pool",
+       "paid": false
+      },
+      {
+       "ru": "Relax Pool (в высокий сезон предназначен для гостей от 15 лет)",
+       "uz": "Relax Pool (yuqori mavsumda 15 yoshdan oshgan mehmonlar uchun)",
+       "en": "Relax Pool (in high season intended for guests from 15 years old)",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк Aqua Serenity с водными горками для взрослых и детей",
+       "uz": "Kattalar va bolalar uchun suv slaydlari bo'lgan Aqua Serenity akvaparki",
+       "en": "Aqua Serenity water park with water slides for adults and children",
+       "paid": false
+      },
+      {
+       "ru": "Игры у бассейна и спортивные турниры днём",
+       "uz": "Basseyn yonidagi o'yinlar va kunduzgi sport turnirlari",
+       "en": "Pool games and daytime sports tournaments",
+       "paid": false
+      },
+      {
+       "ru": "Вечерние шоу-программы, живая музыка в отдельные дни, дискотека",
+       "uz": "Kechki shou-dasturlar, ayrim kunlarda jonli musiqa, diskoteka",
+       "en": "Evening show programs, live music on certain days, disco",
+       "paid": false
+      },
+      {
+       "ru": "6 теннисных кортов",
+       "uz": "6 ta tennis korti",
+       "en": "6 tennis courts",
+       "paid": false
+      },
+      {
+       "ru": "Спортивный центр Be Fit",
+       "uz": "Be Fit sport markazi",
+       "en": "Be Fit sports center",
+       "paid": false
+      },
+      {
+       "ru": "Боулинг",
+       "uz": "Bouling",
+       "en": "Bowling",
+       "paid": true
+      },
+      {
+       "ru": "Игровой салон",
+       "uz": "O'yin zoni",
+       "en": "Game room",
+       "paid": true
+      },
+      {
+       "ru": "Be Fine Spa & Wellness: хаммам, сауна, парная",
+       "uz": "Be Fine Spa & Wellness: hamom, sauna, bug' xonasi",
+       "en": "Be Fine Spa & Wellness: hammam, sauna, steam room",
+       "paid": false
+      },
+      {
+       "ru": "Массаж, пилинг, уход за лицом и телом, молочная ванна Клеопатра, джакузи, косметика, соляная комната, дождевая комната",
+       "uz": "Massaj, peeling, yuz va tana parvarishi, Kleopatra sutli vannasi, jakuzi, kosmetika, tuz xonasi, yomg'ir xonasi",
+       "en": "Massage, peeling, face and body care, Cleopatra milk bath, jacuzzi, cosmetics, salt room, rain room",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет (Wi-Fi)",
+       "uz": "Simsiz internet (Wi-Fi)",
+       "en": "Wireless internet (Wi-Fi)",
+       "paid": false
+      },
+      {
+       "ru": "Телефон",
+       "uz": "Telefon",
+       "en": "Telephone",
+       "paid": true
+      },
+      {
+       "ru": "Сейф",
+       "uz": "Seyf",
+       "en": "Safe",
+       "paid": false
+      },
+      {
+       "ru": "Мини-бар",
+       "uz": "Mini-bar",
+       "en": "Mini-bar",
+       "paid": false
+      },
+      {
+       "ru": "Чайник, чай и кофе",
+       "uz": "Choynak, choy va kofe",
+       "en": "Kettle, tea and coffee",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная уборка номеров",
+       "uz": "Xonalarni har kuni tozalash",
+       "en": "Daily room cleaning",
+       "paid": false
+      },
+      {
+       "ru": "Смена полотенец каждые два дня",
+       "uz": "Har ikki kunda sochiqlarni almashtirish",
+       "en": "Towel change every two days",
+       "paid": false
+      },
+      {
+       "ru": "Гибкое бронирование Anytime",
+       "uz": "Moslashuvchan Anytime bron qilish",
+       "en": "Flexible Anytime booking",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Be Trendy",
+     "m2": null,
+     "max": "2+1",
+     "x": {
+      "ru": "двуспальная кровать, односпальная кровать и диван; балкон с видом на море или окрестности",
+      "uz": "ikki kishilik yotoq, bir kishilik yotoq va divan; dengiz yoki atrofdagilar manzarali balkon",
+      "en": "double bed, single bed and sofa; balcony with sea or surroundings view"
+     }
+    },
+    {
+     "n": "Be Trendy для гостей с ограниченной мобильностью",
+     "m2": null,
+     "max": "2",
+     "x": {
+      "ru": "специально оборудованная ванная комната с кнопкой экстренного вызова; вид на окрестности",
+      "uz": "favqulodda chaqiruv tugmasi bo'lgan maxsus jihozlangan hammom; atrofdagilar manzarasi",
+      "en": "specially equipped bathroom with emergency call button; surroundings view"
+     }
+    },
+    {
+     "n": "Be Large",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "двуспальная и односпальная кровати, диван и балкон",
+      "uz": "ikki kishilik va bir kishilik yotoqlar, divan va balkon",
+      "en": "double and single beds, sofa and balcony"
+     }
+    },
+    {
+     "n": "Be Romantic",
+     "m2": null,
+     "max": "2",
+     "x": {
+      "ru": "двуспальная кровать и балкон",
+      "uz": "ikki kishilik yotoq va balkon",
+      "en": "double bed and balcony"
+     }
+    },
+    {
+     "n": "Be Deluxe Loft",
+     "m2": null,
+     "max": "2",
+     "x": {
+      "ru": "высокие потолки, балкон",
+      "uz": "baland shiftlar, balkon",
+      "en": "high ceilings, balcony"
+     }
+    },
+    {
+     "n": "Be Trendy Connection",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "два соединённых номера Be Trendy",
+      "uz": "ikkita o'zaro ulangan Be Trendy xonasi",
+      "en": "two connected Be Trendy rooms"
+     }
+    },
+    {
+     "n": "Be Family A",
+     "m2": 56,
+     "max": "4+1",
+     "x": {
+      "ru": "2 спальни с дверью, частичный вид на море, 1 ванная комната",
+      "uz": "eshikli 2 ta yotoq xonasi, qisman dengiz manzarasi, 1 ta hammom",
+      "en": "2 bedrooms with a door, partial sea view, 1 bathroom"
+     }
+    },
+    {
+     "n": "Be Family Loft",
+     "m2": 74,
+     "max": "4+1",
+     "x": {
+      "ru": "двухуровневый (дуплекс), 2 спальни с дверью, 2 ванные комнаты, балкон",
+      "uz": "ikki darajali (dupleks), eshikli 2 ta yotoq xonasi, 2 ta hammom, balkon",
+      "en": "duplex, 2 bedrooms with a door, 2 bathrooms, balcony"
+     }
+    },
+    {
+     "n": "Be Family B",
+     "m2": 80,
+     "max": "4+1",
+     "x": {
+      "ru": "семейный сьют, 2 спальни с дверью, 2 ванные комнаты, вид на окрестности",
+      "uz": "oilaviy suite, eshikli 2 ta yotoq xonasi, 2 ta hammom, atrofdagilar manzarasi",
+      "en": "family suite, 2 bedrooms with a door, 2 bathrooms, surroundings view"
+     }
+    },
+    {
+     "n": "Be Suit",
+     "m2": null,
+     "max": "4",
+     "x": {
+      "ru": "2 спальни и отдельная гостиная",
+      "uz": "2 ta yotoq xonasi va alohida yashash xonasi",
+      "en": "2 bedrooms and separate living room"
+     }
+    },
+    {
+     "n": "Be Royal",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "двухуровневый люкс, 2 двуспальные кровати, собственная сауна",
+      "uz": "ikki darajali lyuks, 2 ta ikki kishilik yotoq, xususiy sauna",
+      "en": "duplex suite, 2 double beds, private sauna"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Сейф, мини-бар, чайник, чай и кофе, беспроводной интернет (Wi-Fi) — бесплатно; телефон — платно",
+    "uz": "Seyf, mini-bar, choynak, choy va kofe, simsiz internet (Wi-Fi) — bepul; telefon — pulli",
+    "en": "Safe, mini-bar, kettle, tea and coffee, wireless internet (Wi-Fi) — free; telephone — paid"
+   },
+   "auto": "2026-12-12",
+   "src": [
+    "https://www.delphinhotel.com/ru/delphin-be-grand-resort",
+    "https://www.delphinhotel.com/ru/delphin-be-grand-resort/spa-i-velnes",
+    "https://www.delphinhotel.com/ru/delphin-be-grand-resort/semeynyy-nomer-be-family-a",
+    "https://www.delphinhotel.com/ru/delphin-be-grand-resort/dvukhurovnevyy-semeynyy-nomer-be-family-loft",
+    "https://www.delphinhotel.com/ru/delphin-be-grand-resort/semeynyy-lyuks-be-family-b",
+    "https://delphinhotel.com/uploads/3e/3e83c1c40a4b3a072b571b5d6fc8a6c35b70884502f3f8dbec53c8ad18edd387/1829-1440.jpg",
+    "https://www.delphinhotel.com/uploads/05/05536550ba784ffceef516e53e4bd242d1f5ef5c2025b5c9771fd87e2fc37c52/3478-960.jpg",
+    "https://www.delphinhotel.com/uploads/64/641239eeaa6c55cab8e0036829bed5aa0013bfac763641d84b59842ea697bf49/3497-960.jpg",
+    "https://www.delphinhotel.com/uploads/8b/8baf9ce167ca7eeedacd67d4f9d8bd2de477bb20130e087fd4b626db350550b4/3520-960.jpg"
+   ]
+  },
+  "delphin-palace-hotel": {
+   "name": "Delphin Palace Hotel",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Турция",
+    "uz": "Antaliya, Turkiya",
+    "en": "Antalya, Turkey"
+   },
+   "addr": "Lara, Аксу / Анталья / Турция",
+   "site": "https://www.delphinhotel.com/ru/delphin-palace",
+   "match": [
+    "delphin palace",
+    "delphin palace hotel"
+   ],
+   "imgs": [
+    "/img/hotels/delphin-palace-hotel-1.jpg",
+    "/img/hotels/delphin-palace-hotel-2.jpg",
+    "/img/hotels/delphin-palace-hotel-3.jpg",
+    "/img/hotels/delphin-palace-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж и пирс на первой линии всего в 0 метрах",
+     "uz": "Birinchi liniyada, dengizdan atigi 0 metr masofada xususiy plyaj va pir",
+     "en": "Private beach and pier on the first line just 0 meters from the sea"
+    },
+    {
+     "i": "✈️",
+     "ru": "Всего 10 км до аэропорта Антальи",
+     "uz": "Antaliya aeroportigacha atigi 10 km",
+     "en": "Only 10 km to Antalya airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция питания «Ультра всё включено»",
+     "uz": "\"Ultra barchasi kiritilgan\" ovqatlanish konsepsiyasi",
+     "en": "Ultra All Inclusive food concept"
+    },
+    {
+     "i": "👶",
+     "ru": "Отличные условия для детей: мини-клуб, луна-парк и аквапарк",
+     "uz": "Bolalar uchun ajoyib sharoitlar: mini-klub, lunapark va akvapark",
+     "en": "Great conditions for kids: mini-club, amusement park, and water park"
+    }
+   ],
+   "desc": {
+    "ru": "Отель идеально подходит для семейного отдыха и пар. К услугам гостей собственный пляж, аквапарк, разнообразные рестораны и развитая инфраструктура. После реновации в 2025 году гости могут насладиться обновленным комфортом. Обратите внимание, что в зимний период отель закрыт.",
+    "uz": "Mehmonxona oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonlar ixtiyorida xususiy plyaj, akvapark, turli xil restoranlar va rivojlangan infratuzilma mavjud. 2025-yildagi yangilanishdan so'ng mehmonlar yangi qulayliklardan bahramand bo'lishlari mumkin. E'tibor bering, qish mavsumida mehmonxona yopiq bo'ladi.",
+    "en": "The hotel is ideal for family vacations and couples. Guests can enjoy a private beach, water park, various restaurants, and developed infrastructure. Following the 2025 renovation, guests can enjoy renewed comfort. Please note that the hotel is closed during the winter season."
+   },
+   "facts": [
+    {
+     "i": "🛠️",
+     "ru": "Реновация: 2025",
+     "uz": "Renovatsiya: 2025",
+     "en": "Renovation: 2025"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего номеров: 557",
+     "uz": "Jami xonalar: 557",
+     "en": "Total rooms: 557"
+    },
+    {
+     "i": "📐",
+     "ru": "Площадь территории: 40 000 м²",
+     "uz": "Hududi maydoni: 40 000 m²",
+     "en": "Area size: 40,000 m²"
+    }
+   ],
+   "notes": [
+    {
+     "i": "❄️",
+     "w": true,
+     "ru": "Зимой отель закрыт",
+     "uz": "Qishda mehmonxona yopiq",
+     "en": "The hotel is closed in winter"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха и пар",
+     "uz": "Mehmonxona oilaviy dam olish va juftliklar uchun juda mos keladi",
+     "en": "The hotel is great for family vacations and couples"
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "Собственный пляж и 1-я береговая линия (0 метров до пляжа)",
+     "uz": "Xususiy plyaj va 1-chi qirg'oq chizig'i (plyajgacha 0 metr)",
+     "en": "Private beach and 1st coastline (0 meters to the beach)"
+    },
+    {
+     "i": "🎢",
+     "w": false,
+     "ru": "Доступ в аквапарк включен в проживание; на большие горки допускаются гости от 6 лет ростом не менее 1,20 м",
+     "uz": "Akvaparkga kirish yashash narxiga kiritilgan; katta slaydlarga yoshi 6 dan oshgan va bo'yi kamida 1,20 m bo'lgan mehmonlar qo'yiladi",
+     "en": "Access to the water park is included in the stay; big slides are allowed for guests from 6 years old and at least 1.20 m tall"
+    },
+    {
+     "i": "🧸",
+     "w": false,
+     "ru": "Мини-клуб работает для детей от 4 до 12 лет",
+     "uz": "Mini-klub 4 yoshdan 12 yoshgacha bo'lgan bolalar uchun ishlaydi",
+     "en": "Mini-club operates for children from 4 to 12 years old"
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "Семь ресторанов с обслуживанием по меню можно бесплатно посетить один раз за время проживания при предварительном бронировании",
+     "uz": "Oldindan bron qilgan holda, menyu bo'yicha xizmat ko'rsatuvchi yettita restoranga dam olish davrida bir marta bepul tashrif buyurish mumkin",
+     "en": "Seven a la carte restaurants can be visited for free once during the stay with prior reservation"
+    },
+    {
+     "i": "💳",
+     "w": true,
+     "ru": "Дополнительно оплачиваются: Teppanyaki Terrace, Khan's Grill Steak House, боулинг, бильярд, игровой зал, массажи, пилинги, антистрессовые процедуры, уход за кожей и джакузи",
+     "uz": "Qo'shimcha haq to'lanadi: Teppanyaki Terrace, Khan's Grill Steak House, bouling, bilyard, o'yin zali, uqalash, piling, antistress muolajalar, teri parvarishi va jakuzi",
+     "en": "Additionally paid: Teppanyaki Terrace, Khan's Grill Steak House, bowling, billiards, game room, massages, peelings, anti-stress treatments, skin care, and jacuzzi"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж и пирс",
+       "uz": "Xususiy plyaj va pir",
+       "en": "Private beach and pier",
+       "paid": false
+      },
+      {
+       "ru": "0 метров до пляжа Лара",
+       "uz": "Lara plyajigacha 0 metr",
+       "en": "0 meters to Lara beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ультра всё включено",
+       "uz": "Ultra barchasi kiritilgan",
+       "en": "Ultra All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан The Grand Table (шведский стол)",
+       "uz": "Asosiy restoran The Grand Table (shved stoli)",
+       "en": "Main restaurant The Grand Table (buffet)",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны с обслуживанием по меню (османская, итальянская, мексиканская, греческая, японская кухня, рыба, веганские блюда, стейк-хаус)",
+       "uz": "Menyu bo'yicha xizmat ko'rsatuvchi restoranlar (usmonli, italyan, meksikan, grek, yapon oshxonasi, baliq, vegan taomlari, steyk-haus)",
+       "en": "A la carte restaurants (Ottoman, Italian, Mexican, Greek, Japanese cuisine, fish, vegan dishes, steak house)",
+       "paid": false
+      },
+      {
+       "ru": "Кондитерская Aura Lounge and Sweet",
+       "uz": "Aura Lounge and Sweet qandolatchilik uyi",
+       "en": "Aura Lounge and Sweet patisserie",
+       "paid": false
+      },
+      {
+       "ru": "Бар Liquid Art Mixology Bar",
+       "uz": "Liquid Art Mixology Bar",
+       "en": "Liquid Art Mixology Bar",
+       "paid": false
+      },
+      {
+       "ru": "Бар Moonlight Bar на пирсе",
+       "uz": "Pirdagi Moonlight Bar",
+       "en": "Moonlight Bar on the pier",
+       "paid": false
+      },
+      {
+       "ru": "Drumlin Sports and Snack Bar",
+       "uz": "Drumlin Sports and Snack Bar",
+       "en": "Drumlin Sports and Snack Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Мини-клуб для детей от 4 до 12 лет",
+       "uz": "4 yoshdan 12 yoshgacha bo'lgan bolalar uchun mini-klub",
+       "en": "Mini-club for children from 4 to 12 years old",
+       "paid": false
+      },
+      {
+       "ru": "Луна-парк",
+       "uz": "Lunapark",
+       "en": "Amusement park",
+       "paid": false
+      },
+      {
+       "ru": "Детский кинотеатр",
+       "uz": "Bolalar kinoteatri",
+       "en": "Kids cinema",
+       "paid": false
+      },
+      {
+       "ru": "Мини-дискотека",
+       "uz": "Mini-diskoteka",
+       "en": "Mini-disco",
+       "paid": false
+      },
+      {
+       "ru": "Игровые зоны",
+       "uz": "O'yin zonalari",
+       "en": "Play areas",
+       "paid": false
+      },
+      {
+       "ru": "Аниматоры (турецкий, английский, немецкий, русский языки)",
+       "uz": "Animatorlar (turk, ingliz, nemis, rus tillari)",
+       "en": "Animators (Turkish, English, German, Russian languages)",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны и горки в аквапарке",
+       "uz": "Bolalar basseynlari va akvaparkdagi tirkama slaydlar",
+       "en": "Kids pools and slides in the water park",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Основной открытый бассейн, детский бассейн, бассейн с водными горками",
+       "uz": "Asosiy ochiq basseyn, bolalar basseyni, suv slaydlari bo'lgan basseyn",
+       "en": "Main outdoor pool, children's pool, pool with water slides",
+       "paid": false
+      },
+      {
+       "ru": "Крытый бассейн и крытый детский бассейн",
+       "uz": "Yopiq basseyn va yopiq bolalar basseyni",
+       "en": "Indoor pool and indoor children's pool",
+       "paid": false
+      },
+      {
+       "ru": "Relax Pool (только для взрослых в высокий сезон)",
+       "uz": "Relax Pool (yuqori mavsumda faqat kattalar uchun)",
+       "en": "Relax Pool (adults only in high season)",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк Delphin Aqua Serenity",
+       "uz": "Delphin Aqua Serenity akvaparki",
+       "en": "Delphin Aqua Serenity water park",
+       "paid": false
+      },
+      {
+       "ru": "Спортивные турниры, вечерние шоу, живая музыка, дискотека",
+       "uz": "Sport musobaqalari, kechki shoular, jonli musiqa, diskoteka",
+       "en": "Sports tournaments, evening shows, live music, disco",
+       "paid": false
+      },
+      {
+       "ru": "Теннисные корты, фитнес-центр, настольный теннис, йога, пилатес, зумба",
+       "uz": "Tennis kortlari, fitness markazi, stol tennisi, yoga, pilates, zumba",
+       "en": "Tennis courts, fitness center, table tennis, yoga, pilates, zumba",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая баня, сауна и парная",
+       "uz": "Turk hammomi, sauna va bug' xonasi",
+       "en": "Turkish bath, sauna and steam room",
+       "paid": false
+      },
+      {
+       "ru": "Боулинг, бильярд, игровой зал",
+       "uz": "Bouling, bilyard, o'yin zali",
+       "en": "Bowling, billiards, game room",
+       "paid": true
+      },
+      {
+       "ru": "Массажи, пилинги, спа-процедуры и джакузи",
+       "uz": "Uqalash, piling, spa-muolajalar va jakuzi",
+       "en": "Massages, peelings, spa treatments and jacuzzi",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер / колл-центр",
+       "uz": "Transfer / qo'ng'iroqlar markazi",
+       "en": "Transfer / call center",
+       "paid": false
+      },
+      {
+       "ru": "Парковка",
+       "uz": "Avtoturargoh",
+       "en": "Parking",
+       "paid": false
+      },
+      {
+       "ru": "Аренда детской коляски под залог на ресепшн",
+       "uz": "Resepshnda garov evaziga bolalar aravachasini olish imkoniyati",
+       "en": "Baby stroller available at reception for a deposit",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Стандартный номер с видом на окрестности",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "балкон, кровати: двуспальная и односпальная, диван, вид на окрестности",
+      "uz": "balkon, ikki kishilik va bir kishilik krovatlar, divan, atrofdagi manzara",
+      "en": "balcony, double and single beds, sofa, surrounding view"
+     }
+    },
+    {
+     "n": "Стандартный номер с боковым видом на море",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "частичный вид на Средиземное море с балкона",
+      "uz": "balkondan O'rta yer dengizining qisman manzarasi",
+      "en": "partial Mediterranean Sea view from the balcony"
+     }
+    },
+    {
+     "n": "Стандартный номер с прямым видом на море",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "прямой вид на Средиземное море с балкона",
+      "uz": "balkondan O'rta yer dengizining to'g'ridan-to'g'ri manzarasi",
+      "en": "direct Mediterranean Sea view from the balcony"
+     }
+    },
+    {
+     "n": "Стандартный номер для гостей с ограниченной подвижностью",
+     "m2": null,
+     "max": "2",
+     "x": {
+      "ru": "вид на окрестности, адаптированная ванная комната, кнопка экстренного вызова",
+      "uz": "atrofdagi manzara, moslashtirilgan hammom, favqulodda chaqiruv tugmasi",
+      "en": "surrounding view, adapted bathroom, emergency call button"
+     }
+    },
+    {
+     "n": "Семейный номер",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "две отдельные спальни (двуспальная и две односпальные кровати), диван",
+      "uz": "ikkita alohida yotoqxona (ikki kishilik va ikkita bir kishilik krovat), divan",
+      "en": "two separate bedrooms (double and two single beds), sofa"
+     }
+    },
+    {
+     "n": "Полулюкс Junior Suite",
+     "m2": null,
+     "max": "2+1",
+     "x": {
+      "ru": "вид на море, терраса, двуспальная кровать, диван, кофемашина",
+      "uz": "dengiz manzarasi, terrassa, ikki kishilik krovat, divan, kofe mashinasi",
+      "en": "sea view, terrace, double bed, sofa, coffee machine"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-12",
+   "src": [
+    "https://www.delphinhotel.com/ru/delphin-palace",
+    "https://www.delphinhotel.com/ru/delphin-palace/spa-i-velnes",
+    "https://delphinhotel.com/uploads/31/314e43afcdda917c519ad12e4d8f6378fa5c8450a7d829d8eb8ee33d6ad2a3ed/1818-1440.jpg",
+    "https://www.delphinhotel.com/uploads/2d/2dd092206100bac8b4b75b083f2ccf8239b8d6d0a9378a50cb8e2574c884bde7/3131-960.jpg",
+    "https://www.delphinhotel.com/uploads/c0/c0c27d25a20f7d3caf4b4dd0f322c67af9ba0c8ed9be0c9f68aa93b92aaac0ef/3143-960.jpg",
+    "https://www.delphinhotel.com/uploads/2f/2f22406c4d444f874714bc95c9d1a9c01ce385ca919f83f57bf4885ef122a571/3156-960.jpg"
+   ]
   }
  },
  "skip": {
@@ -12280,6 +13264,16 @@
   "steigenberger coraya beach": "2026-12-12",
   "marina lodge at port ghalib": "2026-12-12",
   "casa blue resort": "2026-12-12",
-  "aurora bay resort marsa alam": "2026-12-12"
+  "aurora bay resort marsa alam": "2026-12-12",
+  "sunrise white hills resort": "2026-12-12",
+  "sunrise arabian beach resort grand select": "2026-12-12",
+  "rixos bab al bahr": "2026-12-12",
+  "rixos al mairid ras al khaimah": "2026-12-12",
+  "sunrise remal beach resort (posh club, jacuzzi suite sea front)": "2026-12-12",
+  "delphin imperial lara": "2026-12-12",
+  "royal wings hotel": "2026-12-12",
+  "titanic beach lara": "2026-12-12",
+  "royal holiday palace": "2026-12-12",
+  "royal seginus": "2026-12-12"
  }
 }

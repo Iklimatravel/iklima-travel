@@ -554,6 +554,121 @@
    "raw": "Aurora Bay Resort Marsa Alam",
    "c": "egypt",
    "resort": "Марса-Алам"
+  },
+  {
+   "raw": "Delphin Imperial Lara",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Titanic Beach Lara",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Royal Wings Hotel",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Royal Holiday Palace",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Royal Seginus",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Barut Lara",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Aska Lara Resort & Spa",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Limak Lara Deluxe Hotel & Resort",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "IC Hotels Green Palace",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Sherwood Exclusive Lara",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Swandor Hotels & Resorts Topkapi Palace",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Swandor Hotels & Resorts Kremlin Palace",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Liberty Hotels Lara",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Miracle Resort Hotel",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Concorde De Luxe Resort",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Melas Lara Hotel",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Baia Lara Hotel",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Fame Residence Lara & Spa",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Saturn Palace Resort",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Grand Park Lara",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Ramada Resort Lara",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Sealight Family Club Lara",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Trendy Lara",
+   "c": "turkey",
+   "resort": "Анталья (Лара и Кунду)"
   }
  ],
  "resorts_done": [
@@ -562,6 +677,7 @@
   "egypt|Макади-Бей",
   "egypt|Сома-Бей и Сахл-Хашиш",
   "egypt|Эль-Гуна",
-  "egypt|Марса-Алам"
+  "egypt|Марса-Алам",
+  "turkey|Анталья (Лара и Кунду)"
  ]
 }
