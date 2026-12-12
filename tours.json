@@ -1,157 +1,7 @@
 {
- "updated": "10.12.2026",
+ "updated": "12.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "turkey",
-   "ph": "turkey",
-   "fb": "turkey",
-   "hot": 1,
-   "r": {
-    "ru": "Экскурсионный тур",
-    "uz": "Ekskursiya turi",
-    "en": "Sightseeing tour"
-   },
-   "h": "Istanbul · Troy · Aydın · Pamukkale · Antalya",
-   "d": {
-    "ru": "12 декабря 2026 · 7 ночей / 8 дней, вылет из Ташкента",
-    "uz": "2026-yil 12-dekabr · 7 kecha / 8 kun, Toshkentdan uchish",
-    "en": "12 Dec 2026 · 7 nights / 8 days, flight from Tashkent"
-   },
-   "m": {
-    "ru": "ужины — в доплате на месте",
-    "uz": "kechki ovqatlar — joyida qo‘shimcha to‘lovda",
-    "en": "dinners — in the on-site supplement"
-   },
-   "p": {
-    "ru": "505 $ + 300 $ на месте",
-    "uz": "505 $ + joyida 300 $",
-    "en": "505 $ + 300 $ on site"
-   },
-   "pp": "pp",
-   "dep": "2026-12-12"
-  },
-  {
-   "c": "vietnam",
-   "ph": "vietnam",
-   "fb": "vietnam",
-   "hot": 1,
-   "r": {
-    "ru": "Фукуок",
-    "uz": "Fukuok",
-    "en": "Phu Quoc"
-   },
-   "h": "Wyndham Garden Grandworld Phu Quoc 4★",
-   "d": {
-    "ru": "12–20 декабря 2026 · 8 ночей, вылет из Ташкента, багаж, трансфер, страховка; цена при 2-местном размещении (за двоих — 3 200 $)",
-    "uz": "2026-yil 12–20-dekabr · 8 kecha, Toshkentdan parvoz, bagaj, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 200 $)",
-    "en": "12–20 Dec 2026 · 8 nights, flight from Tashkent, baggage, transfer, insurance; price per person in a double room (for two — 3 200 $)"
-   },
-   "m": {
-    "ru": "всё включено",
-    "uz": "hammasi ichida",
-    "en": "all inclusive"
-   },
-   "p": "1 600 $",
-   "pp": "pp",
-   "dep": "2026-12-12"
-  },
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-ash-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Rehana Royal Beach Resort 5★",
-   "d": {
-    "ru": "12–19 декабря 2026 · 7 ночей; цена при 2-местном размещении (за двоих — 1 437 $)",
-    "uz": "2026-yil 12–19-dekabr · 7 kecha; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 437 $)",
-    "en": "12–19 Dec 2026 · 7 nights; price per person in a double room (for two — 1 437 $)"
-   },
-   "m": {
-    "ru": "Ultra All Inclusive",
-    "uz": "Ultra All Inclusive",
-    "en": "Ultra All Inclusive"
-   },
-   "p": "719 $",
-   "pp": "pp",
-   "dep": "2026-12-12"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Абу-Даби + Дубай",
-    "uz": "Abu-Dabi + Dubay",
-    "en": "Abu Dhabi + Dubai"
-   },
-   "h": "Copthorne 4★ + MD Hotel 4★",
-   "d": {
-    "ru": "13 декабря · 7 ночей",
-    "uz": "13-dekabr · 7 kecha",
-    "en": "13 Dec · 7 nights"
-   },
-   "m": {
-    "ru": "питание по концепции отеля",
-    "uz": "mehmonxona tizimi bo'yicha",
-    "en": "per hotel concept"
-   },
-   "p": "от 10 400 000 сум",
-   "pp": "pp",
-   "dep": "2026-12-13"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Шарджа",
-    "uz": "Sharja",
-    "en": "Sharjah"
-   },
-   "h": "Sheraton Sharjah Beach Resort & Spa 5★",
-   "d": {
-    "ru": "Вылет 13 декабря 2026 · 5 ночей, перелёт, трансфер, страховка, 2 парка Yas Island в подарок; цена для семьи 2+2 (768 $ с человека); двое взрослых — 950 $ с человека",
-    "uz": "Uchish 2026-yil 13-dekabr · 5 kecha, parvoz, transfer, sug‘urta, Yas Island’dagi 2 ta park sovg‘a; narx 2+2 oila uchun (1 kishiga 768 $); ikki katta — 1 kishiga 950 $",
-    "en": "Departure 13 Dec 2026 · 5 nights, flight, transfer, insurance, 2 Yas Island parks as a gift; price for a family of 2+2 (768 $ per person); two adults — 950 $ per person"
-   },
-   "m": "All Inclusive",
-   "p": "3 070 $",
-   "pp": "fam",
-   "dep": "2026-12-13"
-  },
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-ash-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Sharm Bride Aqua Resort & Spa 4★",
-   "d": {
-    "ru": "Вылет 13 декабря 2026 · 7 ночей; цена при 2-местном размещении (за двоих — 1 098 $)",
-    "uz": "Uchish 2026-yil 13-dekabr · 7 kecha; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 098 $)",
-    "en": "Departure 13 Dec 2026 · 7 nights; price per person in a double room (for two — 1 098 $)"
-   },
-   "m": {
-    "ru": "Всё включено",
-    "uz": "Hammasi ichida",
-    "en": "All inclusive"
-   },
-   "p": "549 $",
-   "pp": "pp",
-   "dep": "2026-12-13"
-  },
   {
    "c": "bali",
    "ph": "bali",
@@ -717,6 +567,153 @@
    "dep": "2026-12-26"
   },
   {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Baron Resort Sharm El Sheikh 5★",
+   "d": {
+    "ru": "27 декабря 2026 – 3 января 2027 · 7 ночей, перелёт из Ташкента, багаж 23 кг, трансфер, страховка; цена при 2-местном размещении (за двоих — 3 300 $)",
+    "uz": "2026-yil 27-dekabr – 2027-yil 3-yanvar · 7 kecha, Toshkentdan parvoz, bagaj 23 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 3 300 $)",
+    "en": "27 Dec 2026 – 3 Jan 2027 · 7 nights, flight from Tashkent, 23 kg baggage, transfer, insurance; price per person in a double room (for two — 3 300 $)"
+   },
+   "m": "Premium All Inclusive",
+   "p": "1 650 $",
+   "pp": "pp",
+   "dep": "2026-12-27"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Savoy Sharm El Sheikh 5★",
+   "d": {
+    "ru": "27 декабря 2026 – 3 января 2027 · 7 ночей, перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 4 700 $)",
+    "uz": "2026-yil 27-dekabr – 2027-yil 3-yanvar · 7 kecha, Toshkentdan parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 4 700 $)",
+    "en": "27 Dec 2026 – 3 Jan 2027 · 7 nights, flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 4 700 $)"
+   },
+   "m": "S Class Ultra All Inclusive",
+   "p": "2 350 $",
+   "pp": "pp",
+   "dep": "2026-12-27"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Steigenberger Alcazar 5★",
+   "d": {
+    "ru": "27 декабря 2026 – 3 января 2027 · 7 ночей, перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 4 850 $)",
+    "uz": "2026-yil 27-dekabr – 2027-yil 3-yanvar · 7 kecha, Toshkentdan parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 4 850 $)",
+    "en": "27 Dec 2026 – 3 Jan 2027 · 7 nights, flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 4 850 $)"
+   },
+   "m": "All Inclusive+",
+   "p": "2 425 $",
+   "pp": "pp",
+   "dep": "2026-12-27"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Sunrise White Hills Resort 5★",
+   "d": {
+    "ru": "27 декабря 2026 – 3 января 2027 · 7 ночей, перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 5 400 $)",
+    "uz": "2026-yil 27-dekabr – 2027-yil 3-yanvar · 7 kecha, Toshkentdan parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 5 400 $)",
+    "en": "27 Dec 2026 – 3 Jan 2027 · 7 nights, flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 5 400 $)"
+   },
+   "m": "Premium All Inclusive",
+   "p": "2 700 $",
+   "pp": "pp",
+   "dep": "2026-12-27"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Rixos Sharm El Sheikh Adults Only 18+ 5★",
+   "d": {
+    "ru": "27 декабря 2026 – 3 января 2027 · 7 ночей, перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 5 700 $)",
+    "uz": "2026-yil 27-dekabr – 2027-yil 3-yanvar · 7 kecha, Toshkentdan parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 5 700 $)",
+    "en": "27 Dec 2026 – 3 Jan 2027 · 7 nights, flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 5 700 $)"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "2 850 $",
+   "pp": "pp",
+   "dep": "2026-12-27"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Sunrise Remal Beach Resort 5★ (Posh Club, Jacuzzi Suite Sea Front)",
+   "d": {
+    "ru": "27 декабря 2026 – 3 января 2027 · 7 ночей, перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 5 800 $)",
+    "uz": "2026-yil 27-dekabr – 2027-yil 3-yanvar · 7 kecha, Toshkentdan parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 5 800 $)",
+    "en": "27 Dec 2026 – 3 Jan 2027 · 7 nights, flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 5 800 $)"
+   },
+   "m": "Premium All Inclusive",
+   "p": "2 900 $",
+   "pp": "pp",
+   "dep": "2026-12-27"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Rixos Premium Seagate 5★",
+   "d": {
+    "ru": "27 декабря 2026 – 3 января 2027 · 7 ночей, перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 6 600 $)",
+    "uz": "2026-yil 27-dekabr – 2027-yil 3-yanvar · 7 kecha, Toshkentdan parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 6 600 $)",
+    "en": "27 Dec 2026 – 3 Jan 2027 · 7 nights, flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 6 600 $)"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "3 300 $",
+   "pp": "pp",
+   "dep": "2026-12-27"
+  },
+  {
    "c": "uae",
    "ph": "uae",
    "fb": "uae",
@@ -790,6 +787,69 @@
    "p": "1 920 $",
    "pp": "pp",
    "dep": "2026-12-29"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Sunrise Arabian Beach Resort Grand Select 5★",
+   "d": {
+    "ru": "30 декабря 2026 – 6 января 2027 · 7 ночей, перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 5 000 $)",
+    "uz": "2026-yil 30-dekabr – 2027-yil 6-yanvar · 7 kecha, Toshkentdan parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 5 000 $)",
+    "en": "30 Dec 2026 – 6 Jan 2027 · 7 nights, flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 5 000 $)"
+   },
+   "m": "All Inclusive",
+   "p": "2 500 $",
+   "pp": "pp",
+   "dep": "2026-12-30"
+  },
+  {
+   "c": "uae",
+   "ph": "rak",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Рас-эль-Хайма, Новый год",
+    "uz": "Ras al-Xayma, Yangi yil",
+    "en": "Ras Al Khaimah, New Year"
+   },
+   "h": "Rixos Bab Al Bahr 5★",
+   "d": {
+    "ru": "30 декабря 2026 – 5 января 2027 · 6 ночей, перелёт flydubai из Самарканда, багаж 20 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 4 650 $)",
+    "uz": "2026-yil 30-dekabr – 2027-yil 5-yanvar · 6 kecha, Samarqanddan flydubai parvozi, bagaj 20 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 4 650 $)",
+    "en": "30 Dec 2026 – 5 Jan 2027 · 6 nights, flydubai flight from Samarkand, 20 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 4 650 $)"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "2 325 $",
+   "pp": "pp",
+   "dep": "2026-12-30"
+  },
+  {
+   "c": "uae",
+   "ph": "rak",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Рас-эль-Хайма, Новый год",
+    "uz": "Ras al-Xayma, Yangi yil",
+    "en": "Ras Al Khaimah, New Year"
+   },
+   "h": "Rixos Al Mairid Ras Al Khaimah 5★",
+   "d": {
+    "ru": "30 декабря 2026 – 5 января 2027 · 6 ночей, перелёт flydubai из Самарканда, багаж 20 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 5 600 $)",
+    "uz": "2026-yil 30-dekabr – 2027-yil 5-yanvar · 6 kecha, Samarqanddan flydubai parvozi, bagaj 20 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 5 600 $)",
+    "en": "30 Dec 2026 – 5 Jan 2027 · 6 nights, flydubai flight from Samarkand, 20 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 5 600 $)"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "2 800 $",
+   "pp": "pp",
+   "dep": "2026-12-30"
   },
   {
    "c": "uae",
