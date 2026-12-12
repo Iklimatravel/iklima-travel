@@ -11717,6 +11717,422 @@
     "https://threecorners.com/wp-content/uploads/2023/05/Premium-Room-16-scaled.jpg",
     "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_redsea_holiday_allinclusive_resort_hotel_main-5.jpg"
    ]
+  },
+  "royal-brayka-beach-resort": {
+   "name": "Royal Brayka Beach Resort",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Марса-Алам, Египет",
+    "uz": "Marsa-Alam, Misr",
+    "en": "Marsa Alam, Egypt"
+   },
+   "addr": "Marsa Alam, Egypt",
+   "site": "https://braykaresorts.com/",
+   "match": [
+    "royal brayka beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/royal-brayka-beach-resort-1.jpg",
+    "/img/hotels/royal-brayka-beach-resort-2.jpg",
+    "/img/hotels/royal-brayka-beach-resort-3.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: песчаный берег, прозрачная вода и коралловый риф в защищенной бухте.",
+     "uz": "Plyaj: qumli qirg'oq, tiniq suv va qo'riqlanadigan qo'ltiqdagi marjon rif.",
+     "en": "Beach: sandy shores, crystal-clear waters, and a house reef in a sheltered bay."
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта составляет 43 км.",
+     "uz": "Aeroportgacha masofa 43 km.",
+     "en": "Distance to the airport is 43 km."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: международная кухня.",
+     "uz": "Ovqatlanish: xalqaro oshxona.",
+     "en": "Food: international dining."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: условия для отдыха всей семьи и гостей любого возраста.",
+     "uz": "Bolalar uchun: oilaviy dam olish va barcha yoshdagilar uchun sharoitlar.",
+     "en": "For kids: family-friendly facilities and facilities for all ages."
+    }
+   ],
+   "desc": {
+    "ru": "Royal Brayka Beach Resort расположен на первой линии в Марса-Аламе и идеально подходит для семей и пар, ищущих расслабления и ярких морских моментов. Гостей ждут песчаный пляж в защищенной бухте, живописный коралловый риф, бассейны и международная кухня. Для активного отдыха предусмотрены дайвинг-центр, спа-комплекс и сафари.",
+    "uz": "Royal Brayka Beach Resort Marsa-Alamda 1-chi liniyada joylashgan bo'lib, tinchlik va unutilmas dengiz lahzalarini qidirayotgan oilalar va juftliklar uchun mos keladi. Mehmonlarni qo'riqlanadigan qo'ltiqdagi qumli plyaj, marjon rif, basseynlar va xalqaro oshxona kutmoqda. Faol dam olish uchun dayving-markaz, spa va safari mavjud.",
+    "en": "Royal Brayka Beach Resort is located on the beachfront in Marsa Alam, perfect for families and couples seeking relaxation and seaside moments. Guests will find a sandy beach in a sheltered bay, a house reef, swimming pools, and international dining. For active leisure, there is a diving centre, spa, and safari."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Plyaj: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "📏",
+     "w": false,
+     "ru": "Береговая линия: 1-я линия",
+     "uz": "Qirg'oq chizig'i: 1-liniya",
+     "en": "Beach line: 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель",
+     "uz": "Oilaviy mehmonxona",
+     "en": "Family hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "песчаные берега",
+       "uz": "qumli qirg'oqlar",
+       "en": "sandy shores",
+       "paid": false
+      },
+      {
+       "ru": "кристально чистая вода",
+       "uz": "tiniq suvlar",
+       "en": "crystal-clear waters",
+       "paid": false
+      },
+      {
+       "ru": "домашний риф",
+       "uz": "uy marjon rifi",
+       "en": "stunning house reef",
+       "paid": false
+      },
+      {
+       "ru": "живые коралловые рифы",
+       "uz": "jonli marjon riflari",
+       "en": "vibrant coral reefs",
+       "paid": false
+      },
+      {
+       "ru": "защищенная бухта",
+       "uz": "qo'riqlanadigan qo'ltiq",
+       "en": "sheltered bay",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "международная кухня",
+       "uz": "xalqaro oshxona",
+       "en": "international dining",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For Kids"
+     },
+     "items": [
+      {
+       "ru": "условия для семейного отдыха",
+       "uz": "oilaviy sharoitlar",
+       "en": "family-friendly facilities",
+       "paid": false
+      },
+      {
+       "ru": "удобства для всех возрастов",
+       "uz": "barcha yoshdagilar uchun qulayliklar",
+       "en": "facilities for all ages",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "плавательные бассейны",
+       "uz": "suzish basseynlari",
+       "en": "swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "дайвинг-центр",
+       "uz": "dayving-markaz",
+       "en": "Diving Centre",
+       "paid": true
+      },
+      {
+       "ru": "спа и велнес-центр",
+       "uz": "spa va sog'lomlashtirish markazi",
+       "en": "Wellbeing SPA & Wellness Center",
+       "paid": true
+      },
+      {
+       "ru": "мотосафари Scorpions",
+       "uz": "Scorpions motosafari",
+       "en": "Scorpions Moto Safari",
+       "paid": true
+      },
+      {
+       "ru": "приключения Brayka",
+       "uz": "Brayka sarguzashtlari",
+       "en": "Brayka Adventure",
+       "paid": true
+      },
+      {
+       "ru": "пляжные развлечения",
+       "uz": "plyaj faoliyati",
+       "en": "beach activities",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на сад, бассейны или море",
+      "uz": "bog', basseyn yoki dengiz manzarasi",
+      "en": "gardens, pools, or sea view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-12",
+   "src": [
+    "https://braykaresorts.com/",
+    "https://braykaresorts.com/about-us",
+    "https://braykaresorts.com/experience/wellbeing-spa",
+    "https://braykaresorts.com/privacy-policy",
+    "https://cdn.braykaresorts.com/images/uploads/bryakbay.jpg",
+    "https://cdn.braykaresorts.com/images/uploads/RoyaleBryaka.jpg",
+    "https://cdn.braykaresorts.com/images/uploads/brayka-resorts-marsa-alam-1cf15.webp"
+   ]
+  },
+  "lti-akassia-beach-resort": {
+   "name": "LTI Akassia Beach Resort",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Марса-Алам, Египет",
+    "uz": "Marsa Alam, Misr",
+    "en": "Marsa Alam, Egypt"
+   },
+   "addr": "Marsa Alam, Red Sea, Egypt",
+   "site": "https://pearl-resorts.com/",
+   "match": [
+    "lti akassia beach resort"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Аквапарк",
+     "uz": "Akvapark",
+     "en": "Aqua Park"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж длиной 500 метров с коралловым рифом",
+     "uz": "500 metrli xususiy qumli plyaj va marjon rif",
+     "en": "500-metre private sandy beach with house reef"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до международного аэропорта Марса-Алам — 36 км",
+     "uz": "Marsa Alam xalqaro aeroportigacha masofa — 36 km",
+     "en": "Distance to Marsa Alam International Airport is 36 km"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рестораны и бары, включая рестораны a la carte",
+     "uz": "Restoran va barlar, jumladan a la carte restoranlar",
+     "en": "Restaurants and bars, including selected a la carte restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Работает детский клуб для отдыха с детьми",
+     "uz": "Bolalar bilan dam olish uchun bolalar klubi mavjud",
+     "en": "Kids’ club available for family stay"
+    }
+   ],
+   "desc": {
+    "ru": "LTI Akassia Beach Resort отлично подходит для семейного отдыха на берегу Красного моря в Египте. К услугам гостей 200 номеров категории deluxe, собственный песчаный пляж, аквапарк и разнообразные активности. Отель славится своим богатым коралловым рифом, полным морских обитателей, что привлекает любителей сноркелинга и дайвинга.",
+    "uz": "LTI Akassia Beach Resort Qizil dengiz sohilida oilaviy dam olish uchun juda mos keladi. Mehmonlarga 200 ta deluxe xonalar, xususiy qumli plyaj, akvapark va turli xil faoliyatlar taqdim etiladi. Mehmonxona snorkeling va dayving ixlosmandlarini o'ziga jalb qiluvchi boy marjon rifi bilan mashhur.",
+    "en": "LTI Akassia Beach Resort is well-suited for family holidays on the Red Sea coast. Guests can enjoy 200 deluxe rooms, a private sandy beach, an aqua park, and endless activities. The hotel is famed for its house reef teeming with marine life, making it a great spot for snorkellers and divers alike."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Всего номеров: 200",
+     "uz": "Jami xonalar: 200",
+     "en": "Total rooms: 200"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия, протяженность 500 метров",
+     "uz": "Plyaj: xususiy, 1-liniya, uzunligi 500 metr",
+     "en": "Beach: private, 1st line, 500 metres long"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель предназначен для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olishga mo'ljallangan",
+     "en": "Hotel is designed for families"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж (500 метров)",
+       "uz": "Xususiy qumli plyaj (500 metr)",
+       "en": "Private sandy beach (500 metres)",
+       "paid": false
+      },
+      {
+       "ru": "Местный коралловый риф с морскими обитателями",
+       "uz": "Dengiz jonivorlari bo'lgan mahalliy marjon rifi",
+       "en": "House reef with marine life",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны и бары",
+       "uz": "Restoran va barlar",
+       "en": "Restaurants & Bars",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны à la carte",
+       "uz": "A la carte restoranlari",
+       "en": "Selected à la carte restaurants",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids’ club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aqua Park",
+       "paid": false
+      },
+      {
+       "ru": "Спортивные площадки",
+       "uz": "Sport maydonchalari",
+       "en": "Sports courts",
+       "paid": false
+      },
+      {
+       "ru": "Условия для сноркелинга и дайвинга",
+       "uz": "Snorkeling va dayving uchun sharoitlar",
+       "en": "Snorkellers and divers",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "deluxe rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Всего 200 номеров deluxe",
+      "uz": "Jami 200 ta deluxe xonalar",
+      "en": "Total 200 deluxe rooms"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-12",
+   "src": [
+    "https://pearl-resorts.com/"
+   ]
   }
  },
  "skip": {
@@ -11854,6 +12270,16 @@
   "jaz dar el madina": "2026-12-12",
   "resta grand resort": "2026-12-12",
   "sunrise marina resort port ghalib": "2026-12-12",
-  "three corners equinox beach resort": "2026-12-12"
+  "three corners equinox beach resort": "2026-12-12",
+  "hilton marsa alam nubian resort": "2026-12-12",
+  "concorde moreen beach resort": "2026-12-12",
+  "novotel marsa alam beach resort": "2026-12-12",
+  "royal tulip beach resort": "2026-12-12",
+  "brayka bay resort": "2026-12-12",
+  "sentido reef oasis suakin resort": "2026-12-12",
+  "steigenberger coraya beach": "2026-12-12",
+  "marina lodge at port ghalib": "2026-12-12",
+  "casa blue resort": "2026-12-12",
+  "aurora bay resort marsa alam": "2026-12-12"
  }
 }
