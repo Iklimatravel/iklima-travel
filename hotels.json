@@ -13449,6 +13449,886 @@
     "https://www.libertyhotels.com/oteller/liberty-lara/libby-berty-kids-club/",
     "https://www.libertyhotels.com/oteller/liberty-lara/spa-wellbeing/"
    ]
+  },
+  "saturn-palace-resort": {
+   "name": "Saturn Palace Resort",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Турция",
+    "uz": "Antaliya, Turkiya",
+    "en": "Antalya, Turkey"
+   },
+   "addr": "Antalya / Turkey",
+   "site": "https://www.saturnpalace.com.tr/www/index.php",
+   "match": [
+    "saturn palace resort"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "5 звезд",
+     "uz": "5 yulduzli",
+     "en": "5 Stars"
+    },
+    {
+     "ru": "Для семей и пар",
+     "uz": "Oila va juftliklar uchun",
+     "en": "For Families and Couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Питание: главный ресторан, турецкий, итальянский, османский, рыбный рестораны и Sea Food A La Carte",
+     "uz": "Ovqatlanish: asosiy restoran, turk, italyan, usmonli, baliq restoranlari va Sea Food A La Carte",
+     "en": "Food: main restaurant, Turkish, Italian, Ottoman, fish restaurants and Sea Food A La Carte"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб и водные горки",
+     "uz": "Bolalar uchun: bolalar klubi va suv slaydlari",
+     "en": "For kids: kids club and water slides"
+    },
+    {
+     "i": "🛝",
+     "ru": "Развлечения: лунапарк, спа, турецкая баня, анимация и дискотека",
+     "uz": "Ko'ngilochar: lunapark, spa, turk hammomi, animatsiya va diskoteka",
+     "en": "Entertainment: fun fair, spa, Turkish bath, animation and disco"
+    },
+    {
+     "i": "📶",
+     "ru": "Связь: бесплатный Wi-Fi",
+     "uz": "Aloqa: bepul Wi-Fi",
+     "en": "Connectivity: free Wi-Fi"
+    }
+   ],
+   "desc": {
+    "ru": "Saturn Palace Resort 5* в Анталье отлично подходит для семейного отдыха и пар. К услугам гостей водные горки, лунапарк, разнообразные рестораны и спа-центр. Бесплатный Wi-Fi доступен на территории. Отель предлагает множество спортивных и развлекательных мероприятий для всех возрастов.",
+    "uz": "Antaliyadagi Saturn Palace Resort 5* oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonlar ixtiyorida suv slaydlari, lunapark, turli xil restoranlar va spa markazi mavjud. Hududda bepul Wi-Fi ishlaydi. Mehmonxona barcha yoshdagilar uchun ko'plab sport va ko'ngilochar tadbirlarni taklif etadi.",
+    "en": "Saturn Palace Resort 5* in Antalya is great for family vacations and couples. Guests can enjoy water slides, a fun fair, various restaurants, and a spa center. Free Wi-Fi is available on site. The hotel offers many sports and entertainment activities for all ages."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Wi-Fi: Бесплатно",
+     "uz": "Wi-Fi: Bepul",
+     "en": "Wi-Fi: Free"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Главный ресторан",
+       "uz": "Asosiy restoran",
+       "en": "The main restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Sea Food A La Carte",
+       "uz": "Sea Food A La Carte restorani",
+       "en": "Sea Food A La Carte Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Итальянский ресторан A La Carte",
+       "uz": "Italyan A La Carte restorani",
+       "en": "Italian A La Carte Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Турецкий ресторан A La Carte",
+       "uz": "Turk A La Carte restorani",
+       "en": "Turkish A’La Carte Restaurants",
+       "paid": true
+      },
+      {
+       "ru": "Османский ресторан A La Carte",
+       "uz": "Usmonli A La Carte restorani",
+       "en": "Ottoman A'la Carte restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Рыбный ресторан A La Carte",
+       "uz": "Baliq A La Carte restorani",
+       "en": "Fish A’La Carte Restaurant",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Водные горки",
+       "uz": "Suv slaydlari",
+       "en": "Water Slides",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая баня",
+       "uz": "Turk hammomi",
+       "en": "Turkish Bath",
+       "paid": false
+      },
+      {
+       "ru": "Сауна",
+       "uz": " Sauna",
+       "en": "Sauna",
+       "paid": false
+      },
+      {
+       "ru": "Лунапарк (автомобили, поезд, самолеты, пиратский корабль, колесо обозрения)",
+       "uz": "Lunapark (poyga mashinalari, poezd, samolyotlar, qaroqchilar kemasi, shaytan charxpalak)",
+       "en": "Fun Fair (stock-car racing, train, returning planes, pirate ship, ferris wheel)",
+       "paid": false
+      },
+      {
+       "ru": "Анимация (дневные и вечерние шоу)",
+       "uz": "Animatsiya (kunduzgi va kechki shoular)",
+       "en": "Animation (daily activities, nightly shows)",
+       "paid": false
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта (моторизованные и немоторизованные)",
+       "uz": "Suv sporti turlari (motorli va motorsiz)",
+       "en": "Water Sports (motorized and non-motorized)",
+       "paid": true
+      },
+      {
+       "ru": "Настольный теннис",
+       "uz": "Stol tennisi",
+       "en": "Table tennis",
+       "paid": false
+      },
+      {
+       "ru": "Теннис",
+       "uz": "Tennis",
+       "en": "Tennis",
+       "paid": false
+      },
+      {
+       "ru": "Баскетбол",
+       "uz": "Basketbol",
+       "en": "Basketball",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный волейбол",
+       "uz": "Plyaj voleyboli",
+       "en": "Beach volleyball",
+       "paid": false
+      },
+      {
+       "ru": "Аэробика",
+       "uz": "Aerobika",
+       "en": "Aerobics",
+       "paid": false
+      },
+      {
+       "ru": "Дартс",
+       "uz": " Darts",
+       "en": "Darts",
+       "paid": false
+      },
+      {
+       "ru": "Водное поло",
+       "uz": "Suv polosi",
+       "en": "Water polo",
+       "paid": false
+      },
+      {
+       "ru": "Водная гимнастика",
+       "uz": "Suv gimnastikasi",
+       "en": "Water gymnastics",
+       "paid": false
+      },
+      {
+       "ru": "Игры в бассейне",
+       "uz": "Hovuz o'yinlari",
+       "en": "Pool games",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-зал / Фитнес-центр",
+       "uz": "Fitness zali / Fitness markazi",
+       "en": "Fitness room / Fitness Center",
+       "paid": false
+      },
+      {
+       "ru": "Спортивные турниры",
+       "uz": "Sport turnirlari",
+       "en": "Sports Tournaments",
+       "paid": false
+      },
+      {
+       "ru": "Тематические шоу",
+       "uz": "Tematik shoular",
+       "en": "Themed Shows",
+       "paid": false
+      },
+      {
+       "ru": "Дискотека / Ночной клуб",
+       "uz": "Diskoteka / Oqshom klubi",
+       "en": "Disco-Night Club",
+       "paid": false
+      },
+      {
+       "ru": "Игровая комната",
+       "uz": "O'yin xonasi",
+       "en": "Game room",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет Wi-Fi",
+       "uz": "Simsiz internet Wi-Fi",
+       "en": "Free Wifi",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-12",
+   "src": [
+    "https://www.saturnpalace.com.tr/www/index.php"
+   ]
+  },
+  "rixos-premium-belek": {
+   "name": "Rixos Premium Belek",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Белек, Турция",
+    "uz": "Belek, Turkiya",
+    "en": "Belek, Turkey"
+   },
+   "addr": "",
+   "site": "https://www.rixos.com/hotel-resort/rixos-premium-belek-land-legends-access",
+   "match": [
+    "rixos premium belek"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "40 км от международного аэропорта Анталии",
+     "uz": "Antaliya xalqaro aeroportigacha 40 km",
+     "en": "40 km from Antalya International Airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Изысканные блюда от талантливых шеф-поваров",
+     "uz": "Talantli bosh oshpazlardan lazzatli taomlar",
+     "en": "Gourmet delicacies by talented chefs"
+    },
+    {
+     "i": "🚗",
+     "ru": "50 км до центра Анталии, 5 км до Белека",
+     "uz": "Antaliya markazigacha 50 km, Belek markazigacha 5 km",
+     "en": "50 km to Antalya city center, 5 km to Belek town center"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Rixos Premium Belek отлично подходит для вас и ваших близких. Гостей ждут огромные песчаные пляжи и собственный пляж. На территории можно насладиться спортивной культурой, превращающей движение в мотивацию, и яркими развлечениями.",
+    "uz": "Rixos Premium Belek mehmonxonasi siz va yaqinlaringiz uchun juda mos keladi. Mehmonlarni ulkan qumli plyajlar va xususiy plyaj kutmoqda. Hududda harakatni motivatsiyaga aylantiradigan sport madaniyati va yorqin ko'ngilochar dasturlardan bahramand bo'lish mumkin.",
+    "en": "Rixos Premium Belek hotel is great for you and your loved ones. Guests are awaited by immense sandy beaches and a private beach. On-site, you can enjoy a sports culture that turns movement into motivation and sparkling entertainment."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "У отеля собственный пляж",
+     "uz": "Mehmonxonaning xususiy plyaji bor",
+     "en": "The hotel has a private beach"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж",
+       "uz": "Xususiy plyaj",
+       "en": "Private beach",
+       "paid": false
+      },
+      {
+       "ru": "Песчаные пляжи Белека",
+       "uz": "Belekning qumli plyajlari",
+       "en": "Belek's immense sandy beaches",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Изысканные деликатесы",
+       "uz": "Nozik taomlar",
+       "en": "Gourmet delicacies",
+       "paid": false
+      },
+      {
+       "ru": "Блюда от талантливых шеф-поваров",
+       "uz": "Talantli bosh oshpazlardan taomlar",
+       "en": "Talented chefs",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Яркие развлечения",
+       "uz": "Yorqin ko'ngilochar tadbirlar",
+       "en": "Sparkling entertainment",
+       "paid": false
+      },
+      {
+       "ru": "Игровой обучающий опыт",
+       "uz": "O'yin shaklidagi o'quv tajribasi",
+       "en": "Playful learning experiences",
+       "paid": false
+      },
+      {
+       "ru": "Спортивная культура",
+       "uz": "Sport madaniyati",
+       "en": "Sports culture that turns movement into motivation",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-12",
+   "src": [
+    "https://www.rixos.com/hotel-resort/rixos-premium-belek-land-legends-access"
+   ]
+  },
+  "calista-luxury-resort": {
+   "name": "Calista Luxury Resort",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Белек, Турция",
+    "uz": "Antaliya, Belek, Turkiya",
+    "en": "Antalya, Belek, Turkey"
+   },
+   "addr": "Antalya Belek, Türkiye",
+   "site": "https://www.calista.com.tr/",
+   "match": [
+    "calista luxury resort"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж на первой береговой линии с пирсом и детской зоной",
+     "uz": "Birinchi qirg'oq chizig'ida joylashgan xususiy plyaj, pirs va bolalar zonasi mavjud",
+     "en": "Private beach on the first coastline with a pier and children's area"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе «Ultra All Inclusive» в главном и ресторанах A'la Carte",
+     "uz": "Asosiy restoran va A'la Carte restoranlarda «Ultra All Inclusive» ovqatlanish tizimi",
+     "en": "Ultra All Inclusive dining in the main and A'la Carte restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Cally, мини-тренд и услуги для детей разных возрастов",
+     "uz": "Cally bolalar klubi, mini-poyezd va turli yoshdagi bolalar uchun xizmatlar",
+     "en": "Cally Kids Club, mini-train, and services for children of different ages"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны, аквапарк и варианты с подогревом",
+     "uz": "Hovuzlar, akvapark va isitish imkoniyatiga ega variantlar",
+     "en": "Pools, aquapark, and heated options available"
+    }
+   ],
+   "desc": {
+    "ru": "Calista Luxury Resort расположен на просторной территории в 120 000 кв.м в Белеке и идеально подходит для семей и пар. К услугам гостей собственный пляж, аквапарк, разнообразные рестораны и развитая инфраструктура для отдыха с детьми. Обратите внимание, что подогрев некоторых бассейнов и посещение ряда спортивных зон или услуг оплачиваются дополнительно.",
+    "uz": "Calista Luxury Resort Beleklardagi 120 000 kv.m keng hududda joylashgan bo'lib, oilalar va juftliklar uchun juda mos keladi. Mehmonlar uchun xususiy plyaj, akvapark, turli xil restoranlar va bolalar bilan dam olish uchun infratuzilma mavjud. Ba'zi hovuzlarni isitish va ayrim sport zonalari yoki xizmatlar qo'shimcha haq to'lanishini unutmang.",
+    "en": "Calista Luxury Resort is located on a spacious 120,000 sq.m area in Belek and is ideal for families and couples. Guests can enjoy a private beach, aquapark, various restaurants, and developed infrastructure for holidays with children. Please note that heating for certain pools and some sports areas or services are subject to an extra charge."
+   },
+   "facts": [
+    {
+     "i": "📐",
+     "ru": "Площадь территории: 120 000 кв.м",
+     "uz": "Hududi maydoni: 120 000 kv.m",
+     "en": "Area size: 120,000 sq.m"
+    }
+   ],
+   "notes": [
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Бесплатный VIP-трансфер из аэропорта и обратно предоставляется при проживании от 5 ночей.",
+     "uz": "Aeroportdan ikki tomonlama VIP transfer 5 kecha va undan ortiq qolishlarda bepul taqdim etiladi.",
+     "en": "VIP airport transfer is free for stays of 5 nights and more."
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": true,
+     "ru": "Подогрев бассейнов доступен в некоторых номерах/виллах (Villa Leo, Single Villa, Twin Villa, Family Deluxe Swim Up) за дополнительную плату.",
+     "uz": "Hovuzlarni isitish ba'zi xona va villalarda qo'shimcha haq evaziga ta'minlanadi.",
+     "en": "Pool heating is available in certain rooms/villas for an extra charge."
+    },
+    {
+     "i": "🍹",
+     "w": true,
+     "ru": "Премиум местные и импортные напитки входят в ультра все включено частично, за остальные позиции требуется доплата.",
+     "uz": "Premium mahalliy va import ichimliklar qo'shimcha haq talab qilishi mumkin.",
+     "en": "Premium local and imported drinks may require an extra charge."
+    },
+    {
+     "i": "⏰",
+     "w": false,
+     "ru": "Время заезда в отель — с 15:00.",
+     "uz": "Mehmonxonaga kirish vaqti soat 15:00 dan boshlanadi.",
+     "en": "Check-in time is from 15:00."
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен на всей территории отеля.",
+     "uz": "Otel hududida bepul Wi-Fi internet mavjud.",
+     "en": "Free Wi-Fi is available throughout the hotel."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж на первой линии",
+       "uz": "Birinchi liniyadagi plyaj",
+       "en": "Beach on the first line",
+       "paid": false
+      },
+      {
+       "ru": "Гольф-детский пляж",
+       "uz": "Soyali bolalar plyaji",
+       "en": "Shaded children's beach",
+       "paid": false
+      },
+      {
+       "ru": "VIP пляжный павильон с едой и напитками",
+       "uz": "Ovqat va ichimliklar xizmati ko'rsatiladigan VIP plyaj pavilyoni",
+       "en": "VIP beach pavilion with food and beverage service",
+       "paid": true
+      },
+      {
+       "ru": "Использование пирса",
+       "uz": "Pirsondan foydalanish",
+       "en": "Use of the pier",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ultra Все включено",
+       "uz": "Ultra All Inclusive",
+       "en": "Ultra All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Главный Ресторан",
+       "uz": "Asosiy Restoran",
+       "en": "Main Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Elegance Ресторан",
+       "uz": "Elegance Restoran",
+       "en": "Elegance Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны A'la Carte (Timo, Sakura, Garden, Savor, The Grill)",
+       "uz": "A'la Carte restoranlari (Timo, Sakura, Garden, Savor, The Grill)",
+       "en": "A'la Carte Restaurants (Timo, Sakura, Garden, Savor, The Grill)",
+       "paid": false
+      },
+      {
+       "ru": "Бары и кафе (White Bar, Jazz Bar, Black Bar, Cafe Calista)",
+       "uz": " Bar va kafelar (White Bar, Jazz Bar, Black Bar, Cafe Calista)",
+       "en": "Bars and cafes (White Bar, Jazz Bar, Black Bar, Cafe Calista)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Cally",
+       "uz": "Cally bolalar klubi",
+       "en": "Cally Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Услуги для разных возрастных групп",
+       "uz": "Turli yosh guruhlari uchun maxsus xizmatlar",
+       "en": "Services for different age groups",
+       "paid": false
+      },
+      {
+       "ru": "Мини-поезд",
+       "uz": "Mini poyezd",
+       "en": "Mini-train",
+       "paid": false
+      },
+      {
+       "ru": "Специальные детские меню",
+       "uz": "Maxsus bolalar menyulari",
+       "en": "Special children's menus",
+       "paid": false
+      },
+      {
+       "ru": "Услуги няни",
+       "uz": "Emizish va bolalar parvarishi xizmati",
+       "en": "Babysitting service",
+       "paid": true
+      },
+      {
+       "ru": "Детская кроватка и принадлежности",
+       "uz": "Bebek karavoti va bolalar ehtiyojlari uchun jihozlar",
+       "en": "Baby cot and equipment for baby needs",
+       "paid": false
+      },
+      {
+       "ru": "Аренда колясок под депозит",
+       "uz": "Depozit evaziga stroller va bolalar parvarishi jihozlari",
+       "en": "Strollers and baby care equipment against deposit",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны и аквапарк",
+       "uz": "Hovuzlar va akvapark",
+       "en": "Pools and aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Подогрев бассейна (Villa Leo, Single Villa)",
+       "uz": "Villa Leo va Single Villa maxsus isitiladigan hovuzlari",
+       "en": "Heated pools in Villa Leo and Single Villa",
+       "paid": false
+      },
+      {
+       "ru": "Подогрев бассейна Family Deluxe Swim Up",
+       "uz": "Family Deluxe Swim Up umumiy hovuzini isitish",
+       "en": "Heating of Family Deluxe Swim Up shared pool",
+       "paid": true
+      },
+      {
+       "ru": "SPA-центр Callos SPA",
+       "uz": "Callos SPA markazi",
+       "en": "Callos SPA center",
+       "paid": false
+      },
+      {
+       "ru": "Массажи, уход и салон красоты в SPA",
+       "uz": "Massajlar, muolajalar, turk hammomi, sauna, go'zallik saloni",
+       "en": "Massages, treatments, Turkish bath, sauna, beauty salon",
+       "paid": true
+      },
+      {
+       "ru": "Спортивная академия и теннис",
+       "uz": "Sport akademiyasi va tennis",
+       "en": "Sports academy and tennis",
+       "paid": false
+      },
+      {
+       "ru": "Уроки тенниса и падел-тенниса, аренда ракеток",
+       "uz": "Tennis va padel darslari, professional raketka ijarasi va kort yoritilishi",
+       "en": "Tennis and padel lessons, professional racket rental and court lighting",
+       "paid": true
+      },
+      {
+       "ru": "Боулинг и водные виды спорта",
+       "uz": "Bouling va suv sporti turlari",
+       "en": "Bowling and water sports",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi интернет на территории отеля",
+       "uz": "Otel hududida Wi-Fi internet",
+       "en": "Wi-Fi internet throughout the hotel",
+       "paid": false
+      },
+      {
+       "ru": "VIP аэропорт трансфер (при проживании от 5 ночей)",
+       "uz": "VIP aeroport transferlari (5 kecha va undan ortiq qolishlarda bepul)",
+       "en": "VIP airport transfers (free for stays of 5 nights and more)",
+       "paid": false
+      },
+      {
+       "ru": "Услуги дворецкого (Butler)",
+       "uz": "Butler xizmati",
+       "en": "Butler service",
+       "paid": false
+      },
+      {
+       "ru": "Уборка номера и ежедневный мини-бар",
+       "uz": "Xona tozalash va kunlik minibar to'ldirish",
+       "en": "Room cleaning and daily minibar filling",
+       "paid": false
+      },
+      {
+       "ru": "Прачечная и химчистка",
+       "uz": "Kiyim yuvish, quruq tozalash va dazmollash xizmatlari",
+       "en": "Laundry, dry cleaning, and ironing services",
+       "paid": true
+      },
+      {
+       "ru": "Медицинские услуги и доктор",
+       "uz": "Tibbiy xizmatlar va shifokor",
+       "en": "Medical services and doctor",
+       "paid": true
+      },
+      {
+       "ru": "Аренда павильона на пляже",
+       "uz": "Pavilion ijarasi",
+       "en": "Pavilion rental",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standart Bahçe Manzaralı",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarali",
+      "en": "Garden view"
+     }
+    },
+    {
+     "n": "Superior Bahçe Manzaralı",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarali",
+      "en": "Garden view"
+     }
+    },
+    {
+     "n": "Superior Bahçe Erişimli",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "С выходом в сад",
+      "uz": "Bog'ga kirish imkoniyati bilan",
+      "en": "Garden access"
+     }
+    },
+    {
+     "n": "Superior Kısmi Deniz Manzaralı",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Частичный вид на море",
+      "uz": "Qisman dengiz manzarali",
+      "en": "Partial sea view"
+     }
+    },
+    {
+     "n": "Junior Suit",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс",
+      "uz": "Lyuks",
+      "en": "Suite"
+     }
+    },
+    {
+     "n": "Superior Bağlantılı Aile Odası",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный номер",
+      "uz": "Oila xonasi",
+      "en": "Family room"
+     }
+    },
+    {
+     "n": "Dubleks Suit",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Двухуровневый люкс",
+      "uz": "Ikki qavatli lyuks",
+      "en": "Duplex suite"
+     }
+    },
+    {
+     "n": "Corner Suit",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Угловой люкс",
+      "uz": "Burchak lyuks",
+      "en": "Corner suite"
+     }
+    },
+    {
+     "n": "Family Deluxe",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный люкс",
+      "uz": "Oila deluks",
+      "en": "Family deluxe"
+     }
+    },
+    {
+     "n": "Swim Up",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "С выходом к бассейну",
+      "uz": "Hovuzga chiqish imkoniyati bilan",
+      "en": "Swim up"
+     }
+    },
+    {
+     "n": "Başkanlık Suiti",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Президентский люкс",
+      "uz": "Prezident lyuksi",
+      "en": "Presidential suite"
+     }
+    },
+    {
+     "n": "Kral Dairesi",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Королевские апартаменты",
+      "uz": "Qirollik xonasi",
+      "en": "King suite"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-12",
+   "src": [
+    "https://www.calista.com.tr/",
+    "https://www.calista.com.tr/tr/villalar",
+    "https://www.calista.com.tr/tr/spa",
+    "https://www.calista.com.tr/tr/villalar/villa-leo",
+    "https://www.calista.com.tr/tr/odalar/family-deluxe-swim-up",
+    "https://www.calista.com.tr/tr/villalar/twin-villa"
+   ]
   }
  },
  "skip": {
@@ -13617,6 +14497,15 @@
   "miracle resort hotel": "2026-12-12",
   "melas lara hotel": "2026-12-12",
   "baia lara hotel": "2026-12-12",
-  "concorde de luxe resort": "2026-12-12"
+  "concorde de luxe resort": "2026-12-12",
+  "fame residence lara & spa": "2026-12-12",
+  "grand park lara": "2026-12-12",
+  "ramada resort lara": "2026-12-12",
+  "sealight family club lara": "2026-12-12",
+  "trendy lara": "2026-12-12",
+  "titanic deluxe belek": "2026-12-12",
+  "regnum carya": "2026-12-12",
+  "land of legends kingdom hotel": "2026-12-12",
+  "maxx royal belek golf resort": "2026-12-12"
  }
 }

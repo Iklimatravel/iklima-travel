@@ -641,11 +641,6 @@
    "resort": "Анталья (Лара и Кунду)"
   },
   {
-   "raw": "Saturn Palace Resort",
-   "c": "turkey",
-   "resort": "Анталья (Лара и Кунду)"
-  },
-  {
    "raw": "Grand Park Lara",
    "c": "turkey",
    "resort": "Анталья (Лара и Кунду)"
@@ -664,6 +659,121 @@
    "raw": "Trendy Lara",
    "c": "turkey",
    "resort": "Анталья (Лара и Кунду)"
+  },
+  {
+   "raw": "Titanic Deluxe Belek",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Regnum Carya",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Maxx Royal Belek Golf Resort",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Land of Legends Kingdom Hotel",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Cornelia Diamond Golf Resort & Spa",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Cornelia De Luxe Resort",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Gloria Golf Resort",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Gloria Serenity Resort",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Gloria Verde Resort",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Papillon Belvil",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Papillon Zeugma Relax Luxury",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Papillon Ayscha",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Bellis Deluxe Hotel",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Spice Hotel & Spa",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Xanadu Resort Hotel",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Kempinski Hotel The Dome",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Sueno Hotels Deluxe Belek",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Sueno Hotels Golf Belek",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Voyage Belek Golf & Spa",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Selectum Luxury Resort Belek",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "IC Hotels Santai Family Resort",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Ela Excellence Resort Belek",
+   "c": "turkey",
+   "resort": "Белек"
+  },
+  {
+   "raw": "Pine Beach Belek",
+   "c": "turkey",
+   "resort": "Белек"
   }
  ],
  "resorts_done": [
@@ -673,6 +783,7 @@
   "egypt|Сома-Бей и Сахл-Хашиш",
   "egypt|Эль-Гуна",
   "egypt|Марса-Алам",
-  "turkey|Анталья (Лара и Кунду)"
+  "turkey|Анталья (Лара и Кунду)",
+  "turkey|Белек"
  ]
 }
