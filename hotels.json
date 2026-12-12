@@ -10924,6 +10924,799 @@
     "https://cms.elgouna.com/api/media/file/Fanadir_Hotel___El_Gouna___Pool_02.webp",
     "https://www.elgouna.com/api/proxy-image?url=https%3A%2F%2Fcms.elgouna.com%2Fapi%2Fmedia%2Ffile%2FFanadir_Hotel_El_Gouna_Pool_Deck_4x3.webp&amp;w=3840&amp;q=75"
    ]
+  },
+  "the-three-corners-sea-beach-resort": {
+   "name": "The Three Corners Sea Beach Resort",
+   "stars": 4,
+   "c": "egypt",
+   "city": {
+    "ru": "Марса-Алам, Красное море, Египет",
+    "uz": "Marsa Alam, Qizil dengiz, Misr",
+    "en": "Marsa Alam, Red Sea, Egypt"
+   },
+   "addr": "Marsa Alam, Red Sea, Egypt",
+   "site": "https://threecorners.com",
+   "match": [
+    "the three corners sea beach resort",
+    "three corners sea beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/the-three-corners-sea-beach-resort-1.jpg",
+    "/img/hotels/the-three-corners-sea-beach-resort-2.jpg",
+    "/img/hotels/the-three-corners-sea-beach-resort-3.jpg",
+    "/img/hotels/the-three-corners-sea-beach-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-liniya",
+     "en": "1st beach line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Аквапарк",
+     "uz": "Akvapark",
+     "en": "Water park"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж на первой линии, вход в море с пирса и напрямую к открытому морю",
+     "uz": "1-liniyada xususiy plyaj, dengizga pirs va ochiq dengiz orqali kiriladi",
+     "en": "Private beachfront, direct access to open sea and via jetty"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе все включено, главный ресторан и бары",
+     "uz": "Hammasi kiritilgan ovqatlanish, asosiy restoran va barlar",
+     "en": "All-inclusive dining, main restaurant and bars"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Идеально для семей с детьми и пар, есть детский клуб и аквапарк",
+     "uz": "Bolali oilalar va juftliklar uchun ideal, bolalar klubi va akvapark mavjud",
+     "en": "Ideal for families and couples, with kids club and water park"
+    }
+   ],
+   "desc": {
+    "ru": "Курортный отель The Three Corners Sea Beach Resort расположен на первой линии в Марса-Аламе и отлично подходит для семей и пар. К услугам гостей собственный пляж, аквапарк, рестораны и разнообразная анимационная программа. Обратите внимание, что вход в море осуществляется напрямую к открытому морю и с пирса.",
+    "uz": "The Three Corners Sea Beach Resort kurort mehmonxonasi Marsa Alamda 1-liniyada joylashgan bo'lib, oilalar va juftliklar uchun juda mos keladi. Mehmonlar uchun xususiy plyaj, akvapark, restoranlar va xilma-xil ko'ngilochar dasturlar mavjud. Dengizga kirish to'g'ridan-to'g'ri ochiq dengizga va pirs orqali amalga oshirilishini unutmang.",
+    "en": "The Three Corners Sea Beach Resort is located on the beachfront in Marsa Alam, perfect for families and couples. Guests can enjoy a private beach, water park, restaurants, and various animation programs. Please note that sea entry is direct to the open sea and via a jetty."
+   },
+   "facts": [
+    {
+     "ru": "Всего 372 номера",
+     "uz": "Jami 372 ta xona",
+     "en": "Total 372 rooms"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж собственный на 1-й береговой линии, вход в море с пирса и напрямую к открытому морю",
+     "uz": "Plyaj 1-liniyada xususiy, dengizga pirs va ochiq dengiz orqali kiriladi",
+     "en": "Private beach on 1st line, direct access to open sea and via jetty"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy hordiq uchun juda mos keladi",
+     "en": "The hotel is great for family vacations"
+    },
+    {
+     "i": "🛝",
+     "w": false,
+     "ru": "На территории работает аквапарк с аттракционами на мелководье",
+     "uz": "Hududda sayoz suvdagi attraksionlari bor akvapark ishlaydi",
+     "en": "Water park with attractions in shallow water is available"
+    },
+    {
+     "i": "🧸",
+     "w": false,
+     "ru": "Для детей открыт детский клуб Trixie",
+     "uz": "Bolalar uchun Trixie bolalar klubi ochiq",
+     "en": "Trixie Kids Club is open for children"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен во всех номерах и на общественных зонах",
+     "uz": "Barcha xonalarda va jamoat joylarida bepul Wi-Fi mavjud",
+     "en": "Complimentary Wi-Fi available in all rooms and public areas"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Большой собственный пляж на первой линии",
+       "uz": "1-liniyada katta xususiy plyaj",
+       "en": "Large beach front"
+      },
+      {
+       "ru": "Недалеко от пляжа Blue Lagoon",
+       "uz": "Blue Lagoon plyajiga yaqin masofada",
+       "en": "Located within a leisurely stroll of the Blue Lagoon Beach"
+      },
+      {
+       "ru": "Шезлонги, зонты и полотенца на пляже",
+       "uz": "Plyajda shezlonglar, soyabonlar va sochiqlar",
+       "en": "Sunbeds, parasols and towels available at the beach"
+      },
+      {
+       "ru": "Пирс для доступа к плаванию и снорклингу",
+       "uz": "Suzish va snorkeling uchun pirs",
+       "en": "Jetty for swimming and snorkeling"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Система все включено",
+       "uz": "Hammasi kiritilgan tizimi",
+       "en": "All-inclusive"
+      },
+      {
+       "ru": "Главный ресторан-буфет с ежедневными тематическими ужинами",
+       "uz": "Har kuni o'zgarib turadigan mavzuli kechki ovqatlar bilan asosiy bufet-restoran",
+       "en": "Main buffet restaurant with daily changing themed dinners"
+      },
+      {
+       "ru": "Рестораны и бары",
+       "uz": "Restoran va barlar",
+       "en": "Restaurants and bars"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Trixie с многоязычной анимацией",
+       "uz": "Ko'p tilli animatsiya jamoasiga ega Trixie bolalar klubi",
+       "en": "Trixie Kids Club with multi-lingual animation team"
+      },
+      {
+       "ru": "Аквапарк с аттракционами на мелководье",
+       "uz": "Bolalar uchun xavfsiz sayoz suvdagi attraksionlari bor akvapark",
+       "en": "Water park with attractions in shallow water for children"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Аквапарк для взрослых и детей",
+       "uz": "Kattalar va bolalar uchun akvapark",
+       "en": "Water park for adults and children"
+      },
+      {
+       "ru": "Бассейн",
+       "uz": "Hovuz",
+       "en": "Pool"
+      },
+      {
+       "ru": "Анимационная программа и спорт (дартс, волейбол, водное поло и др.)",
+       "uz": "Animatsiya dasturi va sport turlari (darts, voleybol va boshqalar)",
+       "en": "Animation team and sports (darts, volleyball, water polo and more)"
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajor zali",
+       "en": "Gym"
+      },
+      {
+       "ru": "Дайвинг-центр",
+       "uz": "Dayving markazi",
+       "en": "Diving center"
+      },
+      {
+       "ru": "SPA-центр (процедуры, массаж, джакузи, сауна)",
+       "uz": "SPA markazi (muolajalar, massaj, jakuzi, sauna)",
+       "en": "SPA (treatments, massage, Jacuzzi, sauna)"
+      },
+      {
+       "ru": "Дайвинг",
+       "uz": "Dayving",
+       "paid": true,
+       "en": "Diving"
+      },
+      {
+       "ru": "Катание на верблюдах",
+       "uz": "Tuyada sayr qilish",
+       "paid": true,
+       "en": "Camel riding"
+      },
+      {
+       "ru": "SPA-процедуры и массаж",
+       "uz": "SPA muolajalari va massaj",
+       "paid": true,
+       "en": "SPA treatments and massage"
+      },
+      {
+       "ru": "Fish spa",
+       "uz": "Fish spa",
+       "paid": true,
+       "en": "Fish spa"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi в номерах и на территории",
+       "uz": "Xonalarda va hududda bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi in rooms and public areas"
+      },
+      {
+       "ru": "Трансфер из аэропорта",
+       "uz": "Aeroport transferi",
+       "en": "Airport transfer"
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Comfort Double room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Deluxe Room with Private pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Superior Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Comfort Triple room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Comfort Connecting room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Comfort Family room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Comfort Grand room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Comfort Double Accessible room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Comfort Family Plus room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Comfort Honeymoon room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    },
+    {
+     "n": "Honeymoon Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вид на море или сад, с балконом",
+      "uz": "dengiz yoki bog' manzarasi, balkonli",
+      "en": "sea or garden view, with balcony"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "балкон, вид на море или сад",
+    "uz": "balkon, dengiz yoki bog' manzarasi",
+    "en": "balcony, sea or garden view"
+   },
+   "auto": "2026-12-12",
+   "src": [
+    "https://threecorners.com",
+    "https://threecorners.com/faq",
+    "https://threecorners.com/red-sea/sunny-beach-resort/",
+    "https://threecorners.com/red-sea/fayrouz-plaza-beach-resort/",
+    "https://threecorners.com/red-sea/sea-beach-resort/",
+    "https://threecorners.com/red-sea/equinox-beach-resort/",
+    "https://threecorners.com/wp-content/uploads/2023/01/Ocean-View-Prestige-Jetty-2-scaled.jpg",
+    "https://threecorners.com/wp-content/uploads/2023/01/TTCOV-for-web_-Terraces-4-1.jpg",
+    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_redsea_holiday_allinclusive_resort_hotel_main-2.jpg",
+    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_redsea_holiday_allinclusive_resort_hotel_main-5.jpg"
+   ]
+  },
+  "the-three-corners-fayrouz-plaza-beach-resort": {
+   "name": "The Three Corners Fayrouz Plaza Beach Resort",
+   "stars": 4,
+   "c": "egypt",
+   "city": {
+    "ru": "Марса-Алам, Египет",
+    "uz": "Marsa Alam, Misr",
+    "en": "Marsa Alam, Egypt"
+   },
+   "addr": "Port Ghalib, Marsa Alam, Red Sea, Egypt",
+   "site": "https://threecorners.com",
+   "match": [
+    "the three corners fayrouz plaza beach resort",
+    "three corners fayrouz plaza beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/the-three-corners-fayrouz-plaza-beach-resort-1.jpg",
+    "/img/hotels/the-three-corners-fayrouz-plaza-beach-resort-2.jpg",
+    "/img/hotels/the-three-corners-fayrouz-plaza-beach-resort-3.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж длиной 800 метров с бесплатными лежаками, зонтиками и полотенцами.",
+     "uz": "800 metr uzunlikdagi xususiy plyaj, bepul shezlonglar, soyabonlar va sochiqlar mavjud.",
+     "en": "800-meter long private beach with free sunbeds, sun shades and towels."
+    },
+    {
+     "i": "🌊",
+     "ru": "Прямой доступ к морю и коралловому рифу, а также пирс длиной до 368 метров.",
+     "uz": "Dengizga va marjon rifiga to'g'ridan-to'g'ri kirish, shuningdek, uzunligi 368 metrgacha bo'lgan pirs.",
+     "en": "Direct access to the sea and coral reef, as well as a pier up to 368 meters long."
+    },
+    {
+     "i": "✈️",
+     "ru": "Отель расположен всего в 5 км от аэропорта Марса-Алам.",
+     "uz": "Mehmonxona Marsa Alam aeroportidan atigi 5 km uzoqlikda joylashgan.",
+     "en": "The hotel is located just 5 km from Marsa Alam Airport."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе «все включено» в нескольких ресторанах и барах.",
+     "uz": "Bir nechta restoran va barlarda «barchasi kiritilgan» tizimi asosida ovqatlanish.",
+     "en": "All-inclusive dining in several restaurants and bars."
+    },
+    {
+     "i": "👶",
+     "ru": "Работает детский клуб Trixie с профессиональной командой аниматоров.",
+     "uz": "Professional animatorlar jamoasiga ega Trixie bolalar klubi ishlaydi.",
+     "en": "Trixie Kids Club with a professional team of animators is available."
+    }
+   ],
+   "desc": {
+    "ru": "The Three Corners Fayrouz Plaza Beach Resort 4* отлично подходит для семейного отдыха, пар, а также любителей дайвинга и снорклинга. К услугам гостей собственный пляж, коралловый риф и длинный пирс для выхода в море. На территории работают бассейны, рестораны, бары и детский клуб. Обратите внимание, что вход в море осуществляется с пирса к коралловому рифу.",
+    "uz": "The Three Corners Fayrouz Plaza Beach Resort 4* oilaviy dam olish, juftliklar, shuningdek dayving va snorkling ishqibozlari uchun juda mos keladi. Mehmonlar ixtiyorida xususiy plyaj, marjon rifi va dengizga chiqish uchun uzun pirs mavjud. Hududda basseynlar, restoranlar, barlar va bolalar klubi ishlaydi. Shuni esda tutingki, dengizga kirish pirs orqali marjon rifiga amalga oshiriladi.",
+    "en": "The Three Corners Fayrouz Plaza Beach Resort 4* is great for family vacations, couples, as well as diving and snorkeling enthusiasts. Guests have access to a private beach, a coral reef, and a long pier for entering the sea. Swimming pools, restaurants, bars, and a kids' club are available on-site. Please note that entry into the sea is from the pier to the coral reef."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный.",
+     "uz": "Xususiy plyaj.",
+     "en": "Private beach."
+    },
+    {
+     "i": "📍",
+     "w": false,
+     "ru": "Отель находится на 1-й береговой линии.",
+     "uz": "Mehmonxona 1-chi qirg'oq chizig'ida joylashgan.",
+     "en": "Located on the 1st beach line."
+    },
+    {
+     "i": "🌊",
+     "w": true,
+     "ru": "Вход в море и к коралловому рифу осуществляется с пирса длиной до 368 метров.",
+     "uz": "Dengizga va marjon rifiga kirish uzunligi 368 metr bo'lgan pirs orqali amalga oshiriladi.",
+     "en": "Entry into the sea and to the coral reef is via a pier up to 368 meters long."
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": false,
+     "ru": "Главный бассейн с подогревом в зимний период.",
+     "uz": "Asosiy basseyn qish mavsumida isitiladi.",
+     "en": "Main pool is heated in winter."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Для детей работает клуб Trixie.",
+     "uz": "Bolalar uchun Trixie klubi ishlaydi.",
+     "en": "Trixie Kids Club is available for children."
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Доступен трансфер из аэропорта (требуется бронирование).",
+     "uz": "Aeroportdan transfer mavjud (bron qilish kerak).",
+     "en": "Airport transfer is available to book."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi.",
+     "en": "Family friendly hotel."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в общественных зонах курорта.",
+     "uz": "Resortning jamoat joylarida bepul Wi-Fi mavjud.",
+     "en": "Free Wi-Fi is available in public areas of the resort."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляжная зона длиной 800 метров",
+       "uz": "800 metr uzunlikdagi plyaj hududi",
+       "en": "800 meter long beach area",
+       "paid": false
+      },
+      {
+       "ru": "Доступ к морю и коралловому рифу",
+       "uz": "Dengiz va marjon rifiga kirish",
+       "en": "Access to the sea and to the coral reef",
+       "paid": false
+      },
+      {
+       "ru": "Пирс длиной до 368 метров",
+       "uz": "Uzunligi 368 metrgacha bo'lgan pirs",
+       "en": "Pier up to 368 meters long",
+       "paid": false
+      },
+      {
+       "ru": "Шезлонги, солнцезащитные зонты и полотенца",
+       "uz": "Shezlonglar, soyabonlar va sochiqlar",
+       "en": "Sunbeds, sun shades and towels",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Все включено",
+       "uz": "Barchasi kiritilgan",
+       "en": "All-inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Golden Lounge",
+       "uz": "Golden Lounge",
+       "en": "Golden Lounge",
+       "paid": false
+      },
+      {
+       "ru": "Dolce Vita",
+       "uz": "Dolce Vita",
+       "en": "Dolce Vita",
+       "paid": false
+      },
+      {
+       "ru": "Peanuts Bar",
+       "uz": "Peanuts Bar",
+       "en": "Peanuts Bar",
+       "paid": false
+      },
+      {
+       "ru": "Chez Pascal Restaurant",
+       "uz": "Chez Pascal Restaurant",
+       "en": "Chez Pascal Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Marhaba Restaurant",
+       "uz": "Marhaba Restaurant",
+       "en": "Marhaba Restaurant",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Trixie с многоязычной анимацией (аквагрим, рукоделие, спорт, игры)",
+       "uz": "Ko'p tilli animatsiya jamoasiga ega Trixie bolalar klubi (yuzni bo'yash, qo'l mehnati, sport, o'yinlar)",
+       "en": "Trixie Kids Club with professional multi-language animation team (face painting, handy craft, sport, costume making, balloon games and much more)",
+       "paid": false
+      },
+      {
+       "ru": "Специальная игровая зона для детей",
+       "uz": "Bolalar uchun maxsus o'yin zonasi",
+       "en": "Special play zone designed especially for children",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Главный бассейн с подогревом зимой и переливом во второй бассейн",
+       "uz": "Qishda isitiladigan va ikkinchi basseynga o'tadigan asosiy basseyn",
+       "en": "Main pool (heated in winter) that overflows into a second pool area",
+       "paid": false
+      },
+      {
+       "ru": "Примыкающее джакузи",
+       "uz": "Yonidagi jakuzi",
+       "en": "Adjoining Jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "Бар у бассейна",
+       "uz": "Basseyn bar",
+       "en": "Pool bar",
+       "paid": false
+      },
+      {
+       "ru": "Дартс, волейбол, водное поло, аквааэробика, аэробика, бочча",
+       "uz": "Darts, voleybol, suv polosi, suv aerobikasi, aerobika, bochcha",
+       "en": "Darts, Volleyball, Water polo, Water aerobic, Aerobic, Boccia",
+       "paid": false
+      },
+      {
+       "ru": "Анимационная команда (шоу, игры, викторины, пешие прогулки)",
+       "uz": "Animatsiya jamoasi (shoular, o'yinlar, viktorinalar, piyoda sayr qilish)",
+       "en": "Animation team (comedy or night show, board games, bingo, quiz nights, walking tours)",
+       "paid": false
+      },
+      {
+       "ru": "Oriental Corner (традиционный кальян, восточный чай или кофе)",
+       "uz": "Oriental Corner (an'anaviy kalyan, sharqona choy yoki qahva)",
+       "en": "Oriental Corner (traditional shisha, oriental tea or coffee)",
+       "paid": false
+      },
+      {
+       "ru": "Ремесленные магазины",
+       "uz": "Hunarmandchilik do'konlari",
+       "en": "Artisan Shops",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajyor zali",
+       "en": "Gym",
+       "paid": false
+      },
+      {
+       "ru": "Лодочная прогулка",
+       "uz": "Qayiqda sayr qilish",
+       "en": "Boat Trip",
+       "paid": false
+      },
+      {
+       "ru": "Фототур по Красному морю / Дайвинг",
+       "uz": "Qizil dengiz bo'ylab foto tur / Dayving",
+       "en": "Red Sea Photo Trip / Diving",
+       "paid": true
+      },
+      {
+       "ru": "Катание на верблюдах",
+       "uz": "Tuya minish",
+       "en": "Camel Riding",
+       "paid": true
+      },
+      {
+       "ru": "Wellness / SPA (процедуры, массаж, джакузи, паровая баня, сауна)",
+       "uz": "Wellness / SPA (muolajalar, massaj, jakuzi, bug' xonasi, sauna)",
+       "en": "Wellness / SPA (special body treatments from facial treatments to full body massage, Jacuzzi, steam bath, sauna, rest & massage areas)",
+       "paid": true
+      },
+      {
+       "ru": "Фиш-спа",
+       "uz": "Baliq SPA",
+       "en": "Fish spa",
+       "paid": true
+      },
+      {
+       "ru": "Сафари по пустыне на джипах или квадроциклах",
+       "uz": "Jip yoki kvadrotsikllarda cho'l safari",
+       "en": "Desert safari tour (4x4 or quad runner)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет в общественных зонах курорта",
+       "uz": "Resortning jamoat joylarida bepul Wi-Fi",
+       "en": "Free wifi available in the public areas of the resort",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт",
+       "uz": "Aeroportga transfer",
+       "en": "Airport transfer",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Premium Grand room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Premium room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Premium Connecting room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Premium Honeymoon Room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Premium Accessible Room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Superior Grand room",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Honeymoon Suite",
+     "m2": null,
+     "max": null,
+     "x": null
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-12",
+   "src": [
+    "https://threecorners.com",
+    "https://threecorners.com/faq",
+    "https://threecorners.com/red-sea/sunny-beach-resort/",
+    "https://threecorners.com/red-sea/fayrouz-plaza-beach-resort/",
+    "https://threecorners.com/red-sea/sea-beach-resort/",
+    "https://threecorners.com/red-sea/equinox-beach-resort/",
+    "https://threecorners.com/wp-content/uploads/2023/01/TTCOV-for-web_-Terraces-4-1.jpg",
+    "https://threecorners.com/wp-content/uploads/2023/05/Premium-Room-16-scaled.jpg",
+    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_redsea_holiday_allinclusive_resort_hotel_main-5.jpg"
+   ]
   }
  },
  "skip": {
@@ -11051,6 +11844,16 @@
   "villa rihana": "2026-12-11",
   "pickalbatros oasis port ghalib": "2026-12-11",
   "rihana resort el gouna": "2026-12-11",
-  "el gouna nubian villas": "2026-12-11"
+  "el gouna nubian villas": "2026-12-11",
+  "pickalbatros sands port ghalib": "2026-12-12",
+  "jaz grand marsa alam": "2026-12-12",
+  "pickalbatros palace port ghalib": "2026-12-12",
+  "jaz maraya resort": "2026-12-12",
+  "jaz solaya resort": "2026-12-12",
+  "jaz lamaya resort": "2026-12-12",
+  "jaz dar el madina": "2026-12-12",
+  "resta grand resort": "2026-12-12",
+  "sunrise marina resort port ghalib": "2026-12-12",
+  "three corners equinox beach resort": "2026-12-12"
  }
 }
