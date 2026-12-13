@@ -21007,6 +21007,308 @@
     "https://www.xafiradeluxeresort.com/uploads/gallery/restoran_bar_tr/srf-7665693fd2ecb9aac-768.webp",
     "https://www.xafiradeluxeresort.com/uploads/gallery/restoran_bar_tr/srf-7665693fd2ecb9aac-768.webp"
    ]
+  },
+  "haydarpasha-palace": {
+   "name": "Haydarpasha Palace",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Тюрклер, Алания",
+    "uz": "Turkler, Alanya",
+    "en": "Turkler, Alanya"
+   },
+   "addr": "Alanya'nın Türkler bölgesinde yer almaktadır.",
+   "site": "https://www.haydarpashapalace.com/",
+   "match": [
+    "haydarpasha palace"
+   ],
+   "imgs": [
+    "/img/hotels/haydarpasha-palace-1.jpg",
+    "/img/hotels/haydarpasha-palace-2.jpg",
+    "/img/hotels/haydarpasha-palace-3.jpg",
+    "/img/hotels/haydarpasha-palace-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта Антальи — 100 км, до аэропорта Газипаша — 60 км.",
+     "uz": "Antaliya aeroportigacha 100 km, Gazipasha aeroportigacha 60 km.",
+     "en": "Distance to Antalya Airport is 100 km, to Gazipasa Airport is 60 km."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция «Ультра все включено» работает 24/7: главный ресторан, снек-бары, кондитерская и напитки.",
+     "uz": "24/7 ishlaydigan «Ultra barchasi kiritilgan» konsepsiyasi: asosiy restoran, gazak-barlar, qandolatchilik va ichimliklar.",
+     "en": "Ultra All Inclusive concept 24/7: main restaurant, snack bars, pastry shop, and drinks."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей предусмотрены детский клуб Loco, бассейны, аквапарк и игровая площадка.",
+     "uz": "Bolalar uchun Loco bolalar klubi, hovuzlar, akvapark va o'yin maydonchasi mavjud.",
+     "en": "For children: Loco Kids Club, pools, aquapark, and a playground."
+    }
+   ],
+   "desc": {
+    "ru": "Haydarpasha Palace расположен в регионе Тюрклер и отлично подходит для спокойного семейного отдыха, романтического медового месяца или поездки с друзьями. К услугам гостей собственный пляж с мелким песком, аквапарки, разнообразные бассейны и круглосуточное питание. Обратите внимание, что посещение турецкой бани, сауны и парилкой детьми до 16 лет не разрешено.",
+    "uz": "Haydarpasha Palace Turkler hududida joylashgan bo'lib, oilaviy dam olish, romantik asal oyi yoki do'stlar bilan sayohat uchun juda mos keladi. Mehmonlar uchun xususiy qumli plyaj, akvaparklar, turli hovuzlar va kechayu kunduz ovqatlanish imkoniyati mavjud. E'tibor bering, 16 yoshgacha bo'lgan bolalarga hamom, sauna va bug' xonasidan foydalanish taqiqlanadi.",
+    "en": "Haydarpasha Palace is located in the Turkler region and is ideal for a peaceful family holiday, a romantic honeymoon, or a trip with friends. Guests have access to a private sandy beach, aquaparks, various pools, and 24/7 dining. Please note that children under 16 are not allowed to use the hammam, sauna, and steam room."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Посещение хамама, сауны и паровая комнаты детьми до 16 лет не разрешено.",
+     "uz": "16 yoshgacha bo'lgan bolalarga hamom, sauna va bug' xonasidan foydalanish taqiqlanadi.",
+     "en": "Children under 16 years old are not allowed to use the hammam, sauna, and steam room."
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Размещение с домашними животными не допускается.",
+     "uz": "Uy hayvonlarini olib kelish taqiqlanadi.",
+     "en": "Pets are not allowed."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный песчаный пляж находится на первой береговой линии.",
+     "uz": "Xususiy qumli plyaj birinchi qirg'oq chizig'ida joylashgan.",
+     "en": "Private sandy beach is located on the first coastline."
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": false,
+     "ru": "Подогреваются все большие открытые бассейны (за исключением некоторых), а также крытый бассейн, детские бассейны и аквапарки.",
+     "uz": "Barcha katta ochiq hovuzlar (ayrimlaridan tashqari), yopiq hovuz, bolalar hovuzlari va akvaparklar isitiladi.",
+     "en": "All large outdoor pools (except some), indoor pool, children's pools, and aquaparks are heated."
+    },
+    {
+     "i": "🎢",
+     "w": false,
+     "ru": "На территории отеля есть аквапарк.",
+     "uz": "Mehmonxona hududida akvapark mavjud.",
+     "en": "There is an aquapark on site."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Работает детский клуб Loco.",
+     "uz": "Loco bolalar klubi ishlaydi.",
+     "en": "Loco Kids Club is available."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории предоставляется бесплатный Wi-Fi (интернет).",
+     "uz": "Hududda bepul Wi-Fi (internet) taqdim etiladi.",
+     "en": "Free Wi-Fi (internet) is available on site."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж с мелким песком",
+       "uz": "Mayda qumli xususiy plyaj",
+       "en": "Private fine sandy beach",
+       "paid": false
+      },
+      {
+       "ru": "Зонты, шезлонги и полотенца бесплатно",
+       "uz": "Soyabonlar, shezlonglar va sochiqlar bepul",
+       "en": "Umbrellas, sunbeds, and towels are free",
+       "paid": false
+      },
+      {
+       "ru": "Дорога к пляжу через подземный тоннель с территории отеля",
+       "uz": "Mehmonxona hududidan yer osti tunneli orqali plyajga boriladi",
+       "en": "Access to the beach via an underground tunnel from the hotel grounds",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепция «Ультра все включено» 24/7",
+       "uz": "«Ultra barchasi kiritilgan» konsepsiyasi 24/7",
+       "en": "Ultra All Inclusive concept 24/7",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан с богатым шведским столом, A'la Carte рестораны, снек-бары и кондитерская",
+       "uz": "Boy shved stoli bo'lgan asosiy restoran, A'la Carte restoranlari, gazak-barlar va qandolatchilik",
+       "en": "Main restaurant with a rich buffet, A'la Carte restaurants, snack bars, and pastry shop",
+       "paid": false
+      },
+      {
+       "ru": "Местные и импортные алкогольные и безалкогольные напитки",
+       "uz": "Mahalliy va chet el spirtli hamda spirtsiz ichimliklari",
+       "en": "Local and imported alcoholic and non-alcoholic drinks",
+       "paid": false
+      },
+      {
+       "ru": "Поздние ночные закуски для гостей, прибывших ночью",
+       "uz": "Kech kelgan mehmonlar uchun tunda kechki gazaklar",
+       "en": "Late night snacks for guests arriving at night",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Loco",
+       "uz": "Loco bolalar klubi",
+       "en": "Loco Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны и детский аквапарк",
+       "uz": "Bolalar hovuzlari va bolalar akvaparki",
+       "en": "Children's pools and children's aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Концепция Loco Bebek Gezginleri для семей с младенцами",
+       "uz": "Chaqaloqli oilalar uchun Loco Bebek Gezginleri konsepsiyasi",
+       "en": "Loco Bebek Gezginleri concept for families with babies",
+       "paid": false
+      },
+      {
+       "ru": "Игровая площадка и детские анимационные мероприятия",
+       "uz": "O'yin maydonchasi va bolalar animatsiya tadbirlari",
+       "en": "Playground and kids animation activities",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Большие открытые бассейны, аквапарк и Wet Bubble",
+       "uz": "Katta ochiq hovuzlar, akvapark va Wet Bubble",
+       "en": "Large outdoor pools, aquapark, and Wet Bubble",
+       "paid": false
+      },
+      {
+       "ru": "Подогреваемые бассейны (включая крытый, детский и аквапарки в прохладные дни)",
+       "uz": "Isitiladigan hovuzlar (jumladan, yopiq hovuz, bolalar hovuzi va akvaparklar)",
+       "en": "Heated pools (including indoor pool, kids pool, and aquaparks)",
+       "paid": false
+      },
+      {
+       "ru": "СПА-центр: турецкая баня, сауна, паровая комната",
+       "uz": "SPA markazi: turk hamomi, sauna, bug' xonasi",
+       "en": "SPA center: Turkish bath, sauna, steam room",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness center",
+       "paid": false
+      },
+      {
+       "ru": "Массаж, уход за лицом и телом",
+       "uz": "Massaj, yuz va tana parvarishi",
+       "en": "Massage, facial and body treatments",
+       "paid": true
+      },
+      {
+       "ru": "Игровой салон (боулинг, бильярд, видеоигры)",
+       "uz": "O'yin zali (boulings, bilyard, konsol o'yinlari)",
+       "en": "Game room (bowling, billiards, console games)",
+       "paid": true
+      },
+      {
+       "ru": "Дискотека и дневные анимационные программы",
+       "uz": "Diskoteka va kunduzgi animatsiya dasturlari",
+       "en": "Disco and daytime animation programs",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный интернет",
+       "uz": "Bepul internet",
+       "en": "Free internet",
+       "paid": false
+      },
+      {
+       "ru": "Парковка для автомобилей",
+       "uz": "Avtoturargoh",
+       "en": "Car parking",
+       "paid": false
+      },
+      {
+       "ru": "Индивидуальный трансфер по запросу через надежные компании",
+       "uz": "So'rov bo'yicha ishonchli kompaniyalar orqali individual transfer",
+       "en": "Individual transfer upon request via reliable companies",
+       "paid": true
+      },
+      {
+       "ru": "Ежедневная замена пляжных полотенце по карточкам из СПА",
+       "uz": "SPA kartochkalari yordamida plyaj sochiqlarini kunlik almashtirish",
+       "en": "Daily beach towel exchange using cards from the SPA",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Genis aile odalari / şık seçenekler",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Современный дизайн, балкон, мини-бар, бесплатный интернет",
+      "uz": "Zamonaviy dizayn, balkon, minibar, bepul internet",
+      "en": "Modern design, balcony, minibar, free internet"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.haydarpashapalace.com/",
+    "https://www.haydarpashapalace.com/spa-wellness",
+    "https://cdn.vshotels.com/Default/slideDefaultHaydarpasha.webp",
+    "https://cdn.vshotels.com/CmsListImage/cms_a7ffc118-76c9-41d0-93dc-46595a99237d.webp",
+    "https://cdn.vshotels.com/CmsListImage/cms_43da49a8-7c8a-4d17-9d47-6c9329ee0c6b.webp",
+    "https://cdn.vshotels.com/CmsListImage/cms_469ea261-73fe-4cbd-8352-ee94c1df670e.webp"
+   ]
   }
  },
  "skip": {
@@ -21211,6 +21513,17 @@
   "lory queen hotel": "2026-12-13",
   "granada luxury beach": "2026-12-13",
   "granada luxury okurcalar": "2026-12-13",
-  "senza the inn resort & spa": "2026-12-13"
+  "senza the inn resort & spa": "2026-12-13",
+  "millennium place dubai marina": "2026-12-13",
+  "crowne plaza dubai marina": "2026-12-13",
+  "mukarnas spa resort": "2026-12-13",
+  "long beach resort & spa deluxe": "2026-12-13",
+  "white city resort": "2026-12-13",
+  "lonicera world": "2026-12-13",
+  "kirman sidera luxury resort": "2026-12-13",
+  "lonicera resort & spa": "2026-12-13",
+  "kirman leodikya resort": "2026-12-13",
+  "kirman arycanda de luxe": "2026-12-13",
+  "justiniano club alanya": "2026-12-13"
  }
 }
