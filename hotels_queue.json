@@ -956,16 +956,6 @@
    "resort": "Кемер"
   },
   {
-   "raw": "Maxx Royal Kemer Resort",
-   "c": "turkey",
-   "resort": "Кемер"
-  },
-  {
-   "raw": "Mirage Park Resort",
-   "c": "turkey",
-   "resort": "Кемер"
-  },
-  {
    "raw": "Nirvana Cosmopolitan",
    "c": "turkey",
    "resort": "Кемер"
@@ -982,11 +972,6 @@
   },
   {
    "raw": "Queens Park Le Jardin",
-   "c": "turkey",
-   "resort": "Кемер"
-  },
-  {
-   "raw": "Rixos Beldibi",
    "c": "turkey",
    "resort": "Кемер"
   },
@@ -1024,6 +1009,101 @@
    "raw": "Zeynep Hotel",
    "c": "turkey",
    "resort": "Кемер"
+  },
+  {
+   "raw": "Caresse, a Luxury Collection Resort & Spa, Bodrum",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Titanic Deluxe Bodrum",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Susona Bodrum, LXR Hotels & Resorts",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Salmakis Resort & Spa",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "La Blanche Resort & Spa",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Bodrum Bay Resort",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Xanadu Island",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Baia Bodrum Hotel",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Diamond of Bodrum",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Samara Hotel",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "DoubleTree by Hilton Bodrum Iskele",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "DoubleTree by Hilton Bodrum Marina Vista",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Azure By Yelken",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Labranda TMT Bodrum",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Kadikalesi Hotel",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Armonia Holiday Village & Spa",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Sianji Well-Being Resort",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Mivara Luxury Resort & Spa",
+   "c": "turkey",
+   "resort": "Бодрум"
+  },
+  {
+   "raw": "Bodrum Holiday Resort & Spa",
+   "c": "turkey",
+   "resort": "Бодрум"
   }
  ],
  "resorts_done": [
@@ -1037,6 +1117,7 @@
   "turkey|Белек",
   "turkey|Сиде",
   "turkey|Аланья",
-  "turkey|Кемер"
+  "turkey|Кемер",
+  "turkey|Бодрум"
  ]
 }

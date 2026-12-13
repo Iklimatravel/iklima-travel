@@ -21871,6 +21871,2024 @@
     "https://cdn.rubiplatinum.com/assets/images/pages/lezzet-sol-20261202-tkv8-lg.jpg",
     "https://cdn.rubiplatinum.com/assets/images/pages/lezzet-sol-20261202-244d-lg.jpg"
    ]
+  },
+  "maxx-royal-kemer-resort": {
+   "name": "Maxx Royal Kemer Resort",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Кемер, Анталья",
+    "uz": "Kemer, Antaliya",
+    "en": "Kemer, Antalya"
+   },
+   "addr": "Kiriş Mah. Kiriş Cad. No:88 07980 Kemer/Antalya",
+   "site": "https://www.maxxroyal.com/maxx-royal-kemer",
+   "match": [
+    "maxx royal kemer resort"
+   ],
+   "imgs": [
+    "/img/hotels/maxx-royal-kemer-resort-1.jpg",
+    "/img/hotels/maxx-royal-kemer-resort-2.jpg",
+    "/img/hotels/maxx-royal-kemer-resort-3.jpg",
+    "/img/hotels/maxx-royal-kemer-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляжная полоса с тремя пляжами и павильонами",
+     "uz": "Uchta plyaj va pavilyonlarga ega qirg‘oq chizig‘i",
+     "en": "Beach stretch featuring three beaches and pavilions"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция питания «Все включено» и рестораны",
+     "uz": "«Barchasi kiritilgan» ovqatlanish va restoranlar",
+     "en": "All-Inclusive offerings and restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Maxxi Land, аквапарк и няни",
+     "uz": "Maxxi Land bolalar klubi, akvapark va enagalar",
+     "en": "Maxxi Land kids club, aquapark and babysitting"
+    },
+    {
+     "i": "🏊",
+     "ru": "Главный, крытый, детские бассейны и аквапарк",
+     "uz": "Asosiy, yopiq, bolalar hovuzlari va akvapark",
+     "en": "Main, indoor, kids' pools and aquapark"
+    }
+   ],
+   "desc": {
+    "ru": "Maxx Royal Kemer Resort предлагает роскошный отдых для семей и пар на первой береговой линии. К услугам гостей собственный пляж, аквапарк, рестораны и развитая инфраструктура для детей и взрослых. Внимательный персонал и персональные ассистенты сделают ваш отдых комфортным.",
+    "uz": "Maxx Royal Kemer Resort oilalar va juftliklar uchun birinchi qirg‘oq chizig‘ida dabdabali hordiqni taqdim etadi. Mehmonlar uchun xususiy plyaj, akvapark, restoranlar va bolalar hamda kattalar uchun infratuzilma mavjud. E’tiborli xodimlar dam olishingizni qulay qiladi.",
+    "en": "Maxx Royal Kemer Resort offers luxury vacations for families and couples on the first coastline. Guests can enjoy a private beach, aquapark, restaurants, and developed infrastructure for children and adults. Attentive staff will ensure your stay is comfortable."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия",
+     "uz": "Xususiy plyaj, birinchi qirg‘oq chizig‘i",
+     "en": "Private beach, 1st coastline"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Подогреваются бассейн с морской водой, полуолимпийский крытый и крытый детский бассейны",
+     "uz": "Dengiz suvli hovuz, yarim olimpiya va yopiq bolalar hovuzlari isitiladi",
+     "en": "Seawater Pool, Semi-Olympic Indoor and Indoor Kids' pool are heated"
+    },
+    {
+     "i": "🎢",
+     "w": false,
+     "ru": "Имеются аквапарк с семью горками и детский клуб Maxxi Land",
+     "uz": "Yettita slayderli akvapark va Maxxi Land bolalar klubi mavjud",
+     "en": "Aquapark with seven water slides and Maxxi Land kids' club are available"
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Предоставляется бесплатный VIP-трансфер из аэропорта при проживании от 4 ночей на виллах",
+     "uz": "Villalarda 4 kechadan ortiq qolganda bepul VIP aeroport transferi beriladi",
+     "en": "Complimentary VIP Airport Transfer for min 4 nights stay in villas"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy hordiq uchun mos keladi",
+     "en": "Family-friendly hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Три пляжа, уходящих в Средиземное море",
+       "uz": "O‘rta yer dengiziga tutashgan uchta plyaj",
+       "en": "Three beaches extending into the Mediterranean",
+       "paid": false
+      },
+      {
+       "ru": "Протяженная береговая линия и бухта",
+       "uz": "Uzun qirg‘oq chizig‘i va qo‘ltiq",
+       "en": "Lengthy stretch of coastline and bay",
+       "paid": false
+      },
+      {
+       "ru": "Длинный пляж с павильонами",
+       "uz": "Pavilyonlari bor uzun plyaj",
+       "en": "Long Beach with pavilions",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Питание «Все включено»",
+       "uz": "«Barchasi kiritilgan» ovqatlanish",
+       "en": "All-Inclusive offerings",
+       "paid": false
+      },
+      {
+       "ru": "Множество ресторанов",
+       "uz": "Ko‘plab restoranlar",
+       "en": "Plethora of restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Лаунж-бар Jay",
+       "uz": "Jay Lounge bari",
+       "en": "Jay Lounge Bar",
+       "paid": true
+      },
+      {
+       "ru": "Ночной клуб Black Diamond",
+       "uz": "Black Diamond tungi klubi",
+       "en": "Black Diamond nightclub",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский мир Maxxi Land с творческими занятиями",
+       "uz": "Ijodiy mashg‘ulotlarga ega Maxxi Land bolalar olami",
+       "en": "Maxxi Land world of discovery with creative activities",
+       "paid": false
+      },
+      {
+       "ru": "Услуги няни с опытными воспитателями",
+       "uz": "Tajribali tarbiyachilar xizmati bilan enaga",
+       "en": "Babysitting service with experienced caregivers",
+       "paid": true
+      },
+      {
+       "ru": "Детские конкурсы, площадка и аквапарк со слайдами",
+       "uz": "Bolalar tanlovlari, maydoncha va slayderli akvapark",
+       "en": "Children contests, playground, and aquapark with slides",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн и крытый детский бассейн",
+       "uz": "Bolalar hovuzi va yopiq bolalar hovuzi",
+       "en": "Kids' pool and indoor kids' pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Главный бассейн и детской бассейн",
+       "uz": "Asosiy hovuz va bolalar hovuzi",
+       "en": "Main Pool and Kids' Pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн с морской водой (с подогревом и фильтрацией)",
+       "uz": "Dengiz suvli hovuz (isitiladigan va filtrlanadigan)",
+       "en": "Seawater Pool (heated and filtered)",
+       "paid": false
+      },
+      {
+       "ru": "Лагуна с морской водой (для гостей Maxx Lagoon)",
+       "uz": "Dengiz suvli laguna (Maxx Lagoon mehmonlari uchun)",
+       "en": "Seawater Lagoon Pool (for Maxx Lagoon guests)",
+       "paid": false
+      },
+      {
+       "ru": "Полуолимпийский крытый бассейн с подогревом",
+       "uz": "Isitiladigan yarim olimpiya yopiq hovuzi",
+       "en": "Semi-Olympic Indoor Pool (heated)",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк с семью горками и джакузи",
+       "uz": "Yettita suv slaydi va jakuzi hovuziga ega akvapark",
+       "en": "Aquapark with seven water slides and jacuzzi pool",
+       "paid": false
+      },
+      {
+       "ru": "Теннисные корты международного стандарта",
+       "uz": "Xalqaro standartdagi tennis kortlari",
+       "en": "Tennis courts of international standards",
+       "paid": true
+      },
+      {
+       "ru": "Велосипеды",
+       "uz": "Velosipedlar",
+       "en": "Bicycle",
+       "paid": true
+      },
+      {
+       "ru": "Вертолетные туры",
+       "uz": "Vertolyot sayohatlari",
+       "en": "Helicopter tours",
+       "paid": true
+      },
+      {
+       "ru": "Скалодром, лазертаг и игровые консоли для подростков",
+       "uz": "O‘smirlar uchun qoyaga chiqish devori, lazer-tag va o‘yin pristavkalari",
+       "en": "Teens Climbing wall, Laser Tag, and Game In",
+       "paid": false
+      },
+      {
+       "ru": "Живая музыка, акробатические шоу и вечеринки",
+       "uz": "Jonli musiqa, akrobatik chiqishlar va kechalar",
+       "en": "Live music acts, acrobatic performances, and shows",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Maxx Wellbeing (массажи, хаммам, бальнео)",
+       "uz": "Maxx Wellbeing Spa markazi (massajlar, hammom, balneo)",
+       "en": "Maxx Wellbeing Spa (massages, hammam, Balneo bath)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Ассистенты Maxx для каждого гостя",
+       "uz": "Har bir mehmon uchun Maxx yordamchilari",
+       "en": "Maxx Assistants / hosts for each guest",
+       "paid": false
+      },
+      {
+       "ru": "Личный дворецкий для гостей вилл",
+       "uz": "Villas mehmonlari uchun shaxsiy butler xizmati",
+       "en": "Private butler service for villa guests",
+       "paid": false
+      },
+      {
+       "ru": "VIP-трансфер из аэропорта (бесплатно при проживании от 4 ночей на виллах)",
+       "uz": "VIP aeroport transferi (villalarda 4 kechadan ortiq qolganlarga bepul)",
+       "en": "VIP Airport Transfer (complimentary for min 4 nights in villas)",
+       "paid": false
+      },
+      {
+       "ru": "VIP-тур на яхте (при проживании от 7 ночей на пляжных виллах)",
+       "uz": "VIP yaxta sayohati (plyaj villalarida 7 kechadan ortiq qolganlarga)",
+       "en": "VIP Yacht Tour (for min 7 nights in Beach/Presidential Villas)",
+       "paid": false
+      },
+      {
+       "ru": "Меню ароматов для номера и подушек",
+       "uz": "Xona va yostiqlar uchun atirlar menyusi",
+       "en": "Room Fragrance Menu and Pillow Menu",
+       "paid": false
+      },
+      {
+       "ru": "Бар Maxxi Bar и набор для кофе Nespresso",
+       "uz": "Maxxi Bar va Nespresso kofe to‘plami",
+       "en": "Maxxi Bar and Nespresso Coffee Set-up",
+       "paid": false
+      },
+      {
+       "ru": "Уборка номера перед сном и шоколад",
+       "uz": "Kechki xizmat va qo‘lda tayyorlangan shokolad",
+       "en": "Turndown Service & Handmade Chocolate",
+       "paid": false
+      },
+      {
+       "ru": "Консьерж-сервис",
+       "uz": "Konserj xizmati",
+       "en": "Concierge service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Suites",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Современная элегантность и комфорт",
+      "uz": "Zamonaviy nafislik va qulaylik",
+      "en": "Modern elegance in comfort"
+     }
+    },
+    {
+     "n": "Lagoon Suites",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Прямой выход к бассейну с террасы",
+      "uz": "Terrasadan hovuzga to‘g‘ridan-to‘g‘ri kirish",
+      "en": "Direct access to the pool from the terrace"
+     }
+    },
+    {
+     "n": "Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Расположены у побережья, частные сады и бассейны",
+      "uz": "Qirg‘oq bo‘yida joylashgan, xususiy bog‘lar va hovuzlar",
+      "en": "Located on the coast, private gardens and pools"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Джакузи, гардеробная, туалетные принадлежности Acqua Di Parma, гигиенический набор, шезлонг или стул на балконе или террасе",
+    "uz": "Jakuzi, kiyinish xonasi, Acqua Di Parma gigiyena vositalari, gigiyena to‘plami, balkondan yoki terrasadan shezlong",
+    "en": "Jacuzzi, dressing room, Acqua Di Parma bathroom amenities, hygiene set, sunbed or chair on balcony or terrace"
+   },
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.maxxroyal.com/maxx-royal-kemer",
+    "https://www.maxxroyal.com/maxx-royal-kemer/stay/suites",
+    "https://www.maxxroyal.com/maxx-royal-kemer/stay/lagoon-suites",
+    "https://www.maxxroyal.com/maxx-royal-kemer/stay/villas",
+    "https://www.maxxroyal.com/maxx-royal-kemer/family",
+    "https://www.maxxroyal.com/maxx-royal-kemer/experiences/entertainment",
+    "https://www.maxxroyal.com/media/tm1akjjx/maxxroyalkemerexperiences.jpg",
+    "https://www.maxxroyal.com/media/dvjgbeiw/mrk_general_view23_63.jpeg?width=1024&amp;height=768",
+    "https://www.maxxroyal.com/media/ibqdyumy/maxx-assistant-3.jpg?rxy=0.45864661654135336%2C0.2841927497233422&amp;width=600&amp;height=906",
+    "https://www.maxxroyal.com/media/ytkaixaz/maxxhelikopter3.jpg?rxy=0.6823895676691729%2C0.4982041096303444&amp;width=1024&amp;height=928"
+   ]
+  },
+  "rixos-beldibi": {
+   "name": "Rixos Beldibi",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Кемер, Турция",
+    "uz": "Kemer, Turkiya",
+    "en": "Kemer, Turkey"
+   },
+   "addr": "Beldibi, Kemer, Turkey",
+   "site": "https://www.rixos.com/hotel-resort/rixos-beldibi-13-land-legends-access",
+   "match": [
+    "rixos beldibi"
+   ],
+   "imgs": [
+    "/img/hotels/rixos-beldibi-1.jpg",
+    "/img/hotels/rixos-beldibi-2.jpg",
+    "/img/hotels/rixos-beldibi-3.jpg",
+    "/img/hotels/rixos-beldibi-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi qirg‘oq",
+     "en": "1st line"
+    },
+    {
+     "ru": "Только 13+",
+     "uz": "Faqat 13+",
+     "en": "Adults-only 13+"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж на первой береговой линии у лазурного моря",
+     "uz": "Moviy dengiz bo'yida birinchi qirg'oqda xususiy plyaj",
+     "en": "Private beach on the first coastline by the azure sea"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе All-inclusive в ресторанах и барах",
+     "uz": "Restoran va barlarda All-inclusive ovqatlanish tizimi",
+     "en": "All-inclusive dining in restaurants and bars"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Просторный плавательный бассейн на территории",
+     "uz": "Hududda keng suv havzasi",
+     "en": "Spacious swimming pool on site"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Rixos Beldibi расположен на первой береговой линии Средиземного моря в Кемере. Комплекс предлагает концепцию отдыха только для взрослых от 13 лет и старше, поэтому отлично подходит для пар и путешественников, ищущих спокойную атмосферу. К услугам гостей 190 комфортабельных номеров, рестораны, спа-центр и активный досуг. Обратите внимание, что отель принимает гостей только старше 13 лет.",
+    "uz": "Rixos Beldibi mehmonxonasi Kemerda O'rta yer dengizining birinchi qirg'og'ida joylashgan. Kompleks faqat 13 yosh va undan katta kattalar uchun dam olish konsepsiyasini taqdim etadi, shuning uchun juftliklar va sokin muhitni qidiruvchi sayohatchilar uchun juda mos keladi. Mehmonlar ixtiyorida 190 ta qulay xona, restoranlar, spa markazi va faol hordiq chiqarish maskanlari mavjud. E'tibor bering, mehmonxona faqat 13 yoshdan oshgan mehmonlarni qabul qiladi.",
+    "en": "Rixos Beldibi is located on the first coastline of the Mediterranean Sea in Kemer. The complex offers an adults-only lifestyle concept for guests 13 and older, making it great for couples and travelers seeking a relaxing atmosphere. Guests can enjoy 190 comfortable rooms, restaurants, a spa center, and active leisure. Please note that the hotel has a 13+ adults-only policy."
+   },
+   "facts": [
+    {
+     "ru": "Всего 190 номеров и люксов",
+     "uz": "Jami 190 ta xona va lyuks",
+     "en": "Total of 190 rooms and suites"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Отель работает по концепции только для взрослых: принимаются гости только от 13 лет и старше (13+ adults-only)",
+     "uz": "Mehmonxona faqat kattalar uchun konsepsiyasi asosida ishlaydi: faqat 13 yosh va undan katta mehmonlar qabul qilinadi (13+ adults-only)",
+     "en": "The hotel operates under an adults-only concept: guests aged 13 and older only (13+ adults-only)"
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж на первой береговой линии",
+     "uz": "Birinchi qirg'oqda xususiy plyaj",
+     "en": "Private beach on the first coastline"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж на 1-й линии у Средиземного моря",
+       "uz": "O'rta yer dengizi bo'yidagi 1-qirg'oqda xususiy plyaj",
+       "en": "Private beach on the 1st line by the Mediterranean Sea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "All-inclusive Resort",
+       "uz": "All-inclusive Resort",
+       "en": "All-inclusive Resort",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны и бары",
+       "uz": "Restoranlar va barlar",
+       "en": "Restaurants and bars",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Просторный плавательный бассейн",
+       "uz": "Keng suv havzasi",
+       "en": "Spacious swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Anjana Spa",
+       "uz": "Anjana Spa",
+       "en": "Anjana Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness center",
+       "paid": false
+      },
+      {
+       "ru": "Теннисный клуб",
+       "uz": "Tennis klubi",
+       "en": "Tennis club",
+       "paid": true
+      },
+      {
+       "ru": "Велостанция",
+       "uz": "Velosiped stansiyasi",
+       "en": "Bicycle station",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Rooms and suites",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "190 комфортабельных номеров",
+      "uz": "190 ta qulay xona",
+      "en": "190 comfortable rooms"
+     }
+    },
+    {
+     "n": "Presidential Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Четырехкомнатный номер с видом на Средиземное море",
+      "uz": "O'rta yer dengizi manzarali to'rt xonali xona",
+      "en": "Four-bedroom suite with Mediterranean Sea views"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.rixos.com/hotel-resort/rixos-beldibi-13-land-legends-access",
+    "https://www.rixos.com/sites/default/files/2025-10/DJI_09000%20%281%29_0.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/Belek2.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/Bodrum_0.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/RPTekirova_General_2025_4_0_0.jpg?twic=v1/focus=auto/cover=4:3/resize=175"
+   ]
+  },
+  "mirage-park-resort": {
+   "name": "Mirage Park Resort",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Кемер, Анталья",
+    "uz": "Kemer, Antaliya",
+    "en": "Kemer, Antalya"
+   },
+   "addr": "Göynük Mah. Ahu - Ünal Aysal Cad. No:29 07994 Kemer / Antalya",
+   "site": "https://www.mirageparkresort.com.tr/",
+   "match": [
+    "mirage park resort"
+   ],
+   "imgs": [
+    "/img/hotels/mirage-park-resort-1.jpg",
+    "/img/hotels/mirage-park-resort-2.jpg",
+    "/img/hotels/mirage-park-resort-3.jpg",
+    "/img/hotels/mirage-park-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж прямо у моря",
+     "uz": "Dengiz bo'yida o'z xususiy plyaji",
+     "en": "Private beach right by the sea"
+    },
+    {
+     "ru": "Концепция «Премиум все включено»",
+     "uz": "«Premium All Inclusive» konsepsiyasi",
+     "en": "Premium All Inclusive concept",
+     "i": "🍽️"
+    },
+    {
+     "i": "🌾",
+     "ru": "Сертифицированная безглютеновая кухня",
+     "uz": "Sertifikatlangan kleykovinasiz oshxona",
+     "en": "Certified gluten-free kitchen"
+    },
+    {
+     "i": "🎵",
+     "ru": "Концерты и ежедневные шоу",
+     "uz": "Konsertlar va kunduzgi-kechki shoular",
+     "en": "Concerts and daily shows"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Mirage Park Resort расположен в Кемере прямо на берегу моря и предлагает отличный отдых для пар и семей с детьми. К услугам гостей собственный пляж протяженностью 450 метров, премиальное питание и разнообразные развлекательные программы. На территории есть общие бассейны для номеров Swim-up, а также специальная сертифицированная кухня без глютена.",
+    "uz": "Mirage Park Resort mehmonxonasi Kemerda dengiz bo'yida joylashgan bo'lib, juftliklar va bolali oilalar uchun ajoyib dam olishni taklif etadi. Mehmonlar ixtiyorida 450 metrlik xususiy plyaj, premium ovqatlanish va turli ko'ngilochar dasturlar mavjud. Hududda Swim-up xonalari uchun umumiy hovuzlar va maxsus sertifikatlangan kleykovinasiz oshxona mavjud.",
+    "en": "Mirage Park Resort in Kemer is located right on the seafront, offering a great stay for couples and families with children. Guests can enjoy a 450-meter private beach, premium dining, and various entertainment programs. The territory features shared pools for Swim-up rooms and a certified gluten-free kitchen."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏨",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi",
+     "en": "The hotel is great for family vacations"
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж на первой береговой линии (0 метров до моря)",
+     "uz": "Dengiz bo'yidagi 1-liniyada xususiy plyaj (dengizgacha 0 metr)",
+     "en": "Private beach on the first coastline (0 meters to the sea)"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж 450 метров",
+       "uz": "450 metrlik xususiy plyaj",
+       "en": "450-meter private beach",
+       "paid": false
+      },
+      {
+       "ru": "Первая линия у моря",
+       "uz": "Dengiz bo'yida 1-liniya",
+       "en": "First line by the sea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепция «Премиум все включено»",
+       "uz": "«Premium All Inclusive» konsepsiyasi",
+       "en": "Premium All Inclusive concept",
+       "paid": false
+      },
+      {
+       "ru": "Сертифицированная безглютеновая кухня и ресторан",
+       "uz": "Sertifikatlangan kleykovinasiz oshxona va restoran",
+       "en": "Certified gluten-free kitchen and restaurant",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Общий бассейн для номеров Swim-up",
+       "uz": "Swim-up xonalari uchun umumiy hovuz",
+       "en": "Shared pool for Swim-up rooms",
+       "paid": false
+      },
+      {
+       "ru": "Концерты на сцене Mirage Park",
+       "uz": "Mirage Park sahnasida konsertlar",
+       "en": "Concerts at Mirage Park Stage",
+       "paid": false
+      },
+      {
+       "ru": "Дневные и ночные шоу-программы",
+       "uz": "Rang-barang kunduzgi va kechki shoular",
+       "en": "Colorful day and night shows",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет",
+       "uz": "Simsiz internet (Wi-Fi)",
+       "en": "Wireless internet",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта",
+       "uz": "Aeroport transferi",
+       "en": "Airport transfer",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Suite Swim Up",
+     "m2": 54,
+     "max": "2",
+     "x": {
+      "ru": "Парк Корпус, первый этаж, терраса с выходом в бассейн",
+      "uz": "Park binosi, birinchi qavat, hovuzga chiqish terrace",
+      "en": "Park Building, ground floor, terrace with pool access"
+     }
+    },
+    {
+     "n": "Corner Suite Swim Up Jakuzili",
+     "m2": 36,
+     "max": "2",
+     "x": {
+      "ru": "Парк Корпус, первый этаж, джакузи, терраса с выходом в бассейн",
+      "uz": "Park binosi, birinchi qavat, jakuzi, hovuzga chiqish terrace",
+      "en": "Park Building, ground floor, Jacuzzi, terrace with pool access"
+     }
+    },
+    {
+     "n": "Corner Suite",
+     "m2": 57,
+     "max": "2",
+     "x": {
+      "ru": "Главный корпус, вид на море или сад",
+      "uz": "Asosiy bino, dengiz yoki bog' manzarasi",
+      "en": "Main Building, sea or garden view"
+     }
+    },
+    {
+     "n": "Park Bina Honeymoon Suite Jakuzili",
+     "m2": 57,
+     "max": "2",
+     "x": {
+      "ru": "Парк Корпус, вид на море, джакузи",
+      "uz": "Park binosi, dengiz manzarasi, jakuzi",
+      "en": "Park Building, sea view, Jacuzzi"
+     }
+    },
+    {
+     "n": "Mirage Suite",
+     "m2": 53,
+     "max": "2",
+     "x": {
+      "ru": "Парк Корпус, вид на море или сад",
+      "uz": "Park binosi, dengiz yoki bog' manzarasi",
+      "en": "Park Building, sea or garden view"
+     }
+    },
+    {
+     "n": "Grand Family",
+     "m2": 84,
+     "max": "4",
+     "x": {
+      "ru": "Главный корпус, вид на море или сад, две спальни",
+      "uz": "Asosiy bino, dengiz yoki bog' manzarasi, ikkita yotoq xonasi",
+      "en": "Main Building, sea or garden view, two bedrooms"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.mirageparkresort.com.tr/",
+    "https://www.mirageparkresort.com.tr/odalar/suite-swim-up",
+    "https://www.mirageparkresort.com.tr/odalar/corner-suite-swim-up-jakuzili",
+    "https://www.mirageparkresort.com.tr/odalar/corner-suite",
+    "https://www.mirageparkresort.com.tr/odalar/honeymoon-suite-jakuzili",
+    "https://www.mirageparkresort.com.tr/odalar/mirage-suite",
+    "https://www.mirageparkresort.com.tr/img/anasayfa-hero-iskele.jpg?w=1200&amp;q=75&amp;v=1wo10e3",
+    "https://www.mirageparkresort.com.tr/img/anasayfa-hero-source.webp?w=3840&amp;q=75&amp;v=67jlv9",
+    "https://www.mirageparkresort.com.tr/img/anasayfa-hero-iskele.jpg?w=3840&amp;q=75&amp;v=1wo10e3",
+    "https://www.mirageparkresort.com.tr/img/fs-oda-suite-swim-up.jpg?w=3840&amp;q=75&amp;v=hevvad"
+   ]
+  },
+  "rixos-premium-bodrum": {
+   "name": "Rixos Premium Bodrum",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Бодрум, Турция",
+    "uz": "Bodrum, Turkiya",
+    "en": "Bodrum, Turkey"
+   },
+   "addr": "Bodrum Peninsula, Turkey",
+   "site": "https://www.rixos.com/hotel-resort/rixos-premium-bodrum",
+   "match": [
+    "rixos premium bodrum"
+   ],
+   "imgs": [
+    "/img/hotels/rixos-premium-bodrum-1.jpg",
+    "/img/hotels/rixos-premium-bodrum-2.jpg",
+    "/img/hotels/rixos-premium-bodrum-3.jpg",
+    "/img/hotels/rixos-premium-bodrum-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Прекрасные пляжи на полуострове Бодрум",
+     "uz": "Bodrum yarimorolida ajoyib sohillar",
+     "en": "Magnificent beaches on the Bodrum Peninsula"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание включает аутентичную турецкую кухню",
+     "uz": "Ovqatlanish haqiqiy turk oshxonasini o'z ichiga oladi",
+     "en": "Dining features authentic Turkish cuisine"
+    },
+    {
+     "i": "🏄",
+     "ru": "Отличные возможности для любителей водных видов спорта",
+     "uz": "Suv sporti ishqibozlari uchun ajoyib imkoniyatlar",
+     "en": "Great facilities for watersport enthusiasts"
+    },
+    {
+     "i": "🧘",
+     "ru": "Оздоровительный центр и традиционный хаммам",
+     "uz": "Sog'lomlashtirish markazi va an'anaviy turk hammomi",
+     "en": "Wellness facilities and traditional Turkish bath"
+    }
+   ],
+   "desc": {
+    "ru": "Rixos Premium Bodrum расположен на живописном полуострове Бодрум в Турции. Отель прекрасно подходит для любителей пляжного отдыха, ценителей водных видов спорта и взыскательных гостей. К услугам отдыхающих великолепные пляжи, блюда аутентичной турецкой кухни и отличные условия для релаксации. Других инфраструктурных объектов в предоставленных данных нет.",
+    "uz": "Rixos Premium Bodrum Turkiyaning go'zal Bodrum yarimorolida joylashgan. Mehmonxona dam olishni sevuvchilar, suv sporti ishqibozlari va talabchan mehmonlar uchun juda mos keladi. Tashrif buyuruvchilar uchun ajoyib sohillar, haqiqiy turk oshxonasi taomlari va hordiq chiqarish uchun yaxshi sharoitlar mavjud. Taqdim etilgan ma'lumotlarda boshqa infratuzilma obyektlari ko'rsatilmagan.",
+    "en": "Rixos Premium Bodrum is located on the scenic Bodrum Peninsula in Turkey. The hotel is well-suited for sunseekers, watersport enthusiasts, and discerning guests. Visitors can enjoy magnificent beaches, authentic Turkish cuisine, and excellent conditions for relaxation. No other infrastructure details are provided in the source."
+   },
+   "facts": [],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Sohil",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Великолепные пляжи",
+       "uz": "Ajoyib sohillar",
+       "en": "Magnificent beaches",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Аутентичная турецкая кухня",
+       "uz": "Haqiqiy turk oshxonasi",
+       "en": "Authentic Turkish cuisine",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Условия для любителей водных видов спорта",
+       "uz": "Suv sporti ishqibozlari uchun sharoitlar",
+       "en": "Facilities for watersport enthusiasts",
+       "paid": false
+      },
+      {
+       "ru": "Оздоровительные услуги",
+       "uz": "Sog'lomlashtirish xizmatlari",
+       "en": "Wellness facilities",
+       "paid": false
+      },
+      {
+       "ru": "Традиционная турецкая баня",
+       "uz": "An'anaviy turk hammomi",
+       "en": "Traditional Turkish bath",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.rixos.com/hotel-resort/rixos-premium-bodrum",
+    "https://www.rixos.com/sites/default/files/2025-10/DJI_09000%20%281%29_0.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/Belek2.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/Bodrum_0.jpg?twic=v1/focus=auto/cover=4:3/resize=175",
+    "https://www.rixos.com/sites/default/files/2025-08/RPTekirova_General_2025_4_0_0.jpg?twic=v1/focus=auto/cover=4:3/resize=175"
+   ]
+  },
+  "mandarin-oriental-bodrum": {
+   "name": "Mandarin Oriental, Bodrum",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Бодрум, Турция",
+    "uz": "Bodrum, Turkiya",
+    "en": "Bodrum, Turkey"
+   },
+   "addr": "Gölköy, 314 Sokak No.10, 48483 Muğla, Türkiye",
+   "site": "https://www.mandarinoriental.com/en/bodrum/paradise-bay",
+   "match": [
+    "mandarin oriental, bodrum"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Широкий выбор ресторанов и баров на любой вкус",
+     "uz": "Har qanday ta'm uchun restoran va barlarning keng tanlovi",
+     "en": "Wide selection of restaurants and bars for every taste"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб для детей от 4 до 12 лет",
+     "uz": "4-12 yoshdagi bolalar uchun bolalar klubi",
+     "en": "Kids' club for children aged 4 to 12 years"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Несколько бассейнов, включая крытый и детские",
+     "uz": "Bir nechta basseynlar, jumladan yopiq va bolalar basseynlari",
+     "en": "Several pools including indoor and children's pools"
+    }
+   ],
+   "desc": {
+    "ru": "Роскошный отель для пар и семейного отдыха в живописном месте Турции. К услугам гостей собственные песчаные пляжи, разнообразные рестораны, бассейны и условия для детей. Отель предлагает современные виллы и люксы для комфортного пребывания.",
+    "uz": "Turkiyaning go'zal joyida juftliklar va oilaviy hordiq uchun hashamatli mehmonxona. Mehmonlar uchun xususiy qumli plyajlar, turli xil restoranlar, basseynlar va bolalar uchun sharoitlar mavjud. Mehmonxona qulay qolish uchun zamonaviy villa va lyukslarni taklif etadi.",
+    "en": "A luxury hotel for couples and family holidays in a picturesque location in Turkey. Guests have access to private sandy beaches, a variety of restaurants, pools, and children's facilities. The hotel offers modern villas and suites for a comfortable stay."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха с детьми.",
+     "uz": "Mehmonxona bolali oilalar uchun juda mos keladi.",
+     "en": "The hotel is great for family holidays with children."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Работает детский клуб для детей в возрасте от 4 до 12 лет.",
+     "uz": "4 yoshdan 12 yoshgacha bo'lgan bolalar uchun bolalar klubi ishlaydi.",
+     "en": "Kids' club is available for children aged between 4-12 years old."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "В распоряжении гостей два собственных песчаных пляжа (1-я линия).",
+     "uz": "Mehmonlar ixtiyorida ikkita xususiy qumli plyaj mavjud (1-liniya).",
+     "en": "Guests have access to two private sandy beaches (1st line)."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории предоставляется бесплатный Wi-Fi.",
+     "uz": "Hududda bepul Wi-Fi taqdim etiladi.",
+     "en": "Wi-Fi is available on site."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Два собственных песчаных пляжа",
+       "uz": "Ikkita xususiy qumli plyaj",
+       "en": "Two private sandy beaches",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Casual Dining",
+       "uz": "Casual Dining",
+       "en": "Casual Dining",
+       "paid": false
+      },
+      {
+       "ru": "Итальянский ресторан: Gigi Bodrum",
+       "uz": "Italyancha restoran: Gigi Bodrum",
+       "en": "Italian restaurant: Gigi Bodrum",
+       "paid": true
+      },
+      {
+       "ru": "Греко-средиземноморский ресторан: GAIA",
+       "uz": "Yunon-O'rta yer dengizi restorani: GAIA",
+       "en": "Greek-Mediterranean restaurant: GAIA",
+       "paid": true
+      },
+      {
+       "ru": "Французско-славянский ресторан: Maison Revka",
+       "uz": "Fransuz-slavyan restorani: Maison Revka",
+       "en": "French-Slavic restaurant: Maison Revka",
+       "paid": true
+      },
+      {
+       "ru": "Японская кухня Робатаyaki: ROKA",
+       "uz": "Yapon Robatayaki oshxonasi: ROKA",
+       "en": "Japanese Robatayaki Cuisine: ROKA",
+       "paid": true
+      },
+      {
+       "ru": "Современная китайская кухня: Hakkasan",
+       "uz": "Zamonaviy xitoy oshxonasi: Hakkasan",
+       "en": "Modern Chinese: Hakkasan",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан морепродуктов: Ferdi Baba",
+       "uz": "Dengiz mahsulotlari restorani: Ferdi Baba",
+       "en": "Exquisite Seafood: Ferdi Baba",
+       "paid": true
+      },
+      {
+       "ru": "Турецкие сладости: Hafız Mustafa 1864",
+       "uz": "Turk shirinliklari: Hafiz Mustafa 1864",
+       "en": "Turkish Delicacies: Hafız Mustafa 1864",
+       "paid": true
+      },
+      {
+       "ru": "Коктейль-бар: Mandarin Bar",
+       "uz": "Kokteyl bar: Mandarin Bar",
+       "en": "Cocktails and more: Mandarin Bar",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан у бассейна: Pool Bar & Restaurant",
+       "uz": "Basseyn bo'yidagi restoran: Pool Bar & Restaurant",
+       "en": "Relaxed Dining: Pool Bar & Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Средиземноморский ресторан: Sofra",
+       "uz": "O'rta yer dengizi restorani: Sofra",
+       "en": "Mediterranean: Sofra",
+       "paid": true
+      },
+      {
+       "ru": "Гастрономический опыт: Vakko L'atelier",
+       "uz": "Gastronomik tajriba: Vakko L'atelier",
+       "en": "An haute couture gastronomy experience: Vakko L'atelier",
+       "paid": true
+      },
+      {
+       "ru": "Blue Beach Club & Bar",
+       "uz": "Blue Beach Club & Bar",
+       "en": "Blue Beach Club & Bar",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб для детей от 4 до 12 лет",
+       "uz": "4-12 yoshli bolalar uchun bolalar klubi",
+       "en": "Kids' Club for children aged between 4-12 years old",
+       "paid": false
+      },
+      {
+       "ru": "Специальный детский бассейн",
+       "uz": "Maxsus bolalar basseyni",
+       "en": "Dedicated children's pool",
+       "paid": false
+      },
+      {
+       "ru": "Детская обеденная зона рядом с семейным бассейном",
+       "uz": "Oila uchun basseyn yonidagi maxsus bolalar ovqatlanish joyi",
+       "en": "Special children's dining area located beside family pool",
+       "paid": false
+      },
+      {
+       "ru": "Детские меню",
+       "uz": "Bolalar menyusi",
+       "en": "Kids menus",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Крытый плавательный бассейн",
+       "uz": "Yopiq suzish basseyni",
+       "en": "Indoor swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Три открытых плавательных бассейна",
+       "uz": "Uchta ochiq suzish basseyni",
+       "en": "Three outdoor swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Виталити-бассейн",
+       "uz": "Vitality basseyni",
+       "en": "Vitality pool",
+       "paid": false
+      },
+      {
+       "ru": "Теннисный центр и корты для падела",
+       "uz": "Tennis markazi va padel kortlari",
+       "en": "Tennis Center and padel courts",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness Centre",
+       "paid": false
+      },
+      {
+       "ru": "Студия пилатеса",
+       "uz": "Pilates studiyasi",
+       "en": "Pilates Studio",
+       "paid": true
+      },
+      {
+       "ru": "Турецкий хаммам",
+       "uz": "Turk hamomi",
+       "en": "Turkish Hammam",
+       "paid": true
+      },
+      {
+       "ru": "Сауна",
+       "uz": " Sauna",
+       "en": "Sauna",
+       "paid": true
+      },
+      {
+       "ru": "Занятия йогой или медитацией",
+       "uz": " Yoga yoki meditatsiya darslari",
+       "en": "Yoga or meditation classes",
+       "paid": true
+      },
+      {
+       "ru": "Услуги персонального тренера",
+       "uz": "Shaxsiy murabbiy xizmatlari",
+       "en": "Personal training services",
+       "paid": true
+      },
+      {
+       "ru": "Тренировки по боксу и кикбоксингу",
+       "uz": "Boks va kikboksing mashg'ulotlari",
+       "en": "Boxing and kickboxing training sessions",
+       "paid": true
+      },
+      {
+       "ru": "Уроки плавания",
+       "uz": "Suzish darslari",
+       "en": "Swimming lessons",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Консьерж-сервис",
+       "uz": "Konserj xizmati",
+       "en": "Concierge Team",
+       "paid": false
+      },
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Парковка",
+       "uz": "Avtoturargoh",
+       "en": "Parking",
+       "paid": false
+      },
+      {
+       "ru": "Онлайн-чат",
+       "uz": "Onlayn chat",
+       "en": "Live Chat",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "One Bedroom Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Частная терраса с мини-бассейном, паровая душевая",
+      "uz": "Kichik basseynli xususiy terrasa, bug' dushi",
+      "en": "Private terrace with plunge pool, steam shower"
+     }
+    },
+    {
+     "n": "Bougainvillea Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, частная терраса с мини-бассейном",
+      "uz": "Dengiz manzarasi, kichik basseynli xususiy terrasa",
+      "en": "Sea views, private terrace with plunge pool"
+     }
+    },
+    {
+     "n": "Mediterranean Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Частный бассейн на террасе, кухонный уголок",
+      "uz": "Terrasada xususiy basseyn, oshxona burchagi",
+      "en": "Private pool on terrace, kitchenette"
+     }
+    },
+    {
+     "n": "Arya Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Три спальни, гостиная, кухня, частный бассейн",
+      "uz": "Uchta yotoq xonasi, yashash xonasi, oshxona, xususiy basseyn",
+      "en": "Three en-suite bedrooms, living room, kitchen, private pool"
+     }
+    },
+    {
+     "n": "Blue Beach Villa Three Bedroom",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Три спальни, частная терраса с мини-бассейном",
+      "uz": "Uchta yotoq xonasi, kichik basseynli xususiy terrasa",
+      "en": "Three en-suite bedrooms, private terrace with plunge pool"
+     }
+    },
+    {
+     "n": "Blue Beach Villa Four Bedroom",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Четыре спальни, гостиная, частная терраса с мини-бассейном",
+      "uz": "To'rtta yotoq xonasi, yashash xonasi, kichik basseynli terrasa",
+      "en": "Four en-suite bedrooms, living area, private terrace with plunge pool"
+     }
+    },
+    {
+     "n": "Lily Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Четыре спальни, гостиная зона, мини-бассейн на террасе",
+      "uz": "To'rtta yotoq xonasi, yashash zonasi, terrasada kichik basseyn",
+      "en": "Four en-suite bedrooms, living area, private terrace with plunge pool"
+     }
+    },
+    {
+     "n": "Jasmine Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пять спален, просторная гостиная, частный бассейн",
+      "uz": "Beshita yotoq xonasi, keng yashash xonasi, xususiy basseyn",
+      "en": "Five en-suite bedrooms, spacious living area, private pool"
+     }
+    },
+    {
+     "n": "Melissa Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пять спален, терраса с бассейном",
+      "uz": "Beshita yotoq xonasi, basseynli terrasa",
+      "en": "Five bedrooms, private terrace with swimming pool"
+     }
+    },
+    {
+     "n": "Magnolia Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Двухэтажная вилла, пять спален, сад и бассейн",
+      "uz": "Ikki qavatli villa, beshta yotoq xonasi, bog' va basseyn",
+      "en": "Two-storey, five bedrooms, private pool and garden"
+     }
+    },
+    {
+     "n": "Alisya Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Дуплекс, семь спален, частный бассейн",
+      "uz": "Dupleks villa, yettita yotoq xonasi, xususiy basseyn",
+      "en": "Duplex villa, seven en-suite bedrooms, private pool"
+     }
+    },
+    {
+     "n": "Oriental Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семь спален, кухня, терраса с уединенным бассейном",
+      "uz": "Yettita yotoq xonasi, oshxona, hovuzli terrasa",
+      "en": "Seven bedrooms, private kitchen, outdoor terrace with pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.mandarinoriental.com/en/bodrum/paradise-bay",
+    "https://www.mandarinoriental.com/en/bodrum/paradise-bay/wellness",
+    "https://www.mandarinoriental.com/en/bodrum/paradise-bay/family",
+    "https://www.mandarinoriental.com/en/bodrum/paradise-bay/gallery",
+    "https://www.mandarinoriental.com/en/bodrum/paradise-bay/stay/exceptional-villas",
+    "https://www.mandarinoriental.com/en/bodrum/paradise-bay/stay/spacious-suites"
+   ]
+  },
+  "voyage-bodrum": {
+   "name": "Voyage Bodrum",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Бодрум",
+    "uz": "Bodrum",
+    "en": "Bodrum"
+   },
+   "addr": "",
+   "site": "https://www.voyagehotel.com/",
+   "match": [
+    "voyage bodrum"
+   ],
+   "imgs": [
+    "/img/hotels/voyage-bodrum-1.jpg",
+    "/img/hotels/voyage-bodrum-2.jpg",
+    "/img/hotels/voyage-bodrum-3.jpg",
+    "/img/hotels/voyage-bodrum-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: чистые пляжи",
+     "uz": "Bich: toza bichlar",
+     "en": "Beach: clean beaches"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны мирового уровня",
+     "uz": "Jahon darajasidagi restoranlar",
+     "en": "World-class restaurants"
+    },
+    {
+     "i": "⛳",
+     "ru": "Отдых: гольф и развлечения без ограничений",
+     "uz": "Golf va cheksiz ko'ngilochar dam olish",
+     "en": "Golf and unlimited entertainment"
+    },
+    {
+     "i": "🚗",
+     "ru": "Услуги: трансфер",
+     "uz": "Transfer xizmatlari",
+     "en": "Transfer services"
+    }
+   ],
+   "desc": {
+    "ru": "Iklima Travel представляет Voyage Bodrum. Отель предлагает гостям чистые пляжи и рестораны мирового уровня. Здесь доступны гольф и безлимитные развлечения. Также предоставляются услуги трансфера.",
+    "uz": "Iklima Travel Voyage Bodrum mehmonxonasini taqdim etadi. Mehmonlar uchun toza plyajlar va jahon darajasidagi restoranlar mavjud. Bu yerda golf va cheksiz ko'ngilochar tadbirlardan bahramand bo'lishingiz mumkin. Shuningdek, transfer xizmatlari ko'rsatiladi.",
+    "en": "Iklima Travel presents Voyage Bodrum. The hotel offers pristine beaches and world-class restaurants. Guests can enjoy golf and unlimited entertainment. Transfer services are also available."
+   },
+   "facts": [],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Чистые пляжи",
+       "uz": "Toza plyajlar",
+       "en": "Pristine beaches",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны мирового уровня",
+       "uz": "Jahon darajasidagi restoranlar",
+       "en": "World-class restaurants",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Безлимитные развлечения",
+       "uz": "Cheksiz ko'ngilochar tadbirlar",
+       "en": "Unlimited entertainment",
+       "paid": false
+      },
+      {
+       "ru": "Гольф",
+       "uz": "Golf",
+       "en": "Golf",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Трансфер",
+       "uz": "Transfer xizmatlari",
+       "en": "Transfer services",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.voyagehotel.com/",
+    "https://www.voyagehotel.com/en/voyage-belek-spa",
+    "https://www.voyagehotel.com/en/information-society-services",
+    "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/VBE_Lifestyle_2024_26-768x690.jpg",
+    "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_torba/VTO_General_View_750x604.jpg",
+    "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/639179896234993696.jpeg",
+    "https://voyagecdn.blob.core.windows.net/mediafiles/VOYAGE_KUNDU/EN.jpg.jpeg"
+   ]
+  },
+  "kempinski-hotel-barbaros-bay-bodrum": {
+   "name": "Kempinski Hotel Barbaros Bay Bodrum",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Бодрум, Турция",
+    "uz": "Bodrum, Turkiya",
+    "en": "Bodrum, Turkey"
+   },
+   "addr": "Bodrum, Türkiye",
+   "site": "https://www.kempinski.com/en/hotel-barbaros-bay",
+   "match": [
+    "kempinski hotel barbaros bay bodrum"
+   ],
+   "imgs": [
+    "/img/hotels/kempinski-hotel-barbaros-bay-bodrum-1.jpg",
+    "/img/hotels/kempinski-hotel-barbaros-bay-bodrum-2.jpg",
+    "/img/hotels/kempinski-hotel-barbaros-bay-bodrum-3.jpg",
+    "/img/hotels/kempinski-hotel-barbaros-bay-bodrum-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "Отель 5 звезд в Бодруме, Турция",
+     "uz": "Bodrumda 5 yulduzli mehmonxona, Turkiya",
+     "en": "5-star hotel in Bodrum, Turkey"
+    },
+    {
+     "i": "📐",
+     "ru": "Территория площадью 62 000 кв.м",
+     "uz": "Hududi 62 000 kv.m",
+     "en": "Area of 62,000 sq.m"
+    },
+    {
+     "i": "🍽",
+     "ru": "Несколько ресторанов и баров на территории",
+     "uz": "Hududda bir nechta restoran va barlar mavjud",
+     "en": "Several restaurants and bars on site"
+    },
+    {
+     "i": "🛎",
+     "ru": "Персональные услуги консьержа",
+     "uz": "Shaxsiy konsyerj xizmatlari",
+     "en": "Personalized concierge services"
+    }
+   ],
+   "desc": {
+    "ru": "Kempinski Hotel Barbaros Bay Bodrum — это роскошный 5-звездочный отель на побережье Бодрума с большой зеленой территорией 62 000 кв.м. К услугам гостей широкий выбор ресторанов, включая средиземноморскую и турецкую кухню, а также спа-центр. Отличный выбор для комфортного отдыха пар и семей. Обратите внимание, что пляж и инфраструктура для детей отсутствуют в базовых данных отеля.",
+    "uz": "Kempinski Hotel Barbaros Bay Bodrum — Bodrum qirg‘og‘ida joylashgan 62 000 kv.m katta yashil hududga ega hashamatli 5 yulduzli mehmonxona. Mehmonlar uchun O‘rta yer dengizi va turk oshxonasini o‘z ichiga olgan keng turdagi restoranlar hamda spa-markaz mavjud. Juftliklar va oilalar uchun qulay dam olish uchun ajoyib tanlov. Shuni yodda tutingki, mehmonxona ma'lumotlarida plyaj va bolalar uchun infratuzilma ko'rsatilmagan.",
+    "en": "Kempinski Hotel Barbaros Bay Bodrum is a luxury 5-star hotel on the Bodrum coast with a large green area of 62,000 sq.m. Guests can enjoy a wide selection of restaurants, including Mediterranean and Turkish cuisine, as well as a spa center. An excellent choice for a comfortable vacation for couples and families. Please note that the beach and children's infrastructure are not listed in the hotel data."
+   },
+   "facts": [
+    {
+     "i": "📐",
+     "ru": "Площадь территории: 62 000 кв.м",
+     "uz": "Hududi: 62 000 kv.m",
+     "en": "Area: 62,000 sq.m"
+    }
+   ],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food & Dining"
+     },
+     "items": [
+      {
+       "ru": "Barbarossa Restaurant",
+       "uz": "Barbarossa Restaurant",
+       "en": "Barbarossa Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Olives Restaurant",
+       "uz": "Olives Restaurant",
+       "en": "Olives Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Saigon Restaurant",
+       "uz": "Saigon Restaurant",
+       "en": "Saigon Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Bar Blue",
+       "uz": "Bar Blue",
+       "en": "Bar Blue",
+       "paid": true
+      },
+      {
+       "ru": "Villa Rossa Restaurant (Средиземноморская, Турецкая кухня)",
+       "uz": "Villa Rossa Restaurant (O‘rta yer dengizi, Turk oshxonasi)",
+       "en": "Villa Rossa Restaurant (Mediterranean, Turkish Cuisine)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools & Leisure"
+     },
+     "items": [
+      {
+       "ru": "Sanitas Spa",
+       "uz": "Sanitas Spa",
+       "en": "Sanitas Spa",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Персональные услуги консьержа",
+       "uz": "Shaxsiy konsyerj xizmatlari",
+       "en": "Personalized concierge services",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Room",
+     "m2": 35,
+     "max": "Up to 3 Guests",
+     "x": {
+      "ru": "Частичный вид на море",
+      "uz": "Dengizga qisman manzara",
+      "en": "Partial sea view"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 35,
+     "max": "Up to 2 Guests",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Grand Deluxe Room",
+     "m2": 40,
+     "max": "Up to 3 Guests",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.kempinski.com/en/hotel-barbaros-bay",
+    "https://www.kempinski.com/en/hotel-barbaros-bay/hotel-overview",
+    "https://www.kempinski.com/en/hotel-barbaros-bay/rooms-suites",
+    "https://www.kempinski.com/en/hotel-barbaros-bay/restaurants-bars",
+    "https://www.kempinski.com/en/hotel-barbaros-bay/restaurants-bars",
+    "https://www.kempinski.com/en/hotel-barbaros-bay/restaurants-bars",
+    "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down/ki-cms-prod/images/2/7/2/4/764272-1-eng-GB/685581c4d1ba-74532214_4K.jpg",
+    "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/9/8/3/3/1863389-1-eng-GB/c769f1c0deab-76805968_4K.jpg",
+    "https://storage.kempinski.com/cdn-cgi/image/w=960,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/4/1/4/9/1859414-1-eng-GB/5cc078d2c152-76882840_4K.jpg",
+    "https://storage.kempinski.com/cdn-cgi/image/w=960,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/0/0/0/0/1920000-1-eng-GB/c15b72b56008-76926909_4K.jpg"
+   ]
+  },
+  "swissotel-resort-bodrum-beach": {
+   "name": "Swissotel Resort Bodrum Beach",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Бодрум, Турция",
+    "uz": "Bodrum, Turkiya",
+    "en": "Bodrum, Turkey"
+   },
+   "addr": "Gazi Mustafa Kemal Bulvari 42, Turgutreis Mahallesi, 48400, BODRUM, Turkey",
+   "site": "https://swissotel.accor.com/en/hotels/bodrum/A5C6.html",
+   "match": [
+    "swissotel resort bodrum beach"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен прямо на первой береговой линии у моря в Тургутрейсе.",
+     "uz": "Mehmonxona Turgutreysdagi dengiz qirg'og'ida birinchi liniyada joylashgan.",
+     "en": "The hotel is located directly on the waterfront at Turgutreis."
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта Милас-Бодрум (BJV) составляет 55 км.",
+     "uz": "Milas-Bodrum aeroportigacha (BJV) masofa 55 km.",
+     "en": "The distance to Milas-Bodrum Airport (BJV) is 55 km."
+    },
+    {
+     "i": "🍳",
+     "ru": "Доступны завтраки из свежих местных продуктов, а также рестораны и бары на территории.",
+     "uz": "Mahalliy yangi mahsulotlardan tayyorlanadigan nonushta, shuningdek hududda restoran va barlar mavjud.",
+     "en": "Breakfast featuring fresh local ingredients is available, alongside on-site restaurants and bars."
+    },
+    {
+     "i": "🏊",
+     "ru": "На территории имеется бассейн.",
+     "uz": "Hududda suv havzasi mavjud.",
+     "en": "There is a swimming pool on site."
+    }
+   ],
+   "desc": {
+    "ru": "Swissotel Resort Bodrum Beach отлично подойдет для пар и семейного отдыха. Отель находится прямо на берегу моря в районе Тургутрейс и предлагает 70 номеров с современными удобствами. Гостям доступны спа-центр, фитнес, рестораны и бары.",
+    "uz": "Swissotel Resort Bodrum Beach juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonxona Turgutreys hududida to'g'ridan-to'g'ri dengiz bo'yida joylashgan bo'lib, zamonaviy qulayliklarga ega 70 ta xonani taklif etadi. Mehmonlar uchun spa-markaz, fitnes, restoran va barlar mavjud.",
+    "en": "Swissotel Resort Bodrum Beach is well suited for couples and family holidays. Located directly on the waterfront in Turgutreis, the hotel offers 70 rooms with modern amenities, a spa centre, fitness, restaurants, and bars."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия.",
+     "uz": "Plyaj: xususiy, 1-liniya.",
+     "en": "Beach: private, 1st line."
+    },
+    {
+     "i": "🚪",
+     "w": false,
+     "ru": "Время заезда — с 15:00, выезда — до 12:00.",
+     "uz": "Kirish vaqti — 15:00 dan, chiqish — 12:00 gacha.",
+     "en": "Check-in from 3:00 pm, check-out by 12:00 pm."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен высокоскоростной Wi-Fi интернет.",
+     "uz": "Hududda yuqori tezlikdagi Wi-Fi internet mavjud.",
+     "en": "High speed Internet WIFI is available."
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Встреча в аэропорту доступна по запросу.",
+     "uz": "Aeroportda kutib olish so'rov bo'yicha taqdim etiladi.",
+     "en": "Airport transfer is available on request."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Расположение прямо на набережной в Тургутрейсе",
+       "uz": "Turgutreysda to'g'ridan-to'g'ri qirg'oqda joylashgan",
+       "en": "Directly on the waterfront at Turgutreis",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный бар и ресторан на берегу",
+       "uz": "Qirg'oqdagi plyaj bari va restorani",
+       "en": "Beach Bar & Restaurant with beachfront location",
+       "paid": false
+      },
+      {
+       "ru": "Дневные водные виды спорта",
+       "uz": "Kunduzgi suv sporti turlari",
+       "en": "Water sports by day",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак из свежих местных продуктов",
+       "uz": "Mahalliy yangi mahsulotlardan nonushta",
+       "en": "Breakfast featuring fresh, local ingredients",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный бар и ресторан (закуски и снеки)",
+       "uz": "Plyaj bari va restorani (zakuskalar va yengil taomlar)",
+       "en": "Beach Bar & Restaurant (appetizers and snacks)",
+       "paid": false
+      },
+      {
+       "ru": "Итальянский ресторан Monachello на крыше",
+       "uz": "Tomdagi Monachello italyan restorani",
+       "en": "Monachello Italian Restaurant (rooftop)",
+       "paid": false
+      },
+      {
+       "ru": "Café Swiss у бассейна (обед и ужин)",
+       "uz": "Basseyn bo'yidagi Café Swiss (tushlik va kechki ovqat)",
+       "en": "Café Swiss (poolside location, lunch and dinner)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Плавательный бассейн",
+       "uz": "Suv havzasi",
+       "en": "Swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр",
+       "uz": "Spa-markaz",
+       "en": "Spa",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitnes-markaz",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Спорт и отдых",
+       "uz": "Sport va hordiq",
+       "en": "Sports & Leisure",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высоскоростной Wi-Fi интернет",
+       "uz": "Yuqori tezlikdagi Wi-Fi internet",
+       "en": "High speed Internet WIFI",
+       "paid": false
+      },
+      {
+       "ru": "Парковка включена, открытая парковка, услуга парковщика",
+       "uz": "Avtoturargoh kiritilgan, ochiq avtoturargoh, valet xizmati",
+       "en": "Parking included, Outdoor parking, Valet parking",
+       "paid": false
+      },
+      {
+       "ru": "Организация такси и отельных шаттлов по запросу",
+       "uz": "So'rov bo'yicha taksi va mehmonxona transferini tashkil etish",
+       "en": "Taxis and hotel shuttles can be arranged on request",
+       "paid": true
+      },
+      {
+       "ru": "Частные трансферы",
+       "uz": "Shaxsiy transferlar",
+       "en": "Private transfers",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Swiss Advantage Garden View King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Кинг-бед, вид на сад",
+      "uz": "King o'lchamli to'shak, bog' manzarasi",
+      "en": "King bed, Garden view"
+     }
+    },
+    {
+     "n": "Swiss Advantage Garden View Twin",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати, вид на сад",
+      "uz": "Ikkita bir kishilik to'shak, bog' manzarasi",
+      "en": "Twin beds, Garden view"
+     }
+    },
+    {
+     "n": "Swiss Select Sea View King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Кинг-бед, вид на море",
+      "uz": "King o'lchamli to'shak, dengiz manzarasi",
+      "en": "King bed, Sea view"
+     }
+    },
+    {
+     "n": "Swiss Select Sea View Twin",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати, вид на море",
+      "uz": "Ikkita bir kishilik to'shak, dengiz manzarasi",
+      "en": "Twin beds, Sea view"
+     }
+    },
+    {
+     "n": "Family Room Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад, 2 спальни, 2 ванные комнаты",
+      "uz": "Bog' manzarasi, 2 ta yotoq xonasi, 2 ta hammom",
+      "en": "Garden view, 2 bedrooms, 2 bathrooms"
+     }
+    },
+    {
+     "n": "Classic Room with 1 king bed",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Одна кровать размера king-size",
+      "uz": "Bitta king o'lchamli to'shak",
+      "en": "1 king bed"
+     }
+    },
+    {
+     "n": "Classic Room with 2 twin beds",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати",
+      "uz": "Ikkita bir kishilik to'shak",
+      "en": "2 twin beds"
+     }
+    },
+    {
+     "n": "Family Suite Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад, 2 спальни, 2 ванные комнаты",
+      "uz": "Bog' manzarasi, 2 ta yotoq xonasi, 2 ta hammom",
+      "en": "Garden view, 2 bedrooms, 2 bathrooms"
+     }
+    },
+    {
+     "n": "Family Suite Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, 2 спальни, 2 ванные комнаты",
+      "uz": "Dengiz manzarasi, 2 ta yotoq xonasi, 2 ta hammom",
+      "en": "Sea view, 2 bedrooms, 2 bathrooms"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Мини-бар, сейф, кофемашина Nespresso, принадлежности для чая, 48-дюймовый телевизор с плоским экраном, высокоскоростной Wi-Fi интернет, балкон, открытая ванная комната, отдельный туалет и большой тропический душ, кондиционер, рабочий стол",
+    "uz": "Minibar, seyf, Nespresso kofe mashinasi, choy damlash jihozlari, 48寸 tekis ekranli televizor, yuqori tezlikdagi Wi-Fi internet, balkon, ochiq turdagi hammom, alohida hojatxona va katta dush, konditsioner, ish stoli",
+    "en": "Minibar, Safe, Nespresso machine, Tea making facility, 48\" flat-screen TV, High speed Internet WIFI, Balcony, Open bathroom, Separate WC and large walking shower, AC, Working desk"
+   },
+   "auto": "2026-12-13",
+   "src": [
+    "https://swissotel.accor.com/en/hotels/bodrum/A5C6.html"
+   ]
   }
  },
  "skip": {
@@ -22096,6 +24114,26 @@
   "ananas hotel": "2026-12-13",
   "cook's club alanya": "2026-12-13",
   "akka alinda hotel": "2026-12-13",
-  "wasa hotel": "2026-12-13"
+  "wasa hotel": "2026-12-13",
+  "akka antedon hotel": "2026-12-13",
+  "amara luxury resort & villas": "2026-12-13",
+  "asteria kemer resort": "2026-12-13",
+  "baia kemer club": "2026-12-13",
+  "doubletree by hilton antalya kemer": "2026-12-13",
+  "eftalia resort": "2026-12-13",
+  "limak limra hotel & resort": "2026-12-13",
+  "gural premier tekirova": "2026-12-13",
+  "kimeros park holiday village": "2026-12-13",
+  "nirvana cosmopolitan": "2026-12-13",
+  "nirvana dolce vita": "2026-12-13",
+  "orange county resort hotel kemer": "2026-12-13",
+  "queens park le jardin": "2026-12-13",
+  "rixos premium tekirova": "2026-12-13",
+  "sherwood greenwood resort": "2026-12-13",
+  "crystal de luxe resort & spa": "2026-12-13",
+  "vogue hotel supreme bodrum": "2026-12-13",
+  "zeynep hotel": "2026-12-13",
+  "simena hotel": "2026-12-13",
+  "caresse, a luxury collection resort & spa, bodrum": "2026-12-13"
  }
 }
