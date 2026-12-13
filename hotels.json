@@ -17350,6 +17350,1506 @@
     "https://spice.com.tr/tr/konaklama/villalar/susam-villa",
     "https://spice.com.tr/tr/konaklama/villalar/safran-villa"
    ]
+  },
+  "sueno-hotels-deluxe-belek": {
+   "name": "Sueno Hotels Deluxe Belek",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Белек, Турция",
+    "uz": "Belek, Turkiya",
+    "en": "Belek, Turkey"
+   },
+   "addr": "",
+   "site": "https://sueno.com.tr/",
+   "match": [
+    "sueno hotels deluxe belek"
+   ],
+   "imgs": [
+    "/img/hotels/sueno-hotels-deluxe-belek-1.jpg",
+    "/img/hotels/sueno-hotels-deluxe-belek-2.jpg",
+    "/img/hotels/sueno-hotels-deluxe-belek-3.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Питание: гурме-блюда, меню мировой кухни и международные спешиалы",
+     "uz": "Ovqatlanish: gurme taomlar, jahon oshxonalari va xalqaro maxsus taomlar menyusi",
+     "en": "Food: gourmet dishes, world cuisine menu and international specialties"
+    },
+    {
+     "i": "🌊",
+     "ru": "Бассейны: аквапарк и сплеш-парк",
+     "uz": "Basseynlar: akvapark va splesh-park",
+     "en": "Pools: aquapark and splash park"
+    },
+    {
+     "i": "🎈",
+     "ru": "Для детей: клуб 'Лолипоп', геймленд, лунапарк, Лоллитаун, аквапарк и сплеш-парк",
+     "uz": "Bolalar uchun: 'Lolipop' bolalar klubi, geymlend, lunapark, Lollitown, akvapark va splesh-park",
+     "en": "For kids: Lolipop Kids Club, Gameland, lunapark, Lollitown, aquapark and splash park"
+    },
+    {
+     "i": "⛳",
+     "ru": "Отдых: гольф, SPA&Wellness и традиционные летние концерты",
+     "uz": "Dam olish: golf, SPA&Wellness va an'anaviy yozgi konsertlar",
+     "en": "Leisure: golf, SPA&Wellness and traditional summer concerts"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Sueno Hotels Deluxe Belek отлично подходит для пар и семей. Гостей ждет разнообразное питание с мировыми кухнями, водные развлечения в аквапарке и сплеш-парке, а также множество развлечений для детей. Для досуга доступны гольф, спа-центр и летние концерты.",
+    "uz": "Sueno Hotels Deluxe Belek mehmonxonasi juftliklar va oilalar uchun juda mos keladi. Mehmonlarni jahon oshxonalari bilan turli xil ovqatlanish, akvapark va splesh-parkdagi suv o'yin-kulgilari, shuningdek bolalar uchun ko'plab qiziqarli mashg'ulotlar kutmoqda. Dam olish uchun golf, spa-markaz va yozgi konsertlar mavjud.",
+    "en": "Sueno Hotels Deluxe Belek is a great fit for couples and families. Guests can enjoy varied dining with world cuisines, water fun at the aquapark and splash park, as well as numerous activities for children. Golf, SPA and summer concerts are available for leisure."
+   },
+   "facts": [],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Гурме-блюда",
+       "uz": "Gurme taomlar",
+       "en": "Gourmet dishes",
+       "paid": false
+      },
+      {
+       "ru": "Выбор блюд из меню мировых кухонь",
+       "uz": "Jahon oshxonalarining tanlangan menyulari",
+       "en": "Selected menus of world cuisines",
+       "paid": false
+      },
+      {
+       "ru": "Международные спешиалы",
+       "uz": "Xalqaro maxsus taomlar",
+       "en": "International specialties",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб 'Лолипоп'",
+       "uz": "'Lolipop' bolalar klubi",
+       "en": "Lolipop Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Геймленд",
+       "uz": "Gameland",
+       "en": "Gameland",
+       "paid": false
+      },
+      {
+       "ru": "Лунапарк",
+       "uz": "Lunapark",
+       "en": "Lunapark",
+       "paid": false
+      },
+      {
+       "ru": "Лоллитаун",
+       "uz": "Lollitown",
+       "en": "Lollitown",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Сплеш-парк",
+       "uz": "Splash Park",
+       "en": "Splash Park",
+       "paid": false
+      },
+      {
+       "ru": "Гольф",
+       "uz": "Golf",
+       "en": "Golf",
+       "paid": false
+      },
+      {
+       "ru": "SPA&Wellness",
+       "uz": "SPA&Wellness",
+       "en": "SPA&Wellness",
+       "paid": false
+      },
+      {
+       "ru": "Традиционные летние концерты",
+       "uz": "An'anaviy yozgi konsertlar",
+       "en": "Traditional Summer Concerts",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Ada Villaları",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Sueno Hotels Deluxe Belek",
+      "uz": "Sueno Hotels Deluxe Belek",
+      "en": "Sueno Hotels Deluxe Belek"
+     }
+    },
+    {
+     "n": "Infinity Odalar",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Sueno Hotels Deluxe Belek",
+      "uz": "Sueno Hotels Deluxe Belek",
+      "en": "Sueno Hotels Deluxe Belek"
+     }
+    },
+    {
+     "n": "Jakuzi Suitler",
+     "m2": null,
+     "max": null,
+     "x": null
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://sueno.com.tr/",
+    "https://sueno.com.tr/wp-content/uploads/2024/04/hover-section-side-lolitown.webp",
+    "https://sueno.com.tr/wp-content/uploads/2024/04/hover-section-side-gameland.webp",
+    "https://sueno.com.tr/wp-content/uploads/2024/04/hover-section-belek-gameland.webp"
+   ]
+  },
+  "barut-hemera": {
+   "name": "Barut Hemera",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Сиде, Турция",
+    "uz": "Side, Turkiya",
+    "en": "Side, Turkey"
+   },
+   "addr": "Side, Süleyman Demirel Blv. No:1, 07330 Manavgat/Antalya, Türkiye",
+   "site": "https://www.baruthemera.com/",
+   "match": [
+    "barut hemera"
+   ],
+   "imgs": [
+    "/img/hotels/barut-hemera-1.jpg",
+    "/img/hotels/barut-hemera-2.jpg",
+    "/img/hotels/barut-hemera-3.jpg",
+    "/img/hotels/barut-hemera-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Аквапарк",
+     "uz": "Akva-park",
+     "en": "Water Slides"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж с выходом к морю",
+     "uz": "Xususiy qumli plyaj va dengizga kirish",
+     "en": "Private stretch of sand and beach access"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рестораны турецкой и мировой кухни с веганскими и диетическими опциями",
+     "uz": "Turk va jahon oshxonasi restoranlari, shuningdek vegan va parhez taomlar",
+     "en": "Turkish and world kitchens with vegan and dietary options"
+    },
+    {
+     "i": "👶",
+     "ru": "Детские клубы, бассейн, игровая площадка и анимация",
+     "uz": "Bolalar klublari, basseyn, maydoncha va turli mashg‘ulotlar",
+     "en": "Kids & Youth Clubs, children's pool, playground and activities"
+    },
+    {
+     "i": "🏊",
+     "ru": "Подогреваемые бассейны и водные горки",
+     "uz": "Isitiladigan basseynlar va suv slaydlari",
+     "en": "Heated pools and water slides"
+    },
+    {
+     "i": "🚗",
+     "ru": "Трансфер из аэропорта доступен по запросу",
+     "uz": "So‘rov bo‘yicha aeroport transferi mavjud",
+     "en": "Airport transfers available on request"
+    }
+   ],
+   "desc": {
+    "ru": "Barut Hemera — отличный выбор для семей и пар, ценящих комфортный отдых на первой линии. К услугам гостей собственный песчаный пляж с прекрасным видом на море, подогреваемые бассейны и водные горки. На территории работают детские клубы, рестораны с разнообразным питанием, включая веганские и безглютеновые блюда, а также спа-центр. Трансфер из аэропорта организуется по запросу с детскими креслами.",
+    "uz": "Barut Hemera oilalar va juftliklar uchun 1-liniyada qulay dam olish uchun ajoyib tanlovdir. Mehmonlar uchun xususiy qumli plyaj, isitiladigan basseynlar va suv slaydlari mavjud. Hududda bolalar klublari, turli xil ovqatlanish imkoniyatlari, jumladan vegan va glyutensiz taomlar, shuningdek spa markazi faoliyat ko'rsatadi. Aeroport transferi so'rov bo'yicha bolalar o'rindiqlari bilan tashkil etiladi.",
+    "en": "Barut Hemera is an excellent choice for families and couples looking for a comfortable stay on the 1st line. Guests can enjoy a private sandy beach, heated pools, and water slides. The hotel features kids' clubs, restaurants with dietary options including vegan and gluten-free meals, and a spa center. Airport transfers can be arranged on request with child seats."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия.",
+     "uz": "Plyaj xususiy, birinchi qirg'oq chizig'i.",
+     "en": "Private beach, 1st line."
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Имеются подогреваемые бассейны.",
+     "uz": "Isitiladigan basseynlar mavjud.",
+     "en": "Heated pools available."
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "На территории доступны водные горки (аквапарк).",
+     "uz": "Hududda suv slaydlari mavjud.",
+     "en": "Water Slides available."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Работают детские и молодежные клубы.",
+     "uz": "Bolalar va yoshlar klublari ishlaydi.",
+     "en": "Kids & Youth Clubs available."
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "В ресторане Palmiye на шведском столе при каждом приеме пищи доступны веганские, вегетарианские, безлактозные и безглютеновые блюда.",
+     "uz": "Palmiye restoranida shved stolida har ovqatlanish vaqtida vegan, vegetarian, laktozasiz va glyutensiz taomlar mavjud.",
+     "en": "Vegan, vegetarian, lactose-free and gluten-free options are available at every meal at Palmiye Restaurant's buffet."
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Трансфер из аэропорта доступен по запросу.",
+     "uz": "Aeroport transferi so'rov bo'yicha mavjud.",
+     "en": "Airport transfer available on request."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен на всей территории отеля.",
+     "uz": "Mehmonxona bo'ylab bepul Wi-Fi mavjud.",
+     "en": "Complimentary Wi-Fi available throughout the hotel."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж",
+       "uz": "Xususiy qumli plyaj",
+       "en": "Private stretch of sand",
+       "paid": false
+      },
+      {
+       "ru": "Доступ к частному пляжу",
+       "uz": "Xususiy plyajga kirish",
+       "en": "Private beach access",
+       "paid": false
+      },
+      {
+       "ru": "Вид на море",
+       "uz": "Dengiz manzarasi",
+       "en": "Stunning sea views",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Шведский стол в ресторане Palmiye с веганскими, вегетарианскими, безлактозными и безглютеновыми блюдами",
+       "uz": "Palmiye restoranida vegan, vegetarian, laktozasiz va glyutensiz taomlar mavjud shved stoli",
+       "en": "Palmiye Restaurant's buffet with vegan, vegetarian, lactose-free and gluten-free options",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны турецкой и мировой кухни",
+       "uz": "Turk va jahon oshxonasi restoranlari",
+       "en": "Turkish and world kitchens",
+       "paid": false
+      },
+      {
+       "ru": "Гастрономические рестораны",
+       "uz": "Gastronomiya restoranlari",
+       "en": "Gastronomy Restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Бары",
+       "uz": "Barlar",
+       "en": "Bars",
+       "paid": false
+      },
+      {
+       "ru": "Кондитерская",
+       "uz": "Qandolat do'koni",
+       "en": "Patisserie",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Клубы для детей и молодежи",
+       "uz": "Bolalar va o'smirlar klublari",
+       "en": "Kids & Youth Clubs",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн",
+       "uz": "Bolalar basseyni",
+       "en": "Children's pool",
+       "paid": false
+      },
+      {
+       "ru": "Игровая площадка",
+       "uz": "O'yin maydonchasi",
+       "en": "Playground",
+       "paid": false
+      },
+      {
+       "ru": "Занятия под присмотром для разных возрастов",
+       "uz": "Turli yosh guruhlari uchun nazorat ostidagi mashg'ulotlar",
+       "en": "Various supervised activities designed for different age groups",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Подогреваемые бассейны",
+       "uz": "Isitiladigan basseynlar",
+       "en": "Heated pools",
+       "paid": false
+      },
+      {
+       "ru": "Номера swim-up с прямым выходом к бассейну",
+       "uz": "To'g'ridan-to'g'ri basseynli swim-up xonalari",
+       "en": "Swim-up accommodation with direct pool access",
+       "paid": false
+      },
+      {
+       "ru": "Водные горки",
+       "uz": "Suv slaydlari",
+       "en": "Water Slides",
+       "paid": false
+      },
+      {
+       "ru": "СПА и турецкая баня (хаммам)",
+       "uz": "Spa va turk hammomi",
+       "en": "Spa and traditional Turkish bath",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitnes markazi",
+       "en": "Year-round fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Сауна и парная",
+       "uz": "Sauna va bug' xonasi",
+       "en": "Sauna and steam room",
+       "paid": false
+      },
+      {
+       "ru": "Персональные процедуры и массаж",
+       "uz": "Shaxsiy muolajalar va massaj",
+       "en": "Personalised treatments and massages",
+       "paid": true
+      },
+      {
+       "ru": "Дневные спортивные мероприятия, шоу и живая музыка",
+       "uz": "Kunduzgi sport tadbirlari, shoular va jonli musiqa",
+       "en": "Daytime sports and activities, captivating shows, live music and DJ performances",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi на всей территории отеля",
+       "uz": "Mehmonxona bo'ylab bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi available throughout the hotel",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта по запросу (с детскими креслами)",
+       "uz": "So'rov bo'yicha aeroport transferi (bolalar o'rindiqlari bilan)",
+       "en": "Airport transfers can be arranged on request (with suitable child seats available)",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Улучшенный номер",
+      "uz": "Yaxshilangan xona",
+      "en": "Superior room"
+     }
+    },
+    {
+     "n": "Deluxe Rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Делюкс номер",
+      "uz": "Deluxe xona",
+      "en": "Deluxe room"
+     }
+    },
+    {
+     "n": "Suites",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс",
+      "uz": "Lyuks",
+      "en": "Suite"
+     }
+    },
+    {
+     "n": "Residences",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Резиденция",
+      "uz": "Rezidensiya",
+      "en": "Residence"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.baruthemera.com/",
+    "https://api.baruthotelsgroup.com/uploads/pages/a2e2e12f-cec8-c380-caaf-72c22e9d7540/942811ad4026298c21bdb47b1d15e357_1.webp",
+    "https://api.baruthotelsgroup.com/uploads/room_types/adb3fde6-a12e-52b7-35e9-a3bf9f8bb43c/08d00e0a429456193c54aa9fda174f11.webp",
+    "https://api.baruthotelsgroup.com/uploads/pages/4a4f4135-7e4c-402a-a77b-d50a9b1b5c89/b12b4fb243b2734c3cfde8fa64370c4a.webp",
+    "https://api.baruthotelsgroup.com/uploads/room_types/17b5e17d-af06-fb04-14a1-53ee72dcf869/9b806ac0c986eb9d2939f865d9de6b8a.webp"
+   ]
+  },
+  "pine-beach-belek": {
+   "name": "Pine Beach Belek",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Белек",
+    "uz": "Antalya, Belek",
+    "en": "Antalya, Belek"
+   },
+   "addr": "Antalya Belek",
+   "site": "https://www.pinebeach.com.tr/tr",
+   "match": [
+    "pine beach belek"
+   ],
+   "imgs": [
+    "/img/hotels/pine-beach-belek-1.jpg",
+    "/img/hotels/pine-beach-belek-2.jpg",
+    "/img/hotels/pine-beach-belek-3.jpg",
+    "/img/hotels/pine-beach-belek-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный, первая береговая линия, с голубым флагом",
+     "uz": "Plyaj: xususiy, 1-chi qirg‘oq chizig‘i, moviy bayroqli",
+     "en": "Beach: private, 1st coastline, blue flag"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: шведский стол, а-ля карт рестораны и бары",
+     "uz": "Ovqatlanish: ochiq buffe, a la carte restoranlar va barlar",
+     "en": "Food: buffet, a la carte restaurants and bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: клуб Pino (4-10 лет), бассейны, водные горки и детские зоны",
+     "uz": "Bolalar uchun: Pino klubi (4-10 yosh), basseynlar, suv slaydlari va bolalar zonalari",
+     "en": "For kids: Pino club (ages 4-10), pools, water slides and children's areas"
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейны: открытые, крытые, с морской и подогреваемой водой, аквапарк",
+     "uz": "Basseynlar: ochiq, yopiq, dengiz suvi va isitiladigan suvli, akvapark",
+     "en": "Pools: outdoor, indoor, with sea and heated water, aquapark"
+    }
+   ],
+   "desc": {
+    "ru": "Pine Beach Belek — пятизвездочный курортный отель на первой береговой линии в Белеке, идеально подходящий для семейного и романтического отдыха. Гостей ждет собственный пляж с голубым флагом, аквапарк, разнообразные бассейны, включая подогреваемые и с морской водой, а также развитая инфраструктура для детей и взрослых. На территории работают рестораны, бары, спа-комплексы и спортивные площадки.",
+    "uz": "Pine Beach Belek — Antaliyaning Belek shahrida joylashgan 5 yulduzli kurort mehmonxona bo‘lib, oilaviy va juftliklar dam olishi uchun juda mos keladi. Mehmonlarni moviy bayroqli xususiy plyaj, akvapark, isitiladigan va dengiz suvli basseynlar, shuningdek bolalar va kattalar uchun rivojlangan infratuzilma kutmoqda. Hududda restoranlar, barlar, spa majmualari va sport maydonchalari faoliyat yuritadi.",
+    "en": "Pine Beach Belek is a 5-star beachfront resort in Belek, ideal for families and couples. Guests can enjoy a private blue-flag beach, an aquapark, various pools including heated and seawater options, and extensive facilities for both children and adults. The resort features restaurants, bars, spa centers, and sports grounds."
+   },
+   "facts": [
+    {
+     "i": "⭐",
+     "ru": "Отель 5 звезд",
+     "uz": "5 yulduzli mehmonxona",
+     "en": "5 star hotel"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж на первой береговой линии",
+     "uz": "Birinchi qirg‘oq chizig‘ida xususiy plyaj",
+     "en": "Private beach on the 1st coastline"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб Pino Çocuk Krallığı для детей от 4 до 10 лет",
+     "uz": "4 dan 10 yoshgacha bo‘lgan bolalar uchun Pino Çocuk Krallığı bolalar klubi",
+     "en": "Pino Çocuk Krallığı kids club for children aged 4 to 10"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Работают морская вода и нагреваемые бассейны / Спа-бассейн с подогревом",
+     "uz": "Dengiz suvi va isitiladigan basseynlar / Isitiladigan Spa basseyni ishlaydi",
+     "en": "Seawater and heated pools / Heated Spa pool are available"
+    },
+    {
+     "i": "🎢",
+     "w": false,
+     "ru": "Имеется аквапарк с горками и детскими зонами",
+     "uz": "Slaydlar va bolalar zonalari bo‘lgan akvapark mavjud",
+     "en": "There is an aquapark with slides and children's areas"
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Доступна специальная услуга трансфера",
+     "uz": "Maxsus transfer xizmati mavjud",
+     "en": "Special transfer service is available"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi (Ücretsiz Wi-Fi)",
+     "uz": "Bepul Wi-Fi (Ücretsiz Wi-Fi)",
+     "en": "Free Wi-Fi (Ücretsiz Wi-Fi)"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Прямо на берегу (denize sıfır)",
+       "uz": "Dengiz bo‘yida (denize sıfır)",
+       "en": "Right on the beach (denize sıfır)",
+       "paid": false
+      },
+      {
+       "ru": "Пляж с голубым флагом",
+       "uz": "Moviy bayroqli plyaj",
+       "en": "Blue flag beach",
+       "paid": false
+      },
+      {
+       "ru": "Собственная пляжная зона",
+       "uz": "Xususiy plyaj hududi",
+       "en": "Private beach area",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак «шведский стол»",
+       "uz": "Ochiq buffe nonushtasi",
+       "en": "Open buffet breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны а-ля карт",
+       "uz": "A la carte restoranlar",
+       "en": "A la carte restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Традиционные турецкие блюда",
+       "uz": "An’anaviy turk taomlari",
+       "en": "Traditional Turkish dishes",
+       "paid": false
+      },
+      {
+       "ru": "Пул-бар",
+       "uz": "Basseyndagi bar",
+       "en": "Pool bar",
+       "paid": false
+      },
+      {
+       "ru": "Бич-бар",
+       "uz": "Plyaj bar",
+       "en": "Beach bar",
+       "paid": false
+      },
+      {
+       "ru": "Специальные диетические меню",
+       "uz": "Maxsus parhez menyulari",
+       "en": "Special diet menus",
+       "paid": false
+      },
+      {
+       "ru": "Местные и мировые угощения, напитки и коктейли",
+       "uz": "Mahalliy va global taomlar, ikromlar, salqin ichimliklar va maxsus kokteyllar",
+       "en": "Local and global treats, refreshments, and special cocktails",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детское королевство Pino (4-10 лет)",
+       "uz": "Pino bolalar qirolligi (4-10 yosh)",
+       "en": "Pino Children's Kingdom (Ages 4-10)",
+       "paid": false
+      },
+      {
+       "ru": "Kids Chef — кулинарный опыт для детей (4-10 лет)",
+       "uz": "Kids Chef — bolalar uchun oshpazlik tajribasi (4-10 yosh)",
+       "en": "Kids Chef - Culinary experience for kids (Ages 4-10)",
+       "paid": false
+      },
+      {
+       "ru": "Спортивная академия Piny&Pino (4-10 лет)",
+       "uz": "Piny&Pino sport akademiyasi (4-10 yosh)",
+       "en": "Piny&Pino Sports Academy (Ages 4-10)",
+       "paid": false
+      },
+      {
+       "ru": "Арт-студия (4-10 лет)",
+       "uz": "Art-studiya (4-10 yosh)",
+       "en": "Art Studio (Ages 4-10)",
+       "paid": false
+      },
+      {
+       "ru": "Концепция для малышей VIB (4-10 лет)",
+       "uz": "Chaqaloqlar uchun VIB xizmati (4-10 yosh)",
+       "en": "Very Important Babies (VIB) service (Ages 4-10)",
+       "paid": false
+      },
+      {
+       "ru": "Технологическая зона Piny&Pino Tech (4-10 лет)",
+       "uz": "Piny&Pino Tech texnologiya zonalari (4-10 yosh)",
+       "en": "Piny&Pino Tech zone (Ages 4-10)",
+       "paid": false
+      },
+      {
+       "ru": "Специальные зоны, мини-горки и водные игры",
+       "uz": "Maxsus hududlar, mini slaydlar va suv o‘yinlari",
+       "en": "Special areas, mini slides, and water games",
+       "paid": false
+      },
+      {
+       "ru": "3 детских бассейна",
+       "uz": "3 ta bolalar basseyni",
+       "en": "3 children's pools",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "3 открытых бассейна",
+       "uz": "3 ta ochiq basseyn",
+       "en": "3 outdoor pools",
+       "paid": false
+      },
+      {
+       "ru": "3 крытых бассейна",
+       "uz": "3 ta yopiq basseyn",
+       "en": "3 indoor pools",
+       "paid": false
+      },
+      {
+       "ru": "Бассейны с морской водой и подогреваемый Спа-бассейн",
+       "uz": "Dengiz suvli basseynlar va isitiladigan Spa basseyni",
+       "en": "Seawater pools and heated Spa pool",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Спа и велнес центры",
+       "uz": "Spa va wellness markazlari",
+       "en": "Spa and wellness centers",
+       "paid": false
+      },
+      {
+       "ru": "Традиционная турецкая баня, массаж и уход",
+       "uz": "An’anaviy turk hammomi, massaj va parvarish",
+       "en": "Traditional Turkish bath, massage, and treatments",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес и йога",
+       "uz": "Fitness va yoga zallari",
+       "en": "Fitness and yoga rooms",
+       "paid": false
+      },
+      {
+       "ru": "Футбольное поле, теннисный корт, спорт и анимация",
+       "uz": "Futbol maydoni, tennis korti, sport va animatsiya",
+       "en": "Football field, tennis court, sports, and animation",
+       "paid": false
+      },
+      {
+       "ru": "Дискотека и бар",
+       "uz": "Diskoteka va bar",
+       "en": "Disco and bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Кондиционер",
+       "uz": "Konditsioner",
+       "en": "Air conditioning",
+       "paid": false
+      },
+      {
+       "ru": "Smart TV",
+       "uz": "Smart TV",
+       "en": "Smart TV",
+       "paid": false
+      },
+      {
+       "ru": "Мини-бар",
+       "uz": "Minibar",
+       "en": "Minibar",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xona xizmati",
+       "en": "Room service",
+       "paid": false
+      },
+      {
+       "ru": "Услуги валет",
+       "uz": "Valet xizmati",
+       "en": "Valet service",
+       "paid": false
+      },
+      {
+       "ru": "Доступ в Спа",
+       "uz": "Spa xizmatidan foydalanish",
+       "en": "Spa access",
+       "paid": false
+      },
+      {
+       "ru": "Консьерж-сервис 24/7",
+       "uz": "7/24 Konserj xizmati",
+       "en": "24/7 Concierge service",
+       "paid": false
+      },
+      {
+       "ru": "Специальный трансфер",
+       "uz": "Maxsus transfer xizmati",
+       "en": "Special transfer service",
+       "paid": true
+      },
+      {
+       "ru": "Бронирование ресторанов",
+       "uz": "Restoranlarni band qilish",
+       "en": "Restaurant reservations",
+       "paid": false
+      },
+      {
+       "ru": "Планирование туров и гид",
+       "uz": "Tur rejalashtirish va gid xizmati",
+       "en": "Tour planning and guidance",
+       "paid": false
+      },
+      {
+       "ru": "Поддержка городского транспорта",
+       "uz": "Shahar ichida transport yordami",
+       "en": "City transport support",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Resort Standart Bahçe Manzaralı Oda",
+     "m2": 35,
+     "max": "2 Kişi",
+     "x": {
+      "ru": "Ана Bina, Bahçe Manzaralı, King Size Yatak",
+      "uz": "Asosiy bino, Bog‘ manzarali, King Size yotoq",
+      "en": "Main Building, Garden View, King Size Bed"
+     }
+    },
+    {
+     "n": "Resort Standart Oda (Parçalı Deniz Manzaralı)",
+     "m2": 35,
+     "max": "2 Kişi",
+     "x": {
+      "ru": "Ана Bina, Parçalı / Kısmi Deniz Manzaralı, King Size Yatak",
+      "uz": "Asosiy bino, Qisman dengiz manzarali, King Size yotoq",
+      "en": "Main Building, Partial Sea View, King Size Bed"
+     }
+    },
+    {
+     "n": "Resort Aile Odası",
+     "m2": 48,
+     "max": "2 Kişi",
+     "x": {
+      "ru": "Ана Bina, Kara Manzaralı, King Size Yatak",
+      "uz": "Asosiy bino, Quruqlik manzarali, King Size yotoq",
+      "en": "Main Building, Land View, King Size Bed"
+     }
+    },
+    {
+     "n": "Resort Standart Köşe Oda",
+     "m2": 35,
+     "max": "2 Kişi",
+     "x": {
+      "ru": "Ана Bina, Kara Manzaralı, King Size Yatak",
+      "uz": "Asosiy bino, Quruqlik manzarali, King Size yotoq",
+      "en": "Main Building, Land View, King Size Bed"
+     }
+    },
+    {
+     "n": "Classic Plus Oda",
+     "m2": 35,
+     "max": "2 Kişi",
+     "x": {
+      "ru": "Parçalı Deniz Manzaralı, King Size Yatak",
+      "uz": "Qisman dengiz manzarali, King Size yotoq",
+      "en": "Partial Sea View, King Size Bed"
+     }
+    },
+    {
+     "n": "Grand Sky Suite",
+     "m2": 176,
+     "max": "9 Kişi",
+     "x": {
+      "ru": "Deniz Manzaralı, King Size Yatak",
+      "uz": "Dengiz manzarali, King Size yotoq",
+      "en": "Sea View, King Size Bed"
+     }
+    },
+    {
+     "n": "Grand Terrace Suite",
+     "m2": 161,
+     "max": "6 Kişi",
+     "x": {
+      "ru": "Deniz Manzaralı, King Size Yatak",
+      "uz": "Dengiz manzarali, King Size yotoq",
+      "en": "Sea View, King Size Bed"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 66,
+     "max": "4 Kişi",
+     "x": {
+      "ru": "Parçalı Deniz Manzaralı, King Size Yatak",
+      "uz": "Qisman dengiz manzarali, King Size yotoq",
+      "en": "Partial Sea View, King Size Bed"
+     }
+    },
+    {
+     "n": "Sky Suite",
+     "m2": 143,
+     "max": "6 Kişi",
+     "x": {
+      "ru": "Deniz Manzaralı, King Size Yatak",
+      "uz": "Dengiz manzarali, King Size yotoq",
+      "en": "Sea View, King Size Bed"
+     }
+    },
+    {
+     "n": "Terrace Suite",
+     "m2": 128,
+     "max": "3 Kişi",
+     "x": {
+      "ru": "Deniz Manzaralı, King Size Yatak",
+      "uz": "Dengiz manzarali, King Size yotoq",
+      "en": "Sea View, King Size Bed"
+     }
+    },
+    {
+     "n": "Resort Standart Kara Manzaralı Oda (Deniz ve Orman Manzarası)",
+     "m2": 35,
+     "max": "2 Kişi",
+     "x": {
+      "ru": "Deniz ve Orman Manzarası, King Size Yatak",
+      "uz": "Dengiz va o‘rmon manzarali, King Size yotoq",
+      "en": "Sea and Forest View, King Size Bed"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Кондиционер, Smart TV, мини-бар, Wi-Fi",
+    "uz": "Konditsioner, Smart TV, minibar, Wi-Fi",
+    "en": "Air conditioning, Smart TV, minibar, Wi-Fi"
+   },
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.pinebeach.com.tr/tr",
+    "https://www.pinebeach.com.tr/tr/rooms",
+    "https://www.pinebeach.com.tr/tr/gallery",
+    "https://www.pinebeach.com.tr/tr/thalasso-medikal-spa/spa-wellness",
+    "https://www.pinebeach.com.tr/tr/tesis-ve-imkanlar/alacarte-restaurantlar",
+    "https://www.pinebeach.com.tr/tr/tesis-ve-imkanlar/isitmali-spa-havuz",
+    "https://www.pinebeach.com.tr/media/images/balayi-tatili.jpg",
+    "https://www.pinebeach.com.tr/media/images/tesis-ve-imkanlar/ala-carte.jpg",
+    "https://www.pinebeach.com.tr/media/images/tesis-ve-imkanlar/spa-havuz.jpg",
+    "https://www.pinebeach.com.tr/media/images/aquapark-pinebeach.jpg"
+   ]
+  },
+  "ali-bey-resort-sorgun": {
+   "name": "Ali Bey Resort Sorgun",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Сиде, Турция",
+    "uz": "Side, Turkiya",
+    "en": "Side, Turkey"
+   },
+   "addr": "",
+   "site": "https://www.alibey.com/",
+   "match": [
+    "ali bey resort sorgun"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Аквапарк",
+     "uz": "Akvapark",
+     "en": "Waterpark"
+    }
+   ],
+   "key": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Идеально подходит для семейного отдыха и пар",
+     "uz": "Oila va juftliklar uchun juda mos keladi",
+     "en": "Ideal for family holidays and couples"
+    },
+    {
+     "i": "🌊",
+     "ru": "Большой аквапарк площадью 25 000 м² с 25 горками и пиратским кораблем",
+     "uz": "25 ta qiyaligi va qaroqchilar kemasi bo'lgan 25 000 m² maydonli katta akvapark",
+     "en": "Large 25,000 m² aquapark with 25 slides and a pirate ship"
+    },
+    {
+     "i": "🧸",
+     "ru": "Широкие возможности для детей: мини-клубы, детские фестивали и бассейны",
+     "uz": "Bolalar uchun keng imkoniyatlar: mini-klublar, bolalar festivallari va hovuzlar",
+     "en": "Wide opportunities for kids: mini-clubs, children's festivals and pools"
+    },
+    {
+     "i": "🎾",
+     "ru": "Профессиональный теннисный центр с 93 кортами и лицензированными тренерами",
+     "uz": "93 ta kort va litsenziyalangan murabbiylarga ega professional tsentr",
+     "en": "Professional tennis center with 93 courts and licensed trainers"
+    }
+   ],
+   "desc": {
+    "ru": "Ali Bey Resort Sorgun отлично подходит для семей с детьми и пар. Гостей ждут просторные семейные номера, огромный аквапарк с 25 горками, детские клубы и игровые площадки. Любители активного отдыха оценят теннисную школу с 93 кортами, а расслабиться можно в спа-центре Samara Spa.",
+    "uz": "Ali Bey Resort Sorgun oilalar va juftliklar uchun juda mos keladi. Mehmonlarni keng oilaviy xonalar, 25 ta qiyalikli katta akvapark, bolalar klublari va o'yin maydonchalari kutmoqda. Faol dam olishni sevuvchilar 93 ta kortli tennis maktabini qadrlashadi, Samara Spa markazida esa hordiq chiqarish mumkin.",
+    "en": "Ali Bey Resort Sorgun is great for families with children and couples. Guests will find spacious family rooms, a huge aquapark with 25 slides, kids clubs and playgrounds. Active recreation lovers will appreciate the tennis school with 93 courts, and you can relax at Samara Spa."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель ориентирован на семейный отдых с детьми и пары.",
+     "uz": "Mehmonxona bolali oilalar va juftliklarga mo'ljallangan.",
+     "en": "The hotel is focused on family holidays with kids and couples."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Мини-клубы",
+       "uz": "Mini-klublar",
+       "en": "Mini-clubs",
+       "paid": false
+      },
+      {
+       "ru": "Kids Club",
+       "uz": "Kids Club",
+       "en": "Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Детские фестивали",
+       "uz": "Bolalar festivallari",
+       "en": "Children's festivals",
+       "paid": false
+      },
+      {
+       "ru": "Безопасные игровые площадки",
+       "uz": "Xavfsiz o'yin maydonchalari",
+       "en": "Safe playgrounds",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны",
+       "uz": "Bolalar hovuzlari",
+       "en": "Children's pools",
+       "paid": false
+      },
+      {
+       "ru": "Меню для младенцев",
+       "uz": "Chaqaloqlar menyusi",
+       "en": "Baby menu",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Аквапарк площадью 25 000 м² с 25 горками",
+       "uz": "25 ta qiyalikli 25 000 m² akvapark",
+       "en": "25,000 m² aquapark with 25 slides",
+       "paid": false
+      },
+      {
+       "ru": "Пиратский корабль в аквапарке",
+       "uz": "Akvaparkdagi qaroqchilar kemasi",
+       "en": "Pirate ship in the aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Зоны активности с гидромассажем",
+       "uz": "Gidromassajli faollik zonalari",
+       "en": "Activity areas with hydro massage",
+       "paid": false
+      },
+      {
+       "ru": "Теннисный центр с 93 кортами и тренерами",
+       "uz": "93 ta kort va murabbiylarga ega tennis markazi",
+       "en": "Tennis center with 93 courts and trainers",
+       "paid": true
+      },
+      {
+       "ru": "Индивидуальные или групповые занятия теннисом",
+       "uz": "Individual yoki guruhli tennis darslari",
+       "en": "Individual or group tennis lessons",
+       "paid": true
+      },
+      {
+       "ru": "Samara Spa: турецкий хаммам, баня, сауна, массажи и уход",
+       "uz": "Samara Spa: turk hammomi, sauna, massajlar va parvarish",
+       "en": "Samara Spa: Turkish hamam, sauna, massages and treatments",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Konforlu aile odaları",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Комфортабельные семейные номера",
+      "uz": "Qulay oilaviy xonalar",
+      "en": "Comfortable family rooms"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.alibey.com/",
+    "https://www.alibey.com/samara-spa/"
+   ]
+  },
+  "kamelya-aishe-k-club": {
+   "name": "Kamelya Aishe K Club",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Турция",
+    "uz": "Antaliya, Turkiya",
+    "en": "Antalya, Turkey"
+   },
+   "addr": "P.O. Box 51, Çolaklı, Manavgat, Antalya / Turkey",
+   "site": "https://www.kamelyacollection.com/en",
+   "match": [
+    "kamelya aishe k club"
+   ],
+   "imgs": [
+    "/img/hotels/kamelya-aishe-k-club-1.jpg",
+    "/img/hotels/kamelya-aishe-k-club-2.jpg",
+    "/img/hotels/kamelya-aishe-k-club-3.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: крупнейший пляж Сиде на Средиземном море",
+     "uz": "Plyaj: O‘rta yer dengizining Side shahridagi eng katta plyaji",
+     "en": "Beach: Side's largest beach on the Mediterranean"
+    },
+    {
+     "i": "✈️",
+     "ru": "Аэропорт Антальи — 50 минут езды",
+     "uz": "Antaliya aeroporti — 50 daqiqalik masofada",
+     "en": "Antalya Airport — 50 minutes away"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе ультра все включено, турецкая и мировая кухня",
+     "uz": "Ultra All Inclusive ovqatlanish tizimi, turk va jahon oshxonasi",
+     "en": "Ultra All-Inclusive dining, Turkish and world cuisines"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: клуб Chameleon, 6 бассейнов, аквапарк и мини-зоопарк",
+     "uz": "Bolalar uchun: Chameleon klubi, 6 ta hovuz, akvapark va mini-zoopark",
+     "en": "For children: Chameleon Club, 6 pools, aquapark and mini zoo"
+    }
+   ],
+   "desc": {
+    "ru": "Kamelya Aishe K Club идеально подходит для семейного и парного отдыха. Территория площадью 240 000 кв.м предлагает множество развлечений, включая аквапарк, детские клубы и спа-центры. Отель расположен в живописном районе Манавгат, недалеко от древних городов и водопада.",
+    "uz": "Kamelya Aishe K Club oilaviy va juftlikdam dam olish uchun juda mos keladi. 240 000 kv.m hududda akvapark, bolalar klublari va spa markazlari kabi ko'plab ko'ngilochar maskanlar mavjud. Mehmonxona Manavgatning go'zal tumanida, qadimiy shaharlar va sharshara yaqinida joylashgan.",
+    "en": "Kamelya Aishe K Club is ideal for family and couples vacations. The 240,000 sq.m area offers numerous entertainments, including an aquapark, kids clubs, and spa centers. The hotel is located in the scenic Manavgat area, close to ancient cities and the waterfall."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1989 (реновация 2007-2008)",
+     "uz": "Ochilga yili: 1989 (ta'mirlangan 2007-2008)",
+     "en": "Opened in: 1989 (renovated 2007-2008)"
+    },
+    {
+     "ru": "Площадь территории: 240 000 кв.м",
+     "uz": "Hududi maydoni: 240 000 kv.m",
+     "en": "Area: 240,000 sq.m"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха с детьми",
+     "uz": "Mehmonxona bolali oilalar uchun juda mos keladi",
+     "en": "The hotel is great for family holidays with children"
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Имеет собственный пляж",
+     "uz": "O'zining xususiy plyajiga ega",
+     "en": "Has its own private beach"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж (крупнейший пляж Сиде)",
+       "uz": "Xususiy plyaj (Sidening eng katta plyaji)",
+       "en": "Private beach (Side's largest beach)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ультра все включено",
+       "uz": "Ultra All Inclusive",
+       "en": "Ultra All-Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая и мировая кухни",
+       "uz": "Turk va jahon oshxonalari",
+       "en": "Turkish and world cuisines",
+       "paid": false
+      },
+      {
+       "ru": "Стильные рестораны и бары",
+       "uz": "Uslubiy restoranlar va yoqimli barlar",
+       "en": "Stylish restaurants and pleasant bars",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Chameleon",
+       "uz": "Chameleon bolalar klubi",
+       "en": "Chameleon Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "6 детских бассейнов",
+       "uz": "6 ta bolalar hovuzi",
+       "en": "6 children's pools",
+       "paid": false
+      },
+      {
+       "ru": "Водные горки и аквапарк",
+       "uz": "Suv slaydlari va akvapark",
+       "en": "Water slides and aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Мини-зоопарк",
+       "uz": "Mini-zoopark",
+       "en": "Mini zoo",
+       "paid": false
+      },
+      {
+       "ru": "Кинотеатр и шоу для детей",
+       "uz": "Kinoteatr va bolalar uchun shoular",
+       "en": "Movie theatre and kids shows",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Новый аквапарк и водные горки",
+       "uz": "Yangi akvapark va suv slaydlari",
+       "en": "New aquapark and water slides",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центры (2350 кв.м)",
+       "uz": "Spa markazlari (2350 kv.m)",
+       "en": "Spa centers (2,350 sq.m)",
+       "paid": true
+      },
+      {
+       "ru": "Турецкая баня, сауна и джакузи",
+       "uz": "Turk hammomi, sauna va jakuzi",
+       "en": "Turkish Bath, sauna and jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "Спортивные площадки и анимация",
+       "uz": "Sport maydonchalari va animatsiya jamoasi",
+       "en": "Sports fields and animation team",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Кабана на пляже",
+       "uz": "Plyajdagi kabana",
+       "en": "Beach Cabana",
+       "paid": true
+      },
+      {
+       "ru": "Рестораны A’la Carte",
+       "uz": "A’la Carte restoranlari",
+       "en": "A’la Carte restaurants",
+       "paid": true
+      },
+      {
+       "ru": "VIP Трансфер",
+       "uz": "VIP Transfer",
+       "en": "VIP Transfer",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.kamelyacollection.com/en",
+    "https://www.kamelyacollection.com/en/gallery/live-stream",
+    "https://www.kamelyacollection.com/en/extra-services/vip-transfer",
+    "https://www.kamelyacollection.com/en/kids",
+    "https://www.kamelyacollection.com/en/location",
+    "https://www.kamelyacollection.com/en/gallery",
+    "https://www.kamelyacollection.com/images/uploads/07-2022/cabana-8-1658316219-2_1658736179.jpeg",
+    "https://www.kamelyacollection.com/images/uploads/09-2022/aquapark_1662724927.jpg",
+    "https://www.kamelyacollection.com/images/uploads/12-2021/meeting-halls-01_1640355091.jpeg"
+   ]
   }
  },
  "skip": {
@@ -17530,6 +19030,13 @@
   "maxx royal belek golf resort": "2026-12-12",
   "gloria serenity resort": "2026-12-12",
   "cornelia de luxe resort": "2026-12-12",
-  "xanadu resort hotel": "2026-12-12"
+  "xanadu resort hotel": "2026-12-12",
+  "voyage belek golf & spa": "2026-12-13",
+  "selectum luxury resort belek": "2026-12-13",
+  "ic hotels santai family resort": "2026-12-13",
+  "ela excellence resort belek": "2026-12-13",
+  "sueno hotels golf belek": "2026-12-13",
+  "sunrise resort hotel": "2026-12-13",
+  "starlight resort hotel": "2026-12-13"
  }
 }

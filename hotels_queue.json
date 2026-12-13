@@ -696,11 +696,6 @@
    "resort": "Белек"
   },
   {
-   "raw": "Sueno Hotels Deluxe Belek",
-   "c": "turkey",
-   "resort": "Белек"
-  },
-  {
    "raw": "Sueno Hotels Golf Belek",
    "c": "turkey",
    "resort": "Белек"
@@ -726,9 +721,114 @@
    "resort": "Белек"
   },
   {
-   "raw": "Pine Beach Belek",
+   "raw": "Sunrise Resort Hotel",
    "c": "turkey",
-   "resort": "Белек"
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Starlight Resort Hotel",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Kamelya K Club",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Kamelya World Fulya Hotel",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Kamelya Selin Hotel",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "TUI Magic Life Jacaranda",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Nashira Resort Hotel & Aqua",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Silence Beach Resort",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Caneva Resort Side",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Asteria Family Resort Side",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Crystal Sunrise Queen Luxury Resort & Spa",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Crystal Palace Luxury Resort & Spa",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Crystal Admiral Resort Suites & Spa",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Side Star Elegance Hotel",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Side Star Beach Hotel",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Side Star Resort Hotel",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Barut B Suites",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Port River Hotel & Spa",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Lory Queen Hotel",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Royal Alhambra Palace",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Royal Dragon Hotel",
+   "c": "turkey",
+   "resort": "Сиде"
+  },
+  {
+   "raw": "Royal Taj Mahal Hotel",
+   "c": "turkey",
+   "resort": "Сиде"
   }
  ],
  "resorts_done": [
@@ -739,6 +839,7 @@
   "egypt|Эль-Гуна",
   "egypt|Марса-Алам",
   "turkey|Анталья (Лара и Кунду)",
-  "turkey|Белек"
+  "turkey|Белек",
+  "turkey|Сиде"
  ]
 }
