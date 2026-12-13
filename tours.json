@@ -1,57 +1,7 @@
 {
- "updated": "12.12.2026",
+ "updated": "13.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "bali",
-   "ph": "bali",
-   "fb": "bali",
-   "hot": 1,
-   "r": {
-    "ru": "Нуса-Дуа + Убуд",
-    "uz": "Nusa-Dua + Ubud",
-    "en": "Nusa Dua + Ubud"
-   },
-   "h": "Holiday Inn Resort Nusa Dua 5★",
-   "d": {
-    "ru": "14–21 декабря 2026 · 6 ночей, с перелётом, вилла в Убуде; цена при 2-местном размещении",
-    "uz": "2026-yil 14–21-dekabr · 6 kecha, parvoz bilan, Ubudda villa; narx 2 kishilik joylashuvda",
-    "en": "14–21 Dec 2026 · 6 nights, flight incl., villa in Ubud; price based on double occupancy"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "от 1 990 $",
-   "pp": "pp",
-   "dep": "2026-12-14"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай",
-    "uz": "Dubay",
-    "en": "Dubai"
-   },
-   "h": "Elite Byblos Hotel Mall of the Emirates 5★",
-   "d": {
-    "ru": "Вылет 14 декабря 2026 · 6 ночей, 2 парка Yas Island в подарок; цена при 2-местном размещении",
-    "uz": "Uchish 2026-yil 14-dekabr · 6 kecha, sovg‘a sifatida Yas Islanddagi 2 ta park; narx 2 kishilik joylashuvda",
-    "en": "Departure 14 Dec 2026 · 6 nights, 2 Yas Island parks as a gift; price based on double occupancy"
-   },
-   "m": {
-    "ru": "питание — уточняйте у менеджера",
-    "uz": "ovqatlanish — menejerdan aniqlang",
-    "en": "meals — ask our manager"
-   },
-   "p": "от 690 $",
-   "pp": "pp",
-   "dep": "2026-12-14"
-  },
   {
    "c": "azer",
    "ph": "baku",
@@ -396,6 +346,81 @@
    "dep": "2026-12-20"
   },
   {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай Марина",
+    "uz": "Dubay Marina",
+    "en": "Dubai Marina"
+   },
+   "h": "Millennium Place Dubai Marina 4★",
+   "d": {
+    "ru": "20–26 декабря 2026 · 6 ночей, перелёт из Ташкента, трансфер и страховка; цена при 2-местном размещении",
+    "uz": "2026-yil 20–26-dekabr · 6 kecha, Toshkentdan parvoz, transfer va sug‘urta; narx 2 kishilik joylashuvda",
+    "en": "20–26 Dec 2026 · 6 nights, flight from Tashkent, transfer and insurance; price per person in a double room"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "692 $",
+   "pp": "pp",
+   "dep": "2026-12-20"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай Марина",
+    "uz": "Dubay Marina",
+    "en": "Dubai Marina"
+   },
+   "h": "Stella Di Mare Dubai Marina 5★",
+   "d": {
+    "ru": "20–26 декабря 2026 · 6 ночей, перелёт из Ташкента, трансфер и страховка; цена при 2-местном размещении",
+    "uz": "2026-yil 20–26-dekabr · 6 kecha, Toshkentdan parvoz, transfer va sug‘urta; narx 2 kishilik joylashuvda",
+    "en": "20–26 Dec 2026 · 6 nights, flight from Tashkent, transfer and insurance; price per person in a double room"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "741 $",
+   "pp": "pp",
+   "dep": "2026-12-20"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай Марина",
+    "uz": "Dubay Marina",
+    "en": "Dubai Marina"
+   },
+   "h": "Crowne Plaza Dubai Marina 5★",
+   "d": {
+    "ru": "20–26 декабря 2026 · 6 ночей, перелёт из Ташкента, трансфер и страховка; цена при 2-местном размещении",
+    "uz": "2026-yil 20–26-dekabr · 6 kecha, Toshkentdan parvoz, transfer va sug‘urta; narx 2 kishilik joylashuvda",
+    "en": "20–26 Dec 2026 · 6 nights, flight from Tashkent, transfer and insurance; price per person in a double room"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "924 $",
+   "pp": "pp",
+   "dep": "2026-12-20"
+  },
+  {
    "c": "qatar",
    "ph": "uae",
    "fb": "uae",
@@ -519,6 +544,56 @@
    "p": "940 $",
    "pp": "pp",
    "dep": "2026-12-23"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Хайнань, Санья, Новый год",
+    "uz": "Xaynan, Sanya, Yangi yil",
+    "en": "Hainan, Sanya, New Year"
+   },
+   "h": "Grand Soluxe Hotel & Resort Sanya 5★",
+   "d": {
+    "ru": "24–31 декабря 2026 · 7 ночей, с перелётом, трансфер и страховка; цена при 2-местном размещении",
+    "uz": "2026-yil 24–31-dekabr · 7 kecha, parvoz bilan, transfer va sug‘urta; narx 2 kishilik joylashuvda",
+    "en": "24–31 Dec 2026 · 7 nights, flight incl., transfer and insurance; price per person in a double room"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "945 $",
+   "pp": "pp",
+   "dep": "2026-12-24"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Хайнань, Санья, Новый год",
+    "uz": "Xaynan, Sanya, Yangi yil",
+    "en": "Hainan, Sanya, New Year"
+   },
+   "h": "Crowne Plaza Resort Sanya Bay 5★",
+   "d": {
+    "ru": "24–31 декабря 2026 · 7 ночей, с перелётом, трансфер и страховка; цена при 2-местном размещении",
+    "uz": "2026-yil 24–31-dekabr · 7 kecha, parvoz bilan, transfer va sug‘urta; narx 2 kishilik joylashuvda",
+    "en": "24–31 Dec 2026 · 7 nights, flight incl., transfer and insurance; price per person in a double room"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 030 $",
+   "pp": "pp",
+   "dep": "2026-12-24"
   },
   {
    "c": "uae",
