@@ -18850,6 +18850,219 @@
     "https://www.kamelyacollection.com/images/uploads/09-2022/aquapark_1662724927.jpg",
     "https://www.kamelyacollection.com/images/uploads/12-2021/meeting-halls-01_1640355091.jpeg"
    ]
+  },
+  "kamelya-k-club": {
+   "name": "Kamelya K Club",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Турция",
+    "uz": "Antaliya, Turkiya",
+    "en": "Antalya, Turkey"
+   },
+   "addr": "P.O. Box 51, Çolaklı, Manavgat, Antalya / Turkey",
+   "site": "https://www.kamelyacollection.com/en",
+   "match": [
+    "kamelya k club"
+   ],
+   "imgs": [
+    "/img/hotels/kamelya-k-club-1.jpg",
+    "/img/hotels/kamelya-k-club-2.jpg",
+    "/img/hotels/kamelya-k-club-3.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: Самый большой пляж в Сиде",
+     "uz": "Plyaj: Side shahridagi eng katta plyaj",
+     "en": "Beach: Side's largest beach"
+    },
+    {
+     "i": "✈️",
+     "ru": "До аэропорта Антальи: 50 минут",
+     "uz": "Antaliya aeroportigacha: 50 daqiqa",
+     "en": "To Antalya Airport: 50 minutes"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: Ультра всё включено, турецкая и мировая кухня",
+     "uz": "Ovqatlanish: Ultra all-inclusive, turk va jahon oshxonasi",
+     "en": "Food: Ultra all-inclusive, Turkish and world cuisines"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: Детский клуб, 6 бассейнов и аквапарк",
+     "uz": "Bolalar uchun: Bolalar klubi, 6 ta hovuz va akvapark",
+     "en": "For kids: Kids club, 6 pools and water slides"
+    }
+   ],
+   "desc": {
+    "ru": "Kamelya K Club — отличный выбор для семейного отдыха и пар. Отель предлагает огромную зеленую территорию, аквапарк, разнообразные рестораны и развитую инфраструктуру для детей.",
+    "uz": "Kamelya K Club oilaviy hordiq va juftliklar uchun ajoyib tanlov. Mehmonxona katta yashil hudud, akvapark, turli xil restoranlar va bolalar uchun rivojlangan infratuzilmani taklif etadi.",
+    "en": "Kamelya K Club is a great choice for family holidays and couples. The hotel offers a huge green area, an aquapark, various restaurants, and developed infrastructure for children."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1989",
+     "uz": "Ochilgan yili: 1989",
+     "en": "Opened: 1989"
+    },
+    {
+     "ru": "Год реновации: 2007-2008",
+     "uz": "Renovatsiya qilingan yili: 2007-2008",
+     "en": "Renovated: 2007-2008"
+    },
+    {
+     "ru": "Площадь территории: 240 000 м²",
+     "uz": "Hududi: 240 000 m²",
+     "en": "Area: 240,000 m²"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy hordiq uchun juda mos keladi",
+     "en": "The hotel is great for family holidays"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Самый большой пляж в Сиде (собственный)",
+       "uz": "Side shahridagi eng katta plyaj (xususiy)",
+       "en": "Side's largest beach (private)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ультра всё включено",
+       "uz": "Ultra all-inclusive",
+       "en": "Ultra all-inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая и мировая кухни в ресторанах и барах",
+       "uz": "Restoran va barlarda turk va jahon oshxonasi",
+       "en": "Turkish and world cuisines in restaurants and bars",
+       "paid": false
+      },
+      {
+       "ru": "A’la Carte рестораны",
+       "uz": "A’la Carte restoranlari",
+       "en": "A’la Carte restaurants",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Chameleon",
+       "uz": "Chameleon bolalar klubi",
+       "en": "Chameleon Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "6 детских бассейнов и водные горки",
+       "uz": "6 ta bolalar hovuzi va suv slaydlari",
+       "en": "6 children's pools and water slides",
+       "paid": false
+      },
+      {
+       "ru": "Мини-зоопарк и кинотеатр",
+       "uz": "Mini-zoopark va kinoteatr",
+       "en": "Mini zoo and movie theatre",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Новый аквапарк",
+       "uz": "Yangi akvapark",
+       "en": "New aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Два спа-центра (турецкая баня, сауна, джакузи) общей площадью 2 350 м²",
+       "uz": "Umumiy maydoni 2 350 m² bo'lgan ikkita spa markazi (turk hammomi, sauna, jakuzi)",
+       "en": "Two spa centers (Turkish Bath, sauna, jacuzzi) on a total area of 2,350 m²",
+       "paid": true
+      },
+      {
+       "ru": "Спортивные площадки и анимационные шоу",
+       "uz": "Sport maydonchalari va shou dasturlar",
+       "en": "Sports fields and entertainment shows",
+       "paid": false
+      },
+      {
+       "ru": "Аренда Cabana",
+       "uz": "Cabana ijarasi",
+       "en": "Cabana rental",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "VIP трансфер",
+       "uz": "VIP transfer",
+       "en": "VIP transfer service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.kamelyacollection.com/en",
+    "https://www.kamelyacollection.com/en/gallery/live-stream",
+    "https://www.kamelyacollection.com/en/extra-services/vip-transfer",
+    "https://www.kamelyacollection.com/en/kids",
+    "https://www.kamelyacollection.com/en/location",
+    "https://www.kamelyacollection.com/en/gallery",
+    "https://www.kamelyacollection.com/images/uploads/07-2022/cabana-8-1658316219-2_1658736179.jpeg",
+    "https://www.kamelyacollection.com/images/uploads/09-2022/aquapark_1662724927.jpg",
+    "https://www.kamelyacollection.com/images/uploads/12-2021/meeting-halls-01_1640355091.jpeg"
+   ]
   }
  },
  "skip": {
@@ -19037,6 +19250,17 @@
   "ela excellence resort belek": "2026-12-13",
   "sueno hotels golf belek": "2026-12-13",
   "sunrise resort hotel": "2026-12-13",
-  "starlight resort hotel": "2026-12-13"
+  "starlight resort hotel": "2026-12-13",
+  "kamelya selin hotel": "2026-12-13",
+  "kamelya world fulya hotel": "2026-12-13",
+  "nashira resort hotel & aqua": "2026-12-13",
+  "caneva resort side": "2026-12-13",
+  "tui magic life jacaranda": "2026-12-13",
+  "silence beach resort": "2026-12-13",
+  "asteria family resort side": "2026-12-13",
+  "crystal sunrise queen luxury resort & spa": "2026-12-13",
+  "crystal palace luxury resort & spa": "2026-12-13",
+  "crystal admiral resort suites & spa": "2026-12-13",
+  "side star elegance hotel": "2026-12-13"
  }
 }
