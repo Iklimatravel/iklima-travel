@@ -866,11 +866,6 @@
    "resort": "Аланья"
   },
   {
-   "raw": "Utopia World",
-   "c": "turkey",
-   "resort": "Аланья"
-  },
-  {
    "raw": "Utopia Resort & Residence",
    "c": "turkey",
    "resort": "Аланья"
@@ -887,11 +882,6 @@
   },
   {
    "raw": "Azura World Hotel",
-   "c": "turkey",
-   "resort": "Аланья"
-  },
-  {
-   "raw": "Rubi Platinum Spa Resort & Suites",
    "c": "turkey",
    "resort": "Аланья"
   },
@@ -914,6 +904,126 @@
    "raw": "Wasa Hotel",
    "c": "turkey",
    "resort": "Аланья"
+  },
+  {
+   "raw": "Akka Alinda Hotel",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Akka Antedon Hotel",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Amara Luxury Resort & Villas",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Asteria Kemer Resort",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Baia Kemer Club",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "DoubleTree by Hilton Antalya Kemer",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Eftalia Resort",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Gural Premier Tekirova",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Kimeros Park Holiday Village",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Limak Limra Hotel & Resort",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Maxx Royal Kemer Resort",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Mirage Park Resort",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Nirvana Cosmopolitan",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Nirvana Dolce Vita",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Orange County Resort Hotel Kemer",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Queens Park Le Jardin",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Rixos Beldibi",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Rixos Premium Tekirova",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Sherwood Greenwood Resort",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Simena Hotel",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Crystal De Luxe Resort & Spa",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Armas Gul Beach",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Vogue Hotel Supreme Bodrum",
+   "c": "turkey",
+   "resort": "Кемер"
+  },
+  {
+   "raw": "Zeynep Hotel",
+   "c": "turkey",
+   "resort": "Кемер"
   }
  ],
  "resorts_done": [
@@ -926,6 +1036,7 @@
   "turkey|Анталья (Лара и Кунду)",
   "turkey|Белек",
   "turkey|Сиде",
-  "turkey|Аланья"
+  "turkey|Аланья",
+  "turkey|Кемер"
  ]
 }

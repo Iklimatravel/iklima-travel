@@ -21309,6 +21309,568 @@
     "https://cdn.vshotels.com/CmsListImage/cms_43da49a8-7c8a-4d17-9d47-6c9329ee0c6b.webp",
     "https://cdn.vshotels.com/CmsListImage/cms_469ea261-73fe-4cbd-8352-ee94c1df670e.webp"
    ]
+  },
+  "utopia-world-hotel": {
+   "name": "Utopia World Hotel",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Аланья / Окурчалар",
+    "uz": "Alanya / Okurcalar",
+    "en": "Alanya / Okurcalar"
+   },
+   "addr": "Alanya'nın Okurcalar Beldesi (для A Good Life Utopia Family Resort), Alanya (для Utopia Beach Club и Utopia World)",
+   "site": "https://utopiaworld.com/",
+   "match": [
+    "utopia world",
+    "utopia world hotel"
+   ],
+   "imgs": [
+    "/img/hotels/utopia-world-hotel-1.jpg",
+    "/img/hotels/utopia-world-hotel-2.jpg",
+    "/img/hotels/utopia-world-hotel-3.jpg",
+    "/img/hotels/utopia-world-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: Incekum и природные бухты Средиземного моря",
+     "uz": "Plyaj: Incekum va O‘rta yer dengizining tabiat qo‘ynidagi qo‘ltiqlari",
+     "en": "Beach: Incekum beach and untouched natural bays of the Mediterranean Sea"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: Ультра Всё Включено",
+     "uz": "Ovqatlanish: Ultra All Inclusive",
+     "en": "Food: Ultra All Inclusive"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб ma&me&pa с мастер-классами",
+     "uz": "Bolalar uchun: mahorat darslari o‘tuvchi ma&me&pa bolalar klubi",
+     "en": "Kids: ma&me&pa Family Club with workshops for kids development"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны: аквапарк и концептуальные бассейны",
+     "uz": "Hovuzlar: akvapark va barcha yoshga mos hovuzlar",
+     "en": "Pools: aquapark and concept pools suitable for all ages and styles"
+    }
+   ],
+   "desc": {
+    "ru": "Utopia World Hotel подходит для пар, семей и медового месяца. К услугам гостей пляжи Incekum и природные бухты, аквапарк, рестораны и развлечения. Обратите внимание, что посещение некоторых ресторанов (Mezze, La Monte и ужин в Bistro Terrazza) является платным.",
+    "uz": "Utopia World Hotel juftliklar, oilalar va asal oyi uchun mos keladi. Mehmonlar uchun Incekum plyaji, tabiat qo‘ynidagi qo‘ltiqlar, akvapark, restoranlar va ko‘ngilochar tadbirlar mavjud. Ba’zi restoranlarga (Mezze, La Monte va Bistro Terrazza kechki ovqati) tashrif buyurish pulli ekanligini e’tiborga oling.",
+    "en": "Utopia World Hotel is suitable for couples, families, and honeymooners. Guests can enjoy Incekum beach and natural bays, an aquapark, restaurants, and entertainment. Please note that some restaurants (Mezze, La Monte, and Bistro Terrazza dinner) are paid."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 2007",
+     "uz": "Ochilgan yili: 2007",
+     "en": "Opened in: 2007"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный",
+     "uz": "Xususiy plyaj",
+     "en": "Private beach"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Подходит для семейного отдыха",
+     "uz": "Oilaviy hordiq uchun mos",
+     "en": "Family friendly"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Платные услуги: ресторан Mezze (A'la Carte); ресторан La Monte (платно и требуется резервация); ужин в Bistro Terrazza (A'la Carte) платно",
+     "uz": "Pulli xizmatlar: Mezze restorani (A'la Carte); La Monte restorani (pulli va rezervatsiya qilinishi shart); Bistro Terrazza kechki ovqati (A'la Carte) pulli",
+     "en": "Paid services: Mezze Restaurant (A'la Carte); La Monte (paid and requires reservation); Bistro Terrazza dinner (A'la Carte) is paid"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Incekum beach",
+       "uz": "Incekum beach",
+       "en": "Incekum beach",
+       "paid": false
+      },
+      {
+       "ru": "Дикие природные бухты Средиземного моря",
+       "uz": "O‘rta yer dengizining tabiat qo‘ynidagi qo‘ltiqlari",
+       "en": "Untouched natural bays of the Mediterranean Sea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ultra All Inclusive",
+       "uz": "Ultra All Inclusive",
+       "en": "Ultra All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Infinity Restaurant (шведский стол: завтрак, обед, ужин)",
+       "uz": "Infinity Restaurant (shved stoli: ertalab, tushlik, kechki ovqat)",
+       "en": "Infinity Restaurant (buffets: morning, lunch, evening)",
+       "paid": false
+      },
+      {
+       "ru": "Begonvil Main Restaurant",
+       "uz": "Begonvil Main Restaurant",
+       "en": "Begonvil Main Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Tuğra Main Restaurant",
+       "uz": "Tuğra Main Restaurant",
+       "en": "Tuğra Main Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Turquoise A'la Carte",
+       "uz": "Turquoise A'la Carte",
+       "en": "Turquoise A'la Carte",
+       "paid": false
+      },
+      {
+       "ru": "Tuam A'la Carte",
+       "uz": "Tuam A'la Carte",
+       "en": "Tuam A'la Carte",
+       "paid": false
+      },
+      {
+       "ru": "WHITE LOUNGE Snack",
+       "uz": "WHITE LOUNGE Snack",
+       "en": "WHITE LOUNGE Snack",
+       "paid": false
+      },
+      {
+       "ru": "Yummy Burger Snack",
+       "uz": "Yummy Burger Snack",
+       "en": "Yummy Burger Snack",
+       "paid": false
+      },
+      {
+       "ru": "Bistro Terrazza (ночной перекус и ранний завтрак)",
+       "uz": "Bistro Terrazza (tungi gazak va erta tonggi nonushta)",
+       "en": "Bistro Terrazza (Night Snack, Early Breakfast)",
+       "paid": false
+      },
+      {
+       "ru": "Mezze Restaurant (A'la Carte)",
+       "uz": "Mezze Restaurant (A'la Carte)",
+       "en": "Mezze Restaurant (A'la Carte)",
+       "paid": true
+      },
+      {
+       "ru": "La Monte (итальянская кухня)",
+       "uz": "La Monte (italyan oshxonasi)",
+       "en": "La Monte (Italian cuisine)",
+       "paid": true
+      },
+      {
+       "ru": "Bistro Terrazza (ужин A'la Carte)",
+       "uz": "Bistro Terrazza (kechki ovqat A'la Carte)",
+       "en": "Bistro Terrazza (dinner A'la Carte)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "ma&me&pa Family Club (детский клуб с развивающими мастер-классами)",
+       "uz": "ma&me&pa Family Club (bolalar rivojlanishi uchun mahorat darslari o‘tuvchi bolalar klubi)",
+       "en": "ma&me&pa Family Club (children's club with workshops for kids development)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Концептуальные бассейны для всех возрастов и стилей",
+       "uz": "Barcha yosh va uslublarga mos keladigan hovuzlar",
+       "en": "Concept pools suitable for all ages and styles",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневные мероприятия",
+       "uz": "Kundalik tadbirlar",
+       "en": "Daily activities",
+       "paid": false
+      },
+      {
+       "ru": "Всемирно известные шоу и концерты",
+       "uz": "Jahon miqyosidagi shoular va konsertlar",
+       "en": "World-famous shows and concerts",
+       "paid": false
+      },
+      {
+       "ru": "Развлекательные клубы",
+       "uz": "Ko‘ngilochar klublar",
+       "en": "Entertainment clubs",
+       "paid": false
+      },
+      {
+       "ru": "Мероприятия с живой музыкой",
+       "uz": "Jonli musiqa kechalari",
+       "en": "Live music events",
+       "paid": false
+      },
+      {
+       "ru": "Креативные спортивные мероприятия с профессиональными инструкторами",
+       "uz": "Professional yo‘riqchilar bilan ijodiy sport tadbirlari",
+       "en": "Creative Sports Events with professional instructors",
+       "paid": false
+      },
+      {
+       "ru": "Спа-процедуры",
+       "uz": "Spa muolajalari",
+       "en": "Spa treatments",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://utopiaworld.com/",
+    "https://utopiaworld.com/en/hotel/beachclub",
+    "https://utopiaworld.com/en/hotel/familyresort",
+    "https://utopiaworld.com/en/news/ma-me-pa-family-club-now-at-all-utopia-hotels",
+    "https://utopiaworld.com/en/hotel/resortresidence/restaurants-and-bars/mezze",
+    "https://utopiaworld.com/en/hotel/beachclub/restaurants-and-bars/infinity",
+    "https://cdn.utopiahotels.com/assets/images/pages/oteller-sol-20261203-vds7-lg.jpg",
+    "https://cdn.utopiahotels.com/assets/images/pages/oteller-sag-20261203-y9q5-lg.jpg",
+    "https://cdn.utopiahotels.com/assets/images/pages/oteller-sol-20261203-fgqn-lg.jpg",
+    "https://cdn.utopiahotels.com/assets/images/pages/oteller-sol-20261203-t4cm-lg.jpg"
+   ]
+  },
+  "rubi-platinum-spa-resort-suites": {
+   "name": "Rubi Platinum Spa Resort & Suites",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Аланья / Манавгат, Турция",
+    "uz": "Alanya / Manavgat, Turkiya",
+    "en": "Alanya / Manavgat, Turkey"
+   },
+   "addr": "Alanya / Manavgat, Turkey",
+   "site": "https://rubiplatinum.com/",
+   "match": [
+    "rubi platinum spa resort & suites"
+   ],
+   "imgs": [
+    "/img/hotels/rubi-platinum-spa-resort-suites-1.jpg",
+    "/img/hotels/rubi-platinum-spa-resort-suites-2.jpg",
+    "/img/hotels/rubi-platinum-spa-resort-suites-3.jpg",
+    "/img/hotels/rubi-platinum-spa-resort-suites-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный средиземноморский пляж с романтическими павильонами",
+     "uz": "O'zining O'rta er dengizi sohili va romantik pavilyonlari",
+     "en": "Private Mediterranean shore with romantic pavilions"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция Platinum All Inclusive и рестораны A’la Carte",
+     "uz": "Platinum All Inclusive konsepsiyasi va A’la Carte restoranlari",
+     "en": "Platinum All Inclusive concept and A’la Carte restaurants"
+    },
+    {
+     "i": "✈️",
+     "ru": "Доступен трансфер из аэропорта",
+     "uz": "Aeroportdan transfer mavjud",
+     "en": "Airport transfer available"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Семейный клуб ma&me&pa с развивающими мастер-классами",
+     "uz": "Rivojlantiruvchi mahorat darslariga ega ma&me&pa oilaviy klubi",
+     "en": "ma&me&pa family club with developmental workshops"
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный отель Rubi Platinum Spa Resort & Suites прекрасно подойдет для пар и семейного отдыха. Гостей ждет средиземноморский пляж, система Platinum All Inclusive, рестораны авторской кухни и мастер-классы от мишленовских шеф-поваров. На территории работают SPA-центр, разнообразные шоу и концепция для любителей велосипедов. Обратите внимание, что во время ужина в ресторанах действует дресс-код Smart Casual.",
+    "uz": "Besh yulduzli Rubi Platinum Spa Resort & Suites mehmonxonasi juftliklar va oilaviy dam olish uchun juda mos keladi. Mehmonlarni O'rta er dengizi sohili, Platinum All Inclusive tizimi, mualliflik oshxonasi restoranlari va Mishel yulduzli oshpazlardan mahorat darslari kutmoqda. Hududda SPA-markaz, turli xil shoular va velosipedchilar uchun konsepsiya ishlaydi. Shuni esda tutingki, restoranlarda kechki ovqat paytida Smart Casual kiyim kodi amal qiladi.",
+    "en": "The 5-star Rubi Platinum Spa Resort & Suites is a great choice for couples and family holidays. Guests will enjoy a Mediterranean beach, Platinum All Inclusive system, fine dining restaurants, and workshops by Michelin-starred chefs. The hotel features a SPA center, various shows, and a bicycle-friendly concept. Please note that a Smart Casual dress code is required for dinner in the restaurants."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👔",
+     "w": true,
+     "ru": "В ресторанах во время ужина рекомендуется стиль одежды Smart Casual",
+     "uz": "Restoranlarda kechki ovqat paytida Smart Casual kiyim uslubi tavsiya etiladi",
+     "en": "Smart Casual clothing should be preferred for dinner in restaurants"
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я береговая линия",
+     "uz": "Sohil: xususiy, 1-chi qirg'oq chizig'i",
+     "en": "Beach: private, 1st coastline"
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Доступен трансфер из аэропорта",
+     "uz": "Aeroportdan transfer mavjud",
+     "en": "Airport transfer available"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "The hotel is suitable for families"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Sohil",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Средиземноморский берег с эксклюзивными павильонами",
+       "uz": "Maxsus pavilyonlarga ega O'rta er dengizi sohili",
+       "en": "Mediterranean shore with exclusive pavilions",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Platinum All Inclusive",
+       "uz": "Platinum All Inclusive",
+       "en": "Platinum All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны A’la Carte",
+       "uz": "A’la Carte restoranlari",
+       "en": "A’la Carte restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Мероприятия и мастер-классы с шеф-поварами, отмеченными звездами Мишлен",
+       "uz": "Mishel yulduziga ega oshpazlar bilan tadbirlar va mahorat darslari",
+       "en": "Events and workshops with Michelin-starred chefs",
+       "paid": false
+      },
+      {
+       "ru": "Bistro Terrazza (международная, итальянская и дальневосточная кухня с теппаньяки)",
+       "uz": "Bistro Terrazza (xalqaro, italyan va tepanyaki bilan uzoq sharq oshxonasi)",
+       "en": "Bistro Terrazza (International, Italian and Far Eastern cuisine with Teppanyaki)",
+       "paid": false
+      },
+      {
+       "ru": "The Red Lounge (международная кухня)",
+       "uz": "The Red Lounge (xalqaro oshxona)",
+       "en": "The Red Lounge (International Cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Platinum Restaurant (средиземноморские продукты и мировая кухня)",
+       "uz": "Platinum Restaurant (O'rta er dengizi mahsulotlari va jahon oshxonasi)",
+       "en": "Platinum Restaurant (Mediterranean produce and world cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "The White Lounge (международная кухня, закуски)",
+       "uz": "The White Lounge (xalqaro oshxona, gazaklar)",
+       "en": "The White Lounge (International Cuisine, snack and dining)",
+       "paid": false
+      },
+      {
+       "ru": "Art Cafe (кондитерская и напитки)",
+       "uz": "Art Cafe (qandolat va ichimliklar)",
+       "en": "Art Cafe (Patisserie / drinks)",
+       "paid": false
+      },
+      {
+       "ru": "Кондитерская De' Tulipe",
+       "uz": "De' Tulipe qandolatchiligi",
+       "en": "Patisserie De' Tulipe",
+       "paid": false
+      },
+      {
+       "ru": "Бар Cetrus",
+       "uz": "Cetrus bari",
+       "en": "Cetrus Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Семейный клуб ma&me&pa (мастер-классы, где дети познают мир через чувства)",
+       "uz": "ma&me&pa oilaviy klubi (bolalar his-tuyg'ular orqali o'rganadigan mahorat darslari)",
+       "en": "ma&me&pa Family Club workshops (children learn by exploring)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "СПА-услуги (турецкий хаммам, массаж)",
+       "uz": "SPA xizmatlari (turk hammomi, massaj)",
+       "en": "SPA services (Turkish hammam, massage)",
+       "paid": false
+      },
+      {
+       "ru": "Развлекательные шоу, вечеринки и живая музыка",
+       "uz": "Ko'ngilochar shoular, kechalar va jonli musiqa",
+       "en": "Entertainment shows, parties and live music",
+       "paid": false
+      },
+      {
+       "ru": "Концерты легенд 90-х (Boney M., Dr. Alban и др.)",
+       "uz": "90-yillar afsonalari konsertlari (Boney M., Dr. Alban va boshq.)",
+       "en": "90s Legends concerts (Boney M., Dr. Alban, etc.)",
+       "paid": false
+      },
+      {
+       "ru": "Велосипедная концепция (гараж, ремонт, мойка, зарядка e-bike, аренда)",
+       "uz": "Velosiped konsepsiyasi (garaj, ta'mirlash, yuvish, e-bike quvvatlash, ijara)",
+       "en": "Bicycle-friendly concept (garage, repair, wash, e-bike charging, rental)",
+       "paid": false
+      },
+      {
+       "ru": "Спортивный массаж от сертифицированных специалистов",
+       "uz": "Sertifikatlangan mutaxassislardan sport massaji",
+       "en": "Sports massage by certified therapists",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Ассистенты гостей",
+       "uz": "Mehmonlar yordamchilari",
+       "en": "Guest assistants",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная прачечная",
+       "uz": "Krujlosutochnaya xizmat ko'rsatadigan kir yuvish",
+       "en": "24-hour laundry service",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта",
+       "uz": "Aeroportdan transfer",
+       "en": "Airport transfers",
+       "paid": false
+      },
+      {
+       "ru": "Перевозка велосипедов для групп",
+       "uz": "Guruhlar uchun velosipedlar transporti",
+       "en": "Bike transport for groups",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://rubiplatinum.com/",
+    "https://rubiplatinum.com/en/news/rubi-platinum-spa-resort-suites-bicycle-friendly-hotel",
+    "https://rubiplatinum.com/en/hotel/rubiplatinum/restaurants-and-bars/bistroterrazza",
+    "https://rubiplatinum.com/en/hotel/rubiplatinum/restaurants-and-bars/theredlounge",
+    "https://rubiplatinum.com/en/hotel/rubiplatinumsign/restaurants-and-bars/platinum",
+    "https://rubiplatinum.com/en/hotel/rubiplatinumsign/restaurants-and-bars/bistroterrazza",
+    "https://cdn.rubiplatinum.com/assets/images/pages/rp2027sag2-lg.jpg",
+    "https://cdn.rubiplatinum.com/assets/images/pages/rp2027sol-lg.jpg",
+    "https://cdn.rubiplatinum.com/assets/images/pages/lezzet-sol-20261202-tkv8-lg.jpg",
+    "https://cdn.rubiplatinum.com/assets/images/pages/lezzet-sol-20261202-244d-lg.jpg"
+   ]
   }
  },
  "skip": {
@@ -21524,6 +22086,16 @@
   "lonicera resort & spa": "2026-12-13",
   "kirman leodikya resort": "2026-12-13",
   "kirman arycanda de luxe": "2026-12-13",
-  "justiniano club alanya": "2026-12-13"
+  "justiniano club alanya": "2026-12-13",
+  "justiniano deluxe resort": "2026-12-13",
+  "utopia resort & residence": "2026-12-13",
+  "eftalia ocean": "2026-12-13",
+  "eftalia splash resort": "2026-12-13",
+  "azura world hotel": "2026-12-13",
+  "kleopatra beach hotel": "2026-12-13",
+  "ananas hotel": "2026-12-13",
+  "cook's club alanya": "2026-12-13",
+  "akka alinda hotel": "2026-12-13",
+  "wasa hotel": "2026-12-13"
  }
 }
