@@ -23889,6 +23889,1533 @@
    "src": [
     "https://swissotel.accor.com/en/hotels/bodrum/A5C6.html"
    ]
+  },
+  "la-blanche-resort-spa": {
+   "name": "La Blanche Resort & Spa",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Бодрум, Турция",
+    "uz": "Bodrum, Turkiya",
+    "en": "Bodrum, Turkey"
+   },
+   "addr": "Turgutreis, Bodrum, Türkiye",
+   "site": "https://lablanchehotels.com/tr/resort",
+   "match": [
+    "la blanche resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/la-blanche-resort-spa-1.jpg",
+    "/img/hotels/la-blanche-resort-spa-2.jpg",
+    "/img/hotels/la-blanche-resort-spa-3.jpg",
+    "/img/hotels/la-blanche-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж с сертификатом «Голубой флаг 2025» и множеством шезлонгов.",
+     "uz": "2025-yilgi «Ko'p bayroq» sertifikatiga ega xususiy qumli plyaj va ko'plab shezlonglar.",
+     "en": "Private sandy beach with Blue Flag 2025 certificate and plenty of sun loungers."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция «Ультра Все Включено» с главным рестораном, 4 ресторанами a la carte и 6 барами.",
+     "uz": "Asosiy restoran, 4 ta a la carte restoran va 6 ta bar bilan «Ultra Barchasi kiritilgan» konsepsiyasi.",
+     "en": "Ultra All Inclusive concept with main restaurant, 4 a la carte restaurants and 6 bars."
+    },
+    {
+     "i": "👶",
+     "ru": "Мини-клуб для детей 4-12 лет, детские бассейны, анимация, шоу и аквапарк.",
+     "uz": "4-12 yoshli bolalar uchun Mini klub, bolalar hovuzlari, animatsiya, shoular va akvapark.",
+     "en": "Mini club for children 4-12 years old, kids pools, animation, shows and aquapark."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Открытые и крытые бассейны, открытый аквапарк с водными горками.",
+     "uz": "Ochiq va yopiq hovuzlar, suv slaydlari bo'lgan ochiq akvapark.",
+     "en": "Outdoor and indoor pools, outdoor aquapark with water slides."
+    }
+   ],
+   "desc": {
+    "ru": "Отель La Blanche Resort & Spa 5* расположен в районе Тургуттрейс (Бодрум) и отлично подходит для семейного и парного отдыха. К услугам гостей собственный песчаный пляж в виде защищенной бухты, развитая инфраструктура с бассейнами, аквапарком и ресторанами a la carte. Для детей предусмотрен мини-клуб и разнообразная анимация. Обратите внимание, что пляж выполнен в виде бухты с волноломом.",
+    "uz": "La Blanche Resort & Spa 5* mehmonxonasi Turgutreis (Bodrum) hududida joylashgan bo'lib, oilaviy va juftlik dam olish uchun juda mos keladi. Mehmonlarga qo'riqlanadigan qo'ltiq shaklidagi xususiy qumli plyaj, hovuzlar, akvapark va a la carte restoranlari bilan rivojlangan infratuzilma taqdim etiladi. Bolalar uchun mini-klub va turli xil animatsiyalar mavjud. Shuni yodda tutingki, plyaj to'lqinsiz qo'ltiq shaklida qurilgan.",
+    "en": "La Blanche Resort & Spa 5* is located in Turgutreis (Bodrum) and is ideal for families and couples. Guests have access to a private sandy beach in the form of a sheltered bay, developed infrastructure with pools, an aquapark and a la carte restaurants. A mini-club and various animations are provided for children. Please note that the beach is built as a wave-free bay."
+   },
+   "facts": [
+    {
+     "i": "📅",
+     "ru": "Год открытия: 2006",
+     "uz": "Ochilgan yili: 2006",
+     "en": "Opened in: 2006"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего номеров: 362",
+     "uz": "Jami xonalar: 362",
+     "en": "Total rooms: 362"
+    },
+    {
+     "i": "📐",
+     "ru": "Площадь территории: 22 000 м²",
+     "uz": "Hududi: 22 000 m²",
+     "en": "Area: 22,000 m²"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "У отеля собственный песчаный пляж на первой береговой линии с сертификатом «Голубой флаг 2025».",
+     "uz": "Mehmonxonaning 2025-yilgi «Ko'p bayroq» sertifikatiga ega birinchi qirg'oq chizig'ida xususiy qumli plyaji bor.",
+     "en": "The hotel has a private sandy beach on the first coastline with a Blue Flag 2025 certificate."
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "Пляж спроектирован в виде защищенной от волн бухты.",
+     "uz": "Plyaj to'lqindan himoyalangan qo'ltiq shaklida qurilgan.",
+     "en": "The beach is designed as a wave-protected bay."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха и пар.",
+     "uz": "Mehmonxona oilaviy dam olish va juftliklar uchun juda mos keladi.",
+     "en": "The hotel is great for family holidays and couples."
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": false,
+     "ru": "Главный бассейн и крытые бассейны оснащены подогревом.",
+     "uz": "Asosiy hovuz va yopiq hovuzlar isitiladi.",
+     "en": "The main pool and indoor pools are heated."
+    },
+    {
+     "i": "🛝",
+     "w": false,
+     "ru": "На территории работает открытый аквапарк с цветными водными горками.",
+     "uz": "Hududda rangli suv slaydlari bo'lgan ochiq akvapark ishlaydi.",
+     "en": "An outdoor aquapark with colorful water slides is available on-site."
+    },
+    {
+     "i": "🧸",
+     "w": false,
+     "ru": "Для детей возрастом от 4 до 12 лет работает мини-клуб.",
+     "uz": "4 dan 12 yoshgacha bo'lgan bolalar uchun mini-klub ishlaydi.",
+     "en": "A mini-club is open for children aged 4 to 12."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен беспроводной Интернет Wi-Fi.",
+     "uz": "Hududda simsiz Wi-Fi internet mavjud.",
+     "en": "Wireless Wi-Fi internet is available on-site."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "400-метровый частный песчаный пляж",
+       "uz": "400 metrlik xususiy qumli plyaj",
+       "en": "400-meter private sandy beach",
+       "paid": false
+      },
+      {
+       "ru": "Пляж в виде защищенной от волн бухты",
+       "uz": "Dalgasiz qo'ltiq shaklidagi xususiy plyaj",
+       "en": "Private beach built as a wave-free bay",
+       "paid": false
+      },
+      {
+       "ru": "Шезлонги, зонтики и сертификат «Голубой флаг 2025»",
+       "uz": "Shezlonglar, soyabonlar va 2025-yilgi Ko'k bayroq sertifikati",
+       "en": "Sun loungers, umbrellas and Blue Flag 2025 certificate",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Oziq-ovqat",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ultra Все Включено 24 часа (основной ресторан, 4 ресторана a la carte, 6 баров)",
+       "uz": "Ultra Barchasi kiritilgan 24 soat (asosiy restoran, 4 ta a la carte restoran, 6 ta bar)",
+       "en": "Ultra All Inclusive 24 hours (main restaurant, 4 a la carte restaurants, 6 bars)",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны a la carte: Sakura (азиатская), La Mer (средиземноморская), Mardin (турецкая), Oliva (итальянская)",
+       "uz": "A la carte restoranlari: Sakura (Osiyo), La Mer (O'rta yer dengizi), Mardin (Turk), Oliva (Italyan)",
+       "en": "A la carte restaurants: Sakura (Asian), La Mer (Mediterranean), Mardin (Turkish), Oliva (Italian)",
+       "paid": false
+      },
+      {
+       "ru": "Закусочные, кондитерская и традиционные гезлеме",
+       "uz": "Snack restoranlar, qandolatxona va an'anaviy go'zleme",
+       "en": "Snack restaurants, patisserie and traditional gozleme",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Мини-клуб для детей от 4 до 12 лет",
+       "uz": "4-12 yoshli bolalar uchun Mini-klub",
+       "en": "Mini-club for children aged 4-12",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны (открытый и крытый с подогревом) и аквапарк с горками",
+       "uz": "Bolalar hovuzlari (ochiq va isitiladigan yopiq) va slayderli akvapark",
+       "en": "Children's pools (outdoor and indoor heated) and aquapark with slides",
+       "paid": false
+      },
+      {
+       "ru": "Детская анимация, игровая площадка, дискотека и детское меню/буфет",
+       "uz": "Bolalar animatsiyasi, o'yin maydonchasi, diskoteka va bolalar bufeti",
+       "en": "Children's animation, playground, disco and children's buffet",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Главный открытый бассейн (окружен пальмами, с подогревом)",
+       "uz": "Asosiy ochiq hovuz (palmalar bilan o'ralgan, isitiladigan)",
+       "en": "Main outdoor pool (surrounded by palm trees, heated)",
+       "paid": false
+      },
+      {
+       "ru": "Крытый бассейн с подогревом и водный аквапарк",
+       "uz": "Isitiladigan suvli yopiq hovuz va suv akvaparki",
+       "en": "Indoor pool with heated water and water aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр (хамам, сауна, парная бесплатно; массаж и процедуры платно)",
+       "uz": "Spa markazi (an'anaviy turk hammomi, sauna, bug' xonasi bepul; massaj va muolajalar pulli)",
+       "en": "Spa center (traditional Turkish bath, sauna, steam room free; massage and treatments paid)",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-зал (бесплатно; персональный тренер платно)",
+       "uz": "Fitness zali (bepul; shaxsiy murabbiy so'rovi pulli)",
+       "en": "Fitness room (free; personal trainer request paid)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi интернет",
+       "uz": "Wi-Fi internet",
+       "en": "Wi-Fi internet",
+       "paid": false
+      },
+      {
+       "ru": "Бронирование через официальные каналы и партнеров",
+       "uz": "Rasmiy kanallar va vakolatli hamkorlar orqali bron qilish",
+       "en": "Reservation through official channels and partners",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standart Oda",
+     "m2": 28,
+     "max": null,
+     "x": {
+      "ru": "В главном здании, вид на выбор (на море, сад, бассейн или сушу)",
+      "uz": "Asosiy binoda, dengiz, bog', hovuz yoki quruqlik manzarasi",
+      "en": "Main building, view options (sea, garden, pool or land)"
+     }
+    },
+    {
+     "n": "Aile Odası",
+     "m2": 41,
+     "max": null,
+     "x": {
+      "ru": "В главном здании, две жилые зоны с межкомнатной дверью",
+      "uz": "Asosiy binoda, ara eshik bilan ajratilgan ikkita yashash joyi",
+      "en": "Main building, two living areas separated by an interconnecting door"
+     }
+    },
+    {
+     "n": "Deluxe Oda",
+     "m2": 37,
+     "max": "2 yetişkin ve 2 çocuk",
+     "x": {
+      "ru": "Просторный номер с видом на море, двуспальная кровать и два дивана",
+      "uz": "Dengiz manzarali keng xona, ikki kishilik karavot va ikkita divan",
+      "en": "Spacious room with sea view, double bed and two sofas"
+     }
+    },
+    {
+     "n": "Superior Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Улучшенные условия проживания",
+      "uz": "Kengaytirilgan shart-sharoitlar",
+      "en": "Superior amenities"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://lablanchehotels.com/tr/resort",
+    "https://lablanchehotels.com/tr/resort/about",
+    "https://lablanchehotels.com/tr/resort/rooms",
+    "https://lablanchehotels.com/tr/resort/restaurants",
+    "https://lablanchehotels.com/tr/resort/pools-aquapark",
+    "https://lablanchehotels.com/tr/resort/spa",
+    "https://lablanchehotels.com/storage/uploads/images/rnew_lobi_bar_ve_teras_01.webp",
+    "https://lablanchehotels.com/storage/seo-images/717629f34ef1540698c6be07fa2e37f0/1200-social.webp",
+    "https://lablanchehotels.com/storage/seo-images/525bdd48b5f3cdec804cf916b9f4cea2/768.webp",
+    "https://lablanchehotels.com/storage/seo-images/ff172de4539b3b580629bcbcad3aa965/768.webp"
+   ]
+  },
+  "titanic-deluxe-bodrum": {
+   "name": "Titanic Deluxe Bodrum",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Бодрум, Турция",
+    "uz": "Bodrum, Turkiya",
+    "en": "Bodrum, Turkey"
+   },
+   "addr": "Meşelik Mah. Çomça Mevkii Sok. No:8, Bodrum, 48200, Muğla, Turkey",
+   "site": "https://www.titanic.com.tr/titanic-luxury-collection-bodrum",
+   "match": [
+    "titanic deluxe bodrum"
+   ],
+   "imgs": [
+    "/img/hotels/titanic-deluxe-bodrum-1.jpg",
+    "/img/hotels/titanic-deluxe-bodrum-2.jpg",
+    "/img/hotels/titanic-deluxe-bodrum-3.jpg",
+    "/img/hotels/titanic-deluxe-bodrum-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж длиной 350 метров на первой береговой линии",
+     "uz": "Birinchi qirg'oq chizig'ida 350 metr uzunlikdagi xususiy plyaj",
+     "en": "Private beach 350 meters long on the seafront"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта Милас составляет 15 км",
+     "uz": "Milas aeroportigacha bo'lgan masofa 15 km",
+     "en": "Distance to Milas airport is 15 km"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе «Все включено» (главный ресторан, а-ля карт, бары)",
+     "uz": "Barchasi kiritilgan (All-inclusive) ovqatlanish tizimi",
+     "en": "All-inclusive dining concept"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Kikoa для детей от 4 до 12 лет",
+     "uz": "4-12 yoshli bolalar uchun Kikoa bolalar klubi",
+     "en": "Kikoa Kids Club for children aged 4-12"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Titanic Deluxe Bodrum отлично подходит для семей и пар, ценящих комфортный отдых на первой линии. На территории площадью 80 000 кв.м гостям доступны собственный пляж, рестораны турецкой и мировой кухни, бассейны и аквапарк, а также спа-центр. Обратите внимание, что услуги в кабанах на пляже и у бассейна, а также кальян оплачиваются отдельно.",
+    "uz": "Titanic Deluxe Bodrum mehmonxonasi birinchi qirg'oq chizig'ida qulay hordiq chiqarishni qadrlaydigan oilalar va juftliklar uchun juda mos keladi. 80 000 kv.m maydonda mehmonlar uchun xususiy plyaj, turk va jahon oshxonasi restoranlari, basseynlar va akvapark, shuningdek spa-markaz mavjud. Plyaj va basseynlardagi kabinalar hamda kalyan xizmati qo'shimcha haq to'lanishini inobatga oling.",
+    "en": "Titanic Deluxe Bodrum is a great choice for families and couples looking for a comfortable stay on the seafront. Set on an 80,000 sqm area, guests can enjoy a private beach, Turkish and world cuisine restaurants, pools and aquapark, and a spa center. Please note that beach and pool cabanas as well as hookah service are chargeable."
+   },
+   "facts": [
+    {
+     "i": "📐",
+     "ru": "Площадь территории: 80 000 м²",
+     "uz": "Hududi maydoni: 80 000 m²",
+     "en": "Area size: 80,000 m²"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель расположен на первой береговой линии и имеет собственный пляж длиной 350 метров в шаговой доступности.",
+     "uz": "Mehmonxona birinchi qirg'oq chizig'ida joylashgan bo'lib, piyoda borish mumkin bo'lgan 350 metr uzunlikdagi xususiy plyajiga ega.",
+     "en": "The hotel is located by the sea and has a private beach by walking distance within the property."
+    },
+    {
+     "i": "🏊",
+     "w": true,
+     "ru": "Крытые бассейны для взрослых и детей имеют подогрев в зимний сезон (работа может зависеть от погодных условий).",
+     "uz": "Kattalar va bolalar uchun yopiq basseynlar qish mavsumida isitiladi (ob-havo sharoitiga qarab o'zgarishi mumkin).",
+     "en": "Indoor heated swimming pools for adults and kids are heated during the winter season, which may change due to weather conditions."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб Kikoa предлагает специальные программы для детей от 4 до 12 лет.",
+     "uz": "Kikoa bolalar klubi 4-12 yoshli bolalar uchun maxsus dasturlarni taklif etadi.",
+     "en": "Kikoa Kids Club offers special programs for 4-12 year old children."
+    },
+    {
+     "i": "🍷",
+     "w": false,
+     "ru": "В концепцию включены выбранные импортные и местные алкогольные и безалкогольные напитки.",
+     "uz": "Konsepsiyaga tanlab olingan import va mahalliy alkogolli hamda alkogolsiz ichimliklar kiritilgan.",
+     "en": "Selected import and export alcoholic and non-alcoholic beverages are included."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Кабаны на пляже и у бассейнов, а также кальян предоставляются за дополнительную плату.",
+     "uz": "Plyaj va basseynlardagi kabinalar hamda kashanda xizmati qo'shimcha haq evaziga taqdim etiladi.",
+     "en": "Cabanas at the beach and swimming pools, as well as hookah service, are chargeable."
+    },
+    {
+     "i": "✈️",
+     "w": true,
+     "ru": "Индивидуальный трансфер из аэропорта предоставляется за дополнительную плату.",
+     "uz": "Aeroportdan individual transfer qo'shimcha haq evaziga taqdim etiladi.",
+     "en": "Private airport transfer service is available at an extra cost."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Wi-Fi включен во всех номерах.",
+     "uz": "Barcha xonalarda Wi-Fi bepul.",
+     "en": "All rooms have Wi-Fi included."
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "Посещение ресторанов а-ля карт доступно один раз за пребывание, требуется предварительное бронирование и соблюдение дресс-кода.",
+     "uz": "A la carte restoranlariga tashrif buyurish bir qolish davrida bir marta bepul, oldindan bron qilish va dress-kod talab etiladi.",
+     "en": "Selective à la carte restaurants are included once per stay, reservation is required and dress code applies."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж",
+       "uz": "Xususiy plyaj",
+       "en": "Private beach",
+       "paid": false
+      },
+      {
+       "ru": "Кабаны на пляже",
+       "uz": "Plyajdagi kabinalar",
+       "en": "Cabanas at the beach",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Все включено",
+       "uz": "Barchasi kiritilgan",
+       "en": "All-inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан",
+       "uz": "Asosiy restoran",
+       "en": "Main Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны а-ля карт",
+       "uz": "A la carte restoranlari",
+       "en": "Selective à la carte restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Кальян-сервис",
+       "uz": " Kalyan xizmati",
+       "en": "Hookah service",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Kikoa (4-12 лет)",
+       "uz": "Kikoa bolalar klubi (4-12 yosh)",
+       "en": "Kikoa Kids Club (4-12 years old)",
+       "paid": false
+      },
+      {
+       "ru": "Детская дискотека и развлечения",
+       "uz": "Bolalar diskotekasi va ko'ngilochar dasturlar",
+       "en": "Children disco and entertainments",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны и аквапарк",
+       "uz": "Basseynlar va akvapark",
+       "en": "Swimming pools and aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Кабаны у бассейнов",
+       "uz": "Basseyn yonidagi kabinalar",
+       "en": "Cabanas at the swimming pools",
+       "paid": true
+      },
+      {
+       "ru": "Спа-центр и фитнес",
+       "uz": "Spa-markaz va fitnes",
+       "en": "Spa center and fitness",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Индивидуальный трансфер из аэропорта",
+       "uz": "Aeroportdan individual transfer xizmati",
+       "en": "Private airport transfer service",
+       "paid": true
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "24 soatlik xona xizmati",
+       "en": "24 hours room service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard Partial Sea View Room",
+     "m2": 39,
+     "max": "3 adults",
+     "x": {
+      "ru": "Частичный вид на море",
+      "uz": "Qisman dengiz manzarasi",
+      "en": "Partial sea view"
+     }
+    },
+    {
+     "n": "Standard Sea View Room",
+     "m2": 39,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Swim-up Standard Room",
+     "m2": 39,
+     "max": "3 adults",
+     "x": {
+      "ru": "Прямой выход к бассейну",
+      "uz": "Basseyinga to'g'ridan-to'g'ri chiqish",
+      "en": "Direct pool access"
+     }
+    },
+    {
+     "n": "Superior Sea View Room",
+     "m2": 51,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на море, ванная с двумя раковинами",
+      "uz": "Dengiz manzarasi, ikkita rakovinali vanna",
+      "en": "Sea view, double sink bathroom"
+     }
+    },
+    {
+     "n": "Swim-up Superior Room",
+     "m2": 51,
+     "max": "3 adults",
+     "x": {
+      "ru": "Выход к бассейну, ванная с двумя раковинами",
+      "uz": "Basseyinga chiqish, ikkita rakovinali vanna",
+      "en": "Pool access, double sink bathroom"
+     }
+    },
+    {
+     "n": "Deluxe Sea View Room",
+     "m2": 80,
+     "max": "4 adults",
+     "x": {
+      "ru": "Вид на море, ванна, гардеробная",
+      "uz": "Dengiz manzarasi, vanna, kiyinish xonasi",
+      "en": "Sea view, bathtub, dressing room"
+     }
+    },
+    {
+     "n": "Swim-up Deluxe Room",
+     "m2": 80,
+     "max": "4 adults",
+     "x": {
+      "ru": "Выход к бассейну, ванна, гардеробная",
+      "uz": "Basseyinga chiqish, vanna, kiyinish xonasi",
+      "en": "Pool access, bathtub, dressing room"
+     }
+    },
+    {
+     "n": "Exclusive Swim-up Room",
+     "m2": 90,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на море, выход к бассейну, джакузи, услуги батлера",
+      "uz": "Dengiz manzarasi, basseyinga chiqish, jakuzi, batler xizmati",
+      "en": "Sea view, pool access, Jacuzzi, butler service"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": 54,
+     "max": "4 adults",
+     "x": {
+      "ru": "Вид на море, две спальни",
+      "uz": "Dengiz manzarasi, ikkita yotoq xonasi",
+      "en": "Sea view, two bedrooms"
+     }
+    },
+    {
+     "n": "Swim-up Family Room",
+     "m2": 54,
+     "max": "4 adults",
+     "x": {
+      "ru": "Выход к бассейну, две спальни",
+      "uz": "Basseyinga chiqish, ikkita yotoq xonasi",
+      "en": "Pool access, two bedrooms"
+     }
+    },
+    {
+     "n": "Family Suite",
+     "m2": 90,
+     "max": "5 adults",
+     "x": {
+      "ru": "Гостиная, кухонный уголок",
+      "uz": "Mehmonxona, oshxona burchagi",
+      "en": "Living room, kitchenette"
+     }
+    },
+    {
+     "n": "Swim-up Family Suite",
+     "m2": 90,
+     "max": "5 adults",
+     "x": {
+      "ru": "Выход к бассейну, гостиная, кухонный уголок",
+      "uz": "Basseyinga chiqish, mehmonxona, oshxona burchagi",
+      "en": "Pool access, living room, kitchenette"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Wi-Fi",
+    "uz": "Wi-Fi",
+    "en": "Wi-Fi"
+   },
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.titanic.com.tr/titanic-luxury-collection-bodrum",
+    "https://www.titanic.com.tr/titanic-luxury-collection-bodrum/contact-location",
+    "https://www.titanic.com.tr/titanic-luxury-collection-bodrum/accommodation",
+    "https://www.titanic.com.tr/titanic-luxury-collection-bodrum/dining",
+    "https://www.titanic.com.tr/titanic-luxury-collection-bodrum/befine-spa",
+    "https://www.titanic.com.tr/titanic-luxury-collection-bodrum/gallery",
+    "https://image-tc.galaxy.tf/wijpeg-7z6dxyfdxr2bbeb05uwdej4ub/home_og-image.jpg",
+    "https://image-tc.galaxy.tf/wijpeg-7qb4x9dek57qiamcfepe61887/accommodation_og-image.jpg",
+    "https://image-tc.galaxy.tf/wijpeg-2ygxz9h5t6pcevp367qjrp7vb/020-titanic-luxury-collection-bodrum-standard-partial-sea-view-room.jpg",
+    "https://image-tc.galaxy.tf/wijpeg-4oefrv6mvo5wn1d0r4bqy4npg/022-titanic-luxury-collection-bodrum-standard-partial-sea-view-room_standard.jpg?crop=106%2C0%2C1708%2C1281"
+   ]
+  },
+  "azure-by-yelken": {
+   "name": "Azure By Yelken",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Тургутрейс, Бодрум",
+    "uz": "Turgutreis, Bodrum",
+    "en": "Turgutreis, Bodrum"
+   },
+   "addr": "Turgutreis bölgesinde",
+   "site": "https://www.azurebyyelken.com/",
+   "match": [
+    "azure by yelken"
+   ],
+   "imgs": [
+    "/img/hotels/azure-by-yelken-1.jpg",
+    "/img/hotels/azure-by-yelken-2.jpg",
+    "/img/hotels/azure-by-yelken-3.jpg",
+    "/img/hotels/azure-by-yelken-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chiziq",
+     "en": "1st line"
+    },
+    {
+     "ru": "Аквапарк",
+     "uz": "Akvapark",
+     "en": "Aquapark"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж длиной 330 метров с пирсом на первой линии.",
+     "uz": "Birinchi qirg'oq chizig'ida pirssli, uzunligi 330 metr bo'lgan xususiy qumli plyaj.",
+     "en": "Private 330-meter-long sandy beach with a pier on the first coastline."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "На территории работают 3 открытых бассейна и аквапарк.",
+     "uz": "Hududda 3 ta ochiq hovuz va akvapark mavjud.",
+     "en": "There are 3 outdoor pools and an aquapark on site."
+    },
+    {
+     "i": "🌊",
+     "ru": "Есть водные горки, ведущие в бассейн, и горки с сухим выходом.",
+     "uz": "Hovuzga tushadigan suv slaydlari va quruq chiqishli slaydlar mavjud.",
+     "en": "There are water slides leading into the pool and slides with a dry exit."
+    },
+    {
+     "i": "🏄",
+     "ru": "Широкий выбор водных развлечений: серфинг, парусный спорт и катамараны.",
+     "uz": "Suv o'yin-kulgilari: sörfing, yelkanli sport va katamaranlar.",
+     "en": "Wide selection of water activities: surfing, sailing, and catamarans."
+    }
+   ],
+   "desc": {
+    "ru": "Отель Azure By Yelken расположен в районе Тургутрейс на первой береговой линии. К услугам гостей собственный песчаный пляж длиной 330 м и собственный пирс. На территории есть три открытых бассейна и аквапарк с горками. Отличный выбор для любителей активного пляжного отдыха и водных развлечений.",
+    "uz": "\"Azure By Yelken\" mehmonxonasi Turgutreis tumanida, birinchi qirg'oq chizig'ida joylashgan. Mehmonlar ixtiyorida uzunligi 330 metr bo'lgan xususiy qumli plyaj va xususiy pirs mavjud. Hududda uchta ochiq basseyn va slaydlarga ega akvapark bor. Faol plyaj hordig'i va suv o'yin-kulgilari ishqibozlari uchun ajoyib tanlov.",
+    "en": "Azure By Yelken Hotel is located in the Turgutreis district on the first coastline. Guests have access to a private 330-meter sandy beach and a private pier. There are three outdoor pools and a water park with slides on-site. An excellent choice for lovers of active beach recreation and water activities."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия.",
+     "uz": "Plyaj xususiy, birinchi qirg'oq chizig'i.",
+     "en": "Private beach, first coastline."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж",
+       "uz": "Xususiy qumli plyaj",
+       "en": "Private sandy beach",
+       "paid": false
+      },
+      {
+       "ru": "Длина пляжа 330 м",
+       "uz": "Plyaj uzunligi 330 m",
+       "en": "Beach length 330 m",
+       "paid": false
+      },
+      {
+       "ru": "Имеется собственный пирс",
+       "uz": "Xususiy pirs mavjud",
+       "en": "Private pier available",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "3 открытых бассейна",
+       "uz": "3 ta ochiq hovuz",
+       "en": "3 outdoor pools",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк с 5 дорожками",
+       "uz": "5 ta yo'lakli akvapark",
+       "en": "Aquapark with 5 lanes",
+       "paid": false
+      },
+      {
+       "ru": "3 водных горки ведут в бассейн",
+       "uz": "3 ta suv slaydlari hovuzga tushadi",
+       "en": "3 water slides lead to the pool",
+       "paid": false
+      },
+      {
+       "ru": "2 водных горки с сухим выходом",
+       "uz": "2 ta quruq chiqishli suv slaydlari",
+       "en": "2 water slides with dry exit",
+       "paid": false
+      },
+      {
+       "ru": "Бананы",
+       "uz": "Bananlar",
+       "en": "Banana boats",
+       "paid": true
+      },
+      {
+       "ru": "Водный велосипед",
+       "uz": "Suv velosipedi",
+       "en": "Water bike",
+       "paid": true
+      },
+      {
+       "ru": "Джетски",
+       "uz": "Jetski",
+       "en": "Jetski",
+       "paid": true
+      },
+      {
+       "ru": "Катамаран",
+       "uz": "Katamaran",
+       "en": "Catamaran",
+       "paid": true
+      },
+      {
+       "ru": "Серфинг",
+       "uz": "Sörfing",
+       "en": "Surfing",
+       "paid": true
+      },
+      {
+       "ru": "Парусный спорт",
+       "uz": "Yelkanli sport",
+       "en": "Sailing",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта",
+       "uz": "Suv sporti turlari",
+       "en": "Water sports",
+       "paid": true
+      },
+      {
+       "ru": "Спа и массаж",
+       "uz": "Spa va massaj",
+       "en": "Spa and massage",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Kara Manzaralı Standart Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сушу",
+      "uz": "Quruqlik manzarasi",
+      "en": "Land view"
+     }
+    },
+    {
+     "n": "Kısmi Deniz Manzaralı Standart Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Частичный вид на море",
+      "uz": "Qisman dengiz manzarasi",
+      "en": "Partial sea view"
+     }
+    },
+    {
+     "n": "Deniz Manzaralı Standart Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Superior Oda",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Engelli Odası",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Для гостей с ограниченными возможностями",
+      "uz": "Imkoniyati cheklangan mehmonlar uchun",
+      "en": "For guests with disabilities"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.azurebyyelken.com/",
+    "https://www.azurebyyelken.com/tr/spa-wellness",
+    "https://www.azurebyyelken.com/Upload/azurebyyelken/tr/sliders_img/img/img/big/azure-by-yelken-b1a7d.jpg",
+    "https://www.azurebyyelken.com/Upload/azurebyyelken/tr/sliders_img/img/img/big/azure-by-yelken-6430c.jpg",
+    "https://www.azurebyyelken.com/Upload/azurebyyelken/tr/sliders_img/img/img/big/azure-by-yelken-26c1e.jpg",
+    "https://www.azurebyyelken.com/Upload/azurebyyelken/tr/sliders_img/img/img/big/a-f6a17.jpg"
+   ]
+  },
+  "swissotel-the-bosphorus-istanbul": {
+   "name": "Swissotel The Bosphorus Istanbul",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Стамбул, Турция",
+    "uz": "Istanbul, Turkiya",
+    "en": "Istanbul, Turkey"
+   },
+   "addr": "Visnezade Mah Acisu Sok, NO 19 Macka, Besiktas, 34357, ISTANBUL, Turkey",
+   "site": "https://swissotel.accor.com/en/hotels/istanbul/A5D2.html",
+   "match": [
+    "swissotel the bosphorus istanbul",
+    "swissotel the bosphorus istanbul 5*"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "577 номеров различной категории",
+     "uz": "Turli xil toifadagi 577 ta xona",
+     "en": "577 rooms of various categories"
+    },
+    {
+     "i": "🍳",
+     "ru": "Доступно питание: завтраки, рестораны и бары",
+     "uz": "Ovqatlanish mavjud: nonushta, restoranlar va barlar",
+     "en": "Food available: breakfast, restaurants and bars"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Открытый бассейн и прямой доступ к бассейну",
+     "uz": "Ochiq basseyn va basseyn uchun to'g'ridan-to'g'ri kirish",
+     "en": "Swimming pool and direct pool access"
+    },
+    {
+     "i": "🌿",
+     "ru": "Спа, фитнес-центр и спортивный отдых",
+     "uz": "Spa, fitnes markazi va sport dam olishi",
+     "en": "Spa, fitness centre and sports & leisure"
+    }
+   ],
+   "desc": {
+    "ru": "Роскошный 5-звездочный отель Swissotel The Bosphorus Istanbul отлично подойдет для семейного отдыха и пар. К услугам гостей 567 номеров, бассейны, рестораны, спа и фитнес-центр. Отель расположен в Бешикташе, Стамбул.",
+    "uz": "Hashamatli 5 yulduzli Swissotel The Bosphorus Istanbul mehmonxonasi oilaviy dam olish va juftliklar uchun juda mos keladi. Mehmonlarga 567 ta xona, basseynlar, restoranlar, spa va fitnes markazi taklif etiladi. Mehmonxona Istanbulning Beshiktash tumanida joylashgan.",
+    "en": "The luxury 5-star Swissotel The Bosphorus Istanbul is great for family holidays and couples. Guests have 567 rooms, pools, restaurants, a spa and a fitness centre at their disposal. The hotel is located in Besiktas, Istanbul."
+   },
+   "facts": [
+    {
+     "i": "🏢",
+     "ru": "Количество номеров: 567",
+     "uz": "Xonalar soni: 567",
+     "en": "Number of rooms: 567"
+    }
+   ],
+   "notes": [
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории",
+     "uz": "Hududda bepul Wi-Fi",
+     "en": "Free Wi-Fi available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак",
+       "uz": "Nonushta",
+       "en": "Breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны",
+       "uz": "Restoranlar",
+       "en": "Restaurants",
+       "paid": true
+      },
+      {
+       "ru": "Бары",
+       "uz": "Barlar",
+       "en": "Bars",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн",
+       "uz": "Basseyn",
+       "en": "Swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Прямой доступ к бассейну",
+       "uz": "Basseyn uchun to'g'ridan-to'g'ri kirish",
+       "en": "Direct pool access",
+       "paid": false
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitnes markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Спорт и отдых",
+       "uz": "Sport va dam olish",
+       "en": "Sports & Leisure",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный интернет",
+       "uz": "Bepul internet",
+       "en": "Free Internet access",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Classic Garden King Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "King Bed, вид на сад",
+      "uz": "King Bed, bog' manzarasi",
+      "en": "King Bed, Garden view"
+     }
+    },
+    {
+     "n": "Classic Garden Twin Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "2 односпальные кровати, вид на сад",
+      "uz": "2 ta bir kishilik yotoq, bog' manzarasi",
+      "en": "2 Twin Beds, garden view"
+     }
+    },
+    {
+     "n": "Superior Bosphorus King Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "King bed, вид на Босфор",
+      "uz": "King bed, Bosfor manzarasi",
+      "en": "King bed, Bosphorus View"
+     }
+    },
+    {
+     "n": "Superior Bosphorus Twin Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "2 односпальные кровати, вид на Босфор",
+      "uz": "2 ta bir kishilik yotoq, Bosfor manzarasi",
+      "en": "2 Twin beds, Bosphorus View"
+     }
+    },
+    {
+     "n": "Corner Room Garden View King",
+     "m2": null,
+     "max": "3 adults",
+     "x": {
+      "ru": "King Bed, вид на сад, панорамные окна, диван-кровать",
+      "uz": "King Bed, bog' manzarasi, panoramali derazalar, divan-krovat",
+      "en": "King Bed, garden views, floor-to-ceiling windows, sofa bed"
+     }
+    },
+    {
+     "n": "Corner Room Bosphorus View King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "King bed, вид на Босфор, диван-кровать",
+      "uz": "King bed, Bosfor manzarasi, divan-krovat",
+      "en": "King bed, Bosphorus View, sofa bed"
+     }
+    },
+    {
+     "n": "Swiss Executive Bosphorus King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "King bed, вид на Босфор, доступ в Executive lounge",
+      "uz": "King bed, Bosfor manzarasi, Executive loungega kirish",
+      "en": "King bed, Bosphorus view, Executive lounge access"
+     }
+    },
+    {
+     "n": "Swiss Executive Bosphorus Twin",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Twin bed, вид на Босфор, доступ в Executive lounge",
+      "uz": "Twin bed, Bosfor manzarasi, Executive loungega kirish",
+      "en": "Twin bed, Bosphorus View, Executive lounge access"
+     }
+    },
+    {
+     "n": "Swiss Executive Room Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "Swiss Executive Room Garden View Twin",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "2 односпальные кровати, вид на сад, доступ в Executive Lounge",
+      "uz": "2 ta bir kishilik yotoq, bog' manzarasi, Executive Loungega kirish",
+      "en": "2 Twin beds, Garden View, Executive Lounge access"
+     }
+    },
+    {
+     "n": "Swiss Executive Corner Garden King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "King bed, вид на сад, диван-кровать",
+      "uz": "King bed, bog' manzarasi, divan-krovat",
+      "en": "King bed, garden view, sofa bed"
+     }
+    },
+    {
+     "n": "Swiss Executive Corner Bosphorus King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "King bed, вид на Босфор, диван-кровать",
+      "uz": "King bed, Bosfor manzarasi, divan-krovat",
+      "en": "King bed, Bosphorus view, sofa bed"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://swissotel.accor.com/en/hotels/istanbul/A5D2.html"
+   ]
+  },
+  "pera-palace-hotel": {
+   "name": "Pera Palace Hotel",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Стамбул, Турция",
+    "uz": "Istanbul, Turkiya",
+    "en": "Istanbul, Turkey"
+   },
+   "addr": "Meşrutiyet Cad. No:52 Tepebaşı 34430 Istanbul, Türkiye (TR)",
+   "site": "https://perapalace.com/",
+   "match": [
+    "pera palace hotel",
+    "pera palace hotel 5*"
+   ],
+   "imgs": [
+    "/img/hotels/pera-palace-hotel-1.jpg",
+    "/img/hotels/pera-palace-hotel-2.jpg",
+    "/img/hotels/pera-palace-hotel-3.jpg",
+    "/img/hotels/pera-palace-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Французская, итальянская и турецкая кухня",
+     "uz": "Fransuz, italyan va turk oshxonasi",
+     "en": "French, Italian and Turkish cuisine"
+    },
+    {
+     "i": "🏛️",
+     "ru": "Исторический отель конца XIX века",
+     "uz": "XIX asr oxiriga oid tarixiy mehmonxona",
+     "en": "Historic hotel from the late 19th century"
+    },
+    {
+     "i": "💆",
+     "ru": "Спа-центр Pera Palace Spa с хаммамом",
+     "uz": "Hammamli Pera Palace Spa markazi",
+     "en": "Pera Palace Spa center with hammam"
+    },
+    {
+     "i": "🍸",
+     "ru": "Рестораны и бары на территории",
+     "uz": "Hududda restoran va barlar mavjud",
+     "en": "Restaurants and bars on site"
+    }
+   ],
+   "desc": {
+    "ru": "Pera Palace Hotel — исторический отель конца XIX века, созданный для пар. К услугам гостей рестораны и бары: Agatha Restoran, Kubbeli Salon, Patisserie de Pera, Orient Bar, Orient Teras, а также спа-центр с хаммамом и массажными ритуалами.",
+    "uz": "Pera Palace Hotel — juftliklar uchun mo'ljallangan XIX asr oxiridagi tarixiy mehmonxona. Mehmonlar uchun Agatha Restoran, Kubbeli Salon, Patisserie de Pera, Orient Bar, Orient Teras restoran va barlari, shuningdek hammomli spa markazi mavjud.",
+    "en": "Pera Palace Hotel is a historic late 19th-century hotel created for couples. Guests can enjoy restaurants and bars including Agatha Restoran, Kubbeli Salon, Patisserie de Pera, Orient Bar, Orient Teras, as well as a spa center with a hammam."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: конец XIX века",
+     "uz": "Ochilgan yili: XIX asr oxiri",
+     "en": "Opening year: late 19th century"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж: нет",
+     "uz": "Plyaj: yo'q",
+     "en": "Beach: none"
+    },
+    {
+     "i": "🏙️",
+     "w": false,
+     "ru": "Береговая линия: город",
+     "uz": "Qirg'oq chizig'i: shahar",
+     "en": "Coastline: city"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Французская, итальянская и турецкая кухня",
+       "uz": "Fransuz, italyan va turk oshxonasi",
+       "en": "French, Italian and Turkish cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны и бары: Agatha Restoran, Kubbeli Salon, Patisserie de Pera, Orient Bar, Orient Teras",
+       "uz": "Restoran va barlar: Agatha Restoran, Kubbeli Salon, Patisserie de Pera, Orient Bar, Orient Teras",
+       "en": "Restaurants and bars: Agatha Restoran, Kubbeli Salon, Patisserie de Pera, Orient Bar, Orient Teras",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Pera Palace Spa (хаммам, массажные ритуалы, уход)",
+       "uz": "Pera Palace Spa (hammom, massaj marosimlari, parvarish)",
+       "en": "Pera Palace Spa (hammam, massage rituals, treatments)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Телефон: +90 (0212) 377 40 00",
+       "uz": "Telefon: +90 (0212) 377 40 00",
+       "en": "Phone: +90 (0212) 377 40 00",
+       "paid": false
+      },
+      {
+       "ru": "E-Posta: reservation@perapalace.com",
+       "uz": "Elektron pochta: reservation@perapalace.com",
+       "en": "Email: reservation@perapalace.com",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Delüks Haliç Geniş Yataklı Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Делюкс номер с большой кроватью и видом на Халич",
+      "uz": "Katta yotoqli va Xalich ko'rinishli Deluks xona",
+      "en": "Deluxe room with king bed and Halic view"
+     }
+    },
+    {
+     "n": "Delüks Haliç İki Yataklı Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Делюкс номер с двумя кроватями и видом на Халич",
+      "uz": "Ikki yotoqli va Xalich ko'rinishli Deluks xona",
+      "en": "Deluxe room with twin beds and Halic view"
+     }
+    },
+    {
+     "n": "Delüks Pera İki Yataklı Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Делюкс номер с двумя кроватями и видом на Пера",
+      "uz": "Ikki yotoqli va Pera ko'rinishli Deluks xona",
+      "en": "Deluxe room with twin beds and Pera view"
+     }
+    },
+    {
+     "n": "Delüks Pera Geniş Yataklı Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Делюкс номер с большой кроватью и видом на Пера",
+      "uz": "Katta yotoqli va Pera ko'rinishli Deluks xona",
+      "en": "Deluxe room with king bed and Pera view"
+     }
+    },
+    {
+     "n": "Greta Garbo Köşe Odası",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Угловой номер Греты Гарбо",
+      "uz": "Greta Garbo burchak xonasi",
+      "en": "Greta Garbo Corner Room"
+     }
+    },
+    {
+     "n": "Jacqueline Kennedy Onassis Odası",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Номер Жаклин Кеннеди Онассис",
+      "uz": "Jaklin Kennedi Onassis xonasi",
+      "en": "Jacqueline Kennedy Onassis Room"
+     }
+    },
+    {
+     "n": "Agatha Christie Odası",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Номер Агаты Кристи",
+      "uz": "Agata Kristi xonasi",
+      "en": "Agatha Christie Room"
+     }
+    },
+    {
+     "n": "Grand Pera Üç Yataklı Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Трехместный номер Гранд Пера",
+      "uz": "Grand Pera uch kishilik xonasi",
+      "en": "Grand Pera Triple Room"
+     }
+    },
+    {
+     "n": "Grand Pera Stüdyo Üç Yataklı Oda",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Трехместный студио Гранд Пера",
+      "uz": "Grand Pera uch kishilik studiya xonasi",
+      "en": "Grand Pera Triple Studio Room"
+     }
+    },
+    {
+     "n": "Mata Hari Süiti",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс Мата Хари",
+      "uz": "Mata Xari lyuks xonasi",
+      "en": "Mata Hari Suite"
+     }
+    },
+    {
+     "n": "Ernest Hemingway Süiti",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс Эрнеста Хемингуэя",
+      "uz": "Ernest Xeminguey lyuks xonasi",
+      "en": "Ernest Hemingway Suite"
+     }
+    },
+    {
+     "n": "Pierre Loti Süiti",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс Пьера Лоти",
+      "uz": "Pyer Loti lyuks xonasi",
+      "en": "Pierre Loti Suite"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://perapalace.com/",
+    "https://perapalace.com/restoranlar-ve-barlar/",
+    "https://perapalace.com/restoranlar/orient-bar/",
+    "https://perapalace.com/spa/",
+    "https://perapalace.com/wp-content/uploads/2024/09/Pera-Dis-Gorsel.jpg",
+    "https://perapalace.com/wp-content/uploads/2021/12/homepage-suitler-ve-odalar.jpg",
+    "https://perapalace.com/wp-content/uploads/2021/12/D_Galery_920x514Presidental_SUite.jpg",
+    "https://perapalace.com/wp-content/uploads/2021/12/C_Galery_920x514Kubbeli_Salon.jpg"
+   ]
   }
  },
  "skip": {
@@ -24134,6 +25661,29 @@
   "vogue hotel supreme bodrum": "2026-12-13",
   "zeynep hotel": "2026-12-13",
   "simena hotel": "2026-12-13",
-  "caresse, a luxury collection resort & spa, bodrum": "2026-12-13"
+  "caresse, a luxury collection resort & spa, bodrum": "2026-12-13",
+  "susona bodrum, lxr hotels & resorts": "2026-12-13",
+  "salmakis resort & spa": "2026-12-13",
+  "bodrum bay resort": "2026-12-13",
+  "xanadu island": "2026-12-13",
+  "baia bodrum hotel": "2026-12-13",
+  "diamond of bodrum": "2026-12-13",
+  "samara hotel": "2026-12-13",
+  "doubletree by hilton bodrum iskele": "2026-12-13",
+  "doubletree by hilton bodrum marina vista": "2026-12-13",
+  "labranda tmt bodrum": "2026-12-13",
+  "kadikalesi hotel": "2026-12-13",
+  "armonia holiday village & spa": "2026-12-13",
+  "sianji well-being resort": "2026-12-13",
+  "bodrum holiday resort & spa": "2026-12-13",
+  "hilton istanbul bosphorus 5*": "2026-12-13",
+  "radisson blu hotel istanbul old city 5*": "2026-12-13",
+  "crowne plaza istanbul old city 5*": "2026-12-13",
+  "mivara luxury resort & spa": "2026-12-13",
+  "wyndham grand istanbul hotel & conference center 5*": "2026-12-13",
+  "rixos pera istanbul 5*": "2026-12-13",
+  "cvk park bosphorus hotel istanbul 5*": "2026-12-13",
+  "the marmara taksim 5*": "2026-12-13",
+  "divan istanbul 5*": "2026-12-13"
  }
 }

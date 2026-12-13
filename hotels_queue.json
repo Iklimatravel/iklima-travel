@@ -1016,22 +1016,12 @@
    "resort": "Бодрум"
   },
   {
-   "raw": "Titanic Deluxe Bodrum",
-   "c": "turkey",
-   "resort": "Бодрум"
-  },
-  {
    "raw": "Susona Bodrum, LXR Hotels & Resorts",
    "c": "turkey",
    "resort": "Бодрум"
   },
   {
    "raw": "Salmakis Resort & Spa",
-   "c": "turkey",
-   "resort": "Бодрум"
-  },
-  {
-   "raw": "La Blanche Resort & Spa",
    "c": "turkey",
    "resort": "Бодрум"
   },
@@ -1071,11 +1061,6 @@
    "resort": "Бодрум"
   },
   {
-   "raw": "Azure By Yelken",
-   "c": "turkey",
-   "resort": "Бодрум"
-  },
-  {
    "raw": "Labranda TMT Bodrum",
    "c": "turkey",
    "resort": "Бодрум"
@@ -1104,6 +1089,121 @@
    "raw": "Bodrum Holiday Resort & Spa",
    "c": "turkey",
    "resort": "Бодрум"
+  },
+  {
+   "raw": "Hilton Istanbul Bosphorus 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Rixos Pera Istanbul 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Radisson Blu Hotel Istanbul Old City 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Crowne Plaza Istanbul Old City 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Wyndham Grand Istanbul Hotel & Conference Center 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "CVK Park Bosphorus Hotel Istanbul 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "The Marmara Taksim 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Divan Istanbul 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Titanic City Taksim 4*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Titanic Port Bakirkoy 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Ramada Plaza by Wyndham Istanbul City Center 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Point Hotel Taksim 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Elite World Grand Istanbul Basın Ekspres 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Elite World Istanbul Taksim 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Grand Cevahir Hotel Convention Center 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Barcelo Istanbul 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "InterContinental Istanbul 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Golden Tulip Istanbul Bayrampasa 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Dosso Dossi Hotels & Spa Downtown 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Akra Istanbul 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Legacy Ottoman Hotel 4*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Orient Express Hotel by Orka Hotels 4*",
+   "c": "turkey",
+   "resort": "Стамбул"
+  },
+  {
+   "raw": "Sura Hagia Sophia Hotel 5*",
+   "c": "turkey",
+   "resort": "Стамбул"
   }
  ],
  "resorts_done": [
@@ -1118,6 +1218,7 @@
   "turkey|Сиде",
   "turkey|Аланья",
   "turkey|Кемер",
-  "turkey|Бодрум"
+  "turkey|Бодрум",
+  "turkey|Стамбул"
  ]
 }
