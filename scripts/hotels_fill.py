@@ -17,7 +17,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEY = os.environ.get('GEMINI_API_KEY', '').strip()
-PER_RUN = int(os.environ.get('HOTELS_PER_RUN', '12'))
+PER_RUN = int(os.environ.get('HOTELS_PER_RUN', '28'))
 WORKERS = int(os.environ.get('HOTELS_WORKERS', '3'))  # параллельных отелей внутри одного запуска
 # лимит времени на запуск: бесплатные минуты GitHub Actions (≈2000/мес) при 6 запусках в день
 MAX_MINUTES = float(os.environ.get('HOTELS_MAX_MINUTES', '9'))
@@ -435,11 +435,14 @@ def choose_photos(name, urls, slug):
         imgs.append((sig, u, im))
     if len(imgs) < 2:
         return [], []
-    parts = [{'text': PICK_PROMPT.format(name=name)}]
-    for i, (_, _, im) in enumerate(imgs, 1):
-        parts += [{'text': f'Фото {i}:'}, {'inline_data': {'mime_type': 'image/jpeg', 'data': thumb_b64(im)}}]
-    pick = parse_json(gemini(parts, json_out=True, temperature=0)).get('pick') or []
-    pick = [p for p in pick if isinstance(p, int) and 1 <= p <= len(imgs)][:6]
+    if os.environ.get('HOTELS_AI_PICK') == '1':  # выбор фото моделью: качественнее, но +1 запрос на отель
+        parts = [{'text': PICK_PROMPT.format(name=name)}]
+        for i, (_, _, im) in enumerate(imgs, 1):
+            parts += [{'text': f'Фото {i}:'}, {'inline_data': {'mime_type': 'image/jpeg', 'data': thumb_b64(im)}}]
+        pick = parse_json(gemini(parts, json_out=True, temperature=0)).get('pick') or []
+        pick = [p for p in pick if isinstance(p, int) and 1 <= p <= len(imgs)][:6]
+    else:  # по умолчанию: первые крупные фото с официального сайта (логотипы и дубли уже отсеяны)
+        pick = list(range(1, len(imgs) + 1))
     pick = pick[:MAX_PHOTOS]
     if len(pick) < 2:
         return [], []
