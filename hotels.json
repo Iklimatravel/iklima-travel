@@ -19063,6 +19063,1950 @@
     "https://www.kamelyacollection.com/images/uploads/09-2022/aquapark_1662724927.jpg",
     "https://www.kamelyacollection.com/images/uploads/12-2021/meeting-halls-01_1640355091.jpeg"
    ]
+  },
+  "barut-b-suites": {
+   "name": "Barut B Suites",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Турция",
+    "uz": "Antaliya, Turkiya",
+    "en": "Antalya, Turkey"
+   },
+   "addr": "Evrenseki Mah, Yeni, Turizm yolu/ 24sk No:4, 07604 Manavgat/Antalya",
+   "site": "https://www.barutbsuites.com/",
+   "match": [
+    "barut b suites"
+   ],
+   "imgs": [
+    "/img/hotels/barut-b-suites-1.jpg",
+    "/img/hotels/barut-b-suites-2.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Питание шведский стол в ресторане Palmiye с блюдами средиземноморской и мировой кухни, есть веганские, вегетарианские, безлактозные и безглютеновые опции.",
+     "uz": "Palmiye restoranida O'rta er dengizi va jahon taomlari bilan shved stoli, vegan, vegetarian, laktozasiz va glyutensiz variantlar mavjud.",
+     "en": "Buffet dining at Palmiye Restaurant with Mediterranean and world cuisine, vegan, vegetarian, lactose-free and gluten-free options available."
+    },
+    {
+     "i": "👶",
+     "ru": "Условия для детей: клуб Bary Star для малышей, детский клуб, детская площадка и бассейн.",
+     "uz": "Bolalar uchun sharoitlar: chaqaloqlar uchun Bary Star klubi, bolalar klubi, maydoncha va hovuz.",
+     "en": "Conditions for children: Bary Star club for babies, kid's club, playground and children's pool."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "На территории есть два бассейна в саду и водная горка.",
+     "uz": "Hududda bog'da ikkita hovuz va suv slaydchasi mavjud.",
+     "en": "There are two pools in the garden and a water slide on-site."
+    }
+   ],
+   "desc": {
+    "ru": "Barut B Suites — отличный выбор для семейного отдыха и пар. Отель предлагает собственный песчаный пляж, разнообразное питание со специальными диетическими опциями, а также клубы и развлечения для детей. На территории работают два бассейна, водная горка, тренажерный зал и хаммам.",
+    "uz": "Barut B Suites oilaviy hordiq va juftliklar uchun ajoyib tanlovdir. Mehmonxona o'zining qumli plyaji, maxsus parhez variantlariga ega xilma-xil ovqatlanishi, shuningdek bolalar uchun klublar va ko'ngilochar tadbirlarni taklif etadi. Hududda ikkita basseyn, suv tushish joyi, trenajyor zali va hammom ishlaydi.",
+    "en": "Barut B Suites is an excellent choice for family holidays and couples. The hotel offers a private sandy beach, diverse dining with special dietary options, as well as clubs and entertainment for children. There are two swimming pools, a water slide, a gym, and a hammam on site."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия, дорога ведет к морю.",
+     "uz": "Plyaj xususiy, birinchi qirg'oq chizig'i, dengizga yo'l olib boradi.",
+     "en": "Private beach, first coastline, the road leads to the sea."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель ориентирован на семейный отдых.",
+     "uz": "Mehmonxona oilaviy dam olishga mo'ljallangan.",
+     "en": "The hotel is family-oriented."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен на всей территории отеля, включая номера, рестораны и зоны отдыха.",
+     "uz": "Bepul Wi-Fi mehmonxona bo'ylab, shu jumladan xonalar va restoranlarda mavjud.",
+     "en": "Complimentary Wi-Fi is available throughout the hotel."
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Трансфер из аэропорта может быть организован по запросу.",
+     "uz": "Aeroportdan transfer so'rov bo'yicha tashkil etilishi mumkin.",
+     "en": "Airport transfers can be arranged on request."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж на 1-й линии",
+       "uz": "1-qirg'oq chizig'ida xususiy qumli plyaj",
+       "en": "Private sandy beach on the 1st coastline",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный бар у моря",
+       "uz": "Dengiz bo'yida beach bar",
+       "en": "Beach bar by the sea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Шведский стол в ресторане Palmiye",
+       "uz": "Palmiye restoranida shved stoli",
+       "en": "Buffet at Palmiye Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Средиземноморская и мировая кухня",
+       "uz": "O'rta er dengizi va jahon taomlari",
+       "en": "Mediterranean and world cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Веганские, вегетарианские, безлактозные и безглютеновые блюда",
+       "uz": "Vegan, vegetarian, laktozasiz va glyutensiz taomlar",
+       "en": "Vegan, vegetarian, lactose-free and gluten-free dishes",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Клуб Bary Star для малышей",
+       "uz": "Chaqaloqlar uchun Bary Star klubi",
+       "en": "Bary Star for babies",
+       "paid": false
+      },
+      {
+       "ru": "Детский клуб и площадка",
+       "uz": "Bolalar klubi va maydonchasi",
+       "en": "Kid's club and playground",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн",
+       "uz": "Bolalar hovuzi",
+       "en": "Children's pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Два бассейна в саду",
+       "uz": "Bog'da ikkita hovuz",
+       "en": "Two pools in the garden",
+       "paid": false
+      },
+      {
+       "ru": "Водная горка",
+       "uz": "Suv slaydi",
+       "en": "Water Slide",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-зал, хаммам, теннис и пляжный волейбол",
+       "uz": "Fitness zali, hammom, tennis va plyaj voleyboli",
+       "en": "Gym, hammam, tennis and beach volleyball",
+       "paid": false
+      },
+      {
+       "ru": "Массаж",
+       "uz": "Massaj",
+       "en": "Massage",
+       "paid": true
+      },
+      {
+       "ru": "Дневные игры у бассейна, вечерние шоу и живая музыка",
+       "uz": "Hovuz bo'yida kunduzgi o'yinlar, kechki shoular va jonli musiqa",
+       "en": "Afternoon games by the pool, evening shows and live music",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi на всей территории",
+       "uz": "Butun hududda bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi throughout the hotel",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта по запросу",
+       "uz": "So'rov bo'yicha aeroportdan transfer",
+       "en": "Airport transfers on request",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Grand Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Просторный сьют",
+      "uz": "Keng syuit",
+      "en": "Spacious suite"
+     }
+    },
+    {
+     "n": "Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Сьют с кухней",
+      "uz": "Oshxonasi bor syuit",
+      "en": "Suite with a kitchen"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Полусьют",
+      "uz": "Junior syuit",
+      "en": "Junior suite"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.barutbsuites.com/",
+    "https://api.baruthotelsgroup.com/uploads/offers/a6c59908-5f58-3b4e-c8ce-039f6d0d9c7c/9c05e88070d2595944765602538544d9.webp",
+    "https://api.baruthotelsgroup.com/uploads/pages/0ea7c714-6d96-c1a8-4fce-6e4499335b80/cd4bb2d226cb87191d398888898cec3e.webp"
+   ]
+  },
+  "port-river-hotel-spa": {
+   "name": "Port River Hotel & Spa",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Соргун",
+    "uz": "Sorgun",
+    "en": "Sorgun"
+   },
+   "addr": "Sorgun",
+   "site": "https://www.portriverhotel.com/",
+   "match": [
+    "port river hotel & spa"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "5-звездочный отель Port River Hotel & Spa в районе Соргун, открытый в 2015 году.",
+     "uz": "2015-yilda ochilgan Sorgun tumanidagi 5 yulduzli Port River Hotel & Spa.",
+     "en": "5-star Port River Hotel & Spa in Sorgun, opened in 2015."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание: рестораны Lobby, Port, турецкий и итальянский A'la Carte, а также бары и кондитерская.",
+     "uz": "Turli xil ovqatlanish: Lobby, Port, turk va italyan A'la Carte restoranlari, shuningdek barlar va qandolatxona.",
+     "en": "Diverse dining: Lobby, Port, Turkish and Italian A'la Carte restaurants, bars, and pastry shop."
+    },
+    {
+     "i": "🏖️",
+     "ru": "В распоряжении гостей собственная пляжная зона и бассейн.",
+     "uz": "Mehmonlar uchun xususiy plyaj hududi va hovuz mavjud.",
+     "en": "Guests have access to a private beach area and a pool."
+    },
+    {
+     "i": "💆",
+     "ru": "Широкий выбор услуг SPA, включая хаммам, сауну и различные виды массажа.",
+     "uz": "Hammom, sauna va turli xil massajlarni o'z ichiga olgan keng turdagi SPA xizmatlari.",
+     "en": "Wide range of SPA services, including hammam, sauna, and various massages."
+    }
+   ],
+   "desc": {
+    "ru": "Port River Hotel & Spa 5* предлагает комфортный отдых для пар и семей. На территории работают главный и тематические рестораны, бары, бассейн и SPA-центр с турецкой баней и сауной. Гостям доступна собственная пляжная зона.",
+    "uz": "Port River Hotel & Spa 5* juftliklar va oilalar uchun qulay dam olishni taklif etadi. Hududda asosiy va tematik restoranlar, barlar, hovuz hamda turk hammomi va saunali SPA markazi ishlaydi. Mehmonlar uchun xususiy plyaj hududi mavjud.",
+    "en": "Port River Hotel & Spa 5* offers a comfortable stay for couples and families. The territory features main and thematic restaurants, bars, a pool, and a SPA center with a Turkish bath and sauna. A private beach area is available to guests."
+   },
+   "facts": [
+    {
+     "i": "📅",
+     "ru": "Год открытия: 2015",
+     "uz": "Ochilgan yili: 2015",
+     "en": "Opened: 2015"
+    },
+    {
+     "i": "⭐",
+     "ru": "Категория: 5 звезд",
+     "uz": "Kategoriyasi: 5 yulduz",
+     "en": "Category: 5 stars"
+    }
+   ],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственная пляжная зона",
+       "uz": "Xususiy plyaj hududi",
+       "en": "Private beach area",
+       "paid": false
+      },
+      {
+       "ru": "Пляж",
+       "uz": "Plyaj",
+       "en": "Beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Lobby",
+       "uz": "Lobby",
+       "en": "Lobby",
+       "paid": false
+      },
+      {
+       "ru": "Port Ресторан",
+       "uz": "Port Restoran",
+       "en": "Port Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Турецкий ресторан A'la Carte",
+       "uz": "Turk A'la Carte Restoran",
+       "en": "Turkish A'la Carte Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Итальянский ресторан A'la Carte",
+       "uz": "Italyan A'la Cart Restoran",
+       "en": "Italian A'la Carte Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Кондитерская",
+       "uz": "Pastane",
+       "en": "Pastry shop",
+       "paid": false
+      },
+      {
+       "ru": "Pool Bar",
+       "uz": "Pool Bar",
+       "en": "Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Wunder Bar",
+       "uz": "Wunder Bar",
+       "en": "Wunder Bar",
+       "paid": false
+      },
+      {
+       "ru": "Sahil Bar",
+       "uz": "Sahil Bar",
+       "en": "Beach Bar",
+       "paid": false
+      },
+      {
+       "ru": "Disco Bar",
+       "uz": "Disco Bar",
+       "en": "Disco Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн",
+       "uz": "Havuz",
+       "en": "Pool",
+       "paid": false
+      },
+      {
+       "ru": "SPA & Wellness",
+       "uz": "SPA & WELLNESS",
+       "en": "SPA & Wellness",
+       "paid": false
+      },
+      {
+       "ru": "SPA-центр Lake",
+       "uz": "Lake Spa Merkezi",
+       "en": "Lake Spa Center",
+       "paid": false
+      },
+      {
+       "ru": "Турецкий хаммам (пилинг и пенный массаж)",
+       "uz": "Türk Hamamı (kese ve köpük masajı)",
+       "en": "Turkish Hammam (peeling and foam massage)",
+       "paid": true
+      },
+      {
+       "ru": "Сауны и парные комнаты",
+       "uz": "Sauna & Buhar Odaları",
+       "en": "Sauna & Steam Rooms",
+       "paid": false
+      },
+      {
+       "ru": "Пенный массаж",
+       "uz": "Köpük Masajı",
+       "en": "Foam Massage",
+       "paid": true
+      },
+      {
+       "ru": "Массаж горячими камнями",
+       "uz": "Sıcak Taş Masajı",
+       "en": "Hot Stone Massage",
+       "paid": true
+      },
+      {
+       "ru": "Рефлексология",
+       "uz": "Refleksioloji",
+       "en": "Reflexology",
+       "paid": true
+      },
+      {
+       "ru": "Классический массаж",
+       "uz": "Klasik Masajı",
+       "en": "Classic Massage",
+       "paid": true
+      },
+      {
+       "ru": "Локальный (региональный) массаж",
+       "uz": "Lokal Masaj (Bölgesel Masaj)",
+       "en": "Local Massage",
+       "paid": true
+      },
+      {
+       "ru": "Ароматерапевтический массаж",
+       "uz": "Aromatherapy Masajı",
+       "en": "Aromatherapy Massage",
+       "paid": true
+      },
+      {
+       "ru": "Антицеллюлитный массаж",
+       "uz": "Selülit Masajı",
+       "en": "Anti-cellulite Massage",
+       "paid": true
+      },
+      {
+       "ru": "Расслабляющий массаж",
+       "uz": "Relax Masajı",
+       "en": "Relax Massage",
+       "paid": true
+      },
+      {
+       "ru": "Шоколадный массаж",
+       "uz": "Çikolata Masajı",
+       "en": "Chocolate Massage",
+       "paid": true
+      },
+      {
+       "ru": "Активитеты",
+       "uz": "Aktiviteler",
+       "en": "Activities",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "DENİZ MANZARALI STANDART ODA",
+     "m2": 27,
+     "max": "3",
+     "x": {
+      "ru": "Вид на море, до 3 человек",
+      "uz": "Dengiz manzarasi, 3 kishigacha",
+      "en": "Sea view, up to 3 people"
+     }
+    },
+    {
+     "n": "AİLE ODASI",
+     "m2": 45,
+     "max": "4",
+     "x": {
+      "ru": "Семейный номер, до 4 человек",
+      "uz": "Oila xonasi, 4 kishigacha",
+      "en": "Family room, up to 4 people"
+     }
+    },
+    {
+     "n": "ENGELLİ ODASI",
+     "m2": 27,
+     "max": "2",
+     "x": {
+      "ru": "Номер для гостей с ограниченными возможностями, до 2 человек",
+      "uz": "Imkoniyati cheklangan mehmonlar uchun xona, 2 kishigacha",
+      "en": "Disabled room, up to 2 people"
+     }
+    },
+    {
+     "n": "TRIPLE ODA",
+     "m2": 27,
+     "max": "2",
+     "x": {
+      "ru": "Трехместный номер, до 2 человек",
+      "uz": "Uch kishilik xona, 2 kishigacha",
+      "en": "Triple room, up to 2 people"
+     }
+    },
+    {
+     "n": "KARA MANZARALI STANDART ODA",
+     "m2": 27,
+     "max": "2",
+     "x": {
+      "ru": "Вид на окрестности, до 2 человек",
+      "uz": "Atrof manzarasi, 2 kishigacha",
+      "en": "Land view, up to 2 people"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.portriverhotel.com/",
+    "https://www.portriverhotel.com/f/restoran-barlar/7",
+    "https://www.portriverhotel.com/f/spa-wellness/8"
+   ]
+  },
+  "royal-dragon-hotel": {
+   "name": "Royal Dragon Hotel",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Сиде, Турция",
+    "uz": "Side, Turkiya",
+    "en": "Side, Turkey"
+   },
+   "addr": "Сиде, Турция",
+   "site": "https://www.royaldragonhotel.com.tr/",
+   "match": [
+    "royal dragon hotel"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание: шведский стол, A’la Carte рестораны, снек-бары, а также веганское и вегетарианское меню.",
+     "uz": "Turfa xil ovqatlanish: shved stoli, A’la Carte restoranlar, snek-barlar, shuningdek vegetarian va vegan menyulari.",
+     "en": "Diverse dining: buffet, A’la Carte restaurants, snack bars, and special vegan and vegetarian menus."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Семейная атмосфера, условия для отдыха с детьми.",
+     "uz": "Oilaviy muhit, bolalar bilan dam olish uchun sharoitlar.",
+     "en": "Family-friendly atmosphere, facilities for holidays with children."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны и аквапарк на территории.",
+     "uz": "Hududda basseynlar va akvapark.",
+     "en": "Pools and aquapark on site."
+    }
+   ],
+   "desc": {
+    "ru": "Royal Dragon Hotel 5* в Сиде отлично подходит для семей и пар из Узбекистана, которые ценят комфортный пляжный отдых у моря. К услугам гостей собственный пляж, бассейны с аквапарком, разнообразные рестораны и спа-комплекс. Отель предлагает множество активностей и уютные семейные номера.",
+    "uz": "Sidedagi Royal Dragon Hotel 5* dengiz bo'lida qulay dam olishni qadrlaydigan O'zbekistonlik oilalar va juftliklar uchun juda mos keladi. Mehmonlar uchun xususiy plyaj, akvaparkli basseynlar, turli xil restoranlar va spa-kompleks mavjud. Mehmonxona ko'plab faoliyat turlari va qulay oilaviy xonalarni taklif etadi.",
+    "en": "Royal Dragon Hotel 5* in Side is ideal for families and couples from Uzbekistan who appreciate a comfortable beach holiday by the sea. Guests have access to a private beach, pools with an aquapark, various restaurants, and a spa center. The hotel offers many activities and cozy family rooms."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏨",
+     "w": false,
+     "ru": "Заезд с 14:00 в любое время суток (ранний заезд зависит от наличия мест), выезд до 12:00.",
+     "uz": "Kirish 14:00 dan boshlab, kunning istalgan vaqtida. Chiqish 12:00.",
+     "en": "Check-in from 14:00 at any time of the day. Check-out 12:00."
+    },
+    {
+     "i": "🌐",
+     "w": false,
+     "ru": "Беспроводной интернет доступен на всей территории отеля.",
+     "uz": "Simsiz internet butun mehmonxona bo'ylab taqdim etiladi.",
+     "en": "Wireless internet access is available throughout the hotel."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "У отеля собственный песчаный пляж на первой береговой линии.",
+     "uz": "Mehmonxonaning birinchi qirg'oq chizig'ida o'zining qumli plyaji bor.",
+     "en": "The hotel has its own sandy beach on the first coastline."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха и пар.",
+     "uz": "Mehmonxona oilaviy dam olish va juftliklar uchun juda mos keladi.",
+     "en": "The hotel is great for family holidays and couples."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж на первой линии",
+       "uz": "Birinchi chiziqda xususiy qumli plyaj",
+       "en": "Private sandy beach on the first line",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Шведский стол и рестораны A’la Carte",
+       "uz": "Shved stoli va A’la Carte restoranlar",
+       "en": "Buffet and A’la Carte restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Меню мировой, турецкой кухни, а также веганские и вегетарианские блюда",
+       "uz": "Jahon, turk oshxonasi menyulari, shuningdek vegan va vegetarian taomlari",
+       "en": "World and Turkish cuisine menus, as well as vegan and vegetarian options",
+       "paid": false
+      },
+      {
+       "ru": "Snack Bar, Bistro и уголки вкусностей",
+       "uz": "Snack Bar, Bistro va lazzat burchaklari",
+       "en": "Snack Bar, Bistro and flavor corners",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Семейная атмосфера для отдыха с детьми",
+       "uz": "Bolalar bilan dam olish uchun oilaviy muhit",
+       "en": "Family atmosphere for holidays with kids",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны и аквапарк",
+       "uz": "Basseynlar va akvapark",
+       "en": "Pools & Aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Традиционный турецкий хаммам, сауна, паровая баня, джакузи и комната отдыха",
+       "uz": "An'anaviy turk hammomi, sauna, bug' xonasi, jakuzi va dam olish xonasi",
+       "en": "Traditional Turkish Bath, sauna, steam room, jacuzzi and relaxation room",
+       "paid": false
+      },
+      {
+       "ru": "Спа-процедуры, массаж, уход за лицом и телом, тайский массаж и балийские массажисты",
+       "uz": "Spa muolajalari, massaj, yuz va tana parvarishi, tay massaji va bali massajistlari",
+       "en": "Spa treatments, massage, skin care, body care, Thai massages and Balinese masseuses",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi на всей территории",
+       "uz": "Mehmonxona bo'ylab bepul Wi-Fi",
+       "en": "Free Wi-Fi throughout the hotel",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная уборка и быстрый выезд",
+       "uz": "Kundalik tozalash va tezkor chiqish imkoniyati",
+       "en": "Daily housekeeping and express check-out",
+       "paid": false
+      },
+      {
+       "ru": "Консьерж-сервис мероприятий, бизнес-поддержка, услуги врача и медсестры",
+       "uz": "Tadbirlar konsiyerj xizmati, biznes yordami, shifokor va hamshira xizmatlari",
+       "en": "Event concierge service, on-site business support, doctor and nurse",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Ara Kapılı Aile Odası",
+     "m2": 60,
+     "max": "4",
+     "x": {
+      "ru": "2 спальни, межкомнатная дверь, 1 ванная, вид на сушу или море",
+      "uz": "2 yotoq xonasi, bog'lovchi eshik, 1 ta vanna xonasi, quruqlik yoki dengiz manzarasi",
+      "en": "2 bedrooms, connecting door, 1 bathroom, land or sea view"
+     }
+    },
+    {
+     "n": "Dublex Aile Odası",
+     "m2": 60,
+     "max": "4",
+     "x": {
+      "ru": "Двухуровневый номер, 2 ванные комнаты, вид на сушу или море",
+      "uz": "Ikki qavatli dizayn, 2 ta vanna xonasi, quruqlik yoki dengiz manzarasi",
+      "en": "Two-level design, 2 bathrooms, land or sea view"
+     }
+    },
+    {
+     "n": "Superior Standart Oda",
+     "m2": 40,
+     "max": "3 yetişkin + 1 çocuk",
+     "x": {
+      "ru": "Балкон, ванная комната с душем, вид на море, боковой морской или сушу",
+      "uz": "Balkon, dushli vanna xonasi, dengiz, yon dengiz yoki quruqlik manzarasi",
+      "en": "Balcony, shower bathroom, sea, partial sea or land view"
+     }
+    },
+    {
+     "n": "King Suite",
+     "m2": 100,
+     "max": "4",
+     "x": {
+      "ru": "Большие окна, вид на море, ванная с ванной и душем",
+      "uz": "Katta derazalar, dengiz manzarasi, har bir vannaxonada vanna va dush",
+      "en": "Large windows, sea view, bathtub and shower in each bathroom"
+     }
+    },
+    {
+     "n": "Engelli Odası",
+     "m2": 40,
+     "max": "3",
+     "x": {
+      "ru": "Специально оборудованный номер для гостей с ограниченными возможностями, вид на сушу",
+      "uz": "Imkoniyati cheklangan mehmonlar uchun maxsus jihozlangan, quruqlik manzarasi",
+      "en": "Accessible room, specially equipped bathroom, land view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.royaldragonhotel.com.tr/",
+    "https://www.royaldragonhotel.com.tr/odalar/ara-kapili-aile-odasi",
+    "https://www.royaldragonhotel.com.tr/odalar/dublex-aile-odasi",
+    "https://www.royaldragonhotel.com.tr/odalar/superior-standart-oda",
+    "https://www.royaldragonhotel.com.tr/odalar/king-suit",
+    "https://www.royaldragonhotel.com.tr/odalar/engelli-odasi"
+   ]
+  },
+  "royal-alhambra-palace": {
+   "name": "Royal Alhambra Palace",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Сиде, Турция",
+    "uz": "Side, Turkiya",
+    "en": "Side, Turkey"
+   },
+   "addr": "Side, Turkey",
+   "site": "https://www.royalalhambrapalace.com/",
+   "match": [
+    "royal alhambra palace"
+   ],
+   "imgs": [
+    "/img/hotels/royal-alhambra-palace-1.jpg",
+    "/img/hotels/royal-alhambra-palace-2.jpg",
+    "/img/hotels/royal-alhambra-palace-3.jpg",
+    "/img/hotels/royal-alhambra-palace-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж на первой линии у моря",
+     "uz": "Dengiz bo'yidagi birinchi liniyadagi plyaj",
+     "en": "Beach on the first line by the sea"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Шведский стол, рестораны a la carte и турецкая кухня",
+     "uz": "Shved stoli, a la carte restoranlar va turk oshxonasi",
+     "en": "Open buffet, a la carte restaurants and Turkish cuisine"
+    },
+    {
+     "i": "👶",
+     "ru": "Условия для семейного отдыха с детьми",
+     "uz": "Bolali oilalar uchun qulay sharoitlar",
+     "en": "Conditions for family holidays with children"
+    },
+    {
+     "i": "🏊",
+     "ru": "Открытые бассейны и аквапарк",
+     "uz": "Ochiq basseynlar va akvapark",
+     "en": "Outdoor pools and water park"
+    }
+   ],
+   "desc": {
+    "ru": "Royal Alhambra Palace 5* в Сиде отлично подходит для семей с детьми и пар. Отель предлагает отдых на первой линии у моря, разнообразное питание, аквапарк, спа-центр и анимацию. Доступны семейные номера различной вместимости.",
+    "uz": "Side shahridagi Royal Alhambra Palace 5* oilalar va juftliklar uchun ajoyib tanlovdir. Mehmonxona dengiz bo‘yida joylashgan bo‘lib, turli xil ovqatlanish, akvapark, spa markazi va ko‘ngilochar dasturlarni taklif etadi.",
+    "en": "Royal Alhambra Palace 5* in Side is great for families with children and couples. The hotel offers a beachfront location, diverse dining options, a water park, a spa center, and entertainment."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Hotel is family friendly"
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, на первой линии у моря",
+     "uz": "Xususiy plyaj, dengiz bo‘yida birinchi liniya",
+     "en": "Private beach, first line by the sea"
+    },
+    {
+     "i": "⏰",
+     "w": false,
+     "ru": "Заезд с 14:00, доступно круглосуточно",
+     "uz": "Kirish soat 14:00 dan boshlab, kunning istalgan vaqtida",
+     "en": "Check-in from 14:00, available at any time of the day"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Ранний заезд зависит от наличия мест и является платным",
+     "uz": "Erta kirish mavjudligiga bog‘liq va pullik",
+     "en": "Early check-in is subject to availability and is paid"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Доступен стандартный и бесплатный Wi-Fi",
+     "uz": "Standart va bepul Wi-Fi ulanishi mavjud",
+     "en": "Standard and free Wi-Fi access is available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж у моря",
+       "uz": "Dengiz bo‘yida xususiy plyaj",
+       "en": "Private beach by the sea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Шведский стол и рестораны A’la Carte",
+       "uz": "Shved stoli va A’la Carte restoranlar",
+       "en": "Open buffet and A’la Carte restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Мировая и турецкая кухня",
+       "uz": "Jahon va turk oshxonasi",
+       "en": "World and Turkish cuisines",
+       "paid": false
+      },
+      {
+       "ru": "Меню для веганов и вегетарианцев",
+       "uz": "Vegan va vegetarianlar uchun maxsus menyular",
+       "en": "Special menus for vegans and vegetarians",
+       "paid": false
+      },
+      {
+       "ru": "Снек-бар, бистро и уголки угощений",
+       "uz": "Snack bar, bistro va tansiq taomlar burchaklari",
+       "en": "Snack bar, bistro and delicacy corners",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Семейная атмосфера для отдыха с детьми",
+       "uz": "Bolalar bilan dam olish uchun qulay muhit",
+       "en": "Family-friendly atmosphere for holidays with children",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Протяженные бассейны и аквапарк",
+       "uz": "Uzun basseynlar va akvapark",
+       "en": "Long pools and water park",
+       "paid": false
+      },
+      {
+       "ru": "Спа и велнес-центр",
+       "uz": "Spa va wellness markazi",
+       "en": "Spa & Wellness center",
+       "paid": false
+      },
+      {
+       "ru": "Вечерние шоу, парк развлечений и активный отдых",
+       "uz": "Kechki shoular, ko‘ngilochar park va qiziqarli faoliyatlar",
+       "en": "Night shows, amusement park and enjoyable activities",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Стандартный и бесплатный Wi-Fi",
+       "uz": "Standart va bepul Wi-Fi ulanishi",
+       "en": "Standard and free Wi-Fi access",
+       "paid": false
+      },
+      {
+       "ru": "Конференц-залы и бизнес-услуги",
+       "uz": "Anjumanlar zallari va imkoniyatlari",
+       "en": "Meeting rooms and facilities",
+       "paid": false
+      },
+      {
+       "ru": "Ранний заезд (при наличии возможности)",
+       "uz": "Erta kirish mavjudligiga qarab",
+       "en": "Early check-in subject to availability",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Ara Kapılı Aile Odası",
+     "m2": 72,
+     "max": "4",
+     "x": {
+      "ru": "2 спальни, межкомнатная дверь, вид на море или сушу",
+      "uz": "2 ta yotoq xonasi, bog‘lovchi eshik, dengiz yoki quruqlik manzarasi",
+      "en": "2 bedrooms, connecting door, sea or land view"
+     }
+    },
+    {
+     "n": "Dublex Aile Odası",
+     "m2": 80,
+     "max": "4",
+     "x": {
+      "ru": "Двухуровневый номер, вид на море или сушу",
+      "uz": "Ikki qavatli xona, dengiz yoki quruqlik manzarasi",
+      "en": "Two-story room, sea or land view"
+     }
+    },
+    {
+     "n": "Superior Standart Oda",
+     "m2": 46,
+     "max": "3+1",
+     "x": {
+      "ru": "1 спальня, балкон, вид на море или сушу",
+      "uz": "1 ta yotoq xonasi, balkon, dengiz yoki quruqlik manzarasi",
+      "en": "1 bedroom, balcony, sea or land view"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 70,
+     "max": "2+1",
+     "x": {
+      "ru": "Спальня и гостиная, джакузи, вид на море",
+      "uz": "Yotoq xonasi va mehmonxona, Jakuzi, dengiz manzarasi",
+      "en": "Bedroom and living room, jacuzzi, sea view"
+     }
+    },
+    {
+     "n": "Alhambra Suite",
+     "m2": 63,
+     "max": "3+1",
+     "x": {
+      "ru": "Большая комната с гостиной зоной, вид на море",
+      "uz": "Mehmonxona burchagiga ega katta xona, dengiz manzarasi",
+      "en": "Large room with sitting corner, sea view"
+     }
+    },
+    {
+     "n": "King Suite",
+     "m2": 137,
+     "max": "4",
+     "x": {
+      "ru": "Двухуровневый номер, джакузи",
+      "uz": "Ikki qavatli xona, jakuzi",
+      "en": "Two-story room, jacuzzi"
+     }
+    },
+    {
+     "n": "Engelli Odası",
+     "m2": 30,
+     "max": "2",
+     "x": {
+      "ru": "Специально оборудованный номер для гостей с ограниченными возможностями, вид на сушу",
+      "uz": "Imkoniyati cheklangan mehmonlar uchun maxsus jihozlangan xona, quruqlik manzarasi",
+      "en": "Specially equipped room for disabled guests, land view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.royalalhambrapalace.com/",
+    "https://www.royalalhambrapalace.com/odalar/ara-kapili-aile-odasi",
+    "https://www.royalalhambrapalace.com/odalar/dublex-aile-odasi",
+    "https://www.royalalhambrapalace.com/odalar/superior-standart-oda",
+    "https://www.royalalhambrapalace.com/odalar/junior-sueit",
+    "https://www.royalalhambrapalace.com/odalar/alhambra-sueit",
+    "https://images.ctfassets.net/clfku09f5nrd/7t8We0uf0YpbKK8zZSkS9O/153d9cf0c4b0d82a0213d095fdfc81ce/plaj_9.jpg",
+    "https://images.ctfassets.net/clfku09f5nrd/306Z112fFKYTIfE3Kple7o/a52b35a34e6313907a3e549361f1d6d3/tema-park_2.jpg",
+    "https://images.ctfassets.net/clfku09f5nrd/4ASAZgXTX7UV9vpuKDthJc/ec874144b22af1469cd0d87a93025afb/spa_1.jpg",
+    "https://images.ctfassets.net/clfku09f5nrd/3JTVpfZeWlX2cqPb4Y3Cgm/540c1900f1609e78c17cb75be5a473ae/ana-rest_8.jpg"
+   ]
+  },
+  "royal-taj-mahal-hotel": {
+   "name": "Royal Taj Mahal Hotel",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Сиде, Анталья",
+    "uz": "Side, Antaliya",
+    "en": "Side, Antalya"
+   },
+   "addr": "Side, Antalya",
+   "site": "https://www.royaltajmahal.com/tr",
+   "match": [
+    "royal taj mahal hotel"
+   ],
+   "imgs": [
+    "/img/hotels/royal-taj-mahal-hotel-1.jpg",
+    "/img/hotels/royal-taj-mahal-hotel-2.jpg",
+    "/img/hotels/royal-taj-mahal-hotel-3.jpg",
+    "/img/hotels/royal-taj-mahal-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Частный золотой песчаный пляж",
+     "uz": "Xususiy oltin rangli qumli plyaj",
+     "en": "Private golden sandy beach"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе «Ультра все включено»",
+     "uz": "«Ultra barchasi kiritilgan» konsepsiyasi",
+     "en": "Ultra All Inclusive dining"
+    },
+    {
+     "i": "👶",
+     "ru": "Детские бассейны, мини-клуб и луна-парк",
+     "uz": "Bolalar basseynlari, mini-klub va lunapark",
+     "en": "Children's pools, mini club and lunapark"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Обширная зона бассейнов и аквапарк",
+     "uz": "Keng hovuz hududi va akvapark",
+     "en": "Spacious pool area and aquapark"
+    }
+   ],
+   "desc": {
+    "ru": "5-звездочный отель Royal Taj Mahal Hotel предлагает отличный отдых для семей и пар в Сиде. К услугам гостей собственный песчаный пляж, аквапарк и разнообразное питание. Обратите внимание, что за роспись футболок в мини-клубе взимается дополнительная плата.",
+    "uz": "5 yulduzli Royal Taj Mahal Hotel oilalar va juftliklar uchun Side shahrida ajoyib dam olishni taklif etadi. Mehmonlar ixtiyorida xususiy qumli plyaj, akvapark va xilma-xil ovqatlanish mavjud. Mini-klubda tishort bo‘yash xizmati qo‘shimcha haq to‘lanishini unutmang.",
+    "en": "The 5-star Royal Taj Mahal Hotel offers a great stay for families and couples in Side. Guests can enjoy a private sandy beach, an aquapark, and varied dining options. Please note that T-shirt painting at the mini club carries an extra fee."
+   },
+   "facts": [
+    {
+     "ru": "Всего 498 номеров",
+     "uz": "Jami 498 ta xona",
+     "en": "Total of 498 rooms"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный золотой песчаный пляж.",
+     "uz": "Maxsus oltin rangli qumli xususiy plyaj.",
+     "en": "Private golden sandy beach."
+    },
+    {
+     "i": "🎨",
+     "w": true,
+     "ru": "Услуга росписи футболок в мини-клубе предоставляется за дополнительную плату.",
+     "uz": "Mini-klubda tishort bo'yash xizmati qo'shimcha haq to'lanadi.",
+     "en": "T-shirt painting at the mini club is available for an extra fee."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен на всей территории отеля.",
+     "uz": "Tugallangan mehmonxona bo'ylab bepul Wi-Fi mavjud.",
+     "en": "Free Wi-Fi is available throughout the hotel."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Частный золотой песчаный пляж, параллельный теплому золотому песку",
+       "uz": "Issiq oltin qumga parallel cho‘zilgan maxsus oltin rangli qumli plyaj",
+       "en": "Private golden sandy beach stretching parallel to the warm golden sand",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ультра все включено",
+       "uz": "Ultra barchasi kiritilgan",
+       "en": "Ultra All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан (шведский стол: завтрак, обед и ужин)",
+       "uz": "Asosiy restoran (shved stoli: ertalabki nonushta, tushki va kechki ovqatlar)",
+       "en": "Main Restaurant (open buffet breakfast, lunch, and dinner)",
+       "paid": false
+      },
+      {
+       "ru": "Бистро Notte (поздний завтрак)",
+       "uz": "Notte Bistro (kechki nonushta)",
+       "en": "Notte Bistro (late breakfast)",
+       "paid": false
+      },
+      {
+       "ru": "Итальянский а-ля карт ресторан (по предварительной брони)",
+       "uz": "Italyan A'la Carte restorani (oldindan bron qilingan holda)",
+       "en": "Italian A'la Carte restaurant (with prior reservation)",
+       "paid": false
+      },
+      {
+       "ru": "Кондитерская (свежие пирожные и торты)",
+       "uz": "Qandolatxona (yangicha kek va pishiriqlar)",
+       "en": "Patisserie (fresh cakes and pastries)",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный бар (традиционная выпечка)",
+       "uz": "Beach Bar (an'anaviy xamir ovqatlari)",
+       "en": "Beach Bar (traditional pastries)",
+       "paid": false
+      },
+      {
+       "ru": "Бар у бассейна",
+       "uz": "Pool Bar",
+       "en": "Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Диско-бар",
+       "uz": "Disko Bar",
+       "en": "Disco Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детские бассейны",
+       "uz": "Bolalar basseynlari",
+       "en": "Children's pools",
+       "paid": false
+      },
+      {
+       "ru": "Мини-клуб",
+       "uz": "Mini klub",
+       "en": "Mini club",
+       "paid": false
+      },
+      {
+       "ru": "Детская игровая площадка",
+       "uz": "Bolalar o‘yin maydonchasi",
+       "en": "Children's playground",
+       "paid": false
+      },
+      {
+       "ru": "Лунапарк (колесо обозрения, гондола, осьминог, качели, автодром и батут)",
+       "uz": "Lunapark (aylana charxpalak, gondola, sakkizoyoq, arg‘imchoq, to‘qnashuvchi mashina va batut)",
+       "en": "Lunapark (ferris wheel, gondola, octopus, swing, bumper car, and trampoline)",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Аквагрим",
+       "uz": "Yuz bo‘yash",
+       "en": "Face painting",
+       "paid": false
+      },
+      {
+       "ru": "Настольные игры",
+       "uz": "Stol o‘yinlari",
+       "en": "Board games",
+       "paid": false
+      },
+      {
+       "ru": "Мультфильмы",
+       "uz": "Chizg‘i film",
+       "en": "Cartoons",
+       "paid": false
+      },
+      {
+       "ru": "Лепка из глины",
+       "uz": "Loy ishlari",
+       "en": "Clay works",
+       "paid": false
+      },
+      {
+       "ru": "Работа с коврами",
+       "uz": "Gilam ishlari",
+       "en": "Carpet works",
+       "paid": false
+      },
+      {
+       "ru": "Роспись футболок",
+       "uz": "Tishort bo‘yash",
+       "en": "T-Shirt Painting",
+       "paid": true
+      },
+      {
+       "ru": "Мини-баскетбол",
+       "uz": "Mini basketbol",
+       "en": "Mini basketball",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Зона бассейнов площадью 2700 м²",
+       "uz": "2700 m² hovuz hududi",
+       "en": "2700 m² pool area",
+       "paid": false
+      },
+      {
+       "ru": "Открытые и крытые бассейны",
+       "uz": "Ochiq va yopiq basseynlar",
+       "en": "Indoor and outdoor pools",
+       "paid": false
+      },
+      {
+       "ru": "Хамам",
+       "uz": "Hamam",
+       "en": "Hamam",
+       "paid": false
+      },
+      {
+       "ru": "Сауна",
+       "uz": " Sauna",
+       "en": "Sauna",
+       "paid": false
+      },
+      {
+       "ru": "Массажные кабинеты",
+       "uz": "Massaj birliklari",
+       "en": "Massage units",
+       "paid": false
+      },
+      {
+       "ru": "Водные виды спорта",
+       "uz": "Su sporti",
+       "en": "Water sports",
+       "paid": false
+      },
+      {
+       "ru": "Аквааэробика",
+       "uz": "Su jimnastikasi",
+       "en": "Water gymnastics",
+       "paid": false
+      },
+      {
+       "ru": "Бильярд",
+       "uz": "Bilardo",
+       "en": "Billiards",
+       "paid": false
+      },
+      {
+       "ru": "Настольный теннис",
+       "uz": "Masa tenisi",
+       "en": "Table tennis",
+       "paid": false
+      },
+      {
+       "ru": "Дартс",
+       "uz": "Dart",
+       "en": "Darts",
+       "paid": false
+      },
+      {
+       "ru": "Интернет-кафе",
+       "uz": "Internet kafe",
+       "en": "Internet cafe",
+       "paid": false
+      },
+      {
+       "ru": "Дневная и ночная анимация",
+       "uz": "Kunduzgi va kechki animatsiyalar",
+       "en": "Day and night animations",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный волейбол",
+       "uz": "Plaj voleyboli",
+       "en": "Beach volleyball",
+       "paid": false
+      },
+      {
+       "ru": "Баскетбол",
+       "uz": "Basketbol",
+       "en": "Basketball",
+       "paid": false
+      },
+      {
+       "ru": "Игровая комната",
+       "uz": "O‘yin saloni",
+       "en": "Games room",
+       "paid": false
+      },
+      {
+       "ru": "Дискотека",
+       "uz": "Disko",
+       "en": "Disco",
+       "paid": false
+      },
+      {
+       "ru": "Живая музыка (в определенные дни недели)",
+       "uz": "Jonli musiqa (haftaning ma'lum kunlarida)",
+       "en": "Live music (on certain days of the week)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной доступ в интернет на всей территории отеля",
+       "uz": "Tugallangan mehmonxona bo'ylab bepul simsiz internet",
+       "en": "Free wireless internet access throughout the hotel",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "7/24 resepsiyon",
+       "en": "24/7 reception",
+       "paid": false
+      },
+      {
+       "ru": "Отдел по работе с гостями",
+       "uz": "Mehmonlar munosabatlari",
+       "en": "Guest relations",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Oda servisi",
+       "en": "Room service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Standart Oda",
+     "m2": null,
+     "max": "3+1",
+     "x": {
+      "ru": "1 спальня, ванная с душем, балкон. Вид на море, боковой вид на море или сушу.",
+      "uz": "1 yotoq xonasi, dushli vanna, balkon. Dengiz, yon dengiz va quruqlik manzarali.",
+      "en": "1 bedroom, bathroom with shower, balcony. Sea, side sea, and land view."
+     }
+    },
+    {
+     "n": "Superior Standart Engelli Odası",
+     "m2": null,
+     "max": "2",
+     "x": {
+      "ru": "Специально оборудованная ванная комната. Вид на сушу.",
+      "uz": "Maxsus jihozlangan vanna xonasi. Quruqlik manzarali.",
+      "en": "Specially equipped bathroom. Land view."
+     }
+    },
+    {
+     "n": "Junior Suit",
+     "m2": null,
+     "max": "2+1",
+     "x": {
+      "ru": "Спальня и гостиная, в спальне ванная с джакузи. Все номера с видом на море.",
+      "uz": "Bir yotoq xonasi va bir yashash xonasi, yotoqxonada jakuzili vanna. Barcha xonalar dengiz manzarali.",
+      "en": "One bedroom and one living room, bedroom with jacuzzi bathroom. All junior suites have sea views."
+     }
+    },
+    {
+     "n": "Ara Kapılı Aile Odası",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "2 спальни с межкомнатной дверью, 1 ванная с душем. Вид на море и сушу.",
+      "uz": "Oralig'ida bog'lovchi eshigi bo'lgan 2 ta yotoq xonasi, dushli bitta vanna. Dengiz va quruqlik manzarali.",
+      "en": "2 bedrooms with connecting door, 1 bathroom with shower. Sea and land view."
+     }
+    },
+    {
+     "n": "Dublex Aile Odası",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Двухэтажный номер, ванная с душем на каждом этаже. Вид на море и сушу.",
+      "uz": "Ikki qavatli, har ikki qavatda dushli vanna. Dengiz va quruqlik manzarali.",
+      "en": "Two-story, bathroom with shower on both floors. Sea and land view."
+     }
+    },
+    {
+     "n": "Taj Mahal Aile Odası",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "2 спальни и холл, главная спальня с джакузи. Продажа в режиме ROH.",
+      "uz": "2 ta yotoq xonasi va xol, ota-onalar yotoqxonasida jakuzi. Sotish ROH rejimida.",
+      "en": "2 bedrooms and hall, parent bedroom with jacuzzi. Sold on ROH basis."
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.royaltajmahal.com/tr",
+    "https://cdn.woxxtech.com/royaltajmahalhotel/group-107-1784295418178.webp",
+    "https://cdn.woxxtech.com/royaltajmahalhotel_com/media/dji00332x-1784535603202_w960.webp",
+    "https://cdn.woxxtech.com/royaltajmahalhotel/superior-standart-1784203930571_w960.webp",
+    "https://cdn.woxxtech.com/royaltajmahalhotel/dsc01268-gelitirilmi-nr-kopya-1796654376752_w960.webp"
+   ]
+  },
+  "xafira-deluxe-resort-spa": {
+   "name": "Xafira Deluxe Resort & Spa",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Аланья / Анталья, Турция",
+    "uz": "Alanya / Antaliya, Turkiya",
+    "en": "Alanya / Antalya, Turkey"
+   },
+   "addr": "Türkler Mahallesi Cumhuriyet Bulvarı No:21 Alanya/Antalya",
+   "site": "https://www.xafiradeluxeresort.com/tr",
+   "match": [
+    "xafira deluxe resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/xafira-deluxe-resort-spa-1.jpg",
+    "/img/hotels/xafira-deluxe-resort-spa-2.jpg",
+    "/img/hotels/xafira-deluxe-resort-spa-3.jpg",
+    "/img/hotels/xafira-deluxe-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж с баром (работает с 10:00 до 16:00)",
+     "uz": "Soat 10:00 dan 16:00 gacha ishlaydigan plyaj bari mavjud",
+     "en": "Beach with a bar operating from 10:00 to 16:00"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание: шведский стол, рестораны и бары",
+     "uz": "Turfa ovqatlanish: shved stoli, restoranlar va barlar",
+     "en": "Diverse dining: buffet, restaurants, and bars"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Подходит для семейного отдыха с детьми",
+     "uz": "Bolali oilaviy hordiq uchun mos keladi",
+     "en": "Suitable for family holidays with children"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "5 различных бассейнов, включая аквапарки для детей",
+     "uz": "Bolalar uchun akvaparklar ham kiritilgan 5 ta turli basseyn",
+     "en": "5 different pools including water parks for children"
+    },
+    {
+     "i": "🚗",
+     "ru": "Трансфер из аэропорта предоставляется по запросу",
+     "uz": "Aeroportdan transfer maxsus so‘rovga ko‘ra taqdim etiladi",
+     "en": "Airport transfer is available upon special request"
+    }
+   ],
+   "desc": {
+    "ru": "Xafira Deluxe Resort & Spa 5* — отличный выбор для семей и пар, ценящих комфортный отдых. К услугам гостей аквапарки для детей, 5 бассейнов, рестораны международной кухни и разнообразные бары. Отель предлагает уютные номера и насыщенную развлекательную программу. Обратите внимание, что доступ в интернет и некоторые заведения предоставляются за дополнительную плату.",
+    "uz": "Xafira Deluxe Resort & Spa 5* — qulay dam olishni qadrlaydigan oilalar va juftliklar uchun ajoyib tanlov. Mehmonlar uchun bolalar akvaparklari, 5 ta basseyn, xalqaro oshxona restoranlari va turli barlar mavjud. Mehmonxona qulay xonalar va boy ko'ngilochar dasturni taklif etadi. Internet va ayrim maskanlar qo'shimcha haq evaziga taqdim etilishini e'tiborga oling.",
+    "en": "Xafira Deluxe Resort & Spa 5* is an excellent choice for families and couples valuing a comfortable holiday. Guests can enjoy children's water parks, 5 pools, international cuisine restaurants, and various bars. The hotel offers cozy rooms and a rich entertainment program. Please note that internet access and certain venues are available for an additional fee."
+   },
+   "facts": [
+    {
+     "ru": "Отель категории 5 звезд",
+     "uz": "5 yulduzli mehmonxona",
+     "en": "5-star hotel"
+    },
+    {
+     "ru": "Адрес: Türkler Mahallesi Cumhuriyet Bulvarı No:21 Alanya/Antalya",
+     "uz": "Manzil: Türkler Mahallesi Cumhuriyet Bulvarı No:21 Alanya/Antalya",
+     "en": "Address: Türkler Mahallesi Cumhuriyet Bulvarı No:21 Alanya/Antalya"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy hordiq chiqarish uchun juda mos keladi",
+     "en": "The hotel is great for family holidays"
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Трансфер из аэропорта предоставляется по специальным запросам",
+     "uz": "Aeroportdan transfer maxsus talablar asosida taqdim etiladi",
+     "en": "Airport transfer is provided upon special requests"
+    },
+    {
+     "i": "📶",
+     "w": true,
+     "ru": "Доступ в интернет (Wi-Fi) является платным",
+     "uz": "Internet (Wi-Fi) xizmati pulli hisoblanadi",
+     "en": "Internet (Wi-Fi) access is paid"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляжный бар (работает с 10:00 до 16:00)",
+       "uz": "Plyaj bari (soat 10:00 dan 16:00 gacha xizmat ko'rsatadi)",
+       "en": "Beach Bar (open from 10:00 to 16:00)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Главный ресторан (шведский стол: завтрак, поздний завтрак, обед, ужин, ночной суп)",
+       "uz": "Asosiy restoran (shved stoli: nonushta, kechki nonushta, tushlik, kechki ovqat, tungi sho'rva)",
+       "en": "Main Restaurant (Buffet: Breakfast, Late Breakfast, Lunch, Dinner, Night Soup)",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан предлагает блюда национальной и международной кухни",
+       "uz": "Asosiy restoran milliy va xalqaro oshxonalardan mazali namunalar taqdim etadi",
+       "en": "Main restaurant offers delicious examples from national and international cuisines",
+       "paid": false
+      },
+      {
+       "ru": "Кондитерская Ocean (печенье и выпечка у бассейна)",
+       "uz": "Ocean qandolatchiligi (pechenye va pishiriqlar turlari, hovuz qavatida)",
+       "en": "Ocean Pastry Shop (Cake and cookie varieties, on the pool floor)",
+       "paid": false
+      },
+      {
+       "ru": "Снек-ресторан (легкие закуски, салаты, гриль, сэндвичи, пицца)",
+       "uz": "Snack restorani (engil gazaklar, salatlar, grill taomlari, sendvichlar, pitsa va aperatifler)",
+       "en": "Snack Restaurant (Light snacks, salads, grilled delicacies, sandwiches, pizza and appetizers)",
+       "paid": false
+      },
+      {
+       "ru": "А-ля карт ресторан Da Vinci (итальянская кухня, платно, при проживании от 5 ночей 1 раз по резервации)",
+       "uz": "Da Vinci A’lacarte (italyan, pulli, min 5 kecha qolganda 1 marta bron qilib foydalaniladi)",
+       "en": "Da Vinci A’lacarte (Italian, paid, can be used 1 time with reservation for min 5 nights stay)",
+       "paid": true
+      },
+      {
+       "ru": "А-ля карт ресторан A’laturka (турецкая и османская кухня, платно, при проживании от 5 ночей 1 раз по резервации)",
+       "uz": "A’laturka A’lacarte (turk va Usmonli oshxonasi, pulli, min 5 kecha qolganda 1 marta bron qilib foydalaniladi)",
+       "en": "A’laturka A’lacarte (Turkish and Ottoman cuisine, paid, can be used 1 time with reservation for min 5 nights stay)",
+       "paid": true
+      },
+      {
+       "ru": "Бар у аквапарка Aqua Bar",
+       "uz": "Aqua Bar",
+       "en": "Aqua Bar",
+       "paid": false
+      },
+      {
+       "ru": "Чайный дом (Tea House)",
+       "uz": "Tea House (Choyxona)",
+       "en": "Tea House",
+       "paid": false
+      },
+      {
+       "ru": "Пивной бар и спортивный бар (местное пиво)",
+       "uz": "Beer House & Sports Bar (Mahalliy pivo turlari)",
+       "en": "Beer House & Sports Bar (Local beer varieties)",
+       "paid": false
+      },
+      {
+       "ru": "Лобби-лаундж бар (местные и импортные напитки, коктейли)",
+       "uz": "Lobby Lounge Bar (Mahalliy va xorijiy ichimlik turlari, kokteyllar)",
+       "en": "Lobby Lounge Bar (Local and foreign drink varieties, cocktails)",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный бар",
+       "uz": "Plaj Bar",
+       "en": "Beach Bar",
+       "paid": false
+      },
+      {
+       "ru": "Бар на веранде у бассейна (напитки, снеки, гезлеме, кумпир / вафли)",
+       "uz": "Havuz Veranda Bar (Konsept ichimliklar, Hovuz Snack xizmati, G‘ozleme, Kumpir / Vaffle)",
+       "en": "Pool Veranda Bar (Concept drinks, Pool Snack Service, Gozleme, Kumpir / Waffle)",
+       "paid": false
+      },
+      {
+       "ru": "Кафе Starbucks (в воскресенье закрыто)",
+       "uz": "Starbucks Cafe (yakshanba kuni yopiq)",
+       "en": "Starbucks Cafe (closed on Sunday)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Аквапарки для детей",
+       "uz": "Bolalar uchun suv parklari",
+       "en": "Water parks for children",
+       "paid": false
+      },
+      {
+       "ru": "В главном ресторане есть отдельная крытая зона и открытая терраса для детей",
+       "uz": "Asosiy restoranda bolalar uchun yopiq maydon va ochiq osmon ostidagi terrasasi mavjud",
+       "en": "Main restaurant has a separate indoor area and outdoor terrace for children",
+       "paid": false
+      },
+      {
+       "ru": "В ресторанах A la Carte скидка 50% для детей от 0 до 12 лет",
+       "uz": "A la Carte restoranlarida 0-12 yoshli bolalar uchun 50% chegirma beriladi",
+       "en": "50% discount for children aged 0-12 in A la Carte restaurants",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "5 различных бассейнов, включая варианты для взрослых и аквапарки для детей",
+       "uz": "Kattalar uchun va bolalar suv parklarini o'z ichiga olgan 5 ta turli xil suv havzasi",
+       "en": "5 different swimming pools including options for adults and children's water parks",
+       "paid": false
+      },
+      {
+       "ru": "Открытый бассейн (главный)",
+       "uz": "Ochiq suv havzasi (Asosiy basseyn)",
+       "en": "Outdoor swimming pool (Main pool)",
+       "paid": false
+      },
+      {
+       "ru": "Крытый бассейн",
+       "uz": "Yopiq suv havzasi",
+       "en": "Indoor Swimming Pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн общего пользования (для номеров Villa Suite и Swim Up Villa Suite)",
+       "uz": "Umumiy foydalanishdagi basseyn (Villa Suite va Swim Up Villa Suite xonalarida)",
+       "en": "Common Use Pool (in Villa Suite and Swim Up Villa Suite rooms)",
+       "paid": false
+      },
+      {
+       "ru": "Мероприятия с командой аниматоров",
+       "uz": "Animatsiya jamoasi bilan faoliyatlar",
+       "en": "Activities with animation team",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр / Тренажерный зал",
+       "uz": "Fitness Center / Sport zali",
+       "en": "Fitness Center / Gym",
+       "paid": false
+      },
+      {
+       "ru": "Сауна",
+       "uz": " Sauna",
+       "en": "Sauna",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая баня (хаммам)",
+       "uz": "Turk hammomi",
+       "en": "Turkish Bath",
+       "paid": false
+      },
+      {
+       "ru": "СПА, массаж, салон красоты (услуги частного предпринимателя: массаж, пилинг, тайский, бали, шиацу, стоун-терапия, уход за кожей)",
+       "uz": "SPA, Massaj xizmatlari, go'zallik markazi (Pulli: Massaj va kese, Tay-Bali-Shiatsu-Tosh massajlari)",
+       "en": "SPA, Massage services, beauty center (Paid: Massage & Peeling, Thai-Bali-Shiatsu-Stone Massages, Skin care)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Трансфер из аэропорта по предварительному запросу",
+       "uz": "Aeroportga transfer xizmati (Maxsus talablar asosida)",
+       "en": "Airport transfer service (Upon special requests)",
+       "paid": false
+      },
+      {
+       "ru": "Wi-Fi (Интернет)",
+       "uz": "Wi-Fi (Internet)",
+       "en": "Wi-Fi (Internet)",
+       "paid": true
+      },
+      {
+       "ru": "Прямой телефон",
+       "uz": "To'g'ridan-to'g'ri Telefon",
+       "en": "Direct Telephone",
+       "paid": true
+      },
+      {
+       "ru": "Конференц-залы и техническое оборудование",
+       "uz": "Anjumanlar zallari va texnik jihozlar",
+       "en": "Meeting Rooms and Technical Equipment",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standart Oda",
+     "m2": 37,
+     "max": "3",
+     "x": {
+      "ru": "Площадь 32-37 м²",
+      "uz": "Maydoni 32-37 m²",
+      "en": "Area 32-37 m²"
+     }
+    },
+    {
+     "n": "Aile Odası",
+     "m2": 50,
+     "max": "5",
+     "x": {
+      "ru": "Площадь 46-50 m²",
+      "uz": "Maydoni 46-50 m²",
+      "en": "Area 46-50 m²"
+     }
+    },
+    {
+     "n": "Villa Suite",
+     "m2": 52,
+     "max": "5",
+     "x": {
+      "ru": "46-52 м², вид на общий бассейн, межкомнатная дверь, 2 спальни",
+      "uz": "46-52 m², umumiy hovuz manzarali, o'rta eshikli, 2 yotoq xonasi",
+      "en": "46-52 m², common pool view, connecting door, 2 bedrooms"
+     }
+    },
+    {
+     "n": "Swim Up Villa Suite",
+     "m2": 52,
+     "max": "5",
+     "x": {
+      "ru": "46-52 м², вид на бассейн, межкомнатная дверь, 2 спальни",
+      "uz": "46-52 m², hovuz manzarali, o'rta eshikli, 2 yotoq xonasi",
+      "en": "46-52 m², pool view, connecting door, 2 bedrooms"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-13",
+   "src": [
+    "https://www.xafiradeluxeresort.com/tr",
+    "https://www.xafiradeluxeresort.com/tr/konaklama/villa-suite",
+    "https://www.xafiradeluxeresort.com/tr/konaklama/swim-up-villa-suite",
+    "https://www.xafiradeluxeresort.com/tr/otelimiz/restoran-bar",
+    "https://www.xafiradeluxeresort.com/tr/otelimiz/spa-wellness",
+    "https://www.xafiradeluxeresort.com/uploads/settings/hotel_og_image/0001692410267db31.webp",
+    "https://www.xafiradeluxeresort.com/uploads/room/standart_oda/srf-82626920533a681bf-1200.webp",
+    "https://www.xafiradeluxeresort.com/uploads/gallery/restoran_bar_tr/srf-7665693fd2ecb9aac-768.webp",
+    "https://www.xafiradeluxeresort.com/uploads/gallery/restoran_bar_tr/srf-7665693fd2ecb9aac-768.webp"
+   ]
   }
  },
  "skip": {
@@ -19261,6 +21205,12 @@
   "crystal sunrise queen luxury resort & spa": "2026-12-13",
   "crystal palace luxury resort & spa": "2026-12-13",
   "crystal admiral resort suites & spa": "2026-12-13",
-  "side star elegance hotel": "2026-12-13"
+  "side star elegance hotel": "2026-12-13",
+  "side star beach hotel": "2026-12-13",
+  "side star resort hotel": "2026-12-13",
+  "lory queen hotel": "2026-12-13",
+  "granada luxury beach": "2026-12-13",
+  "granada luxury okurcalar": "2026-12-13",
+  "senza the inn resort & spa": "2026-12-13"
  }
 }

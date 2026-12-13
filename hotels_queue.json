@@ -796,34 +796,129 @@
    "resort": "Сиде"
   },
   {
-   "raw": "Barut B Suites",
-   "c": "turkey",
-   "resort": "Сиде"
-  },
-  {
-   "raw": "Port River Hotel & Spa",
-   "c": "turkey",
-   "resort": "Сиде"
-  },
-  {
    "raw": "Lory Queen Hotel",
    "c": "turkey",
    "resort": "Сиде"
   },
   {
-   "raw": "Royal Alhambra Palace",
+   "raw": "Granada Luxury Beach",
    "c": "turkey",
-   "resort": "Сиде"
+   "resort": "Аланья"
   },
   {
-   "raw": "Royal Dragon Hotel",
+   "raw": "Granada Luxury Okurcalar",
    "c": "turkey",
-   "resort": "Сиде"
+   "resort": "Аланья"
   },
   {
-   "raw": "Royal Taj Mahal Hotel",
+   "raw": "Senza The Inn Resort & Spa",
    "c": "turkey",
-   "resort": "Сиде"
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Long Beach Resort & Spa Deluxe",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Mukarnas Spa Resort",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Lonicera World",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Lonicera Resort & Spa",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "White City Resort",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Haydarpasha Palace",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Kirman Sidera Luxury Resort",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Kirman Leodikya Resort",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Kirman Arycanda De Luxe",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Justiniano Club Alanya",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Justiniano Deluxe Resort",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Utopia World",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Utopia Resort & Residence",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Eftalia Ocean",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Eftalia Splash Resort",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Azura World Hotel",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Rubi Platinum Spa Resort & Suites",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Kleopatra Beach Hotel",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Ananas Hotel",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Cook's Club Alanya",
+   "c": "turkey",
+   "resort": "Аланья"
+  },
+  {
+   "raw": "Wasa Hotel",
+   "c": "turkey",
+   "resort": "Аланья"
   }
  ],
  "resorts_done": [
@@ -835,6 +930,7 @@
   "egypt|Марса-Алам",
   "turkey|Анталья (Лара и Кунду)",
   "turkey|Белек",
-  "turkey|Сиде"
+  "turkey|Сиде",
+  "turkey|Аланья"
  ]
 }
