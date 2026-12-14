@@ -28822,6 +28822,1443 @@
     "https://albaharhotelandresort.com/wp-content/uploads/2025/04/280013e6-1024x768.webp",
     "https://albaharhotelandresort.com/wp-content/uploads/2025/04/d919eacde9d6cf8cd179b58001e3739f.webp"
    ]
+  },
+  "nova-park-hotel": {
+   "name": "Nova Park Hotel",
+   "stars": null,
+   "c": "uae",
+   "city": {
+    "ru": "Дубай и Шарджа",
+    "uz": "Dubay va Sharja",
+    "en": "Dubai and Sharjah"
+   },
+   "addr": "in the heart of the city",
+   "site": "https://www.novaparkhotel.com/",
+   "match": [
+    "nova park hotel",
+    "nova park hotel 4*"
+   ],
+   "imgs": [
+    "/img/hotels/nova-park-hotel-1.jpg",
+    "/img/hotels/nova-park-hotel-2.jpg",
+    "/img/hotels/nova-park-hotel-3.jpg",
+    "/img/hotels/nova-park-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Для бизнеса и отдыха",
+     "uz": "Biznes va dam olish uchun",
+     "en": "For business and leisure"
+    }
+   ],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Рядом с международными аэропортами Дубая и Шарджи",
+     "uz": "Dubay va Sharja xalqaro aeroportlariga yaqin",
+     "en": "Close to Dubai and Sharjah International Airports"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Международная и местная кухня",
+     "uz": "Xalqaro va mahalliy taomlar",
+     "en": "International and local cuisine"
+    },
+    {
+     "i": "📍",
+     "ru": "Расположен в самом сердце города",
+     "uz": "Shahar markazida joylashgan",
+     "en": "Located in the heart of the city"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего 250 номеров",
+     "uz": "Jami 250 ta xona",
+     "en": "Total of 250 rooms"
+    }
+   ],
+   "desc": {
+    "ru": "Nova Park Hotel находится в самом сердце города и отлично подходит для деловых поездок и спокойного отдыха. К услугам гостей 250 номеров, тренажерный зал и рестораны с местной и международной кухней. Отель легко доступен из международных аэропортов Дубая и Шарджи.",
+    "uz": "Nova Park Hotel shahar markazida joylashgan bo'lib, biznes safarlar va hordiq chiqarish uchun mos keladi. Mehmonlarga 250 ta xona, trenajyor zali hamda mahalliy va xalqaro taomlar taqdim etiladi. Mehmonxonaga Dubay va Sharja xalqaro aeroportlaridan oson borish mumkin.",
+    "en": "Nova Park Hotel is located in the heart of the city and is suitable for business or leisure. It features 250 rooms, a gym, and restaurants offering international and local cuisine. The hotel is easily accessible from Dubai and Sharjah International Airports."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 250",
+     "uz": "Xonalar soni: 250",
+     "en": "Number of rooms: 250"
+    }
+   ],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Международная и местная кухня",
+       "uz": "Xalqaro va mahalliy taomlar",
+       "en": "International and local cuisine",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajyor zali",
+       "en": "Gym",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Круглосуточное обслуживание",
+       "uz": "24 soatlik xizmat",
+       "en": "24 hour facility",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "One Bed Room Suite",
+     "m2": 42,
+     "max": null,
+     "x": {
+      "ru": "Отдельная гостиная, ванная/душ, балкон, кухня",
+      "uz": "Alohida mehmonxona xonasi, vanna/dush, balkon, oshxona",
+      "en": "Separate sitting room, private bath/shower, balcony, kitchen"
+     }
+    },
+    {
+     "n": "Deluxe Suite",
+     "m2": 42,
+     "max": null,
+     "x": {
+      "ru": "Отдельная гостиная, ванная/душ, балкон, кухня",
+      "uz": "Alohida mehmonxona xonasi, vanna/dush, balkon, oshxona",
+      "en": "Separate sitting room, private bath/shower, balcony, kitchen"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Спутниковый LCD-телевизор, телефон IDD, чайник, холодильник, отдельная гостиная, ванная/душ, балкон, кухня",
+    "uz": "Sun'iy yo'ldosh LCD televideniyesi, IDD telefoni, choynak, muzlatgich, alohida mehmonxona xonasi, vanna/dush, balkon, oshxona",
+    "en": "Satellite LCD TV, IDD telephone, Kettle, refrigerator, separate sitting room, private bath/shower, balcony, kitchen"
+   },
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.novaparkhotel.com/",
+    "https://www.novaparkhotel.com/ss-content/slider/slider_image_image48.jpg",
+    "https://www.novaparkhotel.com/ss-content/slider/slider_image_image46.jpg",
+    "https://www.novaparkhotel.com/ss-content/slider/slider_image_image30.jpg",
+    "https://www.novaparkhotel.com/ss-content/slider/slider_image_image67.jpg"
+   ]
+  },
+  "centro-sharjah-4": {
+   "name": "Centro Sharjah 4*",
+   "stars": 4,
+   "c": "uae",
+   "city": {
+    "ru": "Шарджа, ОАЭ",
+    "uz": "Sharja, BAA",
+    "en": "Sharjah, UAE"
+   },
+   "addr": "Al Dhaid Road, Sharjah, United Arab Emirates",
+   "site": "https://www.rotana.com/centrohotels/unitedarabemirates/sharjah/centrosharjah",
+   "match": [
+    "centro sharjah 4*"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Аэропорт в шаговой доступности (1 км)",
+     "uz": "Aeroport yaqin masofada (1 km)",
+     "en": "Airport within walking distance (1 km)"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рестораны и кафе: International, c.taste, Distrikt Café & Lounge",
+     "uz": "Restoran va kafelar: International, c.taste, Distrikt Café & Lounge",
+     "en": "Restaurants and cafes: International, c.taste, Distrikt Café & Lounge"
+    },
+    {
+     "i": "🏊",
+     "ru": "Открытые бассейны, включая бассейн с регулируемой температурой воды",
+     "uz": "Ochiq basseynlar, jumladan harorati boshqariladigan basseyn",
+     "en": "Outdoor pools, including a temperature-controlled pool"
+    },
+    {
+     "i": "🛏️",
+     "ru": "Всего 306 номеров и люксов для комфортного проживания",
+     "uz": "Qulay yashash uchun jami 306 ta xona va lyuks",
+     "en": "A total of 306 rooms and suites for a comfortable stay"
+    }
+   ],
+   "desc": {
+    "ru": "Centro Sharjah 4* отлично подходит для пар, семей и деловых поездок. К услугам гостей открытые бассейны, тренажерный зал, рестораны и 306 номеров. Обратите внимание, что отель расположен в городе и не имеет собственного пляжа. Также в отеле действуют муниципальные сборы и налоги.",
+    "uz": "Centro Sharjah 4* juftliklar, oilalar va biznes sayohatchilar uchun juda mos keladi. Mehmonlar ixtiyorida ochiq basseynlar, sport zali, restoranlar va 306 ta xona mavjud. E'tibor bering, mehmonxona shaharda joylashgan va o'zining plyajiga ega emas. Shuningdek, mehmonxonada shahar yig'imlari va soliqlar amal qiladi.",
+    "en": "Centro Sharjah 4* is great for couples, families, and business travelers. Guests have access to outdoor pools, a gym, restaurants, and 306 rooms. Please note that the hotel is located in the city and does not have its own beach. Municipal fees and taxes also apply."
+   },
+   "facts": [
+    {
+     "i": "🏢",
+     "ru": "Количество номеров: 306",
+     "uz": "Xonalar soni: 306",
+     "en": "Number of rooms: 306"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж: у отеля нет своего пляжа, береговая линия — город.",
+     "uz": "Plyaj: mehmonxonaning o'z plyaji yo'q, qirg'oq chizig'i — shahar.",
+     "en": "Beach: the hotel has no private beach, shoreline is city."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Обязательные сборы: тарифы облагаются 10% сервисного сбора и 10% муниципального сбора. Также применяется 5% НДС на стоимость номера и сервисный сбор.",
+     "uz": "Majburiy to'lovlar: tariflarga 10% xizmat haqi va 10% shahar yig'imi qo'shiladi. Xona narxi va xizmat haqiga 5% QQS qo'llaniladi.",
+     "en": "Mandatory fees: rates are subject to 10% Service Charge and 10% Municipality Fee. 5% VAT is applied to Room Rate and Service Charge."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда: 14:00, время выезда: 12:00.",
+     "uz": "Kirish vaqti: 14:00, chiqish vaqti: 12:00.",
+     "en": "Check-in time: 2:00pm, check-out time: 12:00pm."
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Размещение с домашними животными: проживание с питомцами не допускается.",
+     "uz": "Uy hayvonlari bilan joylashish: uy hayvonlari bilan ruxsat etilmaydi.",
+     "en": "Pets: unfortunately Centro Sharjah is not dog or pet friendly."
+    },
+    {
+     "i": "🚬",
+     "w": false,
+     "ru": "Курение: разрешено в специально предназначенных номерах и на улице.",
+     "uz": "Chekish: maxsus ajratilgan xonalarda va tashqarida ruxsat etiladi.",
+     "en": "Smoking: there are dedicated hotel rooms in which you can smoke at Centro Sharjah as well as outside."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "International",
+       "uz": "International",
+       "en": "International",
+       "paid": false
+      },
+      {
+       "ru": "c.taste",
+       "uz": "c.taste",
+       "en": "c.taste",
+       "paid": false
+      },
+      {
+       "ru": "Distrikt Café & Lounge",
+       "uz": "Distrikt Café & Lounge",
+       "en": "Distrikt Café & Lounge",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый плавательный бассейн",
+       "uz": "Ochiq suzish havzasi",
+       "en": "Outdoor swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн с регулируемой температурой воды",
+       "uz": "Harorati boshqariladigan ochiq basseyn",
+       "en": "Temperature-controlled outdoor pool",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Sport zali",
+       "en": "Fully-equipped gym",
+       "paid": false
+      },
+      {
+       "ru": "Сауна",
+       "uz": " Sauna",
+       "en": "Sauna",
+       "paid": false
+      },
+      {
+       "ru": "Джакузи",
+       "uz": "Jakuzi",
+       "en": "Jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "Настольный теннис",
+       "uz": "Stol tennisi",
+       "en": "Table tennis",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной и химчистки",
+       "uz": "Kir yuvish va kimyoviy tozalash xizmati",
+       "en": "Laundry and dry-cleaning service",
+       "paid": true
+      },
+      {
+       "ru": "Сувенирный магазин",
+       "uz": "Sovg'alar do'koni",
+       "en": "Gift shop",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes markaz",
+       "en": "Business centre",
+       "paid": false
+      },
+      {
+       "ru": "Услуги парковщика",
+       "uz": "Valet parking xizmati",
+       "en": "Valet parking",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonalarga xizmat ko'rsatish (Room service)",
+       "en": "Room service",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная уборка номера",
+       "uz": "Har kuni xonani tozalash xizmati",
+       "en": "Daily housekeeping service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Centro Room - Queen Bed",
+     "m2": 22,
+     "max": "2",
+     "x": {
+      "ru": "Queen Bed",
+      "uz": "Queen Bed",
+      "en": "Queen Bed"
+     }
+    },
+    {
+     "n": "Centro Room - Twin Bed",
+     "m2": 22,
+     "max": "2",
+     "x": {
+      "ru": "Twin Bed",
+      "uz": "Twin Bed",
+      "en": "Twin Bed"
+     }
+    },
+    {
+     "n": "Pool View Room - Queen Bed",
+     "m2": 22,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн, Queen Bed",
+      "uz": "Basseyn manzarasi, Queen Bed",
+      "en": "Pool View, Queen Bed"
+     }
+    },
+    {
+     "n": "Pool View Studio with Kitchenette",
+     "m2": 33,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн, мини-кухня, Queen Bed",
+      "uz": "Basseyn manzarasi, kichik oshxona, Queen Bed",
+      "en": "Pool View, Kitchenette, Queen Bed"
+     }
+    },
+    {
+     "n": "Spacious Studio with Kitchenette",
+     "m2": 40,
+     "max": "2",
+     "x": {
+      "ru": "Мини-кухня, Queen Bed",
+      "uz": "Kichik oshxona, Queen Bed",
+      "en": "Kitchenette, Queen Bed"
+     }
+    },
+    {
+     "n": "One Bedroom Suite with Kitchenette",
+     "m2": 43,
+     "max": "2",
+     "x": {
+      "ru": "Гостиная зона, мини-кухня, Queen Bed",
+      "uz": "Mehmonxona zonasi, kichik oshxona, Queen Bed",
+      "en": "Living area, Kitchenette, Queen Bed"
+     }
+    },
+    {
+     "n": "Spacious One bedroom Suite with Kitchenette",
+     "m2": 52,
+     "max": "2",
+     "x": {
+      "ru": "Гостиная, полностью оборудованная мини-кухня, Queen Bed",
+      "uz": "Mehmonxona, to'liq jihozlangan kichik oshxona, Queen Bed",
+      "en": "Living space, fully equipped kitchenette, Queen Bed"
+     }
+    },
+    {
+     "n": "Family Connecting Room",
+     "m2": 44,
+     "max": "5",
+     "x": {
+      "ru": "Два соединенных номера, 1 Queen или 1 Twin",
+      "uz": "Ikki bog'langan xona, 1 Queen yoki 1 Twin",
+      "en": "Two connecting rooms, 1 Queen or 1 Twin"
+     }
+    },
+    {
+     "n": "Pool View Room - Twin Bed",
+     "m2": 22,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн, Twin Bed",
+      "uz": "Basseyn manzarasi, Twin Bed",
+      "en": "Pool View, Twin Bed"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.rotana.com/centrohotels/unitedarabemirates/sharjah/centrosharjah",
+    "https://www.rotana.com/centrohotels/unitedarabemirates/sharjah/centrosharjah/accommodation",
+    "https://www.rotana.com/centrohotels/unitedarabemirates/sharjah/centrosharjah/dining",
+    "https://www.rotana.com/centrohotels/unitedarabemirates/sharjah/centrosharjah/gallery"
+   ]
+  },
+  "golden-sands-hotel-sharjah": {
+   "name": "Golden Sands Hotel Sharjah",
+   "stars": 4,
+   "c": "uae",
+   "city": {
+    "ru": "Шарджа, ОАЭ",
+    "uz": "Sharja, BAA",
+    "en": "Sharjah, UAE"
+   },
+   "addr": "Al Nahda, Sharjah, opposite Sahara Centre",
+   "site": "https://www.goldensandshotelsharjah.com/",
+   "match": [
+    "golden sands hotel sharjah",
+    "golden sands hotel sharjah 4*"
+   ],
+   "imgs": [
+    "/img/hotels/golden-sands-hotel-sharjah-1.jpg",
+    "/img/hotels/golden-sands-hotel-sharjah-2.jpg",
+    "/img/hotels/golden-sands-hotel-sharjah-3.jpg",
+    "/img/hotels/golden-sands-hotel-sharjah-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "4 звезды, 343 номера",
+     "uz": "4 yulduzli, 343 ta xona",
+     "en": "4 stars, 343 rooms"
+    },
+    {
+     "i": "📍",
+     "ru": "Расположен в районе Аль-Нахда, напротив торгового центра Sahara Centre",
+     "uz": "Al Nahda tumanida, Sahara Centre savdo markazi qarshisida joylashgan",
+     "en": "Located in Al Nahda, opposite Sahara Centre"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны завтраки «шведский стол», международная и итальянская кухня",
+     "uz": "Kundalik nonushta bufeti, xalqaro va italyan oshxonasi mavjud",
+     "en": "Daily breakfast buffet, international and Italian cuisine available"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Tree House и крытый детский бассейн",
+     "uz": "Tree House bolalar klubi va yopiq bolalar havzasi",
+     "en": "Tree House Kids Club and indoor kids pool"
+    }
+   ],
+   "desc": {
+    "ru": "Golden Sands Hotel Sharjah — это 4-звездочный отель на 343 номера, который отлично подходит для семей, пар, а также для деловых поездок и длительного проживания. К услугам гостей крытые бассейны на крыше, тренажерные залы для мужчин и женщин, а также рестораны с международной и итальянской кухней. Отель расположен напротив торгового центра Sahara Centre. Пляжа у отеля нет.",
+    "uz": "Golden Sands Hotel Sharjah — bu 343 ta xonaga ega 4 yulduzli mehmonxona bo'lib, oilalar, juftliklar, shuningdek ish safarlari va uzoq muddatli yashash uchun juda mos keladi. Mehmonlar uchun tomdagi yopiq basseynlar, erkaklar va ayollar uchun sport zallari hamda xalqaro va italyan oshxonasi restorani mavjud. Mehmonxona Sahara Centre savdo markazi qarshisida joylashgan. Mehmonxonaning plyaji yo'q.",
+    "en": "Golden Sands Hotel Sharjah is a 4-star hotel with 343 rooms, ideal for families, couples, business trips, and long stays. Guests can enjoy indoor rooftop pools, male and female gyms, and restaurants serving international and Italian cuisine. The hotel is located opposite Sahara Centre. The hotel has no beach."
+   },
+   "facts": [
+    {
+     "ru": "343 номера",
+     "uz": "343 ta xona",
+     "en": "343 rooms"
+    },
+    {
+     "ru": "Городской отель",
+     "uz": "Shahar mehmonxonasi",
+     "en": "City hotel"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен на всей территории отеля.",
+     "uz": "Mehmonxona bo'ylab bepul Wi-Fi mavjud.",
+     "en": "Complimentary Wi-Fi is available throughout the hotel."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ежедневный завтрак «шведский стол»",
+       "uz": "Kundalik nonushta bufeti",
+       "en": "Daily breakfast buffet",
+       "paid": false
+      },
+      {
+       "ru": "Международная кухня",
+       "uz": "Xalqaro oshxona",
+       "en": "International cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Итальянская кухня",
+       "uz": "Italyan oshxonasi",
+       "en": "Italian cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан The Elysian",
+       "uz": "The Elysian restorani",
+       "en": "The Elysian restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан и кафе Buonissimo",
+       "uz": "Buonissimo restorani va kafe",
+       "en": "Buonissimo Restaurant & Cafe",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Tree House",
+       "uz": "Tree House bolalar klubi",
+       "en": "Tree House Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Крытый детский бассейн",
+       "uz": "Yopiq bolalar havzasi",
+       "en": "Indoor kids pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Крытые бассейны на крыше для взрослых и детей",
+       "uz": " Kattalar va bolalar uchun tomdagi yopiq basseynlar",
+       "en": "Indoor rooftop swimming pools for adults and children",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал для мужчин и женщин",
+       "uz": "Erkaklar va ayollar uchun sport zallari",
+       "en": "Male and Female Gyms",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центры",
+       "uz": "Fitness markazlari",
+       "en": "Fitness centres",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Гостевой Wi-Fi на всей территории отеля",
+       "uz": "Mehmonxona bo'ylab bepul Wi-Fi",
+       "en": "Guest Wi-Fi available throughout the hotel",
+       "paid": false
+      },
+      {
+       "ru": "Охраняемая парковка для гостей",
+       "uz": "Mehmonlar uchun qo'riqlanadigan avtoturargoh",
+       "en": "Secure parking space for guests",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "3 Bedroom Premier",
+     "m2": 150,
+     "max": "6 adults and 1 child",
+     "x": {
+      "ru": "Вид на город, без курения, 1 кинг и 4 твин",
+      "uz": "Shahar manzarasi, chekish taqiqlangan, 1 king va 4 ta twin",
+      "en": "City view, smoking - no, 1 King, 4 Twin"
+     }
+    },
+    {
+     "n": "3 Bedroom Apartment",
+     "m2": 150,
+     "max": "6 adults and 1 child",
+     "x": {
+      "ru": "Вид различается, без курения, 1 кинг и 4 твин",
+      "uz": "Manzara turlicha, chekish taqiqlangan, 1 king va 4 ta twin",
+      "en": "View varies, smoking - no, 1 King, 4 Twin"
+     }
+    },
+    {
+     "n": "2 Bedroom Premier",
+     "m2": 100,
+     "max": "4 adults and 1 child",
+     "x": {
+      "ru": "Вид различается, без курения, 1 кинг и 2 твин",
+      "uz": "Manzara turlicha, chekish taqiqlangan, 1 king va 2 ta twin",
+      "en": "View varies, smoking - no, 1 King, 2 Twin"
+     }
+    },
+    {
+     "n": "1 Bedroom Premier",
+     "m2": 75,
+     "max": "2 adults and 1 child",
+     "x": {
+      "ru": "Вид различается, без курения, 1 кинг",
+      "uz": "Manzara turlicha, chekish taqiqlangan, 1 king",
+      "en": "View varies, smoking - no, 1 King"
+     }
+    },
+    {
+     "n": "Studio",
+     "m2": 50,
+     "max": "2 adults",
+     "x": {
+      "ru": "Вид различается, без курения, 1 кинг, кухонный уголок",
+      "uz": "Manzara turlicha, chekish taqiqlangan, 1 king, oshxona burchagi",
+      "en": "View varies, smoking - no, 1 King, kitchenette"
+     }
+    },
+    {
+     "n": "Premier Room",
+     "m2": 50,
+     "max": "2 adults",
+     "x": {
+      "ru": "Вид различается, без курения, 1 кинг или твин",
+      "uz": "Manzara turlicha, chekish taqiqlangan, 1 king yoki twin",
+      "en": "View varies, smoking - no, 1 King or Twin"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 50,
+     "max": "2 adults",
+     "x": {
+      "ru": "Вид различается, без курения, 1 кинг или твин",
+      "uz": "Manzara turlicha, chekish taqiqlangan, 1 king yoki twin",
+      "en": "View varies, smoking - no, 1 King or Twin"
+     }
+    },
+    {
+     "n": "Superior Room",
+     "m2": 50,
+     "max": "2 adults",
+     "x": {
+      "ru": "Вид различается, без курения, 1 кинг или твин",
+      "uz": "Manzara turlicha, chekish taqiqlangan, 1 king yoki twin",
+      "en": "View varies, smoking - no, 1 King or Twin"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.goldensandshotelsharjah.com/",
+    "https://www.goldensandshotelsharjah.com/restaurants",
+    "https://www.goldensandshotelsharjah.com/facilities-wellness",
+    "https://www.goldensandshotelsharjah.com/gallery",
+    "https://www.goldensandshotelsharjah.com/rooms-suites",
+    "https://www.goldensandshotelsharjah.com/rooms-suites/studio",
+    "https://static.wixstatic.com/media/e3667e_159cc72ec97d4b1c82b120f015783cbd~mv2.jpg",
+    "https://static.wixstatic.com/media/e3667e_2beb18364877406989a97b684cfbbe2a~mv2.jpg/v1/fit/w_960,h_721,q_90,enc_avif,quality_auto/e3667e_2beb18364877406989a97b684cfbbe2a~mv2.jpg",
+    "https://static.wixstatic.com/media/e3667e_5c4b3f774bbd4d4d90e1b6328b13ae0f~mv2.jpg/v1/fit/w_960,h_721,q_90,enc_avif,quality_auto/e3667e_5c4b3f774bbd4d4d90e1b6328b13ae0f~mv2.jpg",
+    "https://static.wixstatic.com/media/e3667e_0f4885c33a41486187b2efb11ba8117b~mv2.jpg/v1/fit/w_960,h_721,q_90,enc_avif,quality_auto/e3667e_0f4885c33a41486187b2efb11ba8117b~mv2.jpg"
+   ]
+  },
+  "royal-hotel-sharjah": {
+   "name": "Royal Hotel Sharjah",
+   "stars": 3,
+   "c": "uae",
+   "city": {
+    "ru": "Шарджа, ОАЭ",
+    "uz": "Sharja, BAA",
+    "en": "Sharjah, UAE"
+   },
+   "addr": "Corniche Street, Al Qulaya'ah area, Sharjah, United Arab Emirates",
+   "site": "https://www.royalhotelsharjah.com/",
+   "match": [
+    "royal hotel sharjah",
+    "royal hotel sharjah 3*"
+   ],
+   "imgs": [
+    "/img/hotels/royal-hotel-sharjah-1.jpg",
+    "/img/hotels/royal-hotel-sharjah-2.jpg",
+    "/img/hotels/royal-hotel-sharjah-3.jpg",
+    "/img/hotels/royal-hotel-sharjah-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "📍",
+     "ru": "Адрес: Corniche Street, район Al Qulaya'ah",
+     "uz": "Manzil: Corniche ko‘chasi, Al Qulaya'ah hududi",
+     "en": "Address: Corniche Street, Al Qulaya'ah area"
+    },
+    {
+     "i": "✈️",
+     "ru": "До аэропорта Шарджи (SHJ) — 18.3 км, около 30 минут на машине",
+     "uz": "Sharja aeroportigacha (SHJ) — 18.3 km, mashinada taxminan 30 daqiqa",
+     "en": "To Sharjah Airport (SHJ) — 18.3 km, about 30 min by car"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: ресторан и обслуживание номеров",
+     "uz": "Ovqatlanish: restoran va xonaga buyurtma berish",
+     "en": "Food: restaurant and room service"
+    },
+    {
+     "i": "🏙️",
+     "ru": "До центра города — 5.5 км по дороге",
+     "uz": "Shahar markazigacha — 5.5 km",
+     "en": "To city centre — 5.5 km by road"
+    }
+   ],
+   "desc": {
+    "ru": "Royal Hotel Sharjah 3* расположен на улице Корниш в Шардже. Отель отлично подойдет для семей и пар, ценящих удобное расположение недалеко от музеев и парков. К услугам гостей комфортные номера различных категорий и фитнес-центр.",
+    "uz": "Royal Hotel Sharjah 3* Sharjadagi Corniche ko'chasida joylashgan. Mehmonxona oilalar va juftliklar uchun qulay bo'lib, muzeylar va parklar yaqinida joylashgan. Mehmonlarga qulay xonalar va fitness markazi taklif etiladi.",
+    "en": "Royal Hotel Sharjah 3* is located on Corniche Street in Sharjah. The hotel is great for families and couples valuing a convenient location close to museums and parks. Guests can enjoy comfortable rooms and a fitness centre."
+   },
+   "facts": [
+    {
+     "ru": "Категория отеля: 3 звезды",
+     "uz": "Mehmonxona toifasi: 3 yulduz",
+     "en": "Hotel category: 3 stars"
+    }
+   ],
+   "notes": [
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "При заезде требуется обязательный залог от повреждений в размере 200 дирхамов (AED).",
+     "uz": "Kelganda 200 dirham (AED) miqdorida garov talab qilinadi.",
+     "en": "A damage deposit of AED 200 is required on arrival."
+    },
+    {
+     "i": "📄",
+     "w": true,
+     "ru": "При регистрации заезда необходимо предъявить оригинал удостоверения личности и банковскую карту, использованную для оплаты.",
+     "uz": "Ro'yxatdan o'tishda shaxsni tasdiqlovchi asl hujjat va to'lov uchun ishlatilgan bank kartasini ko'rsatish shart.",
+     "en": "Guests are required to show an original ID and credit card which been used for payment purposes upon check-in."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Дети до 2 лет включительно размещаются на имеющихся детских кроватках за 50 дирхамов с человека за весь период.",
+     "uz": "2 yoshgacha bo'lgan bolalar mavjud bolalar krovatidan foyalanganda butun davr uchun kishi boshiga 50 dirham to'lanadi.",
+     "en": "Children up to and including 2 years old stay for AED 50 per person per stay when using an available cot."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд с 14:00 до 00:00.",
+     "uz": "Ro'yxatdan o'tish 14:00 dan 00:00 gacha.",
+     "en": "Check-in from 14:00 to 00:00."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в номерах отеля.",
+     "uz": "Mehmonxona xonalarida bepul Wi-Fi mavjud.",
+     "en": "Free of charge in hotel rooms."
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Размещение с домашними животными не допускается.",
+     "uz": "Uy hayvonlari bilan kelish taqiqlanadi.",
+     "en": "Pets are not allowed."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан",
+       "uz": "Restoran",
+       "en": "Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonaga buyurtma berish",
+       "en": "Room service",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Сауна",
+       "uz": " Sauna",
+       "en": "Sauna",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная парковка",
+       "uz": "Bepul avtoturargoh",
+       "en": "Free parking",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "24 soat ishlaydigan qabulxona",
+       "en": "24-hour front desk",
+       "paid": false
+      },
+      {
+       "ru": "Обмен валюты",
+       "uz": "Valyuta ayirboshlash",
+       "en": "Currency exchange",
+       "paid": false
+      },
+      {
+       "ru": "Хранение багажа",
+       "uz": "Bagaj saqlash",
+       "en": "Luggage storage",
+       "paid": false
+      },
+      {
+       "ru": "Услуги консьержа",
+       "uz": "Konsyerj xizmati",
+       "en": "Concierge service",
+       "paid": false
+      },
+      {
+       "ru": "Экскурсионное бюро",
+       "uz": "Ekskursiya byurosi",
+       "en": "Tour desk",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная уборка номера",
+       "uz": "Har kuni xonani tozalash",
+       "en": "Daily housekeeping",
+       "paid": false
+      },
+      {
+       "ru": "Пресс для брюк",
+       "uz": "Shim dazmollash moslamasi",
+       "en": "Trouser press",
+       "paid": true
+      },
+      {
+       "ru": "Прачечная",
+       "uz": "Kir yuvish xizmati",
+       "en": "Laundry",
+       "paid": true
+      },
+      {
+       "ru": "Химчистка",
+       "uz": "Kimyoviy tozalash",
+       "en": "Dry cleaning",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard Double Room",
+     "m2": 15.75,
+     "max": "2+1",
+     "x": {
+      "ru": "1 двуспальная кровать",
+      "uz": "1 ta ikki kishilik yotoq",
+      "en": "1 double bed"
+     }
+    },
+    {
+     "n": "Standard Twin Room",
+     "m2": 15.75,
+     "max": null,
+     "x": {
+      "ru": "2 односпальные кровати, вид на город",
+      "uz": "2 ta bir kishilik yotoq, shaharga qaragan manzara",
+      "en": "2 single beds, city views"
+     }
+    },
+    {
+     "n": "Standard Triple Room",
+     "m2": 21.0,
+     "max": "4",
+     "x": {
+      "ru": "3 односпальные кровати, вид на город",
+      "uz": "3 ta bir kishilik yotoq, shaharga qaragan manzara",
+      "en": "3 single beds, city views"
+     }
+    },
+    {
+     "n": "Double Room with Extra Bed",
+     "m2": 21.0,
+     "max": "4",
+     "x": {
+      "ru": "1 односпальная + 1 двуспальная кровать, вид на город",
+      "uz": "1 ta bir kishilik + 1 ta ikki kishilik yotoq, shaharga qaragan manzara",
+      "en": "1 single bed + 1 double bed, city views"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 21.0,
+     "max": null,
+     "x": {
+      "ru": "1 большая двуспальная кровать, балкон, вид на город",
+      "uz": "1 ta katta ikki kishilik yotoq, balkon, shaharga qaragan manzara",
+      "en": "1 large double bed, balcony with city views"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.royalhotelsharjah.com/",
+    "https://www.royalhotelsharjah.com/cms/privacy-policy/",
+    "https://www.royalhotelsharjah.com/rooms.html",
+    "https://www.royalhotelsharjah.com/images-gallery.html",
+    "https://www.royalhotelsharjah.com/amenities.html",
+    "https://www.royalhotelsharjah.com/policies.html",
+    "https://www.royalhotelsharjah.com/hotel-social-images/og-image-3-2991741.jpg",
+    "https://cdn.bookotels.online/media/hotels/ae/ash-shariqah/royal-hotel-2686836/royal-hotel-10-1200.webp",
+    "https://cdn.bookotels.online/media/hotels/ae/ash-shariqah/royal-hotel-2686836/royal-hotel-1-1200.webp",
+    "https://cdn.bookotels.online/media/hotels/ae/ash-shariqah/royal-hotel-2686836/royal-hotel-9-1200.webp"
+   ]
+  },
+  "villa-park-maldives": {
+   "name": "Villa Park, Maldives",
+   "stars": null,
+   "c": "maldives",
+   "city": {
+    "ru": "Южный Ари Атолл, Мальдивы",
+    "uz": "Janubiy Ari Atolli, Maldiv orollari",
+    "en": "South Ari Atoll, Maldives"
+   },
+   "addr": "South Ari Atoll, Maldives",
+   "site": "https://villaresorts.com/villa-park/",
+   "match": [
+    "paradise island resort & spa",
+    "villa park, maldives"
+   ],
+   "imgs": [
+    "/img/hotels/villa-park-maldives-1.jpg",
+    "/img/hotels/villa-park-maldives-2.jpg",
+    "/img/hotels/villa-park-maldives-3.jpg",
+    "/img/hotels/villa-park-maldives-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Жемчужно-белый песчаный пляж с кокосовыми пальмами и коралловым рифом.",
+     "uz": "Marvaridek oq qumli plyaj, kokos ustalari va marjon riflari.",
+     "en": "Pearlescent-white sand beach with coconut palms and a coral reef."
+    },
+    {
+     "i": "✈️",
+     "ru": "Трансфер внутренним рейсом от аэропорта Велана занимает менее 20 минут.",
+     "uz": "Velana xalqaro aeroportidan ichki reys bilan 20 daqiqadan kam vaqt oladi.",
+     "en": "Less than 20 minutes from Velana International Airport by domestic flight."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание по системе «Все включено» (Dine-Around Premium All Inclusive) и Полный пансион.",
+     "uz": "Dine-Around Premium All Inclusive va To‘liq pansion (Full Board) ovqatlanish turlari mavjud.",
+     "en": "Dine-Around Premium All Inclusive and Full Board meal plans are available."
+    },
+    {
+     "i": "👶",
+     "ru": "Один из крупнейших детских клубов на Мальдивах, дети до 12 лет проживают бесплатно.",
+     "uz": "Maldiv orollaridagi eng yirik bolalar klublaridan biri, 12 yoshgacha bo‘lgan bolalar bepul yashaydi.",
+     "en": "One of the largest kids' clubs in the Maldives, kids under twelve stay free."
+    }
+   ],
+   "desc": {
+    "ru": "Отель Villa Park, Maldives идеально подходит для пар и семейного отдыха. К услугам гостей прекрасный пляж, рестораны международной кухни, огромный детский клуб и множество водных развлечений. Отель расположен на живописном острове в Южном Ари Атолле.",
+    "uz": "Villa Park, Maldives mehmonxonasi juftliklar va oilaviy dam olish uchun juda mos keladi. Mehmonlarga ajoyib plyaj, xalqaro oshxona restoranlari, yirik bolalar klubi va ko'plab suv faoliyati taklif etiladi. Mehmonxona Janubiy Ari Atolidagi go'zal ajoyib orolda joylashgan.",
+    "en": "Villa Park, Maldives is ideal for couples and families. Guests can enjoy a wonderful beach, international restaurants, a large kids' club, and numerous water activities. The hotel is located on a scenic island in South Ari Atoll."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏝️",
+     "w": false,
+     "ru": "Собственный пляж с первой береговой линией.",
+     "uz": "Birinchi qirg'oq chizig'ida joylashgan xususiy plyaj.",
+     "en": "Private beach on the 1st coastline."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха и пар.",
+     "uz": "Mehmonxona oilaviy dam olish va juftliklar uchun mos keladi.",
+     "en": "Family-friendly and suitable for couples."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб Park Players Kids’ Club доступен для детей.",
+     "uz": "Park Players Kids’ Club bolalar klubi mavjud.",
+     "en": "Park Players Kids’ Club is available for children."
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Бесплатный обратный трансфер на гидросамолете предоставляется при проживании от 7 ночей в резиденции Two-Bedroom Beach Pool Residence.",
+     "uz": "Two-Bedroom Beach Pool Residence'da 7 kecha va undan ko'p qolganda gidrosamolyotda bepul qaytish transferi taqdim etiladi.",
+     "en": "Complimentary return seaplane transfers for stays of 7 nights or more in Two-Bedroom Beach Pool Residence."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi в номерах.",
+     "uz": "Xonalarda bepul Wi-Fi mavjud.",
+     "en": "Complimentary Wi-Fi in rooms."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Жемчужно-белые берега с кокосовыми пальмами и чистейшей водой",
+       "uz": "Kokos ustalari va musaffo suvlar bilan o‘ralgan marvaridek oq qirg‘oqlar",
+       "en": "Pearlescent-white shores fringed by coconut palms and crystal-clear waters",
+       "paid": false
+      },
+      {
+       "ru": "Охраняемый коралловый риф с морской фауной",
+       "uz": "Dunyosi boy himoyalangan marjon rifi",
+       "en": "Protected coral reef thriving with marine life",
+       "paid": false
+      },
+      {
+       "ru": "Прямой доступ к пляжу из различных вилл",
+       "uz": "Turli villalardan to'g'ridan-to'g'ri plyajga chiqish",
+       "en": "Direct beach access from various villas",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Dine-Around Premium All Inclusive и Full Board",
+       "uz": "Dine-Around Premium All Inclusive va Full Board",
+       "en": "Dine-Around Premium All Inclusive and Full Board",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны с международной и мальдивской кухней",
+       "uz": "Xalqaro va Maldiv oshxonasi restoranlari",
+       "en": "Restaurants with international and authentic Maldivian cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Бар La Tropicana (бразильские асаи, мороженое и свежий кокос)",
+       "uz": "La Tropicana bari (brazil asai, muzqaymoq va yangi kokos)",
+       "en": "La Tropicana (Brazilian açai, popsicles and fresh coconut bar)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Park Players Kids’ Club",
+       "uz": "Park Players Kids’ Club bolalar klubi",
+       "en": "Park Players Kids’ Club",
+       "paid": false
+      },
+      {
+       "ru": "Дети до двенадцати лет проживают бесплатно",
+       "uz": "O'n ikki yoshgacha bo'lgan bolalar bepul yashaydi",
+       "en": "Kids under twelve stay free",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Частные бассейны во многих виллах",
+       "uz": "Ko'pgina villalarda xususiy basseynlar",
+       "en": "Private pools in many villas",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Araamu Spa",
+       "uz": "Araamu Spa markazi",
+       "en": "Araamu Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр Studio Park",
+       "uz": "Studio Park fitnes markazi",
+       "en": "Studio Park",
+       "paid": false
+      },
+      {
+       "ru": "Дайвинг и водные виды спорта (сапсерфинг, каноэ, парасейлинг)",
+       "uz": " Dayving va suv sporti turlari (sap-serfing, kanoe, paraseyling)",
+       "en": "Diving and water sports (canoeing, stand-up paddleboarding, parasailing)",
+       "paid": true
+      },
+      {
+       "ru": "Наземные виды спорта (теннис, футбол, баскетбол, бадминтон)",
+       "uz": "Yer usti sport turlari (tennis, futbol, basketbol, badminton)",
+       "en": "Land sports (tennis, football, basketball, badminton)",
+       "paid": false
+      },
+      {
+       "ru": "Экскурсии (сафари с дельфинами, китовые акулы)",
+       "uz": "Ekskursiyalar (delfinlar safari, kit akulalari)",
+       "en": "Excursions (dolphin safaris, whale shark excursion)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi в номерах",
+       "uz": "Xonalarda bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi in rooms",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер на гидросамолете",
+       "uz": "Gidrosamolyotda transfer",
+       "en": "Seaplane transfers",
+       "paid": true
+      },
+      {
+       "ru": "Служба хостес острова и уборка номеров дважды в день",
+       "uz": "Orol xostis xizmati va kuniga ikki marta xona tozalash",
+       "en": "Island Host Service and twice-daily housekeeping",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "Krujlosutochnoe obslujivanie nomerov",
+       "en": "24-hour room service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Two-bedroom Beach Pool Residence",
+     "m2": 465,
+     "max": "4+2",
+     "x": {
+      "ru": "две спальни, гостиная, частный бассейн, терраса на крыше, прямой доступ к пляжу",
+      "uz": "ikkita yotoqxona, mehmonxona, xususiy basseyn, tomda terassa, plyajga to'g'ridan-to'g'ri chiqish",
+      "en": "two bedrooms, separate living room, private pool, rooftop terrace, direct beach access"
+     }
+    },
+    {
+     "n": "Two-bedroom Overwater Villa",
+     "m2": 201,
+     "max": "4+2",
+     "x": {
+      "ru": "на конце пирса, водная вилла, две спальни, гидромассаж, сундэк",
+      "uz": "pirs oxirida, suv ustidagi villa, ikkita yotoqxona, gidromassaj, sundek",
+      "en": "at the end of pier, overwater villa, two bedrooms, private whirlpool, sun deck"
+     }
+    },
+    {
+     "n": "Two-bedroom Beach Pool Villa",
+     "m2": 242,
+     "max": "4+2",
+     "x": {
+      "ru": "две соединенные виллы, частный бассейн, прямой доступ к пляжу",
+      "uz": "ikkita ulangan villa, xususiy basseyn, plyajga to'g'ridan-to'g'ri chiqish",
+      "en": "two connected villas, private pool, direct beach access"
+     }
+    },
+    {
+     "n": "Two-bedroom Family Beach Villa",
+     "m2": 96,
+     "max": "4+2",
+     "x": {
+      "ru": "вид на закат, веранда, прямой доступ к пляжу",
+      "uz": "quyosh botishi manzarasi, veranda, plyajga to'g'ridan-to'g'ri chiqish",
+      "en": "sunset view, spacious veranda, direct beach access"
+     }
+    },
+    {
+     "n": "Deluxe Beach Pool Villa",
+     "m2": 170,
+     "max": "2+1",
+     "x": {
+      "ru": "рядом с джунглями, частный бассейн, джакузи, доступ к пляжу",
+      "uz": "jungli yonida, xususiy basseyn, jakuzi, plyajga chiqish",
+      "en": "near jungle, private pool, jacuzzi, beach access"
+     }
+    },
+    {
+     "n": "Beach Pool Villa",
+     "m2": 121,
+     "max": "2+1",
+     "x": {
+      "ru": "частный бассейн, веранда, сундэк, прямой доступ к пляжу",
+      "uz": "xususiy basseyn, veranda, sundek, plyajga to'g'ridan-to'g'ri chiqish",
+      "en": "private pool, veranda, sun deck, direct beach access"
+     }
+    },
+    {
+     "n": "Lagoon Beach Pool Villa",
+     "m2": 117,
+     "max": "2+1",
+     "x": {
+      "ru": "у лагуны и джунглей, частный бассейн, прямой доступ к пляжу",
+      "uz": "laguna va jungli yaqinida, xususiy basseyn, plyajga chiqish",
+      "en": "near lagoon and jungle, private pool, direct beach access"
+     }
+    },
+    {
+     "n": "Beach Villa with Whirlpool",
+     "m2": 121,
+     "max": "2+1",
+     "x": {
+      "ru": "гидромассажная ванна, прямой доступ к океану",
+      "uz": "gidromassajli vanna, okeanga to'g'ridan-to'g'ri chiqish",
+      "en": "private whirlpool, direct ocean access"
+     }
+    },
+    {
+     "n": "Sunset Water Villa",
+     "m2": 73,
+     "max": "2+1",
+     "x": {
+      "ru": "надводная вилла, вид на закат",
+      "uz": "suv ustidagi villa, quyosh botishi manzarasi",
+      "en": "overwater villa, sunset view"
+     }
+    },
+    {
+     "n": "Water Villa",
+     "m2": 73,
+     "max": "2+1",
+     "x": {
+      "ru": "надводная вилла, сундэк, прямой доступ к лагуне",
+      "uz": "suv ustidagi villa, sundek, lagunaga to'g'ridan-to'g'ri chiqish",
+      "en": "overwater villa, large sun deck, direct lagoon access"
+     }
+    },
+    {
+     "n": "Lagoon Beach Villa",
+     "m2": 52,
+     "max": "2+1",
+     "x": {
+      "ru": "пляжная вилла, прямой доступ к пляжу",
+      "uz": "plyaj villasi, plyajga to'g'ridan-to'g'ri chiqish",
+      "en": "beach villa, direct beach access"
+     }
+    },
+    {
+     "n": "Sunset Deluxe Beach Villa",
+     "m2": 48,
+     "max": "2+1",
+     "x": {
+      "ru": "вид на закат, пляжная вилла",
+      "uz": "quyosh botishi manzarasi, plyaj villasi",
+      "en": "sunset view, beach villa"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://villaresorts.com/villa-park/",
+    "https://villaresorts.com/villa-park/accommodation/",
+    "https://villaresorts.com/villa-park/accommodation/two-bedroom-beach-pool-residence/",
+    "https://villaresorts.com/villa-park/accommodation/two-bedroom-overwater-villa/",
+    "https://villaresorts.com/villa-park/accommodation/two-bedroom-beach-pool-villa/",
+    "https://villaresorts.com/villa-park/accommodation/two-bedroom-family-beach-villa/",
+    "https://hotelcms-production.imgix.net/villaresorts.com/wp-content/uploads/2026/03/%40Alexandlise-Villa-Park-Highlights-1-Large.jpg",
+    "https://hotelcms-production.imgix.net/villaresorts.com/wp-content/uploads/2026/03/%40Alexandlise-Villa-Park-Highlights-1-Large-1024x768.jpg",
+    "https://hotelcms-production.imgix.net/villaresorts.com/wp-content/uploads/2022/12/Villa-Park-Beach-Pool-Villa-Bed-Large.jpg",
+    "https://hotelcms-production.imgix.net/villaresorts.com/wp-content/uploads/2022/12/Villa-Park-Zero-Restaurant-Seating-Large.jpg"
+   ]
   }
  },
  "skip": {
@@ -29191,6 +30628,29 @@
   "marjan island resort & spa 5*": "2026-12-14",
   "rixos bab al bahr 5*": "2026-12-14",
   "intercontinental residences fujairah 5*": "2026-12-14",
-  "mövenpick resort al marjan island 5*": "2026-12-14"
+  "mövenpick resort al marjan island 5*": "2026-12-14",
+  "sheraton sharjah beach resort & spa 5*": "2026-12-14",
+  "coral beach resort sharjah 4*": "2026-12-14",
+  "marbella resort 4*": "2026-12-14",
+  "hilton sharjah 5*": "2026-12-14",
+  "sahara beach resort & spa 5*": "2026-12-14",
+  "radisson blu resort sharjah 5*": "2026-12-14",
+  "occidental sharjah grand 4*": "2026-12-14",
+  "copthorne hotel sharjah 4*": "2026-12-14",
+  "four points by sheraton sharjah 4*": "2026-12-14",
+  "city max hotel sharjah 3*": "2026-12-14",
+  "al seef resort & spa by andalus 5*": "2026-12-14",
+  "crystal plaza hotel 2*": "2026-12-14",
+  "ramada beach hotel sharjah 4*": "2026-12-14",
+  "sharjah premiere hotel & resort 3*": "2026-12-14",
+  "lou'lou'a beach resort sharjah 3*": "2026-12-14",
+  "luxuria hotel sharjah 4*": "2026-12-14",
+  "hotel holiday international 4*": "2026-12-14",
+  "aldar hotel 3*": "2026-12-14",
+  "verona resort 3*": "2026-12-14",
+  "golden tulip sharjah 4*": "2026-12-14",
+  "time ruby hotel apartments 4*": "2026-12-14",
+  "sun island resort & spa": "2026-12-14",
+  "royal island resort & spa": "2026-12-14"
  }
 }

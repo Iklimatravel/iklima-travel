@@ -1486,11 +1486,6 @@
    "resort": "Рас-эль-Хайма"
   },
   {
-   "raw": "BM Beach Hotel",
-   "c": "uae",
-   "resort": "Рас-эль-Хайма"
-  },
-  {
    "raw": "BM Beach Resort",
    "c": "uae",
    "resort": "Рас-эль-Хайма"
@@ -1701,17 +1696,7 @@
    "resort": "Шарджа"
   },
   {
-   "raw": "Nova Park Hotel 4*",
-   "c": "uae",
-   "resort": "Шарджа"
-  },
-  {
    "raw": "City Max Hotel Sharjah 3*",
-   "c": "uae",
-   "resort": "Шарджа"
-  },
-  {
-   "raw": "Royal Hotel Sharjah 3*",
    "c": "uae",
    "resort": "Шарджа"
   },
@@ -1746,11 +1731,6 @@
    "resort": "Шарджа"
   },
   {
-   "raw": "Centro Sharjah 4*",
-   "c": "uae",
-   "resort": "Шарджа"
-  },
-  {
    "raw": "Hotel Holiday International 4*",
    "c": "uae",
    "resort": "Шарджа"
@@ -1771,9 +1751,124 @@
    "resort": "Шарджа"
   },
   {
-   "raw": "Golden Sands Hotel Sharjah 4*",
-   "c": "uae",
-   "resort": "Шарджа"
+   "raw": "Sun Island Resort & Spa",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Royal Island Resort & Spa",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Holiday Island Resort & Spa",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Kuramathi Maldives",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Bandos Maldives",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Meeru Island Resort & Spa",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Kuredu Island Resort & Spa",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Velassaru Maldives",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Centara Grand Island Resort & Spa Maldives",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Centara Ras Fushi Resort & Spa Maldives",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Sun Siyam Iru Fushi",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Sun Siyam Olhuveli",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Sun Siyam Vilu Reef",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Sun Siyam Iru Veli",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Atmosphere Kanifushi Maldives",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "OBLU NATURE Helengeli",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "OBLU SELECT Sangeli",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Emerald Maldives Resort & Spa",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Hard Rock Hotel Maldives",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "SAii Lagoon Maldives, Curio Collection by Hilton",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Sheraton Maldives Full Moon Resort & Spa",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "JW Marriott Maldives Resort & Spa",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "The Westin Maldives Miriandhoo Resort",
+   "c": "maldives",
+   "resort": "Мальдивы"
+  },
+  {
+   "raw": "Riu Atoll",
+   "c": "maldives",
+   "resort": "Мальдивы"
   }
  ],
  "resorts_done": [
@@ -1794,6 +1889,7 @@
   "uae|Абу-Даби",
   "uae|Рас-эль-Хайма",
   "uae|Фуджейра",
-  "uae|Шарджа"
+  "uae|Шарджа",
+  "maldives|Мальдивы"
  ]
 }
