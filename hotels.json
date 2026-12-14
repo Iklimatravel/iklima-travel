@@ -27297,6 +27297,445 @@
    "src": [
     "https://www.fairmont.com/en/hotels/abu-dhabi/fairmont-bab-al-bahr.html"
    ]
+  },
+  "anantara-mina-al-arab-ras-al-khaimah-resort": {
+   "name": "Anantara Mina Al Arab Ras Al Khaimah Resort",
+   "stars": null,
+   "c": "uae",
+   "city": {
+    "ru": "Рас-эль-Хайма, ОАЭ",
+    "uz": "Ras al-Xayma, BAA",
+    "en": "Ras Al Khaimah, UAE"
+   },
+   "addr": "Al Huwailat Street, Al Riffa 00000 United Arab Emirates",
+   "site": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah",
+   "match": [
+    "anantara mina al arab ras al khaimah resort"
+   ],
+   "imgs": [
+    "/img/hotels/anantara-mina-al-arab-ras-al-khaimah-resort-1.jpg",
+    "/img/hotels/anantara-mina-al-arab-ras-al-khaimah-resort-2.jpg",
+    "/img/hotels/anantara-mina-al-arab-ras-al-khaimah-resort-3.jpg",
+    "/img/hotels/anantara-mina-al-arab-ras-al-khaimah-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный песчаный пляж на первой линии",
+     "uz": "Plyaj: birinchi liniyada xususiy qumli plyaj",
+     "en": "Beach: private sandy beach on the first line"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны азиатской, средиземноморской и международной кухни",
+     "uz": "Ovqatlanish: osiyo, o'rta er dengizi va xalqaro oshxona restoranlari",
+     "en": "Dining: Asian, Mediterranean, and international restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: клубы для детей и подростков, игровая зона",
+     "uz": "Bolalar uchun: bolalar va o'smirlar klublari, o'yin maydoni",
+     "en": "For kids: kids' and teens' clubs, play area"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего 174 номера и виллы с различными удобствами",
+     "uz": "Jami 174 ta xona va turli qulayliklarga ega villalar",
+     "en": "Total of 174 rooms and villas with various amenities"
+    }
+   ],
+   "desc": {
+    "ru": "Роскошный курорт на уединенном природном полуострове идеально подходит для пар и семейного отдыха. К услугам гостей собственный пляж, бассейны, разнообразные рестораны и спа-центр. Обратите внимание, что действуют обязательные налоги и сборы.",
+    "uz": "Alohida tabiiy yarim orolda joylashgan hashamatli dam olish maskani juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlar uchun xususiy plyaj, basseynlar, turli restoranlar va spa markazi mavjud. Majburiy soliqlar va yig'imlar amal qilishini unutmang.",
+    "en": "A luxury resort on a secluded natural peninsula is ideal for couples and families. Guests can enjoy a private beach, pools, various restaurants, and a spa center. Please note that mandatory taxes and fees apply."
+   },
+   "facts": [
+    {
+     "i": "🚪",
+     "ru": "Количество номеров: 174",
+     "uz": "Xonalar soni: 174",
+     "en": "Number of rooms: 174"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Plyaj: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "📍",
+     "w": false,
+     "ru": "Береговая линия: 1",
+     "uz": "Qirg'oq chizig'i: 1",
+     "en": "Beach line: 1"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель",
+     "uz": "Oila uchun mo'ljallangan mehmonxona",
+     "en": "Family hotel"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Обязательные сборы: тарифы облагаются налогом на обслуживание 10%, НДС 5%, туристическим сбором 7% и туристским сбором AED 20 за спальню за ночь.",
+     "uz": "Majburiy to'lovlar: tariflarga 10% xizmat haqi, 5% QQS, 7% destinatsiya to'lovi va bir yotoqxona uchun bir kechaga 20 AED turistik yig'im qo'shiladi.",
+     "en": "Mandatory fees: rates are subject to 10% service charge, 5% VAT, 7% destination fee and tourism fee of AED 20 per bedroom per night."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд с 15:00, выезд до 12:00",
+     "uz": "Kirish soat 15:00 dan, chiqish soat 12:00 gacha",
+     "en": "Check-in from 15:00, check-out until 12:00"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный природный пляж",
+       "uz": "Xususiy tabiiy plyaj",
+       "en": "Private natural beach",
+       "paid": false
+      },
+      {
+       "ru": "Прямой выход к пляжу",
+       "uz": "Plyajga to'g'ridan-to'g'ri kirish",
+       "en": "Direct beach access",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Азиатские и средиземноморские рестораны",
+       "uz": "Osiyo va o'rta er dengizi restoranlari",
+       "en": "Asian and Mediterranean restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Beach House (средиземноморская кухня)",
+       "uz": "Beach House restorani (o'rta er dengizi taomlari)",
+       "en": "Beach House restaurant (Mediterranean)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Mekong (тайская, китайская, вьетнамская кухня)",
+       "uz": "Mekong restorani (tay, xitoy, vetnam taomlari)",
+       "en": "Mekong restaurant (Thai, Chinese, Vietnamese)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Sea Breeze (международная кухня)",
+       "uz": "Sea Breeze restorani (xalqaro oshxona)",
+       "en": "Sea Breeze restaurant (International)",
+       "paid": false
+      },
+      {
+       "ru": "Аргентинский гриль Asado By The Beach",
+       "uz": "Asado By The Beach argentincha grili",
+       "en": "Asado By The Beach Argentinian grill",
+       "paid": false
+      },
+      {
+       "ru": "Кафе Waves Café",
+       "uz": "Waves Café kafelari",
+       "en": "Waves Café",
+       "paid": false
+      },
+      {
+       "ru": "Бар у бассейна Jalabar",
+       "uz": "Jalabar basseyn barlari",
+       "en": "Jalabar poolside bar",
+       "paid": false
+      },
+      {
+       "ru": "Лобби-лаундж и бар",
+       "uz": "Lobbi launj va bar",
+       "en": "Lobby Lounge & Bar",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonalarga xizmat ko'rsatish",
+       "en": "In-room Dining",
+       "paid": false
+      },
+      {
+       "ru": "Частные ужины Designer Dining",
+       "uz": "Designer Dining xususiy kechki ovqatlari",
+       "en": "Designer Dining signature private dining",
+       "paid": false
+      },
+      {
+       "ru": "Кулинарные мастер-классы Spice Spoons",
+       "uz": "Spice Spoons oshpazlik mahorat darslari",
+       "en": "Spice Spoons Thai cooking classes",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Клубы для детей и подростков",
+       "uz": "Bolalar va o'smirlar klublari",
+       "en": "Kids’ and teens’ clubs",
+       "paid": false
+      },
+      {
+       "ru": "Игровая зона для детей",
+       "uz": "Bolalar uchun o'yin maydoni",
+       "en": "Little play area for kids",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Инфинити-бассейн",
+       "uz": "Cheksiz basseyn (Infinity)",
+       "en": "Infinity pool",
+       "paid": false
+      },
+      {
+       "ru": "Курортные бассейны",
+       "uz": "Kurort basseynlari",
+       "en": "Resort pools",
+       "paid": false
+      },
+      {
+       "ru": "Частные бассейны на виллах с термоконтролем",
+       "uz": "Villardagi harorati boshqariladigan xususiy basseynlar",
+       "en": "Private pools in villas (temperature-controlled)",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн для взрослых",
+       "uz": "Kattalar uchun basseyn",
+       "en": "Adult pool",
+       "paid": false
+      },
+      {
+       "ru": "СПА-центр Anantara",
+       "uz": "Anantara SPA markazi",
+       "en": "Anantara Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness center",
+       "paid": false
+      },
+      {
+       "ru": "Теннисный корт (падл)",
+       "uz": "Padel tennisi",
+       "en": "Padel court",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта и каякинг",
+       "uz": "Suv sporti turlari va kayaking",
+       "en": "Water sports and kayaking",
+       "paid": true
+      },
+      {
+       "ru": "Йога",
+       "uz": "Yoga",
+       "en": "Yoga",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Зарядные станции для электромобилей",
+       "uz": "Elektromobillar uchun quvvatlash stansiyalari",
+       "en": "EV charging stations",
+       "paid": false
+      },
+      {
+       "ru": "Услуги бадлера на вилле",
+       "uz": "Villadagi xizmat ko'rsatuvchi xodim (Villa Host)",
+       "en": "Villa Host service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Premier Room",
+     "m2": 47,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на море или сад, балкон",
+      "uz": "Dengiz yoki bog' manzarasi, balkon",
+      "en": "Sea or garden views, balcony"
+     }
+    },
+    {
+     "n": "Premier Garden Terrace Room",
+     "m2": 47,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на сад, терраса",
+      "uz": "Bog' manzarasi, terrasa",
+      "en": "Garden view, terrace"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 57,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на море или бассейн, балкон",
+      "uz": "Dengiz yoki basseyn manzarasi, balkon",
+      "en": "Sea or pool views, balcony"
+     }
+    },
+    {
+     "n": "Deluxe Garden Terrace Room",
+     "m2": 57,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на море или сад, терраса",
+      "uz": "Dengiz yoki bog' manzarasi, terrasa",
+      "en": "Sea or garden views, terrace"
+     }
+    },
+    {
+     "n": "Deluxe Pool Front Room",
+     "m2": 57,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на бассейн, балкон или терраса",
+      "uz": "Basseyn manzarasi, balkon yoki terrasa",
+      "en": "Pool views, balcony or terrace"
+     }
+    },
+    {
+     "n": "Deluxe Beach Front Room",
+     "m2": 57,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на море, частная терраса с выходом на пляж",
+      "uz": "Dengiz manzarasi, plyajga chiqish imkoniyati bo'lgan xususiy terrasa",
+      "en": "Sea views, private terrace with beach access"
+     }
+    },
+    {
+     "n": "Deluxe Suite",
+     "m2": 95,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на море, лагуну, сад или бассейн, балкон, отдельная гостиная",
+      "uz": "Dengiz, laguna, bog' yoki basseyn manzarasi, balkon, alohida mehmonxona xonasi",
+      "en": "Sea, lagoon, garden or pool views, balcony, separate living room"
+     }
+    },
+    {
+     "n": "Deluxe Garden Terrace Suite",
+     "m2": 95,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на море, лагуну, сад или бассейн, терраса, отдельная гостиная",
+      "uz": "Dengiz, laguna, bog' yoki basseyn manzarasi, terrasa, alohida mehmonxona xonasi",
+      "en": "Sea, lagoon, garden or pool views, terrace, separate living room"
+     }
+    },
+    {
+     "n": "Peninsula Sea View Pool Villa",
+     "m2": 94,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на море, частный бассейн, частная терраса, отдельная гостиная",
+      "uz": "Dengiz manzarasi, xususiy basseyn, xususiy terrasa, alohida mehmonxona xonasi",
+      "en": "Sea views, private pool, private terrace, separate living room"
+     }
+    },
+    {
+     "n": "Over Water Pool Villa",
+     "m2": 82,
+     "max": "3+1",
+     "x": {
+      "ru": "Вид на море или мангровые заросли, частный бассейн, частная терраса, отдельная гостиная",
+      "uz": "Dengiz yoki mangrov o'rmonlari manzarasi, xususiy basseyn, xususiy terrasa, alohida mehmonxona xonasi",
+      "en": "Sea or mangrove views, private pool, private terrace, separate living room"
+     }
+    },
+    {
+     "n": "Two Bedroom Anantara Over Water Pool Villa",
+     "m2": 206,
+     "max": "5+2",
+     "x": {
+      "ru": "Вид на море, частный бассейн, частная терраса, отдельная гостиная",
+      "uz": "Dengiz manzarasi, xususiy basseyn, xususiy terrasa, alohida mehmonxona xonasi",
+      "en": "Sea views, private pool, private terrace, separate living room"
+     }
+    },
+    {
+     "n": "Two Bedroom Royal Over Water Pool Villa",
+     "m2": 365,
+     "max": "5+2",
+     "x": {
+      "ru": "Вид на море, частный бассейн, частная терраса, ванная комната внутри и на открытом воздухе",
+      "uz": "Dengiz manzarasi, xususiy basseyn, xususiy terrasa, yopiq va ochiq havoda joylashgan hammom",
+      "en": "Sea views, private pool, private terrace, indoor-outdoor bathroom"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah",
+    "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/villas",
+    "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/rooms",
+    "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/restaurants",
+    "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/gallery",
+    "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/spa",
+    "https://assets.anantara.com/image/upload/q_auto,f_auto/media/minor/anantara/images/anantara-mina-al-arab-ras-al-khaimah-resort/01_homepage/anantara_mina_ras_al_khaimah_resort_guest_room_anantara_over_water_pool_villas_1920x900.jpg",
+    "https://assets.anantara.com/image/upload/q_auto,f_auto,c_limit,w_1045/media/minor/anantara/images/anantara-mina-al-arab-ras-al-khaimah-resort/01_homepage/anantara_mina_ras_al_khaimah_resort_lobby_side_view_944x510.jpg",
+    "https://assets.anantara.com/image/upload/q_auto,f_auto/media/minor/anantara/images/anantara-mina-al-arab-ras-al-khaimah-resort/02_accommodation/08_peninsula_sea_view_pool_villa/anantara_mina_al_arab_ras_al_khaimah_resort_guest_room_peninsula_sea_view_pool_villa_bedroom984x532.jpg",
+    "https://assets.anantara.com/image/upload/q_auto,f_auto/media/minor/anantara/images/anantara-mina-al-arab-ras-al-khaimah-resort/02_accommodation/06_deluxe_suite_hk/anantara_mina_al_arab_ras_al_khaimah_resort_guest_room_deluxe_suite_bedroom_944x510.jpg"
+   ]
   }
  },
  "skip": {
@@ -27615,6 +28054,33 @@
   "shangri-la qaryat al beri, abu dhabi": "2026-12-14",
   "traders hotel, qaryat al beri, abu dhabi": "2026-12-14",
   "le meridien abu dhabi": "2026-12-14",
-  "sheraton abu dhabi hotel & resort": "2026-12-14"
+  "sheraton abu dhabi hotel & resort": "2026-12-14",
+  "rosewood abu dhabi": "2026-12-14",
+  "four seasons hotel abu dhabi at al maryah island": "2026-12-14",
+  "w abu dhabi - yas island": "2026-12-14",
+  "doubletree by hilton abu dhabi yas island residences": "2026-12-14",
+  "crowne plaza abu dhabi yas island": "2026-12-14",
+  "grand hyatt abu dhabi hotel & residences emirates pearl": "2026-12-14",
+  "hilton abu dhabi yas island": "2026-12-14",
+  "the ritz-carlton ras al khaimah, al wadi desert": "2026-12-14",
+  "the ritz-carlton ras al khaimah, al hamra beach": "2026-12-14",
+  "mövenpick resort al marjan island": "2026-12-14",
+  "radisson resort ras al khaimah marjan island": "2026-12-14",
+  "hampton by hilton marjan island": "2026-12-14",
+  "waldorf astoria ras al khaimah": "2026-12-14",
+  "intercontinental ras al khaimah mina al arab resort & spa": "2026-12-14",
+  "sofitel al hamra beach resort": "2026-12-14",
+  "yas island rotana": "2026-12-14",
+  "al hamra village hotel": "2026-12-14",
+  "marjan island resort & spa": "2026-12-14",
+  "bm beach hotel": "2026-12-14",
+  "bm beach resort": "2026-12-14",
+  "doubletree by hilton ras al khaimah": "2026-12-14",
+  "hilton ras al khaimah beach resort": "2026-12-14",
+  "mangrove hotel": "2026-12-14",
+  "acacia hotel ras al khaimah": "2026-12-14",
+  "citymax hotel ras al khaimah": "2026-12-14",
+  "golden tulip bay hotel": "2026-12-14",
+  "royal view hotel": "2026-12-14"
  }
 }

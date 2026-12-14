@@ -1424,6 +1424,126 @@
    "raw": "Yas Island Rotana",
    "c": "uae",
    "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Rixos Bab Al Bahr",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Waldorf Astoria Ras Al Khaimah",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "The Ritz-Carlton Ras Al Khaimah, Al Hamra Beach",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "DoubleTree by Hilton Resort & Spa Marjan Island",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Mövenpick Resort Al Marjan Island",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Radisson Resort Ras Al Khaimah Marjan Island",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Hampton by Hilton Marjan Island",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Sofitel Al Hamra Beach Resort",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Al Hamra Village Hotel",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Marjan Island Resort & Spa",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "BM Beach Hotel",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "BM Beach Resort",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "DoubleTree by Hilton Ras Al Khaimah",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Hilton Ras Al Khaimah Beach Resort",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Mangrove Hotel",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Citymax Hotel Ras Al Khaimah",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Acacia Hotel Ras Al Khaimah",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Golden Tulip Bay Hotel",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Royal View Hotel",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "宫 Palace Hotel Ras Al Khaimah",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "Cove Rotana Resort",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
+  },
+  {
+   "raw": "BM Acacia Hotel and Apartments",
+   "c": "uae",
+   "resort": "Рас-эль-Хайма"
   }
  ],
  "resorts_done": [
@@ -1441,6 +1561,7 @@
   "turkey|Бодрум",
   "turkey|Стамбул",
   "uae|Дубай",
-  "uae|Абу-Даби"
+  "uae|Абу-Даби",
+  "uae|Рас-эль-Хайма"
  ]
 }
