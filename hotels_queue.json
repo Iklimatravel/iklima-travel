@@ -1766,62 +1766,7 @@
    "resort": "Мальдивы"
   },
   {
-   "raw": "Kuramathi Maldives",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Bandos Maldives",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Meeru Island Resort & Spa",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Kuredu Island Resort & Spa",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Velassaru Maldives",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Centara Grand Island Resort & Spa Maldives",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Centara Ras Fushi Resort & Spa Maldives",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Sun Siyam Iru Fushi",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
    "raw": "Sun Siyam Olhuveli",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Sun Siyam Vilu Reef",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Sun Siyam Iru Veli",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Atmosphere Kanifushi Maldives",
    "c": "maldives",
    "resort": "Мальдивы"
   },
@@ -1832,11 +1777,6 @@
   },
   {
    "raw": "OBLU SELECT Sangeli",
-   "c": "maldives",
-   "resort": "Мальдивы"
-  },
-  {
-   "raw": "Emerald Maldives Resort & Spa",
    "c": "maldives",
    "resort": "Мальдивы"
   },
@@ -1869,6 +1809,116 @@
    "raw": "Riu Atoll",
    "c": "maldives",
    "resort": "Мальдивы"
+  },
+  {
+   "raw": "Le Meridien Phuket Beach Resort",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Sawaddi Patong Resort & Spa by Deragatzki",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Novotel Phuket Kata Avista Resort and Spa",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Sunwing Bangtao Beach",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Dusit Thani Laguna Phuket",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Angsana Laguna Phuket",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Phuket Graceland Resort and Spa",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Amari Phuket",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Diamond Resort Phuket",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Marina Gallery Resort Karon",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Andaman Embrace Patong",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Banthai Beach Resort",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Patong Resort Hotel",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Grand Mercure Phuket Patong",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Novotel Phuket Resort",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Twinpalms Phuket",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "The Kee Resort & Spa",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Mandarava Resort and Spa Karon",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Centara Kata Resort Phuket",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Beyond Resort Kata",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Pullman Phuket Karon Beach Resort",
+   "c": "thai",
+   "resort": "Пхукет"
+  },
+  {
+   "raw": "Swissotel Phuket Kamala Beach",
+   "c": "thai",
+   "resort": "Пхукет"
   }
  ],
  "resorts_done": [
@@ -1890,6 +1940,7 @@
   "uae|Рас-эль-Хайма",
   "uae|Фуджейра",
   "uae|Шарджа",
-  "maldives|Мальдивы"
+  "maldives|Мальдивы",
+  "thai|Пхукет"
  ]
 }

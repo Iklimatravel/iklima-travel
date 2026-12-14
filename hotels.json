@@ -30259,6 +30259,5267 @@
     "https://hotelcms-production.imgix.net/villaresorts.com/wp-content/uploads/2022/12/Villa-Park-Beach-Pool-Villa-Bed-Large.jpg",
     "https://hotelcms-production.imgix.net/villaresorts.com/wp-content/uploads/2022/12/Villa-Park-Zero-Restaurant-Seating-Large.jpg"
    ]
+  },
+  "meeru-island-resort-spa": {
+   "name": "Meeru Island Resort & Spa",
+   "stars": null,
+   "c": "maldives",
+   "city": {
+    "ru": "Северный Ари Атолл, Мальдивы",
+    "uz": "Shimoliy Male Atolli, Maldiv",
+    "en": "North Male Atoll, Maldives"
+   },
+   "addr": "Meerufenfushi island, North Male’ Atoll, Maldives",
+   "site": "https://www.meeru.com/",
+   "match": [
+    "meeru island resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/meeru-island-resort-spa-1.jpg",
+    "/img/hotels/meeru-island-resort-spa-2.jpg",
+    "/img/hotels/meeru-island-resort-spa-3.jpg",
+    "/img/hotels/meeru-island-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: один из самых примечательных в мире, прямой выход к океану и лагуне.",
+     "uz": "Plyaj: dunyodagi eng diqqatga sazovor joylardan biri, okean va lagoonaga to'g'ridan-to'g'ri kirish.",
+     "en": "Beach: one of the world's most remarkable beaches, direct access to ocean and lagoon."
+    },
+    {
+     "i": "✈️",
+     "ru": "Аэропорт: в 48 км от отеля, трансфер на скоростном катере.",
+     "uz": "Aeroport: mehmonxonadan 48 km uzoqlikda, tezurar katerda transfer.",
+     "en": "Airport: 48 km away, speedboat transfer."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: система All Inclusive Plus, рестораны шведского стола и а-ля карт, бары.",
+     "uz": "Ovqatlanish: All Inclusive Plus tizimi, shved stoli va a la carte restoranlari, barlar.",
+     "en": "Food: All Inclusive Plus system, buffet and a la carte restaurants, bars."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб Komas, бассейн и игровая площадка.",
+     "uz": "Bolalar uchun: Komas bolalar klubi, hovuz va o'yin maydonchasi.",
+     "en": "For kids: Komas kids club, children's pool and playground."
+    }
+   ],
+   "desc": {
+    "ru": "Meeru Island Resort & Spa расположен на острове Мееруфуфуши и отлично подходит для пар и семейного отдыха с детьми. К услугам гостей 282 номера, рестораны, бассейны, спа-центр и разнообразные водные виды спорта. Обратите внимание, что в барах, ресторанах и на ресепшене женщинам необходимо прикрывать купальники одеждой сверху и снизу, а беспилотники использовать запрещено.",
+    "uz": "Meeru Island Resort & Spa Meerufufushi orolida joylashgan bo'lib, juftliklar va bolali oilalar uchun juda mos keladi. Mehmonlar uchun 282 ta xona, restoranlar, hovuzlar, spa markaz va suv sporti turlari mavjud. E'tibor bering, bar, restoran va qabulxonada ayollar cho'milish kiyimining ustidan kiyim kiyishlari shart, shuningdek dronlardan foydalanish taqiqlangan.",
+    "en": "Meeru Island Resort & Spa is located on Meerufenfushi island and is ideal for couples and family getaways. It offers 282 rooms, restaurants, pools, spa and various water sports. Please note that women are requested to cover up over a bathing suit in bars, restaurants and reception, and personal drones are not permitted."
+   },
+   "facts": [
+    {
+     "ru": "Общая площадь территории: 320 000 кв.м",
+     "uz": "Umumiy hududi: 320 000 kv.m",
+     "en": "Total area: 320,000 sq.m"
+    },
+    {
+     "ru": "Всего номеров: 282",
+     "uz": "Jami xonalar: 282",
+     "en": "Total rooms: 282"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия, прямой выход к океану и лагуне.",
+     "uz": "Plyaj: xususiy, 1-chi liniya, okean va lagoonaga to'g'ridan-to'g'ri kirish.",
+     "en": "Beach: private, 1st line, direct access to ocean and lagoon."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Отель семейный, доступен детский клуб Komas.",
+     "uz": "Mehmonxona oilaviy, Komas bolalar klubi mavjud.",
+     "en": "Family friendly hotel, Komas Kids Club available."
+    },
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Некоторые зоны (например, Meeru Ocean Villas) только для взрослых 18+.",
+     "uz": "Ayrim hududlar (masalan, Meeru Ocean Villas) faqat 18+ yoshli kattalar uchun.",
+     "en": "Certain areas (e.g. Meeru Ocean Villas) are strictly adults only 18+."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда: 14:00.",
+     "uz": "Kelish vaqti: 14:00.",
+     "en": "Check-in time: 14:00."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Беспроводной Wi-Fi доступен в номерах, большинстве общественных зон и в киберкафе.",
+     "uz": "Simsiz Wi-Fi xonalarda, ko'pchilik jamoat joylarida va kiber-kafelarda mavjud.",
+     "en": "Wireless internet is provided in guest rooms, most public areas and at the Cyber Cafe."
+    },
+    {
+     "i": "🍷",
+     "w": false,
+     "ru": "Алкоголь доступен в барах и ресторанах.",
+     "uz": "Spirtli ichimliklar bar va restoranlarda mavjud.",
+     "en": "Alcohol is available in bars and restaurants."
+    },
+    {
+     "i": "👗",
+     "w": true,
+     "ru": "Женщинам в барах, ресторанах и на ресепшене необходимо прикрывать купальник одеждой (сверху и снизу).",
+     "uz": "Ayollar bar, restoran va qabulxonada cho'milish kiyimining ustidan kiyim kiyishlari shart.",
+     "en": "Women are requested to cover up over a bathing suit in Bars, Restaurants, and Reception."
+    },
+    {
+     "i": "🚁",
+     "w": true,
+     "ru": "Использование персональных дронов и других летательных аппаратов запрещено.",
+     "uz": "Shaxsiy dronlar va boshqa uchish apparatlaridan foydalanish taqiqlangan.",
+     "en": "The use of personal drones and other flying devices is not permitted."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Один из самых примечательных пляжей в мире",
+       "uz": "Dunyoning eng diqqatga sazovor plyajlaridan biri",
+       "en": "One of the world's most remarkable beaches",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "All Inclusive Plus",
+       "uz": "All Inclusive Plus",
+       "en": "All Inclusive Plus",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны шведского стола и а-ля карт",
+       "uz": "Shved stoli va a la carte restoranlari",
+       "en": "Buffet and Ala Carte Restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Бары и кафе",
+       "uz": "Barlar va kafelar",
+       "en": "Bars and Cafes",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Komas",
+       "uz": "Komas bolalar klubi",
+       "en": "Komas Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн",
+       "uz": "Bolalar hovuzi",
+       "en": "Children's Pool",
+       "paid": false
+      },
+      {
+       "ru": "Детская игровая площадка",
+       "uz": "Bolalar o'yin maydonchasi",
+       "en": "Children's Playground",
+       "paid": false
+      },
+      {
+       "ru": "Услуги няни",
+       "uz": "Nanya xizmati",
+       "en": "Babysitting service",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны у баров Dhoni и Pavilion, инфинити-бассейн",
+       "uz": "Dhoni va Pavilion barlari hovuzlari, infiniti hovuz",
+       "en": "Dhoni Bar Pool, Pavilion Bar Pool, Infinity pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Duniye Spa",
+       "uz": "Duniye Spa markazi",
+       "en": "Duniye Spa",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг и водные виды спорта",
+       "uz": "Dayving va suv sporti turlari",
+       "en": "Scuba Diving and Water Sports",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер на скоростном катере",
+       "uz": "Tezurar katerda transfer",
+       "en": "Speedboat transfer",
+       "paid": true
+      },
+      {
+       "ru": "Прачечная и обслуживание номеров",
+       "uz": "Kir yuvish va xonalarga xizmat ko'rsatish",
+       "en": "Laundry and Room Service",
+       "paid": true
+      },
+      {
+       "ru": "Круглосуточная клиника и врач",
+       "uz": "Kruglosutochnaya klinika va shifokor",
+       "en": "24-hour clinic and doctor",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Garden Rooms",
+     "m2": 50,
+     "max": "2+2",
+     "x": {
+      "ru": "U-образный блок из 20 номеров возле бассейна Dhoni Bar",
+      "uz": "Dhoni Bar hovuzi yaqinidagi 20 ta xonali U-simon blok",
+      "en": "U-shaped block of 20 rooms near the Dhoni Bar pool"
+     }
+    },
+    {
+     "n": "Beach Villas",
+     "m2": 56,
+     "max": "2+2",
+     "x": {
+      "ru": "Индивидуальные деревянные бунгало на пляже с видом на лагуну",
+      "uz": "Laguna ko'rinishidagi plyajdagi individual yog'och bungalowlar",
+      "en": "Individual wooden bungalows on the beach with lagoon view"
+     }
+    },
+    {
+     "n": "Family Villas",
+     "m2": 86,
+     "max": "4+1",
+     "x": {
+      "ru": "Основная спальня и спальня с двумя кроватями",
+      "uz": "Asosiy yotoqxona va ikkita krovatli yotoqxona",
+      "en": "Equipped with a master bedroom and a twin bedroom"
+     }
+    },
+    {
+     "n": "Jacuzzi Beach Villas",
+     "m2": 80,
+     "max": "3",
+     "x": {
+      "ru": "Тропические бунгало с джакузи для двоих на открытом воздухе",
+      "uz": "Ochiq havoda ikki kishilik jakuzi bilan jihozlangan tropik bungalowlar",
+      "en": "Tropical bungalows with a private walled-in outdoor area featuring a Jacuzzi for two"
+     }
+    },
+    {
+     "n": "Water Front Villas",
+     "m2": 60,
+     "max": "3",
+     "x": {
+      "ru": "У кромки воды на пляже с ванной для двоих на открытом воздухе",
+      "uz": "Suv qirg'og'ida, ochiq havoda ikki kishilik vanna bilan",
+      "en": "Located on the beach at the water’s edge with a private outdoor area featuring a Bath Tub for two"
+     }
+    },
+    {
+     "n": "Jacuzzi Water Villas",
+     "m2": 86,
+     "max": "2+2",
+     "x": {
+      "ru": "Виллы над водой в лагуне с джакузи и прямым выходом в море",
+      "uz": "Lagunadagi suv ustidagi villalar, jakuzi va dengizga to'g'ridan-to'g'ri chiqish",
+      "en": "Located over-the-water in the lagoon with a Jacuzzi for two and direct access to the sea"
+     }
+    },
+    {
+     "n": "Meeru Ocean Villas",
+     "m2": 85,
+     "max": "3",
+     "x": {
+      "ru": "Только для взрослых 18+, виллы над водой с видом на закат",
+      "uz": "Faqat kattalar uchun 18+, quyosh botishi ko'rinishidagi suv ustidagi villalar",
+      "en": "Overwater villas with sunset views, exclusively adults only 18+"
+     }
+    },
+    {
+     "n": "Beach Pool Villas",
+     "m2": 86,
+     "max": "3+1",
+     "x": {
+      "ru": "Сторона заката, с частным бассейном и ванной на открытом воздухе",
+      "uz": "Quyosh botishi tomoni, shaxsiy hovuz va ochiq havoda vanna",
+      "en": "Sunset side with a private pool just steps from the beach and outdoor bathtub"
+     }
+    },
+    {
+     "n": "Two Bedroom Beach Pool Villas",
+     "m2": 195,
+     "max": "6+4",
+     "x": {
+      "ru": "Сторона заката, 2 спальни, частный бассейн, спа-ванна",
+      "uz": "Quyosh botishi tomoni, 2 ta yotoqxona, shaxsiy hovuz, spa vanna",
+      "en": "Sunset side, two bedrooms with en-suite bathrooms, private pool, outdoor spa bathtub"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.meeru.com/",
+    "https://www.meeru.com/villas/",
+    "https://www.meeru.com/wine-dining/",
+    "https://www.meeru.com/villas/two-bedroom-beach-pool-villa/",
+    "https://www.meeru.com/villas/beach-pool-villa/",
+    "https://www.meeru.com/villas/meeru-ocean-villa/",
+    "https://www.meeru.com/wp-content/uploads/2024/12/Meeru-Aerial-scaled.jpg",
+    "https://www.meeru.com/wp-content/uploads/2026/05/Meeru_WaterVillaAerial_026-scaled.jpg",
+    "https://www.meeru.com/wp-content/uploads/2026/08/3-scaled.jpg",
+    "https://www.meeru.com/wp-content/uploads/2026/08/25-scaled.jpg"
+   ]
+  },
+  "bandos-maldives": {
+   "name": "Bandos Maldives",
+   "stars": null,
+   "c": "maldives",
+   "city": {
+    "ru": "Мальдивы",
+    "uz": "Maldiv orollari",
+    "en": "Maldives"
+   },
+   "addr": "",
+   "site": "https://bandosmaldives.com/",
+   "match": [
+    "bandos maldives"
+   ],
+   "imgs": [
+    "/img/hotels/bandos-maldives-1.jpg",
+    "/img/hotels/bandos-maldives-2.jpg",
+    "/img/hotels/bandos-maldives-3.jpg",
+    "/img/hotels/bandos-maldives-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Собственный пляж",
+     "uz": "Xususiy plyaj",
+     "en": "Private beach"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж на 1-й линии с белоснежным песком",
+     "uz": "Oq qumli xususiy 1-chi liniyali plyaj",
+     "en": "Private beach on the 1st line with white sand"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта составляет 7 км",
+     "uz": "Aeroportgacha bo'lgan masofa 7 km",
+     "en": "Distance to the airport is 7 km"
+    },
+    {
+     "i": "🍽️",
+     "ru": "На территории работают 4 ресторана и 3 бара",
+     "uz": "Hududda 4 ta restoran va 3 ta bar ishlaydi",
+     "en": "There are 4 restaurants and 3 bars on site"
+    },
+    {
+     "i": "👶",
+     "ru": "Предусмотрен детский клуб для отдыха с детьми",
+     "uz": "Bolalar bilan dam olish uchun bolalar klubi mavjud",
+     "en": "Kids club is provided for families with children"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Bandos Maldives открыт в 1972 году и отлично подходит для семейного отдыха. К услугам гостей 220 номеров, собственный белоснежный пляж и развитая инфраструктура с ресторанами, барами и спа-центром. Дорога до аэропорта занимает всего 7 км. Отель предлагает множество возможностей для активного отдыха, включая дайвинг и водные виды спорта.",
+    "uz": "Bandos Maldives mehmonxonasi 1972 yilda ochilgan bo'lib, oilaviy dam olish uchun juda mos keladi. Mehmonlarga 220 ta xona, oq qumli xususiy plyaj hamda restoranlar, barlar va spa markazini o'z ichiga olgan infratuzilma taqdim etiladi. Aeroportgacha yo'l atigi 7 km ni tashkil qiladi. Mehmonxona sho'ng'in va suv sporti turlarini o'z ichiga olgan faol dam olish uchun ko'plab imkoniyatlarni taklif etadi.",
+    "en": "Bandos Maldives hotel was opened in 1972 and is great for family holidays. Guests have access to 220 rooms, a private white-sand beach, and a developed infrastructure with restaurants, bars, and a spa center. The road to the airport takes only 7 km. The hotel offers many opportunities for outdoor activities, including diving and water sports."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1972",
+     "uz": "Ochilgan yili: 1972",
+     "en": "Opened in: 1972"
+    },
+    {
+     "ru": "Всего номеров: 220",
+     "uz": "Jami xonalar: 220",
+     "en": "Total rooms: 220"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Plyaj: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "📍",
+     "w": false,
+     "ru": "Береговая линия: 1",
+     "uz": "Qirg'oq chizig'i: 1",
+     "en": "Coastline: 1"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Family-friendly hotel"
+    },
+    {
+     "i": "🤿",
+     "w": false,
+     "ru": "На территории работает барокамера для безопасности дайверов",
+     "uz": "Hududda dayverlar xavfsizligi uchun barokamera ishlaydi",
+     "en": "Hyperbaric and decompression chamber for divers' safety is available on site"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж с белоснежным песком и домашним рифом",
+       "uz": "Oq qumli va uy rifiga ega xususiy plyaj",
+       "en": "Private beach with white sand and house reef",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "4 ресторана",
+       "uz": "4 ta restoran",
+       "en": "4 restaurants",
+       "paid": true
+      },
+      {
+       "ru": "3 бара",
+       "uz": "3 ta bar",
+       "en": "3 bars",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Спа-центр Orchid Spa (массаж, скрабы, уход за лицом)",
+       "uz": "Orchid Spa markazi (massaj, tana skrabrlari, yuz parvarishi)",
+       "en": "Orchid Spa (massages, body scrubs, facials)",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг-центр и более 40 мест для погружения",
+       "uz": "Dayving markazi va 40 dan ortiq sho'ng'in joylari",
+       "en": "Dive center and over 40 dive sites",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта",
+       "uz": "Suv sporti turlari",
+       "en": "Water sports activities",
+       "paid": true
+      },
+      {
+       "ru": "Тренажерный зал, сквош, бадминтон, теннис и настольный теннис",
+       "uz": "Trenajor zali, skvosh, badminton, tennis va stol tennisi",
+       "en": "Gym, squash, badminton, tennis, and table tennis",
+       "paid": false
+      },
+      {
+       "ru": "Экскурсии",
+       "uz": "Ekskursiyalar",
+       "en": "Excursions",
+       "paid": true
+      },
+      {
+       "ru": "Церемония обновления клятв и частный ужин на пляже",
+       "uz": "Qasamyodni yangilash marosimi va plyajda shaxsiy kechki ovqat",
+       "en": "Renewal of vows ceremony and private dinner on the beach",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Конференц-зал",
+       "uz": "Konferentsiya zali",
+       "en": "Convention facility",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Sunset Water Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водные виллы",
+      "uz": "Suv ustidagi villalar",
+      "en": "Water villas"
+     }
+    },
+    {
+     "n": "Standard Beachfront Rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжные стандартные номера",
+      "uz": "Plyaj bo'yidagi standart xonalar",
+      "en": "Beachfront standard rooms"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://bandosmaldives.com/",
+    "https://bandosmaldives.com/wp-content/uploads/2025/06/BM_Home-page-2-1200-X-954.jpg",
+    "https://bandosmaldives.com/wp-content/uploads/2025/06/BM_Home-Page-5-900-x-960.jpg",
+    "https://bandosmaldives.com/wp-content/uploads/2026/09/DSC_8835.jpg",
+    "https://bandosmaldives.com/wp-content/uploads/2026/06/DSC_1692-Enhanced-NR.jpg"
+   ]
+  },
+  "kuredu-island-resort-spa": {
+   "name": "Kuredu Island Resort & Spa",
+   "stars": null,
+   "c": "maldives",
+   "city": {
+    "ru": "Лавиани Атолл, Мальдивы",
+    "uz": "Lhaviyani atalli, Maldiv",
+    "en": "Lhaviyani Atoll, Maldives"
+   },
+   "addr": "Lhaviyani Atoll",
+   "site": "https://www.kuredu.com/",
+   "match": [
+    "kuredu island resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/kuredu-island-resort-spa-1.jpg",
+    "/img/hotels/kuredu-island-resort-spa-2.jpg",
+    "/img/hotels/kuredu-island-resort-spa-3.jpg",
+    "/img/hotels/kuredu-island-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Протяженный белоснежный пляж с мягким песком и домашним рифом в 20 метрах.",
+     "uz": "Mayin qumli uzun oq plyaj va 20 metr masofada uy riflari.",
+     "en": "Long white sand beach with a house reef just 20 meters away."
+    },
+    {
+     "i": "✈️",
+     "ru": "Трансфер на гидросамолете Trans Maldivian Airways из аэропорта Мале.",
+     "uz": "Male aeroportidan Trans Maldivian Airways gidrosamolyotida transfer.",
+     "en": "Seaplane transfer via Trans Maldivian Airways from Malé airport."
+    },
+    {
+     "i": "🍽️",
+     "ru": "14 ресторанов и баров, включая шведский стол и тематические заведения.",
+     "uz": "14 ta restoran va bar, shu jumladan shved stoli va tematik muassasalar.",
+     "en": "14 restaurants and bars including buffet and themed venues."
+    },
+    {
+     "i": "🏡",
+     "ru": "Всего 389 номеров различных категорий для пар и семей.",
+     "uz": "Juftliklar va oilalar uchun turli toifadagi jami 389 ta xona.",
+     "en": "A total of 389 rooms of various categories for couples and families."
+    }
+   ],
+   "desc": {
+    "ru": "Kuredu Island Resort & Spa — отличный выбор для семей и пар, желающих отдохнуть на Мальдивах. Курорт предлагает огромный выбор ресторанов, разнообразные типы вилл и бунгало, а также прекрасные возможности для дайвинга и отдыха. Обратите внимание, что некоторые виллы имеют возрастные ограничения для гостей.",
+    "uz": "Kuredu Island Resort & Spa — Maldivda dam olishni istagan oilalar va juftliklar uchun ajoyib tanlov. Kurort keng turdagi restoranlar, turli xil villa va bungalowlar, shuningdek dayving va hordiq uchun ajoyib imkoniyatlarni taklif etadi. Ba'zi villalarda yosh chegaralari mavjudligiga e'tibor qarating.",
+    "en": "Kuredu Island Resort & Spa is an excellent choice for families and couples looking for a Maldivian getaway. The resort offers a wide selection of dining options, various villa types, and great opportunities for diving and leisure. Please note that certain villas have age restrictions for guests."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 389",
+     "uz": "Xonalar soni: 389",
+     "en": "Number of rooms: 389"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏝️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия, расстояние до моря 20 метров.",
+     "uz": "Xususiy plyaj, birinchi qirg'oq chizig'i, dengizgacha masofa 20 metr.",
+     "en": "Private beach, 1st line, 20 meters to the sea."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Oila bilan dam olish uchun mos mehmonxona.",
+     "en": "Family-friendly hotel."
+    },
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Виллы Sangu принимают гостей только в возрасте от 15 лет и старше.",
+     "uz": "Sangu villalariga faqat 15 yosh va undan katta mehmonlar qabul qilinadi.",
+     "en": "Sangu Villas welcome guests aged 15 and above."
+    },
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Виллы O Resort принимают гостей только в возрасте от 12 лет и старше.",
+     "uz": "O Resort villalariga faqat 12 yosh va undan katta mehmonlar qabul qilinadi.",
+     "en": "O Resort Villas welcome guests aged 12 years and above."
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Трансфер из аэропорта Мале осуществляется на гидросамолете компании Trans Maldivian Airways.",
+     "uz": "Male aeroportidan transfer Trans Maldivian Airways gidrosamolyotida amalga oshiriladi.",
+     "en": "Airport transfer via Trans Maldivian Airways seaplane."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "3.5 км белых песчаных пляжей",
+       "uz": "3.5 km oq qumli plyajlar",
+       "en": "3.5 km of pristine white beaches"
+      },
+      {
+       "ru": "Домашний риф с черепахами в 20 метрах от берега",
+       "uz": "Qirg'oqdan 20 metr masofada toshbaqali uy rifi",
+       "en": "House reef turtles just 20 meters from the beach"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "14 ресторанов и баров",
+       "uz": "14 ta restoran va bar",
+       "en": "14 Restaurants & Bars"
+      },
+      {
+       "ru": "Ресторан The Beach с классическими блюдами",
+       "uz": "Klassik taomlar taqdim etuvchi The Beach restorani",
+       "en": "The Beach Restaurant with classic dishes"
+      },
+      {
+       "ru": "Японский ресторан (a la carte и теппаньяки)",
+       "uz": "Japan restorani (a la carte va teppanyaki)",
+       "en": "Japanese restaurant (a la carte and teppanyaki)"
+      },
+      {
+       "ru": "Franco's (средиземноморская кухня)",
+       "uz": "Franco's (o'rta yer dengizi taomlari)",
+       "en": "Franco's (Mediterranean dishes)"
+      },
+      {
+       "ru": "4 ресторана со шведским столом",
+       "uz": "4 ta shved stoli restorani",
+       "en": "4 buffet restaurants"
+      },
+      {
+       "ru": "Подводный ресторан 5.8 Undersea",
+       "uz": "5.8 Undersea ostki suvi restorani",
+       "en": "5.8 Undersea Restaurant"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Поле для гольфа (6 лунок)",
+       "uz": "Golf maydoni (6 ta teshikli)",
+       "en": "Golf course (6 holes)"
+      },
+      {
+       "ru": "Два спа-центра Duniye Spa",
+       "uz": "Ikki ta Duniye Spa markazi",
+       "en": "Two Duniye Spas",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг-центр Prodivers (60+ точек погружения)",
+       "uz": "Prodivers dayving markazi (60 dan ortiq sho'ng'ish nuqtalari)",
+       "en": "Prodivers dive centre (60+ dive sites)",
+       "paid": true
+      },
+      {
+       "ru": "Теннисные и падл-корты",
+       "uz": "Tennis va paddl kortlari",
+       "en": "Tennis and paddle courts",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта (виндсерфинг, гидроциклы)",
+       "uz": "Suv sporti turlari (vindserfing, gidrotsikl)",
+       "en": "Water sports (windsurfing, jet skiing)",
+       "paid": true
+      },
+      {
+       "ru": "Вечеринка White Party",
+       "uz": "White Party kechasi",
+       "en": "White Party"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Трансфер на гидросамолете Trans Maldivian Airways",
+       "uz": "Trans Maldivian Airways gidrosamolyotida transfer",
+       "en": "Chartered seaplane transfers via Trans Maldivian Airways",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Garden and Beach Bungalows",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Бунгало у пляжа и в саду",
+      "uz": "Bog' va plyaj yonidagi bungalowlar",
+      "en": "Garden and beach bungalows"
+     }
+    },
+    {
+     "n": "Beach Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла",
+      "uz": "Plyaj villasi",
+      "en": "Beach villa"
+     }
+    },
+    {
+     "n": "Private Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла с частным бассейном",
+      "uz": "Shaxsiy basseynli villa",
+      "en": "Private pool villa"
+     }
+    },
+    {
+     "n": "Two-Bedroom Beach Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла с двумя спальнями",
+      "uz": "Ikki yotoqxonali plyaj villasi",
+      "en": "Two-bedroom beach villa"
+     }
+    },
+    {
+     "n": "Private Pool Villa Family Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный люкс с частным бассейном",
+      "uz": "Shaxsiy basseynli oilaviy suite",
+      "en": "Private pool villa family suite"
+     }
+    },
+    {
+     "n": "Sangu Water Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водная вилла Sangu",
+      "uz": "Sangu suv villasi",
+      "en": "Sangu water villa"
+     }
+    },
+    {
+     "n": "Sangu Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Виллы Sangu (только для гостей от 15 лет)",
+      "uz": "Sangu villalari (faqat 15 yoshdan oshgan mehmonlar uchun)",
+      "en": "Sangu villas (guests aged 15 and above)"
+     }
+    },
+    {
+     "n": "O Resort Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Виллы курорта O (только для гостей от 12 лет)",
+      "uz": "O Resort villalari (faqat 12 yoshdan oshgan mehmonlar uchun)",
+      "en": "O Resort villas (guests aged 12 and above)"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.kuredu.com/",
+    "https://www.kuredu.com/wp-content/uploads/2025/05/KUR_Aerial-2_new_1600x900.jpg",
+    "https://www.kuredu.com/wp-content/uploads/2025/03/Kuredu_main-pool-sunrise_1600x900.jpg",
+    "https://www.kuredu.com/wp-content/uploads/2025/03/Kuredu-o-pool-aerial_1600x900.jpg",
+    "https://www.kuredu.com/wp-content/uploads/2025/09/KUR_FloatingBreakfast_1600x900.jpg"
+   ]
+  },
+  "velassaru-maldives": {
+   "name": "Velassaru Maldives",
+   "stars": null,
+   "c": "maldives",
+   "city": {
+    "ru": "Мальдивы",
+    "uz": "Maldiv orollari",
+    "en": "Maldives"
+   },
+   "addr": "",
+   "site": "https://www.nivavelassaru.com/",
+   "match": [
+    "velassaru maldives"
+   ],
+   "imgs": [
+    "/img/hotels/velassaru-maldives-1.jpg",
+    "/img/hotels/velassaru-maldives-2.jpg",
+    "/img/hotels/velassaru-maldives-3.jpg",
+    "/img/hotels/velassaru-maldives-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж с белым песком и бирюзовой лагуной",
+     "uz": "Oq qumli plyaj va moviy laguna",
+     "en": "Beach with white sand and turquoise lagoon"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание от завтраков до Premium All Inclusive",
+     "uz": "Nonushtadan tortib Premium All Inclusive gacha ovqatlanish",
+     "en": "Dining from breakfast to Premium All Inclusive"
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейн-инфинити и спа-бассейн с видом на океан",
+     "uz": "Cheksiz hovuz va okean manzarali spa hovuzi",
+     "en": "Infinity pool and spa pool with ocean views"
+    }
+   ],
+   "desc": {
+    "ru": "Velassaru Maldives — отличный выбор для семейного отдыха и романтических поездок пар. Гостей ждет собственный пляж с мелким белым песком, бассейны и разнообразные рестораны. Доступны различные типы питания, включая Premium All Inclusive.",
+    "uz": "Velassaru Maldives oilaviy hordiq va juftliklar uchun ajoyib tanlovdir. Mehmonlarni mayin oq qumli xususiy plyaj, hovuzlar va turli restoranlar kutmoqda. Premium All Inclusive’gacha bo‘lgan ovqatlanish turlari mavjud.",
+    "en": "Velassaru Maldives is an excellent choice for family getaways and romantic trips for couples. Guests will enjoy a private white sand beach, pools, and various restaurants. Various meal plans are available, including Premium All Inclusive."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель: подходит для отдыха с детьми",
+     "uz": "Oila uchun mehmonxona: bolalar bilan dam olishga mos",
+     "en": "Family hotel: suitable for holidays with children"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Высокоскоростной Wi-Fi на территории",
+     "uz": "Hududda yuqori tezlikdagi Wi-Fi mavjud",
+     "en": "High-speed wifi available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Белый песок и бирюзовая лагуна",
+       "uz": "Oq qum va moviy laguna",
+       "en": "White sand and turquoise lagoon",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Premium All Inclusive",
+       "uz": "Premium All Inclusive",
+       "en": "Premium All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Full Board",
+       "uz": "Full Board",
+       "en": "Full Board",
+       "paid": false
+      },
+      {
+       "ru": "Half Board",
+       "uz": "Half Board",
+       "en": "Half Board",
+       "paid": false
+      },
+      {
+       "ru": "Bed & Breakfast",
+       "uz": "Bed & Breakfast",
+       "en": "Bed & Breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Японский ресторан Sora",
+       "uz": "Yapon restorani Sora",
+       "en": "Japanese restaurant Sora",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан International (гриль из морепродуктов и мяса, Sand)",
+       "uz": "International restorani (dengiz mahsulotlari va go'sht grili, Sand)",
+       "en": "International restaurant (seafood and meat grill, Sand)",
+       "paid": false
+      },
+      {
+       "ru": "Интернациональный шведский стол, Vela",
+       "uz": "Xalqaro shved stoli, Vela",
+       "en": "International buffet, Vela",
+       "paid": false
+      },
+      {
+       "ru": "Легкие закуски, Turquoise",
+       "uz": "Yengil gazaklar, Turquoise",
+       "en": "Light bites, Turquoise",
+       "paid": false
+      },
+      {
+       "ru": "Тапас и легкие закуски, Fen Bar",
+       "uz": "Tapas va yengil gazaklar, Fen Bar",
+       "en": "Tapas and light bites, Fen Bar",
+       "paid": false
+      },
+      {
+       "ru": "Средиземноморский ресторан Etesian",
+       "uz": "O'rta yer dengizi restorani Etesian",
+       "en": "Mediterranean restaurant Etesian",
+       "paid": false
+      },
+      {
+       "ru": "Chill Bar",
+       "uz": "Chill Bar",
+       "en": "Chill Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Гидро-инфинити бассейн с видом на лагуну",
+       "uz": "Lagunaga qaragan gidro-infiniti hovuz",
+       "en": "Hydro infinity pool stretching over the lagoon",
+       "paid": false
+      },
+      {
+       "ru": "Спокойный спа-бассейн с видом на океан",
+       "uz": "Okean manzarali sokin spa hovuzi",
+       "en": "Serene spa pool with ocean views",
+       "paid": false
+      },
+      {
+       "ru": "Круиз на закате",
+       "uz": "Quyosh botishida kema sayohati",
+       "en": "Sunset Cruise",
+       "paid": true
+      },
+      {
+       "ru": "Церемония обновления клятв",
+       "uz": "Vadlarni yangilash marosimi",
+       "en": "Renewal of Vows",
+       "paid": true
+      },
+      {
+       "ru": "Пилатес Реформер и Барре",
+       "uz": "Reformer Pilates va Barre",
+       "en": "Reformer Pilates and Barre",
+       "paid": true
+      },
+      {
+       "ru": "Путешествие к морской фауне",
+       "uz": "Dengiz olami bo'ylab sayohat",
+       "en": "Marine Life Voyage",
+       "paid": true
+      },
+      {
+       "ru": "Обучение дайвингу Discover Scuba Diving",
+       "uz": "Dayvingni o'rganish Discover Scuba Diving",
+       "en": "Discover Scuba Diving",
+       "paid": true
+      },
+      {
+       "ru": "Йога и движения",
+       "uz": " Yoga va harakat darslari",
+       "en": "Yoga and movement",
+       "paid": true
+      },
+      {
+       "ru": "СПА-центр LIME Spa (массажи, скрабы, обертывания, уход за лицом)",
+       "uz": "LIME Spa markazi (massaj, skrab, o‘rama va yuz parvarishi)",
+       "en": "LIME Spa (massages, scrubs, wraps, and anti-aging facials)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высокоскоростной Wi-Fi",
+       "uz": "Yuqori tezlikdagi Wi-Fi",
+       "en": "High-speed wifi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточный сервис для гостей и многоязычный персонал",
+       "uz": "Kecha-kunduz mehmonlarga xizmat ko'rsatish va ko'p tilli xodimlar",
+       "en": "Round-the-clock guest services and multilingual staff",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Villa",
+     "m2": 75,
+     "max": "3 adults or 2 adults + 2 children under 18 + 1 infant",
+     "x": {
+      "ru": "Оазис в секретном саду, тропическая ванная комната под открытым небом",
+      "uz": "Maxfiy bog' vohasi, ochiq osmon ostidagi tropik hammom",
+      "en": "Secret garden oasis, open airy tropical bathroom with outdoor shower"
+     }
+    },
+    {
+     "n": "Beach Villa with Pool",
+     "m2": 116,
+     "max": "3 adults or 2 adults + 1 child under 18 or 1 infant",
+     "x": {
+      "ru": "Частный бассейн и прямой выход на пляж",
+      "uz": "Xususiy hovuz va plyajga to'g'ridan-to'g'ri chiqish",
+      "en": "Private plunge pool with direct beach access"
+     }
+    },
+    {
+     "n": "Water Bungalow with Pool",
+     "m2": 80,
+     "max": "3 adults or 2 adults + 1 child under 18 or 1 infant",
+     "x": {
+      "ru": "Частная терраса с бассейном и прямым доступом к океану",
+      "uz": "Hovuzli va okeanga to'g'ridan-to'g'ri chiqish imkoniyatiga ega shaxsiy terras",
+      "en": "Private sundeck with pool, direct ocean access"
+     }
+    },
+    {
+     "n": "Beach Villa with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла с бассейном",
+      "uz": "Hovuzli plyaj villasi",
+      "en": "Beach Villa with Pool"
+     }
+    },
+    {
+     "n": "Water Bungalow with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водный бунгало с бассейном",
+      "uz": "Hovuzli suv ustidagi bunagalo",
+      "en": "Water Bungalow with Pool"
+     }
+    },
+    {
+     "n": "Water Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла над водой",
+      "uz": "Suv ustidagi villa",
+      "en": "Overwater villa"
+     }
+    },
+    {
+     "n": "Two Bedroom Deluxe Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Идеально для семейных торжеств и групп",
+      "uz": "Oila davrasida dam olish va guruhlar uchun mos",
+      "en": "Perfect for group celebrations"
+     }
+    },
+    {
+     "n": "Deluxe Villa with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Максимальная уединенность",
+      "uz": "Mukammal maxfiylik",
+      "en": "Ultimate privacy"
+     }
+    },
+    {
+     "n": "Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Уединенный сад и бассейн",
+      "uz": "Alohida bog' va hovuz",
+      "en": "Exclusive garden and pool retreat"
+     }
+    },
+    {
+     "n": "Water Villa with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Солнечный бассейн и виды на океан",
+      "uz": "Quyoshli hovuz va okean manzarasi",
+      "en": "Sunlit pool with ocean whispers"
+     }
+    },
+    {
+     "n": "Water Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Эксклюзивный номер повышенной комфортности над водой",
+      "uz": "Suv ustidagi eksklyuziv suite xona",
+      "en": "Elevated, exclusive over-water retreat"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.nivavelassaru.com/",
+    "https://www.nivavelassaru.com/rooms-villas/",
+    "https://www.nivavelassaru.com/dining/",
+    "https://www.nivavelassaru.com/spa-wellness/",
+    "https://www.nivavelassaru.com/gallery/",
+    "https://www.nivavelassaru.com/rooms-villas/deluxe-villa/",
+    "https://cdn-ildpmhc.nitrocdn.com/BsnHZNHvaLYuTsueSRUQXaPwnSiHWLDh/assets/images/optimized/rev-4a068d4/www.nivavelassaru.com/wp-content/uploads/2026/01/gallery-15-deluxe-villa.webp",
+    "https://cdn-ildpmhc.nitrocdn.com/BsnHZNHvaLYuTsueSRUQXaPwnSiHWLDh/assets/images/optimized/rev-4a068d4/www.nivavelassaru.com/wp-content/uploads/2026/01/Nov-Vela-BVP-In-out_006-Social.webp",
+    "https://cdn-ildpmhc.nitrocdn.com/BsnHZNHvaLYuTsueSRUQXaPwnSiHWLDh/assets/images/optimized/rev-4a068d4/www.nivavelassaru.com/wp-content/uploads/2026/01/Water-Bungalow_Interior-to-View.webp",
+    "https://cdn-ildpmhc.nitrocdn.com/BsnHZNHvaLYuTsueSRUQXaPwnSiHWLDh/assets/images/optimized/rev-4a068d4/www.nivavelassaru.com/wp-content/uploads/2025/09/batch_ChillBar_Service_Sunset.webp"
+   ]
+  },
+  "kuramathi-maldives": {
+   "name": "Kuramathi Maldives",
+   "stars": null,
+   "c": "maldives",
+   "city": {
+    "ru": "Мальдивы",
+    "uz": "Maldiv orollari",
+    "en": "Maldives"
+   },
+   "addr": "Maldives",
+   "site": "https://www.nivakuramathi.com/",
+   "match": [
+    "kuramathi maldives"
+   ],
+   "imgs": [
+    "/img/hotels/kuramathi-maldives-1.jpg",
+    "/img/hotels/kuramathi-maldives-2.jpg",
+    "/img/hotels/kuramathi-maldives-3.jpg",
+    "/img/hotels/kuramathi-maldives-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: белоснежный песок и песчаная коса",
+     "uz": "Plyaj: oq qumli va qum tillari",
+     "en": "Beach: white sand and sandbanks"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: от завтраков до Premium All Inclusive",
+     "uz": "Ovqatlanish: nonushtadan Premium All Inclusive'gacha",
+     "en": "Food: from breakfast to Premium All Inclusive"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб",
+     "uz": "Bolalar uchun: bolalar klubi",
+     "en": "For kids: kids’ club"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны и джакузи на территории",
+     "uz": "Hududda basseynlar va jakuzi",
+     "en": "Pools and jacuzzi on-site"
+    }
+   ],
+   "desc": {
+    "ru": "Курорт подходит для семейного отдыха и пар. Гостей ждет белоснежный пляж, разнообразие ресторанов и спа-услуги. Наслаждайтесь спокойной атмосферой тропического острова и комфортом.",
+    "uz": "Kurort oilaviy hordiq va juftliklar uchun mos keladi. Mehmonlarni oq qumli plyaj, turli restorantlar va spa xizmatlari kutmoqda. Tropik orolning sokin muhiti va qulayligidan bahramand bo'ling.",
+    "en": "The resort is suitable for family holidays and couples. Guests can enjoy a white sandy beach, a variety of restaurants, and spa services. Enjoy the peaceful atmosphere of a tropical island and comfort."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Family friendly hotel"
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я береговая линия",
+     "uz": "Plyaj: xususiy, 1-qirg'oq chizig'i",
+     "en": "Beach: private, 1st coastline"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Wi-Fi доступен на вилле",
+     "uz": "Wi-Fi villada mavjud",
+     "en": "Wi-Fi available in villa"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Белоснежный пушистый пляж",
+       "uz": "Oq yumshoq qumli plyaj",
+       "en": "White, powder-soft beach",
+       "paid": false
+      },
+      {
+       "ru": "Песчаная коса",
+       "uz": "Qum tili",
+       "en": "Shimmering sandbank",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Premium All Inclusive",
+       "uz": "Premium All Inclusive",
+       "en": "Premium All Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Full Board",
+       "uz": "Full Board",
+       "en": "Full Board",
+       "paid": false
+      },
+      {
+       "ru": "Half Board",
+       "uz": "Half Board",
+       "en": "Half Board",
+       "paid": false
+      },
+      {
+       "ru": "Bed & Breakfast",
+       "uz": "Bed & Breakfast",
+       "en": "Bed & Breakfast",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Vibrant kids’ club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн",
+       "uz": "Basseyn",
+       "en": "Cool dip pool",
+       "paid": false
+      },
+      {
+       "ru": "Джакузи",
+       "uz": "Jakuzi",
+       "en": "Jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "СПА-центр",
+       "uz": "SPA markazi",
+       "en": "LIME Wellbeing spa",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajor zali",
+       "en": "GYM",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высокоскоростной Wi-Fi в вилле",
+       "uz": "Villada yuqori tezlikdagi Wi-Fi",
+       "en": "High-speed WiFi in villa",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Beach Villa",
+     "m2": 70,
+     "max": "3 adults or 2 adults + 1 child",
+     "x": {
+      "ru": "У лагуны, в зелени, полуоткрытая ванная, терраса",
+      "uz": "Laguna yaqinida, yashillikda, yarim ochiq hammom, terrasa",
+      "en": "Lagoon facing, in lush greenery, semi-open bathroom, deck"
+     }
+    },
+    {
+     "n": "Beach Bungalow",
+     "m2": 90,
+     "max": "3 adults or 2 adults + 1 child",
+     "x": {
+      "ru": "В саду, сад с тропическим душем и гидромассажной ванной",
+      "uz": "Bog'da, tropik dush va gidromassajli vannali bog'",
+      "en": "In lush gardens, private garden with tropical shower and hot tub"
+     }
+    },
+    {
+     "n": "Superior Beach Villa",
+     "m2": 90,
+     "max": "3 adults or 2 adults + 1 child",
+     "x": {
+      "ru": "Круглая архитектура, открытая ванная с гидромассажной ванной, эспрессо-машина",
+      "uz": "Dumaloq arxitektura, gidromassajli ochiq hammom, espresso mashinasi",
+      "en": "Circular architecture, open-air bathroom with hot tub, espresso machine"
+     }
+    },
+    {
+     "n": "Deluxe Beach Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Убежище на пляже для пар",
+      "uz": "Juftliklar uchun plyajdagi maskan",
+      "en": "Beachfront sanctuary for couples"
+     }
+    },
+    {
+     "n": "Two Bedroom Beach House",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Островное убежище для совместных моментов",
+      "uz": "Birgalikdagi damlar uchun orol maskani",
+      "en": "Island sanctuary for shared moments"
+     }
+    },
+    {
+     "n": "Deluxe Water Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Уединенная водная вилла",
+      "uz": "Shinam suv ustidagi maskan",
+      "en": "Intimate overwater sanctuary"
+     }
+    },
+    {
+     "n": "Honeymoon Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Садовая вилла с частным бассейном",
+      "uz": "Shaxsiy basseynli bog' villasi",
+      "en": "Garden sanctuary with private pool"
+     }
+    },
+    {
+     "n": "Water Bungalow with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Над океаном, с частным бассейном",
+      "uz": "Okean uzra, shaxsiy basseynli",
+      "en": "Suspended above ocean, private pool"
+     }
+    },
+    {
+     "n": "Water Villa with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водная вилла с частным бассейном",
+      "uz": "Shaxsiy basseynli suv villasi",
+      "en": "Water villa with private pool"
+     }
+    },
+    {
+     "n": "Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла с бассейном",
+      "uz": "Basseynli plyaj villasi",
+      "en": "Beachfront pool villa"
+     }
+    },
+    {
+     "n": "Thundi Water Villa with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водная вилла с частным бассейном",
+      "uz": "Shaxsiy basseynli suv villasi",
+      "en": "Water villa with private pool"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Высокоскоростной Wi-Fi",
+    "uz": "Yuqori tezlikdagi Wi-Fi",
+    "en": "High-speed WiFi"
+   },
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.nivakuramathi.com/",
+    "https://www.nivakuramathi.com/rooms-villas/",
+    "https://www.nivakuramathi.com/dining/",
+    "https://www.nivakuramathi.com/spa-wellness/",
+    "https://www.nivakuramathi.com/gallery/",
+    "https://www.nivakuramathi.com/rooms-villas/beach-villa/",
+    "https://www.nivakuramathi.com/wp-content/uploads/2026/04/KMT_Pool_SandBar_TopDown_DroneWide.webp",
+    "https://www.nivakuramathi.com/wp-content/uploads/2026/03/batch_KMT_SandBank_Daytime_Drone.webp",
+    "https://www.nivakuramathi.com/wp-content/uploads/2026/03/batch_KMT_ThundiOWV_Drone.webp",
+    "https://www.nivakuramathi.com/wp-content/uploads/2026/03/batch_KMT_Dining_LagunaBar_Drone3.webp"
+   ]
+  },
+  "centara-ras-fushi-resort-spa-maldives": {
+   "name": "Centara Ras Fushi Resort & Spa Maldives",
+   "stars": null,
+   "c": "maldives",
+   "city": {
+    "ru": "Северный Мале Атолл, Мальдивы",
+    "uz": "Shimoliy Male Atolli, Maldiv",
+    "en": "North Male’ Atoll, Maldives"
+   },
+   "addr": "North Male’ Atoll, Maldives",
+   "site": "https://www.centarahotelsresorts.com/centara/crf",
+   "match": [
+    "centara ras fushi resort & spa maldives"
+   ],
+   "imgs": [
+    "/img/hotels/centara-ras-fushi-resort-spa-maldives-1.jpg",
+    "/img/hotels/centara-ras-fushi-resort-spa-maldives-2.jpg",
+    "/img/hotels/centara-ras-fushi-resort-spa-maldives-3.jpg",
+    "/img/hotels/centara-ras-fushi-resort-spa-maldives-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж с чистым белым песком и лазурной лагуной на первой линии.",
+     "uz": "Oq qumli xususiy plyaj va moviy laguna.",
+     "en": "Pure white sand beach and azure lagoon on the first line."
+    },
+    {
+     "i": "✈️",
+     "ru": "Трансфер на скоростном катере из международного аэропорта Мале занимает 15–20 минут.",
+     "uz": "Male xalqaro aeroportidan tezurar kemasida 15-20 daqiqalik transfer.",
+     "en": "15 to 20 minutes speedboat transfer from Malé International Airport."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны рестораны и бары с азиатской, европейской, ближневосточной, южноамериканской и тайской кухней, а также халяль-питание.",
+     "uz": "Osiyo, Yevropa, Yaqin Sharq va Janubiy Amerika taomlari hamda halol ovqatlanish mavjud.",
+     "en": "Various restaurants and bars offering Asian, European, Middle Eastern, South American cuisines and Halal-Friendly Meals."
+    },
+    {
+     "i": "🚫",
+     "ru": "Отель только для взрослых: принимаются гости старше 18 лет.",
+     "uz": "Faqat kattalar uchun kurort: 18 yoshdan kichiklar qabul qilinmaydi.",
+     "en": "Adult-only resort: only guests above the age of 18 years are permitted."
+    }
+   ],
+   "desc": {
+    "ru": "Centara RasFushi Resort & Spa Maldives — это курорт только для взрослых гостей (18+), идеальный для пар. Отель расположен на первой линии и предлагает белоснежные пляжи, лазурную лагуну и размещение в уютных пляжных и водных виллах. Гостей ждут разнообразные рестораны с международной кухней, включая халяльные блюда, а также спа-центр и водные развлечения. Обратите внимание, что размещение с детьми невозможно.",
+    "uz": "Centara RasFushi Resort & Spa Maldives — juftliklar uchun mo'ljallangan faqat kattalar (18+) kurorti. Mehmonxonaoq qumli plyajlar, moviy laguna va qulay villalarni taklif etadi. Bu yerda xalqaro va halol taomlar, shuningdek SPA markazi mavjud. Eslatib o'tamiz, bolalar bilan dam olish taqiqlanadi.",
+    "en": "Centara RasFushi Resort & Spa Maldives is an adult-only resort (18+) ideal for couples. The property features pure white sand beaches, an azure lagoon, and a variety of beach and overwater villas. Guests can enjoy multiple restaurants with international and halal-friendly meals, a spa, and snorkeling. Please note that children are not permitted."
+   },
+   "facts": [
+    {
+     "ru": "Всего номеров: 140",
+     "uz": "Jami xonalar soni: 140",
+     "en": "Total rooms: 140"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Отель только для взрослых: принимаются только гости старше 18 лет.",
+     "uz": "Faqat kattalar uchun kurort: faqat 18 yoshdan oshgan mehmonlar qabul qilinadi.",
+     "en": "Adult-only resort, only guests above the age of 18 years are permitted."
+    },
+    {
+     "i": "🚤",
+     "w": true,
+     "ru": "Обязательный платный трансфер на скоростном катере.",
+     "uz": "Majburiy pullik tezurar kema traferdi mavjud.",
+     "en": "Mandatory shared speedboat transfer is required."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Все тарифы облагаются государственным налогом (GST) и экологическим налогом в размере 12 USD с человека за ночь.",
+     "uz": "Barcha narxlarga davlat solig'i (GST) va har bir kishi uchun kuniga 12 USD ekologik soliq qo'shiladi.",
+     "en": "All room rates are subject to GST and a USD 12 per person Green Tax charge."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж на первой береговой линии с прямым доступом к чистому белому песку и лагуне.",
+     "uz": "Oq qumli va lagunali birinchi qirg'oq chizig'idagi xususiy plyaj.",
+     "en": "Private beach on the 1st line with direct access to pure white sand and lagoon."
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "В ресторанах доступны халяльные блюда (Halal-Friendly Meals).",
+     "uz": "Restoranlarda halol taomlar mavjud.",
+     "en": "Halal-Friendly Meals available at restaurants."
+    },
+    {
+     "i": "🌐",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в номерах.",
+     "uz": "Xonalarda bepul Wi-Fi mavjud.",
+     "en": "Free WiFi available in rooms."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд с 15:00, выезд до 12:00. Возможен ранний заезд или поздний выезд (может взиматься дополнительная плата).",
+     "uz": "Ro'yxatdan o'tish 15:00 dan, chiqish 12:00 gacha. Erta kelish yoki kech chiqib ketish qo'shimcha haq evaziga bo'lishi mumkin.",
+     "en": "Check-in is from 03:00 PM, check-out is until 12:00 PM. Early check-in or late check-out is available (additional fee may apply)."
+    },
+    {
+     "i": "🧳",
+     "w": false,
+     "ru": "Предоставляется услуга хранения багажа.",
+     "uz": "Bagajni saqlash xizmati mavjud.",
+     "en": "Luggage storage is available."
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "На сайте курорта поддерживается русский язык.",
+     "uz": "Kurort veb-saytida rus tili qo'llab-quvvatlanadi.",
+     "en": "Russian language is supported on the site."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж с мягким белым песком и лагуной",
+       "uz": "Oq qumli xususiy plyaj va laguna",
+       "en": "Private powdery and pure white sand beach with azure lagoon",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны и бары: азиатская, европейская, ближневосточная, южноамериканская и тайская кухни, халяль-питание",
+       "uz": "Restoran va barlar: Osiyo, Yevropa, Yaqin Sharq va Janubiy Amerika taomlari, halol ovqatlar",
+       "en": "Restaurants and bars: Asian, European, Middle Eastern, South American and Thai cuisines, Halal-Friendly Meals",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытые бассейны",
+       "uz": "Ochiq basseynlar",
+       "en": "Swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр (SPA Cenvaree): аюрведа, тайский массаж, сауна, парная",
+       "uz": "SPA markazi: ayurveda, tay massaji, sauna, bug' xonasi",
+       "en": "SPA Cenvaree: Ayurvedic and Thai healing treatments, Thai Massage, Sauna, Steam room",
+       "paid": true
+      },
+      {
+       "ru": "Снорклинг",
+       "uz": "Snorkeling",
+       "en": "Snorkeling",
+       "paid": false
+      },
+      {
+       "ru": "Тематические и приватные ужины",
+       "uz": "Tematik va maxsus kekiik ovqatlari",
+       "en": "Thematic and candlelight dinners",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi в номерах",
+       "uz": "Xonalarda Wi-Fi",
+       "en": "Wi-Fi in rooms",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер на скоростном катере",
+       "uz": "Tezurar kemada transfer",
+       "en": "Speedboat transfer",
+       "paid": true
+      },
+      {
+       "ru": "Ранний заезд или поздний выезд",
+       "uz": "Erta kelish yoki kech chiqib ketish",
+       "en": "Early Check-in or Late Check-out",
+       "paid": true
+      },
+      {
+       "ru": "Хранение багажа",
+       "uz": "Bagaj saqlash",
+       "en": "Luggage storage",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Lagoon View Beach Villa",
+     "m2": 45,
+     "max": "2",
+     "x": {
+      "ru": "На пляже, вид на лагуну, двуспальная или две односпальные кровати, душ",
+      "uz": "Plyajda, laguna manzarasi, katta yoki ikkita yotoq, dush",
+      "en": "On powdery sands, lagoon view, king or twin beds, shower"
+     }
+    },
+    {
+     "n": "Lagoon View Beach Villa with Swirl Pool",
+     "m2": 51,
+     "max": "2",
+     "x": {
+      "ru": "На пляже, выход к белому песку, джакузи (swirl pool)",
+      "uz": "Plyajda, oq qumga chiqish, djakuzi",
+      "en": "Beachside, direct access to pure white sand, swirl pool"
+     }
+    },
+    {
+     "n": "Deluxe Overwater Villa",
+     "m2": 42,
+     "max": "2",
+     "x": {
+      "ru": "Вилла над водой, вид на море, ступени в лагуну",
+      "uz": "Suv ustidagi villa, dengiz manzarasi, lagunaga tushish zinapoyasi",
+      "en": "Set above the lagoon, sea view, steps leading to the lagoon"
+     }
+    },
+    {
+     "n": "Deluxe Sunset Overwater Villa",
+     "m2": 42,
+     "max": "2",
+     "x": {
+      "ru": "Вилла над водой, вид на закат",
+      "uz": "Suv ustidagi villa, quyosh botishi manzarasi",
+      "en": "Positioned to savour sunsets, set above the tranquil lagoon"
+     }
+    },
+    {
+     "n": "Deluxe Spa Overwater Villa (Overwater Villa with Swirl Pool)",
+     "m2": 42,
+     "max": "2",
+     "x": {
+      "ru": "Вилла над водой, джакузи, прямой выход в лагуну",
+      "uz": "Suv ustidagi villa, djakuzi, lagunaga to'g'ridan-to'g'ri chiqish",
+      "en": "Overwater villa with direct access to lagoon and swirl pool"
+     }
+    },
+    {
+     "n": "Deluxe Sunset Overwater Villa with Swirl Pool",
+     "m2": 42,
+     "max": "2",
+     "x": {
+      "ru": "Вилла над водой, вид на закат, терраса, джакузи",
+      "uz": "Suv ustidagi villa, quyosh botishi manzarasi, terassa, djakuzi",
+      "en": "Sunset view, deck, swirl pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.centarahotelsresorts.com/centara/crf",
+    "https://www.centarahotelsresorts.com/centara/crf/faqs",
+    "https://www.centarahotelsresorts.com/centara/crf/accommodation",
+    "https://www.centarahotelsresorts.com/centara/crf/restaurants-and-bars",
+    "https://www.centarahotelsresorts.com/centara/crf/transfer",
+    "https://www.centarahotelsresorts.com/centara/crf/spa",
+    "https://www.centarahotelsresorts.com/centara/sites/centara-centara/files/styles/1440x700/public/2020-08/CRF_swimming-pool-06.jpg.webp?itok=4ZmCfD26",
+    "https://www.centarahotelsresorts.com/centara/sites/centara-centara/files/styles/1440x700/public/2023-01/crf_drone-19.jpg.webp?itok=jDkStlzs",
+    "https://www.centarahotelsresorts.com/centara/sites/centara-centara/files/styles/1440x700/public/2025-02/crf-drone-04%20%281%29.jpg.webp?itok=mpA9eyrN",
+    "https://www.centarahotelsresorts.com/centara/sites/centara-centara/files/styles/850x472/public/2024-03/02-crf-deluxe-ocean-front-beach-villa-03.jpg.webp?itok=s_1BGIH6"
+   ]
+  },
+  "centara-grand-island-resort-spa-maldives": {
+   "name": "Centara Grand Island Resort & Spa Maldives",
+   "stars": null,
+   "c": "maldives",
+   "city": {
+    "ru": "Южный Ари Атолл, Мальдивы",
+    "uz": "Janubiy Ari Atolli, Maldiv orollari",
+    "en": "South Ari Atoll, Maldives"
+   },
+   "addr": "South Ari Atoll , Republic of Maldives",
+   "site": "https://www.centarahotelsresorts.com/the-centara-collection/cirm",
+   "match": [
+    "centara grand island resort & spa maldives"
+   ],
+   "imgs": [
+    "/img/hotels/centara-grand-island-resort-spa-maldives-1.jpg",
+    "/img/hotels/centara-grand-island-resort-spa-maldives-2.jpg",
+    "/img/hotels/centara-grand-island-resort-spa-maldives-3.jpg",
+    "/img/hotels/centara-grand-island-resort-spa-maldives-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: чистый белый песок, собственный пляж, лагуна с прямым заходом",
+     "uz": "Plyaj: toza oq qum, xususiy plyaj, lagunaga to‘g‘ridan-to‘g‘ri kirish",
+     "en": "Beach: pristine white sand, private beach, direct lagoon entry"
+    },
+    {
+     "i": "✈️",
+     "ru": "Трансфер: гидросамолет из аэропорта занимает 25 минут",
+     "uz": "Transfer: aeroportdan gidrosamolyotda 25 daqiqa",
+     "en": "Transfer: seaplane from the airport takes 25 minutes"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: доступно все включено, а также полупансион и полный пансион",
+     "uz": "Ovqatlanish: hammasi kiritilgan, shuningdek yarim pansion va to‘liq pansion mavjud",
+     "en": "Food: all-inclusive available, plus Half Board and Full Board options"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: работает детский клуб и Candy Spa, малыши до 6 лет проживают и питаются бесплатно",
+     "uz": "Bolalar uchun: bolalar klubi va Candy Spa ishlaydi, 6 yoshgacha bo‘lgan bolalar bepul yashaydi va ovqatlanadi",
+     "en": "For kids: Kids’ Club and Candy Spa available, children up to 6 years stay and eat free"
+    }
+   ],
+   "desc": {
+    "ru": "Отличный выбор для семейного отдыха и пар на Мальдивах. К услугам гостей 112 номеров, собственный пляж с кристальной водой и коралловый риф. Отель предлагает разнообразное питание, рестораны, бассейны и SPA-центр. Обратите внимание, что трансфер на гидросамолете оплачивается отдельно.",
+    "uz": "Maldiv orollarida oilaviy hordiq va juftliklar uchun ajoyib tanlov. Mehmonlar uchun 112 ta xona, tiniq suvli xususiy plyaj va marjon rifi mavjud. Mehmonxona turli xil ovqatlanish turlari, restoranlar, basseynlar va SPA markazini taklif etadi. Gidrosamolyotdagi transfer alohida to‘lanishini unutmang.",
+    "en": "A great choice for family vacations and couples in Maldives. Features 112 rooms, a private beach with crystal-clear water, and a house reef. The hotel offers various dining options, pools, and a spa center. Please note that the seaplane transfer is paid separately."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Всего 112 номеров",
+     "uz": "Jami 112 ta xona",
+     "en": "Total 112 rooms"
+    }
+   ],
+   "notes": [
+    {
+     "i": "✈️",
+     "w": true,
+     "ru": "Трансфер на гидросамолете от Trans Maldivian Airways не входит в стоимость виллы и оплачивается отдельно.",
+     "uz": "Trans Maldivian Airways gidrosamolyotida transfer villa narxiga kiritilmagan va alohida to‘lanadi.",
+     "en": "Seaplane transfer operated by Trans Maldivian Airways is not included in the villa rate."
+    },
+    {
+     "i": "🧳",
+     "w": true,
+     "ru": "За перевес багажа взимается плата 5 USD за 1 кг плюс 17% GST.",
+     "uz": "Bagaj og‘irligi oshib ketganda har 1 kg uchun 5 USD va 17% GST solig‘i olinadi.",
+     "en": "Excess luggage charged at USD 05 per kg plus 17% GST."
+    },
+    {
+     "i": "⏰",
+     "w": false,
+     "ru": "Ранний заезд или поздний выезд предоставляются при наличии возможности.",
+     "uz": "Erta kelish yoki kech chiqib ketish imkoniyatga qarab taqdim etiladi.",
+     "en": "Early check-in or late check-out subject to availability."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории предоставляется бесплатный Wi-Fi.",
+     "uz": "Hududda bepul Wi-Fi taqdim etiladi.",
+     "en": "Free WiFi is available."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха с детьми.",
+     "uz": "Mehmonxona bolali oilalar uchun juda mos keladi.",
+     "en": "The hotel is family-friendly."
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "В ресторанах доступны халяльные блюда.",
+     "uz": "Restoranlarda halol taomlar mavjud.",
+     "en": "Halal-friendly meals are available."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель имеет собственный пляж на 1-й береговой линии с прямым доступом к лагуне.",
+     "uz": "Mehmonxona 1-chi qirg‘oq chizig‘ida lagunaga to‘g‘ridan-to‘g‘ri kirish imkoniyatiga ega xususiy plyajga ega.",
+     "en": "The hotel features a private beach on the 1st line with direct lagoon access."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж с белым пушистым песком",
+       "uz": "Mayin oq qumli xususiy plyaj",
+       "en": "Private beach with powder-soft white sand",
+       "paid": false
+      },
+      {
+       "ru": "Кристально чистая вода и награждаемый домашний риф",
+       "uz": "Tiniq suvlar va mukofotlangan uy marjon rifi",
+       "en": "Crystal-clear waters and award-winning house reef",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Система «Все включено», Half Board Plus и Full Board Plus",
+       "uz": "All-inclusive, Half Board Plus va Full Board Plus tizimlari",
+       "en": "All-inclusive, Half Board Plus, and Full Board Plus",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны тайской, итальянской и международной кухни",
+       "uz": "Tay, italyan va xalqaro oshxona restoranlari",
+       "en": "Thai, Italian, and international restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Бары с прохладительными напитками",
+       "uz": "Salqin ichimliklar bar va lounge zonalari",
+       "en": "Bars and lounges with refreshments",
+       "paid": false
+      },
+      {
+       "ru": "Доступны халяльные блюда",
+       "uz": "Halol taomlar mavjud",
+       "en": "Halal-friendly meals available",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Kids’ Club",
+       "uz": "Kids’ Club bolalar klubi",
+       "en": "Kids’ Club",
+       "paid": false
+      },
+      {
+       "ru": "Candy Spa и детский клуб для детей",
+       "uz": "Candy Spa va bolalar uchun klub",
+       "en": "Candy Spa & Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Дети до 6 лет проживают и питаются бесплатно (в рамках промоакции)",
+       "uz": "6 yoshgacha bo‘lgan bolalar bepul yashaydi va ovqatlanadi (aksiya doirasida)",
+       "en": "Children up to 6 years stay and eat free (promo)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Общий бассейн и купели с горячей/холодной водой",
+       "uz": "Umumiy basseyn va issiq/sovuq suv havzalari",
+       "en": "Shimmering pool and hot/cold plunge pools",
+       "paid": false
+      },
+      {
+       "ru": "SPA Cenvaree (массаж, процедуры, парная, Vichy, парные сьюты)",
+       "uz": "SPA Cenvaree (massaj, parvarishlash muolajalari, bug‘ xonasi, Vichy, juftliklar uchun xonalar)",
+       "en": "SPA Cenvaree (massages, therapy, steam room, Vichy, couples suites)",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг на месте исторического кораблекрушения, снорклинг и рыбалка",
+       "uz": "Tarixiy kema halokat joyida dayving, snorkling va baliq ovlash",
+       "en": "Diving at historic shipwreck site, snorkelling, and big-game fishing",
+       "paid": true
+      },
+      {
+       "ru": "Йога, круизы на закате, бильярд и настольные игры",
+       "uz": "Yoga, quyosh botishida kruiz, bilyard va stol o‘yinlari",
+       "en": "Yoga sessions, sunset cruises, pool tables, and board games",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free WiFi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер на гидросамолете (не включен в стоимость виллы)",
+       "uz": "Gidrosamolyotda transfer (villa narxiga kiritilmagan)",
+       "en": "Seaplane transfers (not included in villa rate)",
+       "paid": true
+      },
+      {
+       "ru": "Встреча в аэропорту и помощь при прилете",
+       "uz": "Aeroportda kutib olish va yordam ko‘rsatish",
+       "en": "Meet and Greet Airport Assistance",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров (In-room dining)",
+       "uz": "Xonaga ovqat buyurtma qilish (In-room dining)",
+       "en": "In-room dining",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Duplex Beach Villa",
+     "m2": 87,
+     "max": "2+2",
+     "x": {
+      "ru": "Двухуровневая вилла, вид на море, кровать king-size на антресоли",
+      "uz": "Ikki qavatli villa, dengiz manzarasi, antresolda king-size to‘shak",
+      "en": "Duplex villa, sea view, king-sized bed on mezzanine"
+     }
+    },
+    {
+     "n": "Family Overwater Villa with Kids Bedroom",
+     "m2": 93,
+     "max": "2+2",
+     "x": {
+      "ru": "Вилла над водой, детская спальня, джакузи в ванной, вид на море",
+      "uz": "Suv ustidagi villa, bolalar xonasi, vannaxonada jakuzi, dengiz manzarasi",
+      "en": "Overwater villa, kids bedroom, Jacuzzi in bathroom, sea view"
+     }
+    },
+    {
+     "n": "Reethi Muraka Overwater Villa",
+     "m2": 106,
+     "max": "2+1",
+     "x": {
+      "ru": "Вилла над водой у берега, прямой выход в лагуну, терраса, вид на море",
+      "uz": "Qirg‘oq bo‘yidagi suv ustidagi villa, lagunaga to‘g‘ridan-to‘g‘ri chiqish, terras, dengiz manzarasi",
+      "en": "Overwater villa near shoreline, direct lagoon access, terrace, sea view"
+     }
+    },
+    {
+     "n": "Sunrise Overwater Villa",
+     "m2": 87,
+     "max": "2+1",
+     "x": {
+      "ru": "Вилла над водой, вид на рассвет, джакузи в ванной, вид на море",
+      "uz": "Suv ustidagi villa, tong manzarasi, vannaxonada jakuzi, dengiz manzarasi",
+      "en": "Overwater villa, sunrise views, Jacuzzi in bathroom, sea view"
+     }
+    },
+    {
+     "n": "Sunset Overwater Villa",
+     "m2": 87,
+     "max": "2+1",
+     "x": {
+      "ru": "Вилла над водой, вид на закат, джакузи в ванной, вид на море",
+      "uz": "Suv ustidagi villa, quyosh botishi manzarasi, vannaxonada jakuzi, dengiz manzarasi",
+      "en": "Overwater villa, sunset views, Jacuzzi in bathroom, sea view"
+     }
+    },
+    {
+     "n": "Club Sunset Overwater Pool Villa",
+     "m2": 114,
+     "max": "2+1",
+     "x": {
+      "ru": "Вилла над водой с частным бассейном, современный дизайн, вид на море",
+      "uz": "Shaxsiy basseynli suv ustidagi villa, zamonaviy dizayn, dengiz manzarasi",
+      "en": "Overwater villa with private pool, modern aesthetic, sea view"
+     }
+    },
+    {
+     "n": "Club Two Bedroom Beach Pool Villa",
+     "m2": 159,
+     "max": "2+3",
+     "x": {
+      "ru": "Пляжная вилла с 2 спальнями, терраса с шезлонгами и мини-бассейн, вид на море",
+      "uz": "2 ta yotoqxonali plyaj villasi, shezlonglar va kichik basseynli terrace, dengiz manzarasi",
+      "en": "Two-bedroom beachfront villa, deck with sun loungers and plunge pool, sea view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.centarahotelsresorts.com/the-centara-collection/cirm",
+    "https://www.centarahotelsresorts.com/the-centara-collection/cirm/faqs",
+    "https://www.centarahotelsresorts.com/the-centara-collection/cirm/accommodation",
+    "https://www.centarahotelsresorts.com/the-centara-collection/cirm/restaurants-and-bars",
+    "https://www.centarahotelsresorts.com/the-centara-collection/cirm/sea-plane-transfer",
+    "https://www.centarahotelsresorts.com/the-centara-collection/cirm/spa",
+    "https://www.centarahotelsresorts.com/the-centara-collection/sites/centara-the-centara-collection/files/styles/1440x700/public/2025-01/cirm-drone-20.jpg.JPG?itok=9jkoHhqy",
+    "https://www.centarahotelsresorts.com/the-centara-collection/sites/centara-the-centara-collection/files/styles/1440x700/public/2025-01/The%20Over%20Water%20Villa%2022.jpg.JPG?itok=BS_MARYv",
+    "https://www.centarahotelsresorts.com/the-centara-collection/sites/centara-the-centara-collection/files/2025-01/05-cirm-premium-sunset-overwater-villa-10.jpg",
+    "https://www.centarahotelsresorts.com/the-centara-collection/sites/centara-the-centara-collection/files/styles/850x472/public/2020-10/01-cirm-beach-suite-01.jpg.JPG?itok=Q7sdTuVK"
+   ]
+  },
+  "sun-siyam-vilu-reef": {
+   "name": "Sun Siyam Vilu Reef",
+   "stars": 5,
+   "c": "maldives",
+   "city": {
+    "ru": "Южный Ниландхе Атолл, Мальдивы",
+    "uz": "Janubiy Nilandhe Atolli, Maldiv orollari",
+    "en": "South Nilandhe Atoll, Maldives"
+   },
+   "addr": "South Nilandhe Atoll, Maldives",
+   "site": "https://www.sunsiyam.com/sun-siyam-vilu-reef/",
+   "match": [
+    "sun siyam vilu reef"
+   ],
+   "imgs": [
+    "/img/hotels/sun-siyam-vilu-reef-1.jpg",
+    "/img/hotels/sun-siyam-vilu-reef-2.jpg",
+    "/img/hotels/sun-siyam-vilu-reef-3.jpg",
+    "/img/hotels/sun-siyam-vilu-reef-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "5 звезд",
+     "uz": "5 yulduzli",
+     "en": "5 stars"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi qirg'oq",
+     "en": "1st line"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный, 1-я линия, живой риф",
+     "uz": "Plyaj: o'ziga tegishli, 1-qirg'oq, jonli rif",
+     "en": "Beach: private, 1st line, house reef"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: круглосуточное «все включено», рестораны и бары",
+     "uz": "Ovqatlanish: kechayu kunduz barchasi kiritilgan, restoranlar va barlar",
+     "en": "Food: 24-hour all-inclusive, restaurants and bars"
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейны: частные бассейны, инфинити-бассейны и пляжный бассейн",
+     "uz": "Hovuzlar: shaxsiy hovuzlar, cheksiz hovuzlar va plyaj hovuzi",
+     "en": "Pools: private pools, infinity pools and beachfront pool"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Отель подходит для пар и семейного отдыха",
+     "uz": "Mehmonxona juftliklar va oilaviy hordiq uchun mos keladi",
+     "en": "The hotel is suitable for couples and families"
+    }
+   ],
+   "desc": {
+    "ru": "Sun Siyam Vilu Reef — роскошный 5-звездочный курорт на Южном Ниландхе Атолле, идеально подходящий для романтического и семейного отдыха. К услугам гостей собственный пляж с живописным коралловым рифом, разнообразные рестораны и бассейны. Наслаждайтесь круглосуточным обслуживанием, виллами с бассейнами и интересными развлечениями.",
+    "uz": "Sun Siyam Vilu Reef — Janubiy Nilandhe atolidagi hashamatli 5 yulduzli kurort bo'lib, juftliklar va oilaviy dam olish uchun juda mos keladi. Mehmonlar uchun o'ziga xos marjon rifli plyaj, turli xil restoranlar va hovuzlar mavjud. Kechayu kunduz xizmat ko'rsatish, hovuzli villalar va qiziqarli ko'ngilochar tadbirlardan bahramand bo'ling.",
+    "en": "Sun Siyam Vilu Reef is a luxury 5-star resort in the South Nilandhe Atoll, ideal for romantic and family getaways. Guests can enjoy a private beach with a vibrant house reef, various restaurants, and swimming pools. Experience 24-hour service, villas with pools, and exciting leisure activities."
+   },
+   "facts": [
+    {
+     "i": "⭐",
+     "ru": "Категория отеля: 5 звезд",
+     "uz": "Mehmonxona toifasi: 5 yulduz",
+     "en": "Hotel category: 5 stars"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я береговая линия",
+     "uz": "Plyaj: o'ziga tegishli, 1-qirg'oq",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории",
+     "uz": "Hududda bepul Wi-Fi",
+     "en": "Free WiFi available"
+    },
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "Штраф за отмену СПА-услуг менее чем за 6 часов составляет 50%, при незаезде — 100%",
+     "uz": "SPA xizmatlarini 6 soatdan kam vaqt qolganda bekor qilganda 50% jarima olinadi, kelmaganda esa 100%",
+     "en": "Spa cancellations within 6 hours incur 50% charge, no-shows incur 100% charge"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Цены в USD включают 10% сервисный сбор и применимые государственные налоги",
+     "uz": "USD dagi narxlarga 10% xizmat haqi va tegishli davlat soliqlari kiritilgan",
+     "en": "Prices in USD include 10% service charge and applicable government taxes"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж с живым коралловым рифом и уединенными солнечными зонами",
+       "uz": "Jonli marjon rifi va quyoshli shaxsiy hududlari bo'lgan o'z plyaji",
+       "en": "Private beach with vibrant house reef and sun-lit seclusion",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Круглосуточная концепция «все включено»",
+       "uz": "Kechayu kunduz 'barchasi kiritilgan' konsepsiyasi",
+       "en": "24-hour all-inclusive experience",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан The Spice (итальянская и индийская кухня)",
+       "uz": "The Spice restorani (italyancha va hindcha taomlar)",
+       "en": "The Spice (Italian by day, Indian by night)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Well Done (гриль из морепродуктов на пляже)",
+       "uz": "Well Done restorani (plyajda tayyorlangan dengiz mahsulotlari grili)",
+       "en": "Well Done (Maldivian-style grilled seafood served right on the beach)",
+       "paid": false
+      },
+      {
+       "ru": "Винный погреб (дегустации и частные ужины)",
+       "uz": "Sharob uyi (degustatsiyalar va shaxsiy kechki ovqatlar)",
+       "en": "Wine Cellar (Wine tastings, private dining, and celebrations)",
+       "paid": true
+      },
+      {
+       "ru": "Пляжный клуб YAYA (обеды, спешлти-кофе, напитки и музыка)",
+       "uz": "YAYA plyaj klubi (tushlik, maxsus qahva, ichimliklar va musiqa)",
+       "en": "YAYA Beach Club (laid-back beachfront lunches, speciality coffee, refreshing drinks and music)",
+       "paid": false
+      },
+      {
+       "ru": "Бар The Nautilus с песчаным полом",
+       "uz": "Qum polli The Nautilus bari",
+       "en": "The Nautilus (sand-floor barefoot bar)",
+       "paid": false
+      },
+      {
+       "ru": "Бар у бассейна Positive Energy (коктейли и смузи)",
+       "uz": "Positive Energy hovuz baridagi (kokteyllar va smuzilar)",
+       "en": "Positive Energy (Cocktail, smoothies, and shakes served poolside)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан The Aqua (шведский стол с блюдами со всего мира)",
+       "uz": "The Aqua restorani (dunyodagi turli taomlardan iborat shved stoli)",
+       "en": "The Aqua (all-day-dining venue with a retro, funky design serving cuisines from across the globe, buffet-style)",
+       "paid": false
+      },
+      {
+       "ru": "Итальянский ресторан Tuscany",
+       "uz": "Tuscany italyan restorani",
+       "en": "Tuscany (Italian dining)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Частный бассейн на виллах",
+       "uz": "Villalardagi shaxsiy hovuz",
+       "en": "Private pool",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный плавательный бассейн",
+       "uz": "Plyaj suzish havzasi",
+       "en": "Beachfront swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Инфинити-бассейн",
+       "uz": "Cheksiz hovuz (infinity)",
+       "en": "Infinity plunge pool",
+       "paid": false
+      },
+      {
+       "ru": "СПА-ритуалы и оздоровление (массажи, аюрведа, скрабы)",
+       "uz": "SPA marosimlari va sog'lomlashtirish (massaj, ayurveda, skrablar)",
+       "en": "Spa rituals / The Spa at Vilu Reef (massages, Eastern therapies, spa packages, body scrubs, wraps, masks, Ayurvedic traditions)",
+       "paid": true
+      },
+      {
+       "ru": "Культурный центр Athireege Immersion с мальдивскими завтраками и ужинами",
+       "uz": "Maldiv nonushtasi va kechki ovqati bilan Athireege Immersion madaniy markazi",
+       "en": "Athireege Immersion (cultural haven, authentic Maldivian breakfast or dinner)",
+       "paid": false
+      },
+      {
+       "ru": "Посещение местного рыбацкого острова",
+       "uz": "Mahalliy baliqchilar oroliga tashrif",
+       "en": "Local Island Visit (visit to a local fishing village, mosque, school, shops)",
+       "paid": false
+      },
+      {
+       "ru": "Традиционная рыбалка на лодке дони",
+       "uz": "An'anaviy dhoni qayig'ida baliq ovlash",
+       "en": "Traditional Fishing (hand-reel fishing aboard a traditional Dhoni)",
+       "paid": false
+      },
+      {
+       "ru": "Сафари на гидроциклах",
+       "uz": "Gidrotsiklda safari",
+       "en": "Jet Ski Safari",
+       "paid": true
+      },
+      {
+       "ru": "Круиз на реактивных машинах (Jet Car)",
+       "uz": "Jet Car kreysi",
+       "en": "Jet Car Cruise",
+       "paid": true
+      },
+      {
+       "ru": "Дегустация вин",
+       "uz": "Sharob degustatsiyasi",
+       "en": "Wine tastings",
+       "paid": true
+      },
+      {
+       "ru": "Кинотеатр под луной",
+       "uz": "Oy ostidagi kinoteatr",
+       "en": "Cinema by Moonlight",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free WiFi",
+       "paid": false
+      },
+      {
+       "ru": "Уборка номера дважды в день",
+       "uz": "Xonani kuniga ikki marta tozalash",
+       "en": "Twice-daily housekeeping",
+       "paid": false
+      },
+      {
+       "ru": "Полночные закуски с доставкой в номер",
+       "uz": "Xonaga yetkazib beriladigan yarim tunda gazaklar",
+       "en": "Midnight snacks delivered to door",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной и глажения (утюг и гладильная доска)",
+       "uz": "Kir yuvish va dazmollash xizmatlari (dazmol va dazmollash taxtasi)",
+       "en": "Laundry / ironing facilities (Iron & ironing board)",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Beach Villa with Pool",
+     "m2": 93,
+     "max": "3 adults / 2 adults & 2 children",
+     "x": {
+      "ru": "Частный бассейн, шезлонги, пляжные качели, тропическая ванная комната",
+      "uz": "Shaxsiy hovuz, shezlonklar, plyaj arg'amchisi, tropik hammom",
+      "en": "Private pool, sunbeds, beach swing, tropical indoor & outdoor bathroom"
+     }
+    },
+    {
+     "n": "Pool Beach Villa",
+     "m2": 97,
+     "max": null,
+     "x": {
+      "ru": "Частный бассейн, шезлонги, качели, душ на открытом воздухе и джакузи",
+      "uz": "Shaxsiy hovuz, shezlonklar, arg'amchi, ochiq dush va jakuzi",
+      "en": "Private pool, sunbeds, beach swing, outdoor shower & Jacuzzi"
+     }
+    },
+    {
+     "n": "Grand Beach Villa with Pool",
+     "m2": 97,
+     "max": "3 adults / 2 adults & 2 children",
+     "x": {
+      "ru": "Пляжный бассейн, пергола, кровать-качели, полуоткрытая ванная",
+      "uz": "Plyaj havzasi, pergola, arg'amchi-karavot, yarim ochiq hammom",
+      "en": "Beachfront swimming pool, pergola & swing-bed, semi-open tropical bathroom in private courtyard"
+     }
+    },
+    {
+     "n": "Ocean Signature Villa with Pool + Slide",
+     "m2": 150,
+     "max": null,
+     "x": {
+      "ru": "Частный бассейн, гамак, горка, гостиная зона, две ванные комнаты",
+      "uz": "Shaxsiy hovuz, gamak, sirpanchiq, yashash zoni, ikkita hammom",
+      "en": "Private pool, hammock, slide, living area, two bathrooms"
+     }
+    },
+    {
+     "n": "Reef Villa",
+     "m2": 78,
+     "max": "3 adults / 2 adults & 1 child",
+     "x": {
+      "ru": "Терраса для загара, кровать кинг-сайз, ванна, спуск в воду",
+      "uz": "Quyosh uchun terassa, king-size karavot, vanna, suvga tushish zinapoyasi",
+      "en": "Sundeck, king size bed, bathtub, stairway leading down to the water"
+     }
+    },
+    {
+     "n": "Sunset Reef Villa",
+     "m2": 78,
+     "max": null,
+     "x": {
+      "ru": "Вид на закат, спуск в лагуну",
+      "uz": "Quyosh botishi manzarasi, lagunaga tushish zinapoyasi",
+      "en": "Sunset vistas, stairway to the lagoon"
+     }
+    },
+    {
+     "n": "Water Villa with Pool",
+     "m2": 90,
+     "max": null,
+     "x": {
+      "ru": "Инфинити-бассейн, гамак над водой",
+      "uz": "Cheksiz hovuz, suv ustidagi gamak",
+      "en": "Infinity plunge pool, overwater hammock"
+     }
+    },
+    {
+     "n": "Grand Water Villa with Pool",
+     "m2": 110,
+     "max": null,
+     "x": {
+      "ru": "Частный инфинити-бассейн, гостиная зона",
+      "uz": "Shaxsiy cheksiz hovuz, yashash zoni",
+      "en": "Private infinity pool, living area"
+     }
+    },
+    {
+     "n": "Two Bedroom Water Villa with Pool",
+     "m2": 220,
+     "max": null,
+     "x": {
+      "ru": "Частный бассейн, крытая и открытая гостиные зоны",
+      "uz": "Shaxsiy hovuz, yopiq va ochiq yashash zonalari",
+      "en": "Private swimming pool, indoor & outdoor living area"
+     }
+    },
+    {
+     "n": "Two Bedroom Ocean Signature Villa with Pool + Slide",
+     "m2": 330,
+     "max": null,
+     "x": {
+      "ru": "Инфинити-бассейн, шезлонги, гамак, горка, гостиная и столовая зоны",
+      "uz": "Cheksiz hovuz, shezlonklar, gamak, sirpanchiq, yashash va ovqatlanish zonalari",
+      "en": "Private infinity pool, sunbeds, hammock, slide, living & dining area"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.sunsiyam.com/sun-siyam-vilu-reef/",
+    "https://www.sunsiyam.com/sun-siyam-vilu-reef/gallery/",
+    "https://www.sunsiyam.com/sun-siyam-vilu-reef/accommodation/",
+    "https://www.sunsiyam.com/sun-siyam-vilu-reef/restaurants-bars/",
+    "https://www.sunsiyam.com/sun-siyam-vilu-reef/spa-wellness/",
+    "https://www.sunsiyam.com/sun-siyam-vilu-reef/accommodation/beach-villa-with-pool/",
+    "https://www.sunsiyam.com/media/l5jhpsm4/dji_0914-2-1-1.jpg?anchor=center&amp;mode=crop&amp;quality=90&amp;width=1920&amp;height=1080&amp;rnd=134195347715900000",
+    "https://www.sunsiyam.com/media/l5jhpsm4/dji_0914-2-1-1.jpg",
+    "https://www.sunsiyam.com/media/ntqalqka/sun-siyam-vilu-reef-destination-dining.jpg?anchor=center&amp;mode=crop&amp;quality=90&amp;width=812&amp;height=487&amp;rnd=134400873175400000",
+    "https://www.sunsiyam.com/media/tebc5yyr/vilu_reef_new_water_villa_drone_0022.jpg?anchor=center&amp;mode=crop&amp;quality=90&amp;width=812&amp;height=487&amp;rnd=134242469223400000"
+   ]
+  },
+  "sun-siyam-iru-veli": {
+   "name": "Sun Siyam Iru Veli",
+   "stars": 5,
+   "c": "maldives",
+   "city": {
+    "ru": "Южный Ниландхе Атолл, Мальдивы",
+    "uz": "Janubiy Nilandhe Atolli, Maldiv orollari",
+    "en": "South Nilandhe Atoll, Maldives"
+   },
+   "addr": "South Nilandhe Atoll, Maldives",
+   "site": "https://www.sunsiyam.com/sun-siyam-iru-veli/",
+   "match": [
+    "sun siyam iru veli"
+   ],
+   "imgs": [
+    "/img/hotels/sun-siyam-iru-veli-1.jpg",
+    "/img/hotels/sun-siyam-iru-veli-2.jpg",
+    "/img/hotels/sun-siyam-iru-veli-3.jpg",
+    "/img/hotels/sun-siyam-iru-veli-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: лагуна, мягкий песок, частная песчаная коса.",
+     "uz": "Plyaj: laguna, yumshoq qum, xususiy qumli sayozlik.",
+     "en": "Beach: lagoon swims, soft sand, private sandbank."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: круглосуточный премиальный «Все включено», 6 ресторанов и баров.",
+     "uz": "Ovqatlanish: kecha-kunduzgi premium «Barchasi kiritilgan», 6 ta restoran va bar.",
+     "en": "Food: 24/7 Premium All-Inclusive, six dining and drinking venues."
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейны: отдельный бассейн в каждой вилле.",
+     "uz": "Hovuzlar: har bir villada xususiy hovuz mavjud.",
+     "en": "Pools: private pool in every villa."
+    },
+    {
+     "i": "🛏️",
+     "ru": "Номерной фонд: всего 125 роскошных номеров.",
+     "uz": "Xonalar fondi: jami 125 ta hashamatli xona.",
+     "en": "Rooms: 125 total rooms."
+    }
+   ],
+   "desc": {
+    "ru": "Sun Siyam Iru Veli — отличный выбор для пар, молодоженов и небольших семей, ценящих уединение и высокий уровень сервиса. К услугам гостей собственный пляж, частные бассейны в каждой вилле и система питания 24/7 «Все включено». Обратите внимание на возрастные ограничения: для посещения спа-зон, массажей и раздевалок действуют строгие правила возраста гостей.",
+    "uz": "Sun Siyam Iru Veli — xususiyat va yuqori darajadagi xizmatni qadrlaydigan juftliklar, yosh oilalar va kichik oilalar uchun ajoyib tanlov. Mehmonlar uchun xususiy plyaj, har bir villada shaxsiy hovuz va 24/7 «Barchasi kiritilgan» tizimi mavjud. Spa zonalari, massajlar va kiyinish xonalariga tashrif buyurish uchun yosh cheklovlari mavjudligiga e'tibor bering.",
+    "en": "Sun Siyam Iru Veli is an excellent choice for couples, honeymooners, and small families valuing privacy and high-end service. Guests can enjoy a private beach, private pools in every villa, and 24/7 all-inclusive dining. Please note the age restrictions for spa areas, massages, and locker rooms."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я береговая линия.",
+     "uz": "Plyaj: xususiy, 1-chi qirg'oq chizig'i.",
+     "en": "Beach: private, 1st coastline."
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Интернет: быстрый и бесплатный Wi-Fi на территории.",
+     "uz": "Internet: hududda tez va bepul Wi-Fi.",
+     "en": "Internet: fast and free Wi-Fi."
+    },
+    {
+     "i": "👨‍👩‍👧",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi.",
+     "en": "Family-friendly hotel."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Цены указаны в USD и включают 10% за обслуживание и применимые государственные налоги.",
+     "uz": "Narxlar USD da ko'rsatilgan bo'lib, 10% xizmat haqi va amaldagi davlat soliqlarini o'z ichiga oladi.",
+     "en": "Prices are listed in USD and include a 10% service charge, along with applicable government taxes."
+    },
+    {
+     "i": "👶",
+     "w": true,
+     "ru": "Доступ в спа-зоны и раздевалки разрешен только гостям от 18 лет. Массажи и процедуры доступны с 12 лет. Подростковые уходы для лица — с 16-17 лет с разрешения родителей.",
+     "uz": "Spa zonalari va kiyinish xonalariga faqat 18 yoshdan oshgan mehmonlarga ruxsat beriladi. Massaj va muolajalar 12 yoshdan boshlab mavjud. O'smirlar yuz parvarishi ota-onalar ruxsati bilan 16-17 yoshda mumkin.",
+     "en": "Access to locker rooms and relaxation areas restricted to guests aged 18 and above. Massages or body treatments from 12 years. Teen facials aged 16-17 with parent/guardian."
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "На территории спа-центра курение строго запрещено.",
+     "uz": "Spa markazi hududida chekish qat'iyan taqiqlanadi.",
+     "en": "Spa grounds are smoke-free."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Купание в лагуне",
+       "uz": "Lagunada cho'milish",
+       "en": "Lagoon swims",
+       "paid": false
+      },
+      {
+       "ru": "Частная песчаная коса",
+       "uz": "Xususiy qumli sayozlik",
+       "en": "Private sandbank",
+       "paid": false
+      },
+      {
+       "ru": "Мягкий песок",
+       "uz": "Yumshoq qum",
+       "en": "Soft sand",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Круглосуточный премиальный «Все включено»",
+       "uz": "Kecha-kunduzgi premium «Barchasi kiritilgan»",
+       "en": "24/7 Premium All-Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Шесть ресторанов и баров",
+       "uz": "Oltita restoran va bar",
+       "en": "Six dining and drinking venues",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный ресторан Aqua Orange",
+       "uz": "Plyajdagi Aqua Orange restorani",
+       "en": "Aqua Orange (Buffet-style dining served right on the beach)",
+       "paid": false
+      },
+      {
+       "ru": "Кафе Chemistry (кофе и коктейли)",
+       "uz": "Chemistry kafesi (kofe va kokteyllar)",
+       "en": "Chemistry (Coffee to cocktails)",
+       "paid": false
+      },
+      {
+       "ru": "Бар Fresh Water (только для взрослых)",
+       "uz": "Fresh Water bar (faqat kattalar uchun)",
+       "en": "Fresh Water (Cocktails and mocktails, adults-only)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Grouper Grill (морепродукты и стейки)",
+       "uz": "Grouper Grill restorani (dengiz mahsulotlari va steyklar)",
+       "en": "Grouper Grill (Seafood and steaks)",
+       "paid": false
+      },
+      {
+       "ru": "Итальянский ресторан Roma",
+       "uz": "Roma italyan restorani",
+       "en": "Roma (Italian fare)",
+       "paid": false
+      },
+      {
+       "ru": "Винный погреб (дегустации и ужины)",
+       "uz": "Vino zirzomisi (degustatsiyalar va kechki ovqatlar)",
+       "en": "Wine Cellar (Wine tastings, private dining, and celebrations)",
+       "paid": true
+      },
+      {
+       "ru": "Теппаньяки и суши",
+       "uz": "Teppanyaki va sushi",
+       "en": "Teppanyaki and sushi",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools & Leisure"
+     },
+     "items": [
+      {
+       "ru": "Частный бассейн в каждой вилле",
+       "uz": "Har bir villada xususiy hovuz",
+       "en": "Private pool in every villa",
+       "paid": false
+      },
+      {
+       "ru": "Инфинити-бассейн с купелью в океанских виллах",
+       "uz": "Okean villalarida cheksiz hovuz",
+       "en": "Infinity plunge pool in ocean villas",
+       "paid": false
+      },
+      {
+       "ru": "Инфинити-бассейн в резиденциях",
+       "uz": "Rezidensiyalarda cheksiz hovuz",
+       "en": "Infinity pool in residences",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Ocean Spa",
+       "uz": "Ocean Spa markazi",
+       "en": "Ocean Spa (overwater spa, Thalgo marine therapies, massages, body scrubs, wraps, masks)",
+       "paid": true
+      },
+      {
+       "ru": "Частные сеансы велнес (йога, пилатес, медитация)",
+       "uz": "Shaxsiy salomatlik mashg'ulotlari (yoga, pilates, meditatsiya)",
+       "en": "Private wellness sessions: yoga, mat Pilates, pranayama breathwork, trataka meditation",
+       "paid": true
+      },
+      {
+       "ru": "Плавающий завтрак или обед",
+       "uz": "Suzuvchi nonushta yoki tushlik",
+       "en": "Floating breakfast or lunch",
+       "paid": true
+      },
+      {
+       "ru": "Посещение частного острова Sunset Isle",
+       "uz": "Sunset Isle xususiy oroliga tashrif",
+       "en": "Private Sunset Isle (private sandbank)",
+       "paid": false
+      },
+      {
+       "ru": "Сноркелинг на песчаной косе Cast Away",
+       "uz": "Cast Away qumli sayozligida snorkeling",
+       "en": "Cast Away (snorkeling on private sandbank)",
+       "paid": false
+      },
+      {
+       "ru": "Местный островной опыт",
+       "uz": "Mahalliy orol tajribasi",
+       "en": "Local Island Experience",
+       "paid": false
+      },
+      {
+       "ru": "Ночь Боду Беру",
+       "uz": "Bodu Beru kechasi",
+       "en": "Bodu Beru Night",
+       "paid": false
+      },
+      {
+       "ru": "Ужин Sunk In Sand",
+       "uz": "Sunk In Sand kechki ovqati",
+       "en": "Sunk In Sand Dining",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Быстрый и бесплатный Wi-Fi",
+       "uz": "Tez va bepul Wi-Fi",
+       "en": "Fast and free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonalarga xizmat ko'rsatish (room service)",
+       "en": "Room service",
+       "paid": false
+      },
+      {
+       "ru": "Уборка номера дважды в день",
+       "uz": "Xonani kuniga ikki marta tozalash",
+       "en": "Twice-daily housekeeping",
+       "paid": false
+      },
+      {
+       "ru": "Персональный сейф",
+       "uz": "Shaxsiy seyf",
+       "en": "Personal safe",
+       "paid": false
+      },
+      {
+       "ru": "Прачечная / утюг и гладильная доска",
+       "uz": "Kir yuvish xizmati / dazmol va dazmol taxtasi",
+       "en": "Laundry / iron & ironing board",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Beach Villa with Pool",
+     "m2": 93,
+     "max": "3 adults / 2 adults & 2 children",
+     "x": {
+      "ru": "Пляжная вилла с бассейном, тропическая ванная комната",
+      "uz": "Hovuzli plyaj villasi, tropik hammom",
+      "en": "Private beachfront pool, tropical indoor & outdoor bathroom"
+     }
+    },
+    {
+     "n": "Sunset Beach Villa with Pool",
+     "m2": 93,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла с бассейном и видом на закат",
+      "uz": "Quyosh botishi manzarali va hovuzli plyaj villasi",
+      "en": "Sunset views, private beachfront pool, tropical indoor & outdoor bathroom"
+     }
+    },
+    {
+     "n": "Family Beach Villa with Pool",
+     "m2": 97,
+     "max": "3 adults / 2 adults & 2 children",
+     "x": {
+      "ru": "Семейная пляжная вилла с бассейном и террасой",
+      "uz": "Hovuz va terrasali oilaviy plyaj villasi",
+      "en": "Private beachfront pool, living area & sundeck"
+     }
+    },
+    {
+     "n": "Grand Beach Villa with Pool",
+     "m2": 135,
+     "max": null,
+     "x": {
+      "ru": "Гранд пляжная вилла с внутренним двором и бассейном",
+      "uz": "Hovlisi va hovuzi bo'lgan Grand plyaj villasi",
+      "en": "Private courtyard pool & cabana, double-height ceilings"
+     }
+    },
+    {
+     "n": "Beach Residence with Pool",
+     "m2": 194,
+     "max": null,
+     "x": {
+      "ru": "Двухэтажная пляжная резиденция с бассейном",
+      "uz": "Hovuzli ikki qavatli plyaj rezidensiyasi",
+      "en": "Two-storey residence, private courtyard pool"
+     }
+    },
+    {
+     "n": "Two Bedroom Beach Residence with Pool",
+     "m2": 643,
+     "max": null,
+     "x": {
+      "ru": "Пляжная резиденция с двумя спальнями и большим бассейном",
+      "uz": "Ikki yotoqxonali va katta hovuzli plyaj rezidensiyasi",
+      "en": "Big beachfront pool, two master bedrooms"
+     }
+    },
+    {
+     "n": "Ocean Villa with Pool",
+     "m2": 124,
+     "max": null,
+     "x": {
+      "ru": "Океанская вилла с инфинити-бассейном",
+      "uz": "Cheksiz hovuzli okean villasi",
+      "en": "Infinity plunge pool, sundeck"
+     }
+    },
+    {
+     "n": "Dolphin Ocean Villa with Pool",
+     "m2": 124,
+     "max": null,
+     "x": {
+      "ru": "Океанская вилла с бассейном и возможностью увидеть дельфинов",
+      "uz": "Hovuzli va delfinlarni ko'rish imkoniyati bo'lgan okean villasi",
+      "en": "Infinity plunge pool, dolphin sightings"
+     }
+    },
+    {
+     "n": "Ocean Residence with Pool",
+     "m2": 175,
+     "max": null,
+     "x": {
+      "ru": "Океанская резиденция с инфинити-бассейном и верандой",
+      "uz": "Cheksiz hovuz va verandali okean rezidensiyasi",
+      "en": "Infinity pool, expansive sundeck and veranda"
+     }
+    },
+    {
+     "n": "Two Bedroom Ocean Residence with Pool",
+     "m2": 393,
+     "max": null,
+     "x": {
+      "ru": "Океанская резиденция с двумя спальнями и инфинити-бассейном",
+      "uz": "Ikki yotoqxonali va cheksiz hovuzli okean rezidensiyasi",
+      "en": "Infinity Pool, two master bedrooms"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Персональный сейф",
+    "uz": "Shaxsiy seyf",
+    "en": "Personal safe"
+   },
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.sunsiyam.com/sun-siyam-iru-veli/",
+    "https://www.sunsiyam.com/sun-siyam-iru-veli/gallery/",
+    "https://www.sunsiyam.com/sun-siyam-iru-veli/accommodation/",
+    "https://www.sunsiyam.com/sun-siyam-iru-veli/restaurants-bars/",
+    "https://www.sunsiyam.com/sun-siyam-iru-veli/spa-wellness/",
+    "https://www.sunsiyam.com/sun-siyam-iru-veli/accommodation/beach-villa-with-pool/",
+    "https://www.sunsiyam.com/media/rhfbhxi4/6g5a1823-avec-accentuation-nr-1.jpg?anchor=center&amp;mode=crop&amp;quality=90&amp;width=1920&amp;height=1080&amp;rnd=134227086198570000",
+    "https://www.sunsiyam.com/media/axebzjtu/ssiv-26-lifestyle-4o8a6867b.jpg?anchor=center&amp;mode=crop&amp;quality=90&amp;width=812&amp;height=487&amp;rnd=134400873145070000",
+    "https://www.sunsiyam.com/media/v4phdmac/6g5a8187-avec-accentuation-nr.jpg?anchor=center&amp;mode=crop&amp;quality=90&amp;width=812&amp;height=487&amp;rnd=134195348156770000",
+    "https://www.sunsiyam.com/media/2l0bqccm/ssiv-26-lifestyle-4o8a8121.jpg?center=0.27668936709538644,0.78839717367050943&amp;mode=crop&amp;quality=90&amp;width=812&amp;height=487&amp;rnd=134389524399270000"
+   ]
+  },
+  "sun-siyam-iru-fushi": {
+   "name": "Sun Siyam Iru Fushi",
+   "stars": 5,
+   "c": "maldives",
+   "city": {
+    "ru": "Мальдивские острова",
+    "uz": "Maldiv orollari",
+    "en": "Maldives"
+   },
+   "addr": "",
+   "site": "https://www.sunsiyam.com/sun-siyam-iru-fushi/",
+   "match": [
+    "sun siyam iru fushi"
+   ],
+   "imgs": [
+    "/img/hotels/sun-siyam-iru-fushi-1.jpg",
+    "/img/hotels/sun-siyam-iru-fushi-2.jpg",
+    "/img/hotels/sun-siyam-iru-fushi-3.jpg",
+    "/img/hotels/sun-siyam-iru-fushi-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж с мягким белым песком и домашним коралловым рифом",
+     "uz": "Yumshoq oq qumli plyaj va uy marjon riflari",
+     "en": "Beach with soft white sand and a house coral reef"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание по системе 24/7 Премиум Все Включено, а также множество ресторанов и баров",
+     "uz": "24/7 Premium All-Inclusive ovqatlanish tizimi hamda ko'plab restoran va barlar",
+     "en": "24/7 Premium All-Inclusive dining, plus various restaurants and bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Отлично подходит для семей: до двух детей до 15 лет проживают и питаются бесплатно",
+     "uz": "Oilalar uchun juda mos: 15 yoshgacha bo'lgan ikki nafargacha bola bepul yashaydi va ovqatlanadi",
+     "en": "Great for families: up to two children under 15 stay and dine for free"
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейны и частные бассейны при виллах",
+     "uz": "Hovuzlar va villalardagi shaxsiy hovuzlar",
+     "en": "Swimming pools and private pools at the villas"
+    }
+   ],
+   "desc": {
+    "ru": "Прекрасный 5-звездочный отель Sun Siyam Iru Fushi идеально подходит для пар и семейного отдыха с детьми. К услугам гостей роскошные виллы, богатый выбор ресторанов, отмеченный наградами спа-центр и прекрасный песчаный пляж. Спа-центр не подходит для младенцев и детей до 3 лет, а территория спа является зоной, свободной от курения.",
+    "uz": "Ajoyib 5 yulduzli Sun Siyam Iru Fushi o'zbekistonlik juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlarga hashamatli villalar, keng turdagi restoranlar, mukofotga sazovor spa markazi va ajoyib qumli plyaj taqdim etiladi. Spa markazi chaqaloqlar va 3 yoshgacha bo'lgan bolalar uchun mos emas, shuningdek spa hududida chekish taqiqlangan.",
+    "en": "The 5-star Sun Siyam Iru Fushi is ideal for couples and families with children. Guests can enjoy luxury villas, a wide selection of restaurants, an award-winning spa, and a beautiful sandy beach. The spa is not suitable for infants or children under 3, and spa grounds are smoke-free."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель, отличное предложение для отдыха с детьми",
+     "uz": "Oila uchun mo'ljallangan mehmonxona, bolalar bilan dam olish uchun ajoyib taklif",
+     "en": "Family friendly hotel, great for families"
+    },
+    {
+     "i": "👶",
+     "w": true,
+     "ru": "Спа-центр не подходит для младенцев и детей младше 3 лет",
+     "uz": "Spa markazi chaqaloqlar va 3 yoshgacha bo'lgan bolalar uchun mos emas",
+     "en": "Spa is not suitable for infants or children under the age of 3"
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "На территории спа-центра курение строго запрещено",
+     "uz": "Spa markazi hududida chekish qat'iyan taqiqlangan",
+     "en": "Spa grounds are smoke-free"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "В цены спа-услуг включены 10% сервисный сбор и применимые государственные налоги",
+     "uz": "Spa xizmatlari narxlariga 10% xizmat haqi va tegishli davlat soliqlari kiritilgan",
+     "en": "10% service charge and applicable government taxes included in spa prices"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Мягкие белые пески и первозданный песок",
+       "uz": "Yumshoq oq qumlar va musaffo qum",
+       "en": "Soft white sands and pristine sands",
+       "paid": false
+      },
+      {
+       "ru": "Домашний коралловый риф Extraordinary Nemo",
+       "uz": "Extraordinary Nemo uy marjon rifi",
+       "en": "Extraordinary Nemo house reef",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "24/7 Премиум Все Включено",
+       "uz": "24/7 Premium All-Inclusive",
+       "en": "24/7 Premium All-Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны: Bamboo, Flavours, Iru Restaurant, Islander's Grill, La Cremeria, Taste of India, Teppanyaki, The Spa Cafe, The Trio",
+       "uz": "Restoranlar: Bamboo, Flavours, Iru Restaurant, Islander's Grill, La Cremeria, Taste of India, Teppanyaki, The Spa Cafe, The Trio",
+       "en": "Restaurants: Bamboo, Flavours, Iru Restaurant, Islander's Grill, La Cremeria, Taste of India, Teppanyaki, The Spa Cafe, The Trio",
+       "paid": false
+      },
+      {
+       "ru": "Бары и лаунжи: Bubble Lounge, Fluid, No Mistake, Reflections, Waters Edge, The Cellar, Sun Siyam Beach Club",
+       "uz": "Barlar va lounjlar: Bubble Lounge, Fluid, No Mistake, Reflections, Waters Edge, The Cellar, Sun Siyam Beach Club",
+       "en": "Bars and lounges: Bubble Lounge, Fluid, No Mistake, Reflections, Waters Edge, The Cellar, Sun Siyam Beach Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "До двух детей до 15 лет проживают и питаются бесплатно при размещении с двумя взрослыми",
+       "uz": "Ikki kattalar bilan yashaganda 15 yoshgacha bo'lgan ikki nafargacha bola bepul yashaydi va ovqatlanadi",
+       "en": "Up to two children under 15 can sleep and dine for free when sharing a villa with two adults",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Частные бассейны на виллах и большой общий бассейн",
+       "uz": "Villalardagi shaxsiy hovuzlar va katta umumiy hovuz",
+       "en": "Private pools at villas and large swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр от Thalgo France (более 165 процедур), аюрведический врач, гидротерапия, сауна и парная",
+       "uz": "Thalgo France spa markazi (165 dan ortiq muolajalar), ajurveda shifokori, gidroterapiya, sauna va bug' xonasi",
+       "en": "Spa by Thalgo France (over 165 treatments), Ayurvedic doctor, hydrotherapy, sauna and steam room",
+       "paid": false
+      },
+      {
+       "ru": "Экскурсии, кулинарные мастер-классы, сноркелинг с морским биологом и живая музыка",
+       "uz": "Ekskursiyalar, pazandachilik mahorat darslari, dengiz biologi bilan snorkeling va jonli musiqa",
+       "en": "Excursions, cooking classes, snorkeling with marine biologist and live music",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Многоязычные дворецкие на связи через мессенджер",
+       "uz": "Messenger orqali aloqada bo'ladigan ko'p tilli butlerlar",
+       "en": "Multilingual butlers a text message away",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточный сервис дворецкого в выбранных резиденциях",
+       "uz": "Tanlangan rezidensiyalarda 24 soatlik butler xizmati",
+       "en": "24-hour butler service in selected retreats",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Beach Villa with Pool",
+     "m2": 192,
+     "max": "3 adults & 1 child / 2 adults & 2 children",
+     "x": {
+      "ru": "Соломенная крыша, терраса с видом на море, полуоткрытая ванная",
+      "uz": "Somon tom, dengiz manzarali terras, yarim ochiq hammom",
+      "en": "Thatched roof, sea-facing terrace, semi open air bathroom"
+     }
+    },
+    {
+     "n": "Deluxe Beach Villa with Pool",
+     "m2": 192,
+     "max": "3 adults & 1 child / 2 adults & 2 children",
+     "x": {
+      "ru": "Частный пляжный бассейн, кушетка-кабана, ванная в помещении/на улице",
+      "uz": "Shaxsiy plyaj hovuzi, kabana kušetka, yopiq/ochiq hammom",
+      "en": "Private beachfront pool, cabana daybed, indoor/outdoor bathroom"
+     }
+    },
+    {
+     "n": "Family Deluxe Beach Villa with Pool",
+     "m2": 206,
+     "max": "4 adults & 1 child / 2 adults & 3 children",
+     "x": {
+      "ru": "Частный пляжный бассейн, тропическая ванная комната",
+      "uz": "Shaxsiy plyaj hovuzi, tropik hammom",
+      "en": "Private beachfront swimming pool, tropical bathroom"
+     }
+    },
+    {
+     "n": "Private Pool Beach Villa",
+     "m2": 200,
+     "max": null,
+     "x": {
+      "ru": "Частный бассейн, тропическая ванная в помещении и на улице",
+      "uz": "Shaxsiy hovuz, yopiq va ochiq tropik hammom",
+      "en": "Private pool, tropical indoor & outdoor bathroom"
+     }
+    },
+    {
+     "n": "Water Villa with Pool",
+     "m2": 123,
+     "max": null,
+     "x": {
+      "ru": "Стеклянный пол с видом на воду, кровать размера кинг-сайз",
+      "uz": "Suv ostini ko'rsatuvchi shisha qavat, king-size to'shak",
+      "en": "Glass viewing floor, king size bed"
+     }
+    },
+    {
+     "n": "Horizon Water Villa with Pool",
+     "m2": 129,
+     "max": null,
+     "x": {
+      "ru": "Частный бассейн, утопленная зона отдыха",
+      "uz": "Shaxsiy hovuz, pastga tushirilgan o'tirish joyi",
+      "en": "Private pool, sunken seating"
+     }
+    },
+    {
+     "n": "Sunset Horizon Water Villa with Pool",
+     "m2": 129,
+     "max": null,
+     "x": {
+      "ru": "Частный бассейн, виды на закат",
+      "uz": "Shaxsiy hovuz, quyosh botishi manzarasi",
+      "en": "Private pool, sunset vistas"
+     }
+    },
+    {
+     "n": "Infinity Water Villa",
+     "m2": 174,
+     "max": null,
+     "x": {
+      "ru": "Частный инфинити-бассейн, обеденная кабана на улице",
+      "uz": "Shaxsiy infinity hovuzi, ochiq havoda ovqatlanish kabanasi",
+      "en": "Private infinity pool, outdoor dining cabana"
+     }
+    },
+    {
+     "n": "Aqua Retreat",
+     "m2": 408,
+     "max": null,
+     "x": {
+      "ru": "Надводная резиденция, круглосуточный дворецкий, инфинити-бассейн",
+      "uz": "Suv ustidagi rezidensiya, 24 soatlik butler, infinity hovuzi",
+      "en": "Overwater retreat, 24-hour butler service, infinity pool"
+     }
+    },
+    {
+     "n": "Hidden Retreat",
+     "m2": 277,
+     "max": null,
+     "x": {
+      "ru": "Резиденция, круглосуточный дворецкий, большой бассейн",
+      "uz": "Rezidensiya, 24 soatlik butler, katta hovuz",
+      "en": "Retreat, 24-hour butler service, large swimming pool"
+     }
+    },
+    {
+     "n": "Celebrity Retreat",
+     "m2": 698,
+     "max": null,
+     "x": {
+      "ru": "Двухэтажная резиденция, круглосуточный дворецкий, большой бассейн",
+      "uz": "Ikki qavatli rezidensiya, 24 soatlik butler, katta hovuz",
+      "en": "Two-storey retreat, 24-hour butler service, large swimming pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.sunsiyam.com/sun-siyam-iru-fushi/",
+    "https://www.sunsiyam.com/sun-siyam-iru-fushi/gallery/",
+    "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/",
+    "https://www.sunsiyam.com/sun-siyam-iru-fushi/restaurants-bars/",
+    "https://www.sunsiyam.com/sun-siyam-iru-fushi/spa-wellness/",
+    "https://www.sunsiyam.com/sun-siyam-iru-fushi/accommodation/beach-villa-with-pool/",
+    "https://www.sunsiyam.com/media/y11el5cr/dji_0164-2-1-1.jpg?anchor=center&amp;mode=crop&amp;quality=90&amp;width=1920&amp;height=1080&amp;rnd=134195347706670000",
+    "https://www.sunsiyam.com/media/n3idnmdw/snorkeling-min.jpg",
+    "https://www.sunsiyam.com/media/kegb1rqh/iru-fushi-cellar-main-course.jpg",
+    "https://www.sunsiyam.com/media/0nlphwwp/ssif_lifestyle_secret-sundowner.jpg?anchor=center&amp;mode=crop&amp;quality=90&amp;width=812&amp;height=487&amp;rnd=134379101779700000"
+   ]
+  },
+  "emerald-maldives-resort-spa": {
+   "name": "Emerald Maldives Resort & Spa",
+   "stars": 5,
+   "c": "maldives",
+   "city": {
+    "ru": "Ра Атолл, Мальдивы",
+    "uz": "Raa Atoll, Maldiv orollari",
+    "en": "Raa Atoll, Maldives"
+   },
+   "addr": "Fasmendhoo Island, Raa Atoll, Maldives",
+   "site": "https://www.emerald-maldives.com/",
+   "match": [
+    "emerald maldives resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/emerald-maldives-resort-spa-1.jpg",
+    "/img/hotels/emerald-maldives-resort-spa-2.jpg",
+    "/img/hotels/emerald-maldives-resort-spa-3.jpg",
+    "/img/hotels/emerald-maldives-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏝️",
+     "ru": "Расположен на острове Фасменду, Ра Атолл, Мальдивы",
+     "uz": "Fasmendxo orolida joylashgan, Raa Atoll, Maldiv orollari",
+     "en": "Located on Fasmendhoo Island, Raa Atoll, Maldives"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание Deluxe All-Inclusive и несколько тематических ресторанов",
+     "uz": "Deluxe All-Inclusive ovqatlanish va bir nechta mavzuli restoranlar",
+     "en": "Deluxe All-Inclusive dining and several themed restaurants"
+    },
+    {
+     "i": "👥",
+     "ru": "Отель отлично подходит для семейного отдыха и пар",
+     "uz": "Mehmonxona oilaviy hordiq va juftliklar uchun juda mos keladi",
+     "en": "The hotel is great for family holidays and couples"
+    },
+    {
+     "i": "🏊",
+     "ru": "На территории работает Sunset Pool Café с бассейном",
+     "uz": "Hududda basseynli Sunset Pool Café ishlaydi",
+     "en": "Sunset Pool Café with a swimming pool is available on-site"
+    }
+   ],
+   "desc": {
+    "ru": "Emerald Maldives Resort & Spa — это пятизвездочный курорт на Мальдивах, который идеально подходит как для пар, так и для семейного отдыха. К услугам гостей концепция Deluxe All-Inclusive, изысканные рестораны международной, средиземноморской, латиноамериканской и азиатской кухни, а также разнообразные пляжные и водные виллы. На всей территории курорта доступен высокоскоростной Wi-Fi. Отель предлагает прекрасные условия для расслабленного и комфортного отдыха на живописном острове.",
+    "uz": "Emerald Maldives Resort & Spa — juftliklar va oilaviy dam olish uchun mos keladigan Maldiv orollaridagi besh yulduzli kurort. Mehmonlarga Deluxe All-Inclusive konsepsiyasi, xalqaro, O‘rta yer dengizi, lotin Amerikasi va osiyo oshxonasi restoranlari hamda turli xil plyaj va suv ustidagi villalar taklif etiladi. Kurort hududida yuqori tezlikdagi Wi-Fi mavjud.",
+    "en": "Emerald Maldives Resort & Spa is a five-star resort in the Maldives ideal for both couples and family holidays. Guests can enjoy the Deluxe All-Inclusive concept, fine dining restaurants with international, Mediterranean, Latin American, and Asian cuisines, as well as a variety of beach and water villas. High-speed Wi-Fi is available all over the resort."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi",
+     "en": "The hotel is great for family holidays"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На всей территории курорта доступен высокоскоростной Wi-Fi",
+     "uz": "Kurort hududida yuqori tezlikdagi Wi-Fi mavjud",
+     "en": "High-speed Wi-Fi available all over the Resort"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Deluxe All-Inclusive",
+       "uz": "Deluxe All-Inclusive",
+       "en": "Deluxe All-Inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Aqua Restaurant (международная и средиземноморская кухня)",
+       "uz": "Aqua Restaurant (xalqaro va O‘rta yer dengizi oshxonasi)",
+       "en": "Aqua Restaurant (international and Mediterranean cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Beach Club Grill Restaurant (средиземноморская кухня)",
+       "uz": "Beach Club Grill Restaurant (O‘rta yer dengizi oshxonasi)",
+       "en": "Beach Club Grill Restaurant (Mediterranean cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Amazònico Restaurant (латиноамериканская кухня)",
+       "uz": "Amazònico Restaurant (lotin Amerikasi oshxonasi)",
+       "en": "Amazònico Restaurant (Latin American cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Le Asiatique Restaurant (азиатская кухня)",
+       "uz": "Le Asiatique Restaurant (osiyo oshxonasi)",
+       "en": "Le Asiatique Restaurant (Asian cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Sunset Pool Café",
+       "uz": "Sunset Pool Café",
+       "en": "Sunset Pool Café",
+       "paid": false
+      },
+      {
+       "ru": "Sunrise Café",
+       "uz": "Sunrise Café",
+       "en": "Sunrise Café",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Sunset Pool Café (бассейн)",
+       "uz": "Sunset Pool Café (basseyn)",
+       "en": "Sunset Pool Café (pool)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высокоскоростной Wi-Fi на всей территории курорта",
+       "uz": "Kurort hududida yuqori tezlikdagi Wi-Fi",
+       "en": "High-speed Wi-Fi available all over the Resort",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Marina Garden Villa with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла",
+      "uz": "Plyaj villasi",
+      "en": "Beach villa"
+     }
+    },
+    {
+     "n": "Beach Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла",
+      "uz": "Plyaj villasi",
+      "en": "Beach villa"
+     }
+    },
+    {
+     "n": "Jacuzzi Beach Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла",
+      "uz": "Plyaj villasi",
+      "en": "Beach villa"
+     }
+    },
+    {
+     "n": "Beach Villas with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла",
+      "uz": "Plyaj villasi",
+      "en": "Beach villa"
+     }
+    },
+    {
+     "n": "Two Bedroom Family Beach Villas with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла",
+      "uz": "Plyaj villasi",
+      "en": "Beach villa"
+     }
+    },
+    {
+     "n": "Superior Beach Villas with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла",
+      "uz": "Plyaj villasi",
+      "en": "Beach villa"
+     }
+    },
+    {
+     "n": "Three Bedroom Royal Beach Villa with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла",
+      "uz": "Plyaj villasi",
+      "en": "Beach villa"
+     }
+    },
+    {
+     "n": "Water Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водная вилла",
+      "uz": "Suv ustidagi villa",
+      "en": "Water villa"
+     }
+    },
+    {
+     "n": "Jacuzzi Water Villas",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водная вилла",
+      "uz": "Suv ustidagi villa",
+      "en": "Water villa"
+     }
+    },
+    {
+     "n": "Water Villas with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водная вилла",
+      "uz": "Suv ustidagi villa",
+      "en": "Water villa"
+     }
+    },
+    {
+     "n": "Superior Water Villas with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водная вилла",
+      "uz": "Suv ustidagi villa",
+      "en": "Water villa"
+     }
+    },
+    {
+     "n": "Two Bedroom Presidential Ocean Villa with Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Водная вилла",
+      "uz": "Suv ustidagi villa",
+      "en": "Water villa"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.emerald-maldives.com/",
+    "https://www.emerald-maldives.com/villas",
+    "https://www.emerald-maldives.com/all-inclusive",
+    "https://www.emerald-maldives.com/media-gallery",
+    "https://www.emeraldcollection.net/utility/opengraph/home-emerald.jpg",
+    "https://www.emeraldcollection.net/utility/opengraph/villas.jpg",
+    "https://www.emeraldcollection.net/utility/opengraph/all-inclusive.jpg",
+    "https://cdn.prod.website-files.com/5d39ad82040fc87640dfdea6/6a33b4e10345e6b4332bdb47_lowres_DJI_20251110181500_0120_D-2.jpg"
+   ]
+  },
+  "atmosphere-kanifushi": {
+   "name": "Atmosphere Kanifushi",
+   "stars": 5,
+   "c": "maldives",
+   "city": {
+    "ru": "Атолл Лавиани, Мальдивы",
+    "uz": "Lhaviyani atolli, Maldid orollari",
+    "en": "Lhaviyani Atoll, Maldives"
+   },
+   "addr": "Lhaviyani Atoll, Maldives",
+   "site": "https://atmosphere-kanifushi.com/en",
+   "match": [
+    "atmosphere kanifushi",
+    "atmosphere kanifushi maldives"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: белые пляжи и двухкилометровая бирюзовая лагуна",
+     "uz": "Plyaj: oq qumli plyajlar va ikki kilometrlik feruza laguna",
+     "en": "Beach: white beaches and two kilometers of turquoise lagoon"
+    },
+    {
+     "i": "✈️",
+     "ru": "Трансфер: 35 минут на гидросамолете из аэропорта Мале",
+     "uz": "Transfer: Male aeroportidan gidrosamolyotda 35 daqiqa",
+     "en": "Transfer: 35-minute seaplane journey from Malé airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: Atmosphere Kanifushi Plan™, рестораны и бары",
+     "uz": "Ovqatlanish: Atmosphere Kanifushi Plan™, restoranlar va barlar",
+     "en": "Food: Atmosphere Kanifushi Plan™, restaurants and bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: спа-услуги для подростков Teen Spa",
+     "uz": "Bolalar uchun: o'smirlar uchun Teen Spa xizmatlari",
+     "en": "For kids: Teen Spa services"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Atmosphere Kanifushi расположен на Мальдивах и прекрасно подходит для пар и семей с детьми. Гостей ждут протяженные белые пляжи, чистая бирюзовая лагуна и разнообразные рестораны. На территории доступны бассейны, спа-центр и удобные виллы. Добраться до курорта можно на гидросамолете из аэропорта Мале.",
+    "uz": "Atmosphere Kanifushi mehmonxonasi Maldid orollarida joylashgan bo'lib, juftliklar va bolali oilalar uchun juda mos keladi. Mehmonlarni uzun oq qumli plyajlar, musaffo feruza laguna va turli xil restoranlar kutmoqda. Hududda hovuzlar, spa markazi va qulay villalar mavjud. Kurortga Male aeroportidan gidrosamolyotda borish mumkin.",
+    "en": "Atmosphere Kanifushi hotel is located in the Maldives and is ideal for couples and families with children. Guests will enjoy long white beaches, a clear turquoise lagoon, and a variety of restaurants. Swimming pools, a spa center, and comfortable villas are available on-site. The resort can be reached by a seaplane from Malé airport."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Трансфер из аэропорта: 35 минут на гидросамолете из международного аэропорта Велана в Мале",
+     "uz": "Aeroportdan transfer: Maletagi Velana xalqaro aeroportidan gidrosamolyotda 35 daqiqa",
+     "en": "Airport transfer: 35-minute seaplane journey from Velana International Airport, Malé"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель",
+     "uz": "Oila uchun mo'ljallangan mehmonxona",
+     "en": "Family hotel"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Wi-Fi: бесплатный Wi-Fi",
+     "uz": "Wi-Fi: bepul Wi-Fi",
+     "en": "Wi-Fi: Free Wifi"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Белые пляжи",
+       "uz": "Oq qumli plyajlar",
+       "en": "White beaches",
+       "paid": false
+      },
+      {
+       "ru": "Двухкилометровая непрерывная бирюзовая лагуна",
+       "uz": "Ikki kilometrlik uzluksiz feruza laguna",
+       "en": "Two Kilometers of Uninterrupted Turquoise Lagoon",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепция Atmosphere Kanifushi Plan™",
+       "uz": "Atmosphere Kanifushi Plan™ konsepsiyasi",
+       "en": "Atmosphere Kanifushi Plan™",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан вегетарианской кухни Just Veg",
+       "uz": "Just Veg vegetarian restorani",
+       "en": "Plant-Forward Cuisine – A gourmet Just Veg Experience",
+       "paid": false
+      },
+      {
+       "ru": "Бар Lantern Bar",
+       "uz": "Lantern Bar bari",
+       "en": "LANTERN BAR",
+       "paid": false
+      },
+      {
+       "ru": "Бар The Liquid",
+       "uz": "The Liquid bari",
+       "en": "THE LIQUID",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан The Spice",
+       "uz": "The Spice restorani",
+       "en": "THE SPICE",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Just Veg",
+       "uz": "Just Veg restorani",
+       "en": "JUST VEG",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Pier Six",
+       "uz": "Pier Six restorani",
+       "en": "PIER SIX",
+       "paid": false
+      },
+      {
+       "ru": "Гриль-ресторан Teppanyaki Grill",
+       "uz": "Teppanyaki Grill gril restorani",
+       "en": "TEPPANYAKI GRILL",
+       "paid": false
+      },
+      {
+       "ru": "Кафе Ceylon Bliss",
+       "uz": "Ceylon Bliss kafesi",
+       "en": "CEYLON BLISS",
+       "paid": false
+      },
+      {
+       "ru": "Бар у бассейна Sunset Pool Bar",
+       "uz": "Sunset Pool Bar hovuz bo'yidagi bari",
+       "en": "SUNSET POOL BAR",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Спа-услуги для подростков Teen Spa",
+       "uz": "O'smirlar uchun Teen Spa xizmatlari",
+       "en": "Teen Spa",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бар у бассейна Sunset Pool Bar",
+       "uz": "Sunset Pool Bar hovuz bo'yidagi bari",
+       "en": "Sunset Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн на вилле Kanifushi Grand Pool Villa",
+       "uz": "Kanifushi Grand Pool Villa hovuzi",
+       "en": "Kanifushi Grand Pool Villa lap pool",
+       "paid": false
+      },
+      {
+       "ru": "Частные бассейны на виллах",
+       "uz": "Villardagi xususiy hovuzlar",
+       "en": "private pool villas",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Essens Wellness and Spa",
+       "uz": "Essens Wellness and Spa markazi",
+       "en": "ESSENS WELLNESS AND SPA",
+       "paid": false
+      },
+      {
+       "ru": "Телесные терапии Essens Body Therapy",
+       "uz": "Essens Body Therapy tana muolajalari",
+       "en": "Essens Body Therapy",
+       "paid": false
+      },
+      {
+       "ru": "Аюрведические процедуры",
+       "uz": "Ayurvedik muolajalar",
+       "en": "Ayurvedic procedures",
+       "paid": false
+      },
+      {
+       "ru": "Уход за лицом High Tech Facials by ELEMIS",
+       "uz": "ELEMIS tomonidan High Tech yuz parvarishi",
+       "en": "High Tech Facials by ELEMIS",
+       "paid": false
+      },
+      {
+       "ru": "Уход за лицом High Touch Facials by ELEMIS",
+       "uz": "ELEMIS tomonidan High Touch yuz parvarishi",
+       "en": "High Touch Facials by ELEMIS",
+       "paid": false
+      },
+      {
+       "ru": "Уход за телом High Touch Body by ELEMIS",
+       "uz": "ELEMIS tomonidan High Touch tana parvarishi",
+       "en": "High Touch Body by ELEMIS",
+       "paid": false
+      },
+      {
+       "ru": "Аренда велосипедов",
+       "uz": "Velosiped ijarasi",
+       "en": "Bicycle on request; additional charge applies.",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wifi",
+       "paid": false
+      },
+      {
+       "ru": "Транспортное сообщение по острову Trackable Island Shuttle Service",
+       "uz": "Orol bo'ylab Trackable Island Shuttle Service transport xizmati",
+       "en": "Trackable Island Shuttle Service",
+       "paid": false
+      },
+      {
+       "ru": "Онлайн-регистрация и планирование отдыха через приложение курорта",
+       "uz": "Kurort ilovasi orqali onlayn ro'yxatdan o'tish va dam olishni rejalashtirish",
+       "en": "Online Check-in & Holiday Planning via Resort App",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная подготовка номера ко сну",
+       "uz": "Xonani uxlashga tayyorlashning kundalik xizmati",
+       "en": "Daily turndown service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Sunset Beach Villa",
+     "m2": 100,
+     "max": "2+2 or 3+1",
+     "x": {
+      "ru": "Частный пляжный сад и веранда, вид на океан и закат",
+      "uz": "Xususiy plyaj bog'i va veranda, okean va quyosh botishi manzarasi",
+      "en": "Private beach garden and veranda, Ocean-facing uninterrupted view, Sunset view"
+     }
+    },
+    {
+     "n": "Sunset Beach Villa with Pool",
+     "m2": 194,
+     "max": "2+2 or 3+1",
+     "x": null
+    },
+    {
+     "n": "Kanifushi Beach Villa with Pool",
+     "m2": 146,
+     "max": "2+2 or 3+1",
+     "x": null
+    },
+    {
+     "n": "Water Villa",
+     "m2": 103,
+     "max": "2+2 or 3+1",
+     "x": null
+    },
+    {
+     "n": "Sunset Water Villa with Pool",
+     "m2": 126,
+     "max": "2+2 or 3+1",
+     "x": null
+    },
+    {
+     "n": "Kanifushi Grand Pool Villa",
+     "m2": 243,
+     "max": "2+2 or 3+1",
+     "x": null
+    },
+    {
+     "n": "Two Bedroom Sunset Family Beach Villa",
+     "m2": 187,
+     "max": "2+4 or 3+3 or 4+2",
+     "x": null
+    },
+    {
+     "n": "Two Bedroom Sunset Family Beach Villa with Pool",
+     "m2": 258,
+     "max": "2+4 or 3+3 or 4+2",
+     "x": null
+    },
+    {
+     "n": "Kanifushi Residence",
+     "m2": 594,
+     "max": "4+3 or 5+2",
+     "x": null
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://atmosphere-kanifushi.com/en",
+    "https://atmosphere-kanifushi.com/en/our-villas",
+    "https://atmosphere-kanifushi.com/en/kanifushi-dining",
+    "https://atmosphere-kanifushi.com/en/essens-spa-wellness",
+    "https://atmosphere-kanifushi.com/en/gallery",
+    "https://atmosphere-kanifushi.com/en/kanifushi-dining/just-veg"
+   ]
+  },
+  "centara-grand-beach-resort-phuket": {
+   "name": "Centara Grand Beach Resort Phuket",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Puxet, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "Karon Beach, Phuket",
+   "site": "https://www.centarahotelsresorts.com/centaragrand/cpbr",
+   "match": [
+    "centara grand beach resort phuket"
+   ],
+   "imgs": [
+    "/img/hotels/centara-grand-beach-resort-phuket-1.jpg",
+    "/img/hotels/centara-grand-beach-resort-phuket-2.jpg",
+    "/img/hotels/centara-grand-beach-resort-phuket-3.jpg",
+    "/img/hotels/centara-grand-beach-resort-phuket-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на первой линии пляжа Карон",
+     "uz": "Mehmonxona Karon plyajining birinchi liniyasida joylashgan",
+     "en": "Located on the prime beachfront of Karon Beach"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны концепции питания à la carte и шведский стол, а также халяль-блюда",
+     "uz": "À la carte va shved stoli ovqatlanish turlari, shuningdek halol taomlar mavjud",
+     "en": "Available à la carte and buffet-style dining, plus Halal-Friendly Meals"
+    },
+    {
+     "i": "👶",
+     "ru": "Дети проживают бесплатно при размещении на имеющихся кроватях",
+     "uz": "Bolalar mavjud o'rinlarda qolganda bepul yashaydi",
+     "en": "Children stay free when sharing existing bedding"
+    },
+    {
+     "i": "🏊",
+     "ru": "На территории работает 7 бассейнов и водный парк",
+     "uz": "Hududda 7 ta basseyn va akvapark ishlaydi",
+     "en": "The territory features 7 swimming pools and a water park"
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный курортный отель на пляже Карон идеально подходит для пар и семейного отдыха с детьми. К услугам гостей собственный пляж в шаговой доступности, аквапарк, рестораны с разнообразным меню и спа-центр. Отель предлагает множество водных развлечений и детских мероприятий для комфортного отдыха.",
+    "uz": "Karon plyajidagi besh yulduzli kurort mehmonxonasi juftliklar va bolali oilaviy dam olish uchun juda mos keladi. Mehmonlarga masofasi yaqin bo'lgan xususiy plyaj, akvapark, turli xil menyuga ega restoranlar va spa markazi taqdim etiladi. Mehmonxona qulay dam olish uchun ko'plab suv o'yin-kulgilari va bolalar tadbirlarini taklif etadi.",
+    "en": "A 5-star beachfront resort on Karon Beach ideal for couples and family getaways with children. Guests can enjoy a prime beachfront setting steps from the sand, an expansive water park, diverse dining options, and a spa center. The property offers numerous water activities and children's programs for a comfortable stay."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Всего 11 номеров и вилл",
+     "uz": "Jami 11 ta xona va villa",
+     "en": "Total of 11 rooms and villas"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный на первой линии",
+     "uz": "Birinchi liniyadagi xususiy plyaj",
+     "en": "Private beachfront on the 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi",
+     "en": "Family friendly hotel"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб Camp Safari и E-Zone работают с 09:00 до 18:00",
+     "uz": "Camp Safari bolohlar klubi va E-Zone 09:00 dan 18:00 gacha ishlaydi",
+     "en": "Camp Safari kids club and E-Zone are open from 09:00 to 18:00"
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "В отдельных ресторанах доступны халяль-блюда",
+     "uz": "Ayrim restoranlarda halol taomlar mavjud",
+     "en": "Halal-Friendly Meals available at select restaurants"
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд в отель с 15:00",
+     "uz": "Mehmonxonaga kirish soat 15:00 dan",
+     "en": "Check-in from 3:00 PM"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж на первой линии",
+       "uz": "Birinchi liniyadagi xususiy qumli plyaj",
+       "en": "Prime beachfront setting on Karon Beach"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны à la carte и шведский стол",
+       "uz": "À la carte restoranlari va shved stoli",
+       "en": "À la carte and buffet-style restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Халяль-блюда в ресторанах",
+       "uz": "Restoranlarda halol taomlar",
+       "en": "Halal-Friendly Meals at restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров (in-room dining)",
+       "uz": "Xonaga ovqat buyurtma qilish (in-room dining)",
+       "en": "In-room dining",
+       "paid": true
+      },
+      {
+       "ru": "Бары на территории",
+       "uz": "Hududdagi barlar",
+       "en": "Bars on-site",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Camp Safari и E-Zone",
+       "uz": "Camp Safari bolalar klubi va E-Zone",
+       "en": "Camp Safari Kids’ Club and E-Zone",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн и водные горки",
+       "uz": "Bolalar basseyni va suv slaydlari",
+       "en": "Children’s pool and water slides",
+       "paid": false
+      },
+      {
+       "ru": "Мороженое для детей при заезде",
+       "uz": "Kelganda bolalar uchun muzqaymoq",
+       "en": "Ice cream treats for kids on arrival",
+       "paid": false
+      },
+      {
+       "ru": "Одна бесплатная детская активность за проживание",
+       "uz": "Har bir yashash uchun bitta bepul bolalar mashg'uloti",
+       "en": "One complimentary kids activity per stay",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "7 бассейнов и водных зон, включая ленивую реку",
+       "uz": "7 ta basseyn va suv zonalari, shu jumladan dangasa daryo",
+       "en": "7 swimming and water-play areas including a lazy river",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр SPA Cenvaree с тайским массажем и сауной",
+       "uz": "Tailand massaji va saunali SPA Cenvaree markazi",
+       "en": "SPA Cenvaree with Thai massages and sauna",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Водные виды спорта и каякинг",
+       "uz": "Suv sporti turlari va kayaking",
+       "en": "Water sports and kayaking",
+       "paid": true
+      },
+      {
+       "ru": "Огненное шоу на пляже",
+       "uz": "Plyajda o'yin shousi",
+       "en": "Fire show on the beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт при определенных условиях",
+       "uz": "Muayyan shartlar asosida aeroport transferi",
+       "en": "Roundtrip airport transfers for specific offers",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Room Deluxe",
+     "m2": 49,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "Room Deluxe Ocean View",
+     "m2": 49,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на океан",
+      "uz": "Okean manzarasi",
+      "en": "Ocean View"
+     }
+    },
+    {
+     "n": "Room Premium Deluxe",
+     "m2": 67,
+     "max": "2",
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "Room Deluxe Spa Bath",
+     "m2": 49,
+     "max": "2",
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "Room Deluxe Spa Bath Ocean View",
+     "m2": 49,
+     "max": "2",
+     "x": {
+      "ru": "Вид на океан",
+      "uz": "Okean manzarasi",
+      "en": "Ocean View"
+     }
+    },
+    {
+     "n": "Room Premier Whirlpool",
+     "m2": 67,
+     "max": "2",
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "Suite Deluxe Suite Private Pool",
+     "m2": 52,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Basseyn manzarasi",
+      "en": "Pool View"
+     }
+    },
+    {
+     "n": "Suite Premier Suite Private Pool Club",
+     "m2": 83,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн / сад",
+      "uz": "Basseyn / bog' manzarasi",
+      "en": "Pool View / Garden View"
+     }
+    },
+    {
+     "n": "Villa Villa One Bedroom Private Pool",
+     "m2": 132,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на море, бассейн и сад",
+      "uz": "Dengiz, basseyn va bog' manzarasi",
+      "en": "Sea View / Pool View / Garden View"
+     }
+    },
+    {
+     "n": "Villa Villa Two Bedroom Private Pool",
+     "m2": 209,
+     "max": "4+3",
+     "x": {
+      "ru": "Вид на бассейн и сад",
+      "uz": "Basseyn va bog' manzarasi",
+      "en": "Pool View / Garden View"
+     }
+    },
+    {
+     "n": "Villa Royal Villa",
+     "m2": 209,
+     "max": "4+3",
+     "x": {
+      "ru": "Вид на бассейн и сад",
+      "uz": "Basseyn va bog' manzarasi",
+      "en": "Pool View / Garden View"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.centarahotelsresorts.com/centaragrand/cpbr",
+    "https://www.centarahotelsresorts.com/centaragrand/cpbr/faqs",
+    "https://www.centarahotelsresorts.com/centaragrand/cpbr/accommodation",
+    "https://www.centarahotelsresorts.com/centaragrand/cpbr/restaurants-and-bars",
+    "https://www.centarahotelsresorts.com/centaragrand/cpbr/transfer",
+    "https://www.centarahotelsresorts.com/centaragrand/cpbr/spa",
+    "https://www.centarahotelsresorts.com/centaragrand/sites/centara-centaragrand/files/styles/1440x700/public/2026-10/21131.jpg.JPG?itok=ET2Ggkk-",
+    "https://www.centarahotelsresorts.com/centaragrand/sites/centara-centaragrand/files/styles/1440x700/public/2026-06/CPBR-Swimming%20Pool%26Beach%20%2814%29_0.jpg.JPG?itok=aSqInjtn",
+    "https://www.centarahotelsresorts.com/centaragrand/sites/centara-centaragrand/files/styles/1440x700/public/2026-11/hotel-service-birthday-party-02.jpg.JPG?itok=Lfn8vP-q",
+    "https://www.centarahotelsresorts.com/centaragrand/sites/centara-centaragrand/files/styles/1440x700/public/2026-03/4.png.jpg.JPG?itok=pZ2zpF9r"
+   ]
+  },
+  "kata-thani-phuket-beach-resort": {
+   "name": "Kata Thani Phuket Beach Resort",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Pxyuket, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "Kata Noi Beach, Phuket, Thailand",
+   "site": "https://www.katathani.com/",
+   "match": [
+    "kata thani phuket beach resort"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Расположен на общественном пляже Ката Ной, первая береговая линия.",
+     "uz": "Kata Noy jamoatchi plyajida joylashgan, birinchi qirg'oq chizig'i.",
+     "en": "Located on Kata Noi public beach, first coastline."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Работает 13 ресторанов и баров, доступно обслуживание номеров.",
+     "uz": "13 ta restoran va bar ishlaydi, xonaga buyurtma berish xizmati mavjud.",
+     "en": "13 restaurants and bars operate, room service is available."
+    },
+    {
+     "i": "👶",
+     "ru": "Отличные условия для семей с детьми: люксы, детские студии и водный парк.",
+     "uz": "Bolali oilalar uchun ajoyib sharoitlar: lyuks xonalar, bolalar studiyalari va akvapark.",
+     "en": "Great conditions for families with children: suites, kids' studios and a water park."
+    },
+    {
+     "i": "🏊",
+     "ru": "На территории есть бассейны и крыло с водным парком Vhari.",
+     "uz": "Hududda basseynlar va Vhari akvapark qanoti mavjud.",
+     "en": "There are swimming pools and the Vhari water park wing on-site."
+    }
+   ],
+   "desc": {
+    "ru": "Курортный отель Kata Thani Phuket Beach Resort отлично подходит для пар и семей с детьми, предлагая прямой выход на прекрасный песчаный пляж Ката Ной. Гостей ждут разнообразные рестораны, современные бассейны, спа-центр и зоны для отдыха всей семьей. Обратите внимание, что пляж является общественным, а вход с улицы в большинство ресторанов и зон отеля ограничен.",
+    "uz": "Kata Thani Phuket Beach Resort kurort mehmonxonasi juftliklar va bolali oilalar uchun juda mos kelib, Kata Noy qumli plyajiga to'g'ridan-to'g'ri chiqishni taqdim etadi. Mehmonlarni turli restoranlar, zamonaviy basseynlar, spa-markaz va butun oila dam olishi uchun zonalar kutmoqda. Plyaj jamoatchi ekanligini va ko'pchilik restoranlarga tashqi mehmonlar uchun kirish cheklanganligini hisobga oling.",
+    "en": "Kata Thani Phuket Beach Resort is great for couples and families with children, offering direct access to the beautiful Kata Noi sandy beach. Guests will find various restaurants, modern pools, a spa center, and family leisure areas. Please note that the beach is public, and outside visitors have restricted access to most hotel restaurants and areas."
+   },
+   "facts": [
+    {
+     "ru": "Пляж: общественный, 1-я линия",
+     "uz": "Plyaj: jamoatchi, 1-qator",
+     "en": "Beach: public, 1st line"
+    }
+   ],
+   "notes": [
+    {
+     "i": "📋",
+     "w": true,
+     "ru": "С 1 мая 2025 года все граждане не-тайской национальности при въезде в Таиланд должны заполнить цифровую карту прибытия (TDAC) онлайн до приезда.",
+     "uz": "2025 yil 1 maydan boshlab Tailandga kiruvchi barcha chet el fuqarolari kelishidan oldin onlayn tarzda Raqamli kelish kartasini (TDAC) to'ldirishlari shart.",
+     "en": "Starting May 1, 2025, all non-Thai nationals entering Thailand must complete the Thailand Digital Arrival Card (TDAC) online before arrival."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж общественный, отель расположен на первой береговой линии.",
+     "uz": "Plyaj jamoatchi, mehmonxona birinchi qirg'oq chizig'ida joylashgan.",
+     "en": "The beach is public, the hotel is located on the first coastline."
+    },
+    {
+     "i": "🍽️",
+     "w": true,
+     "ru": "Внешние посетители могут обедать только в ресторанах The Cove Bistro, Orora Restaurant, Saya Teppanyaki, Tree House Restaurant, Bamboo Bowl, Prime & Flame и Chanadda Royal Thai Cuisine. Остальные рестораны и объекты доступны только проживающим в отеле гостям.",
+     "uz": "Tashqi mehmonlar faqat The Cove Bistro, Orora Restaurant, Saya Teppanyaki, Tree House Restaurant, Bamboo Bowl, Prime & Flame va Chanadda Royal Thai Cuisine restoranlarida ovqatlanishlari mumkin. Qolgan restoranlar va ob'ektlar faqat mehmonxona mehmonlari uchun mo'ljallangan.",
+     "en": "Outside visitors are welcome to dine only at specific restaurants. All other restaurants and facilities are reserved exclusively for hotel guests."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Общественный пляж с белым песком",
+       "uz": "Oq qumli jamoatchi plyaj",
+       "en": "Public white sand beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Chom Talay",
+       "uz": "Chom Talay restorani",
+       "en": "Chom Talay Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Fisherman’s Wharf",
+       "uz": "Fisherman’s Wharf restorani",
+       "en": "Fisherman’s Wharf",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан La Scala",
+       "uz": "La Scala restorani",
+       "en": "La Scala",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Chanadda Royal Thai Cuisine",
+       "uz": "Chanadda Royal Thai Cuisine restorani",
+       "en": "Chanadda Royal Thai Cuisine",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Seacret Restaurant",
+       "uz": "Seacret Restaurant",
+       "en": "Seacret Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан The Cove Bistro",
+       "uz": "The Cove Bistro restorani",
+       "en": "The Cove Bistro",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Saya Teppanyaki",
+       "uz": "Saya Teppanyaki restorani",
+       "en": "Saya Teppanyaki",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Tree House Restaurant",
+       "uz": "Tree House Restaurant",
+       "en": "Tree House Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Orora Restaurant",
+       "uz": "Orora Restaurant",
+       "en": "Orora Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Prime & Flame Restaurant",
+       "uz": "Prime & Flame Restaurant",
+       "en": "Prime & Flame Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Bamboo Bowl",
+       "uz": "Bamboo Bowl restorani",
+       "en": "Bamboo Bowl",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Pippin Restaurant",
+       "uz": "Pippin Restaurant",
+       "en": "Pippin Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Captain Tully’s Burger Bars",
+       "uz": "Captain Tully’s Burger Bars restorani",
+       "en": "Captain Tully’s Burger Bars",
+       "paid": true
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonaga buyurtma berish xizmati",
+       "en": "Room Service",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Семейные люксы и номера для семей с детьми и подростками",
+       "uz": "Bolalar va o'smirlar bo'lgan oilalar uchun oilaviy lyukslar va xonalar",
+       "en": "Family suites and rooms designed for families with children or teens",
+       "paid": false
+      },
+      {
+       "ru": "Водный парк Vhari Water Park Wing",
+       "uz": "Vhari Water Park Wing suv parki",
+       "en": "Vhari Water Park Wing",
+       "paid": false
+      },
+      {
+       "ru": "Пять творческих студий в Club Tully",
+       "uz": "Club Tully'da beshta ijodiy studiya",
+       "en": "Five creative studios at Club Tully",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Спа-центр Tew Son Spa",
+       "uz": "Tew Son Spa markazi",
+       "en": "Tew Son Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центры",
+       "uz": "Fitness markazlari",
+       "en": "Fitness Centers",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный клуб The Shore Beach Club",
+       "uz": "The Shore Beach Club plyaj klubi",
+       "en": "The Shore Beach Club",
+       "paid": true
+      },
+      {
+       "ru": "Магазины и экскурсии",
+       "uz": "Do'konlar va ekskursiyalar",
+       "en": "Shopping and Tours",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Трансфер из аэропорта",
+       "uz": "Aeroport transferi",
+       "en": "Airport Transfer",
+       "paid": true
+      },
+      {
+       "ru": "Услуга замены матраса и подушки Sleeping in Comfort",
+       "uz": "Sleeping in Comfort matras va yostiqni almashtirish xizmati",
+       "en": "Sleeping in Comfort (service to change mattress and pillow)",
+       "paid": true
+      },
+      {
+       "ru": "Транспортные услуги",
+       "uz": "Transport xizmatlari",
+       "en": "Transportation Services",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Junior Suite",
+     "m2": 50,
+     "max": "2+1",
+     "x": {
+      "ru": "Thani Wing",
+      "uz": "Thani Wing",
+      "en": "Thani Wing"
+     }
+    },
+    {
+     "n": "Junior Suite Oceanfront",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "Thani Wing, вид на океан",
+      "uz": "Thani Wing, okean manzarasi",
+      "en": "Thani Wing, Oceanfront"
+     }
+    },
+    {
+     "n": "Grand Suite",
+     "m2": 75,
+     "max": null,
+     "x": {
+      "ru": "Thani Wing",
+      "uz": "Thani Wing",
+      "en": "Thani Wing"
+     }
+    },
+    {
+     "n": "Family Suite",
+     "m2": 110,
+     "max": "4+2",
+     "x": {
+      "ru": "Thani Wing",
+      "uz": "Thani Wing",
+      "en": "Thani Wing"
+     }
+    },
+    {
+     "n": "One-bedroom Royal Thani Suite",
+     "m2": 100,
+     "max": null,
+     "x": {
+      "ru": "Thani Wing",
+      "uz": "Thani Wing",
+      "en": "Thani Wing"
+     }
+    },
+    {
+     "n": "Two-bedroom Royal Thani Suite",
+     "m2": 100,
+     "max": "4",
+     "x": {
+      "ru": "Thani Wing",
+      "uz": "Thani Wing",
+      "en": "Thani Wing"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Bhuri Wing",
+      "uz": "Bhuri Wing",
+      "en": "Bhuri Wing"
+     }
+    },
+    {
+     "n": "Deluxe Pool View",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Bhuri Wing, обновленный",
+      "uz": "Bhuri Wing, yangilangan",
+      "en": "Bhuri Wing, Newly Renovated"
+     }
+    },
+    {
+     "n": "Grand Deluxe",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "Bhuri Wing",
+      "uz": "Bhuri Wing",
+      "en": "Bhuri Wing"
+     }
+    },
+    {
+     "n": "Pool Access",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "Bhuri Wing, обновленный",
+      "uz": "Bhuri Wing, yangilangan",
+      "en": "Bhuri Wing, Newly Renovated"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": 55,
+     "max": "2+2",
+     "x": {
+      "ru": "Vhari Water Park Wing",
+      "uz": "Vhari Water Park Wing",
+      "en": "Vhari Water Park Wing"
+     }
+    },
+    {
+     "n": "Pool Access Family",
+     "m2": 65,
+     "max": "2+3",
+     "x": {
+      "ru": "Vhari Water Park Wing",
+      "uz": "Vhari Water Park Wing",
+      "en": "Vhari Water Park Wing"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.katathani.com/",
+    "https://www.katathani.com/accommodations/",
+    "https://www.katathani.com/accommodations/junior-suite/",
+    "https://www.katathani.com/accommodations/junior-suite-oceanfront/",
+    "https://www.katathani.com/accommodations/grand-suite/",
+    "https://www.katathani.com/accommodations/family-suite/"
+   ]
+  },
+  "sunwing-kamala-beach": {
+   "name": "Sunwing Kamala Beach",
+   "stars": 4,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Puket, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "Kamala Beach, Phuket, Thailand",
+   "site": "https://www.sunwingkamala.com/",
+   "match": [
+    "sunwing kamala beach"
+   ],
+   "imgs": [
+    "/img/hotels/sunwing-kamala-beach-1.jpg",
+    "/img/hotels/sunwing-kamala-beach-2.jpg",
+    "/img/hotels/sunwing-kamala-beach-3.jpg",
+    "/img/hotels/sunwing-kamala-beach-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на первой линии одного из лучших пляжей Камала.",
+     "uz": "Mehxona Kamala plyajining eng go'zal va sara joyida, birinchi qirg'oq chizig'ida joylashgan.",
+     "en": "Located on the first line of one of the most stunning beaches in Kamala."
+    },
+    {
+     "i": "✈️",
+     "ru": "Дорога от аэропорта занимает около 35 минут езды.",
+     "uz": "Aeroportdan yo'l taxminan 35 daqiqa davom etadi.",
+     "en": "Drive from the airport takes about 35 minutes."
+    },
+    {
+     "i": "🍽️",
+     "ru": "На территории работают рестораны SOM's Kitchen и Fino, а также несколько баров (концепции питания не указаны).",
+     "uz": "Hududda SOM's Kitchen va Fino restoranlari hamda bir nechta barlar ishlaydi (ovqatlanish konsepsiyasi ko'rsatilmagan).",
+     "en": "SOM's Kitchen and Fino restaurants and several bars operate on-site (meal plans are not specified)."
+    },
+    {
+     "i": "👶",
+     "ru": "Прекрасные условия для детей: клуб Lollo & Bernie, детский бассейн и 3 водные горки.",
+     "uz": "Bolalar uchun ajoyib sharoitlar: Lollo & Bernie klubi, bolalar havzasi va 3 ta suv tushish nayzalari.",
+     "en": "Great conditions for kids: Lollo & Bernie Club, children's pool, and 3 pool slides."
+    }
+   ],
+   "desc": {
+    "ru": "Sunwing Kamala Beach отлично подходит для спокойного семейного отдыха и пар. Отель находится на первой линии у красивейшего пляжа и располагает 8 открытыми бассейнами и аквапарком. Для детей предусмотрен клуб Lollo & Bernie, игровые зоны и бассейны. Обратите внимание, что концепция питания в отеле не указана.",
+    "uz": "Sunwing Kamala Beach oilaviy dam olish va juftliklar uchun juda mos keladi. Mehxona eng go'zal plyajning birinchi qirg'og'ida joylashgan bo'lib, 8 ta ochiq hovuz va akvaparkga ega. Bolalar uchun Lollo & Bernie klubi, o'yin zonalari va hovuzlar taqdim etilgan. E'tibor bering, mehmonxonada ovqatlanish konsepsiyasi ko'rsatilmagan.",
+    "en": "Sunwing Kamala Beach is great for family holidays and couples. Located on the first line by a stunning beach, the hotel features 8 outdoor pools and an aqua park. For kids, there is the Lollo & Bernie Club, play areas, and pools. Please note that the meal plan is not specified."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж общественный, отель расположен на 1-й линии.",
+     "uz": "Plyaj jamoat joyi, mehmonxona 1-qirg'oq chizig'ida joylashgan.",
+     "en": "Beach is public, located on the 1st line."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель ориентирован на семейный отдых.",
+     "uz": "Mehxona oilaviy dam olishga mo'ljallangan.",
+     "en": "Family oriented hotel."
+    },
+    {
+     "i": "🧒",
+     "w": false,
+     "ru": "Детский клуб: Lollo & Bernie Club.",
+     "uz": "Bolalar klubi: Lollo & Bernie Club.",
+     "en": "Kids club: Lollo & Bernie Club."
+    },
+    {
+     "i": "🛝",
+     "w": false,
+     "ru": "В отеле есть водные горки.",
+     "uz": "Mehmonxonada suv tushish nayzalari mavjud.",
+     "en": "The hotel has water slides."
+    },
+    {
+     "i": "🌐",
+     "w": false,
+     "ru": "Доступен бесплатный Wi-Fi / WiFi hotspot.",
+     "uz": "Bepul Wi-Fi / WiFi hotspot mavjud.",
+     "en": "Free WiFi / WiFi hotspot is available."
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "В отеле действует политика запрета курения (Non Smoking Policy).",
+     "uz": "Mehmonxonada chekish taqiqlangan siyosat amal qiladi.",
+     "en": "Non Smoking Policy applies."
+    },
+    {
+     "i": "💰",
+     "w": false,
+     "ru": "Обязательные сборы за обслуживание отсутствуют (No Compulsory Service Charge).",
+     "uz": "Majburiy xizmat haqi yig'imlari yo'q.",
+     "en": "No Compulsory Service Charge."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Расположен на одном из самых красивых и нетронутых пляжей Пхукета",
+       "uz": "Puketning eng go'zal va tegilmagan plyajlaridan birida joylashgan",
+       "en": "Located on one of the most stunning and unspoiled beaches in Phuket",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Fino расположен прямо на пляже",
+       "uz": "Fino restorani to'g'ridan-to'g'ri plyajda joylashgan",
+       "en": "Fino Restaurant is located right on the beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан SOM's Kitchen (салаты, сэндвичи, пицца, бургеры, тайская и международная кухня)",
+       "uz": "SOM's Kitchen restorani (salatlar, sendvichlar, pitsa, burgerlar, tay va xalqaro taomlar)",
+       "en": "SOM's Kitchen (salads, sandwiches, pizzas, burgers, Thai specialties, international/local)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Fino (международное меню, тайские блюда)",
+       "uz": "Fino restorani (xalqaro menyu, tay taomlari)",
+       "en": "Fino Restaurant (international menu with classic and innovative cuisines, Thai specialties)",
+       "paid": false
+      },
+      {
+       "ru": "Бары: SOM's Bar, J.O.S Bar, Pool Bar, Fino Bar",
+       "uz": "Barlar: SOM's Bar, J.O.S Bar, Pool Bar, Fino Bar",
+       "en": "SOM's Bar, J.O.S Bar, Pool Bar (Swim-up Pool Bar), Fino Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Lollo & Bernie Club и Teen lounge",
+       "uz": "Lollo & Bernie Club bolalar klubi va Teen lounge",
+       "en": "Lollo & Bernie Club, Teen lounge",
+       "paid": false
+      },
+      {
+       "ru": "Детская анимация с жирафом Lollo и медвежонком Bernie",
+       "uz": "Lollo jirafasi va Bernie ayig'i bilan bolalar dasturi",
+       "en": "Kids program with Lollo the Giraffe and Bernie the Bear",
+       "paid": false
+      },
+      {
+       "ru": "1 детский открытый бассейн и 3 водных горки",
+       "uz": "1 ta bolalar ochiq hovuzi va 3 ta suv tushish nayzalari",
+       "en": "1 Outdoor Children’s Pool, 3 Pool Slides",
+       "paid": false
+      },
+      {
+       "ru": "Детская аэробика и игры Play & Splash",
+       "uz": "Bolalar aerobikasi va Play & Splash o'yinlari",
+       "en": "Kids' Aerobics, Play & Splash",
+       "paid": false
+      },
+      {
+       "ru": "Приключения в MiniLand, празднование дней рождения, Mini Police, поиск сокровищ",
+       "uz": "MiniLanddagi sarguzashtlar, tug'ilgan kunlar, Mini Police, xazina qidirish",
+       "en": "Fun Adventures in MiniLand, Birthday Party, Mini Police, Treasure Hunt",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "8 открытых бассейнов и бар у воды",
+       "uz": "8 ta ochiq hovuz va suv bo'yidagi bar",
+       "en": "8 Outdoor Pools, 1 Swim-up Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Мини-футбольное поле, фитнес и аэробика",
+       "uz": "Mini futbol maydoni, fitnes va aerobika",
+       "en": "Mini Soccer Pitch, Fitness & Aerobic Room",
+       "paid": false
+      },
+      {
+       "ru": "Настольный теннис, бильярд, дайвинг-центр",
+       "uz": "Stol tennisi, bilyard, dayving markazi",
+       "en": "Table Tennis, Pool Tables, Diving Shop",
+       "paid": false
+      },
+      {
+       "ru": "Дневные и вечерние развлечения, шоу (магия, цирк, семейные шоу)",
+       "uz": "Kunduzgi va kechki ko'ngilochar tadbirlar, shoular (sehr va sirk, oilaviy shoular)",
+       "en": "Day & night time entertainments, Shows & entertainments (Magic & Circus Show, Family Shows)",
+       "paid": false
+      },
+      {
+       "ru": "Массаж на открытом воздухе",
+       "uz": "Ochiq havoda uqalash xizmati",
+       "en": "Outdoor Massage",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Круглосуточная стойка регистрации и кондиционируемое лобби",
+       "uz": "24 soat ishlaydigan qabulxona va konditsionerli lobbi",
+       "en": "24 Hours Reception, Air-conditioned Lobby",
+       "paid": false
+      },
+      {
+       "ru": "WiFi hotspot",
+       "uz": "WiFi nuqtasi",
+       "en": "WiFi hotspot",
+       "paid": false
+      },
+      {
+       "ru": "3 конференц-зала, лифты, камера хранения, автопарковка",
+       "uz": "3 ta majlislar zali, liftlar, yuk saqlash xonasi, avtoturargoh",
+       "en": "3 Meeting Rooms, 2 Elevators, Luggage Room, Car park",
+       "paid": false
+      },
+      {
+       "ru": "Лицензированная клиника и миниметр",
+       "uz": "Litsenziyalangan klinika va minimarket",
+       "en": "Fully Licensed Clinic, Minimarket",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной и самообслуживание в прачечной",
+       "uz": "Kir yuvish xizmatlari va o'zi xizmat ko'rsatadigan kir yuvish",
+       "en": "Laundry Services, Self Service Laundry Facilities",
+       "paid": true
+      },
+      {
+       "ru": "Услуги няни",
+       "uz": " enaba xizmati",
+       "en": "Baby Sitting Service",
+       "paid": true
+      },
+      {
+       "ru": "Экскурсии, аренда машин и мотоциклов, услуги такси",
+       "uz": "Ekskursiyalar, avtomobil va mototsikl ijarasi, taksi xizmati",
+       "en": "Excursions & Tour Service, Car & Motorbike Rental, Taxi Service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Studio",
+     "m2": 51,
+     "max": "2+2",
+     "x": {
+      "ru": "2-4 этажи, гостиная и спальня совмещены, вид на бассейн или горы",
+      "uz": "2-4 qavatlar, yashash xonasi va yotoqxona birlashtirilgan, hovuz yoki tog' manzarasi",
+      "en": "2nd to 4th floors, combined living room and bedroom, Pool or Back/Mountain View"
+     }
+    },
+    {
+     "n": "Studio Pool View",
+     "m2": 50,
+     "max": "2+2",
+     "x": {
+      "ru": "Совмещенные гостиная и спальня, вид на бассейн",
+      "uz": "Birlashtirilgan yashash xonasi va yotoqxona, hovuz manzarasi",
+      "en": "Combined living room and bedroom, Pool View"
+     }
+    },
+    {
+     "n": "Happy Baby Studio",
+     "m2": 44,
+     "max": "2+2",
+     "x": {
+      "ru": "Первый этаж, огороженная терраса, для семей с младенцами",
+      "uz": "Birinchi qavat, o'ralgan terras, chaqaloqli oilalar uchun maxsus",
+      "en": "Ground level with enclosed terrace and gate, designed for families with babies"
+     }
+    },
+    {
+     "n": "Royal Pool Access Studio",
+     "m2": 50,
+     "max": "2+2",
+     "x": {
+      "ru": "Первый этаж, прямой выход к бассейну (дети от 6 лет)",
+      "uz": "Birinchi qavat, hovuzga to'g'ridan-to'g'ri chiqish (bolalar 6 yoshdan)",
+      "en": "Ground floor with private access to the pool, min age of children 6 years old"
+     }
+    },
+    {
+     "n": "Deluxe Room (Beach Front)",
+     "m2": 37.5,
+     "max": "2+2",
+     "x": {
+      "ru": "Расположены у пляжа, вид на бассейн",
+      "uz": "Plyaj yaqinida joylashgan, hovuz manzarasi",
+      "en": "Located by the beach, Pool View"
+     }
+    },
+    {
+     "n": "Lollo & Bernie Suite",
+     "m2": 44,
+     "max": "2+2",
+     "x": {
+      "ru": "Номер для детей со специальными удобствами, вид на бассейн или сад",
+      "uz": "Maxsus qulayliklarga ega bolalar xonasi, hovuz yoki bog' manzarasi",
+      "en": "Suite designed for kids with special amenities, Pool or Garden View"
+     }
+    },
+    {
+     "n": "Family Suite / Two-Bedroom Family Suite",
+     "m2": 70,
+     "max": "4+2",
+     "x": {
+      "ru": "2 спальни, 1 или 2 ванные, вид на бассейн или горы",
+      "uz": "2 ta yotoqxona, 1 yoki 2 ta hammom, hovuz yoki tog' manzarasi",
+      "en": "2-bedroom suite with 1 or 2 bathrooms, Pool View or Back/Mountain View"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.sunwingkamala.com/",
+    "https://www.sunwingkamala.com/rooms.html",
+    "https://www.sunwingkamala.com/facilities-activities.html",
+    "https://www.sunwingkamala.com/dining.html",
+    "https://www.sunwingkamala.com/gallery.html",
+    "https://www.sunwingkamala.com/facilities-activities/swimming-pools.html",
+    "https://webbox.imgix.net/images/vrwljpurutzinqve/fb0dbef3-77c5-47fc-b144-414c1a07632f.jpg?auto=format,compress&amp;fit=crop&amp;crop=entropy&amp;w=335&amp;h=190&amp;q=55",
+    "https://webbox.imgix.net/images/vrwljpurutzinqve/0d994adf-b57f-406b-aef0-b1e53ae5c8d3.jpg?auto=format,compress&amp;fit=crop&amp;crop=entropy",
+    "https://webbox.imgix.net/images/vrwljpurutzinqve/8609e073-8373-41f9-84c2-5c08ccc70d2b.jpg?auto=format,compress&amp;fit=crop&amp;crop=entropy",
+    "https://webbox.imgix.net/images/vrwljpurutzinqve/23267b80-2a79-47b1-b110-0017aebc20c3.jpg?auto=format,compress&amp;fit=crop&amp;crop=entropy"
+   ]
   }
  },
  "skip": {
@@ -30651,6 +35912,19 @@
   "golden tulip sharjah 4*": "2026-12-14",
   "time ruby hotel apartments 4*": "2026-12-14",
   "sun island resort & spa": "2026-12-14",
-  "royal island resort & spa": "2026-12-14"
+  "royal island resort & spa": "2026-12-14",
+  "holiday island resort & spa": "2026-12-14",
+  "sun siyam olhuveli": "2026-12-14",
+  "oblu nature helengeli": "2026-12-14",
+  "oblu select sangeli": "2026-12-14",
+  "hard rock hotel maldives": "2026-12-14",
+  "saii lagoon maldives, curio collection by hilton": "2026-12-14",
+  "sheraton maldives full moon resort & spa": "2026-12-14",
+  "jw marriott maldives resort & spa": "2026-12-14",
+  "the westin maldives miriandhoo resort": "2026-12-14",
+  "le meridien phuket beach resort": "2026-12-14",
+  "riu atoll": "2026-12-14",
+  "sawaddi patong resort & spa by deragatzki": "2026-12-14",
+  "novotel phuket kata avista resort and spa": "2026-12-14"
  }
 }
