@@ -1136,11 +1136,6 @@
    "resort": "Стамбул"
   },
   {
-   "raw": "Titanic Port Bakirkoy 5*",
-   "c": "turkey",
-   "resort": "Стамбул"
-  },
-  {
    "raw": "Ramada Plaza by Wyndham Istanbul City Center 5*",
    "c": "turkey",
    "resort": "Стамбул"
@@ -1157,11 +1152,6 @@
   },
   {
    "raw": "Elite World Istanbul Taksim 5*",
-   "c": "turkey",
-   "resort": "Стамбул"
-  },
-  {
-   "raw": "Grand Cevahir Hotel Convention Center 5*",
    "c": "turkey",
    "resort": "Стамбул"
   },
@@ -1191,11 +1181,6 @@
    "resort": "Стамбул"
   },
   {
-   "raw": "Legacy Ottoman Hotel 4*",
-   "c": "turkey",
-   "resort": "Стамбул"
-  },
-  {
    "raw": "Orient Express Hotel by Orka Hotels 4*",
    "c": "turkey",
    "resort": "Стамбул"
@@ -1204,6 +1189,126 @@
    "raw": "Sura Hagia Sophia Hotel 5*",
    "c": "turkey",
    "resort": "Стамбул"
+  },
+  {
+   "raw": "Atlantis, The Palm",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Burj Al Arab Jumeirah",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Jumeirah Beach Hotel",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Atlantis The Royal",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Rixos The Palm Dubai Hotel & Suites",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Habtoor Grand Resort, Autograph Collection",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "One&Only Royal Mirage",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Madinat Jumeirah Mina A'Salam",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "W Dubai - The Palm",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Sofitel Dubai The Palm",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Five Palm Jumeirah Dubai",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Armani Hotel Dubai",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Address Downtown",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Address Sky View",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Palace Downtown",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Vida Downtown",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "JW Marriott Marquis Hotel Dubai",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Grand Hyatt Dubai",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Sheraton Grand Hotel, Dubai",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Hyatt Regency Dubai Creek Heights",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Roda Al Murooj",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Centara Mirage Beach Resort Dubai",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "JA The Resort - JA Beach Hotel",
+   "c": "uae",
+   "resort": "Дубай"
+  },
+  {
+   "raw": "Lapita, Dubai Parks and Resorts, Autograph Collection",
+   "c": "uae",
+   "resort": "Дубай"
   }
  ],
  "resorts_done": [
@@ -1219,6 +1324,7 @@
   "turkey|Аланья",
   "turkey|Кемер",
   "turkey|Бодрум",
-  "turkey|Стамбул"
+  "turkey|Стамбул",
+  "uae|Дубай"
  ]
 }

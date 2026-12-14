@@ -25416,6 +25416,1196 @@
     "https://perapalace.com/wp-content/uploads/2021/12/D_Galery_920x514Presidental_SUite.jpg",
     "https://perapalace.com/wp-content/uploads/2021/12/C_Galery_920x514Kubbeli_Salon.jpg"
    ]
+  },
+  "titanic-port-bakrkoy": {
+   "name": "Titanic Port Bakırköy",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Стамбул, Турция",
+    "uz": "Istanbul, Turkiya",
+    "en": "Istanbul, Turkey"
+   },
+   "addr": "Fişekhane Cad. No: 7/3, Bakırköy 34140, İstanbul, Turkey",
+   "site": "https://www.titanic.com.tr/titanic-port-bakirkoy",
+   "match": [
+    "titanic port bakirkoy 5*",
+    "titanic port bakırköy"
+   ],
+   "imgs": [
+    "/img/hotels/titanic-port-bakrkoy-1.jpg",
+    "/img/hotels/titanic-port-bakrkoy-2.jpg",
+    "/img/hotels/titanic-port-bakrkoy-3.jpg",
+    "/img/hotels/titanic-port-bakrkoy-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "5-звездочный отель в районе Бакыркёй",
+     "uz": "Bakirköy tumanidagi 5 yulduzli mehmonxona",
+     "en": "5-star hotel in Bakirkoy district"
+    },
+    {
+     "i": "🍳",
+     "ru": "Питание: шведский стол на завтрак и меню в ресторане Alesta",
+     "uz": "Ovqatlanish: nonushta shved stoli va Alesta restoranida menyu",
+     "en": "Dining: breakfast buffet and menu at Alesta Restaurant"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Полуолимпийский крытый бассейн с подогревом",
+     "uz": "Yarim olimpiya qizdiriladigan yopiq basseyn",
+     "en": "Semi-olympic heated indoor swimming pool"
+    },
+    {
+     "i": "📶",
+     "ru": "Бесплатный Wi-Fi на всей территории",
+     "uz": "Budun hududda bepul Wi-Fi",
+     "en": "Free Wi-Fi throughout the property"
+    }
+   ],
+   "desc": {
+    "ru": "Titanic Port Bakırköy — это 5-звездочный отель, отлично подходящий для пар и семейного отдыха. К услугам гостей крытый бассейн с подогревом, спа-центр BeFine Sports & Spa и рестораны с разнообразным меню. Из окон номеров открывается вид на город или море. При заселении взимается залог в размере 100 евро.",
+    "uz": "Titanic Port Bakırköy — juftliklar va oilaviy dam olish uchun mos keladigan 5 yulduzli mehmonxona. Mehmonlar uchun qizdiriladigan yopiq basseyn, BeFine Sports & Spa markazi va turli xil menyuga ega restoranlar mavjud. Xonalardan shahar yoki dengiz manzarasi ochiladi. Ro‘yxatdan o‘tish vaqtida 100 yevro miqdorida omonat olinadi.",
+    "en": "Titanic Port Bakirkoy is a 5-star hotel ideal for couples and families. Guests can enjoy a heated indoor swimming pool, BeFine Sports & Spa center, and restaurants with a diverse menu. Rooms offer city or sea views. A deposit of 100 Euros is required at check-in."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "При заезде требуется обязательный депозит в размере 100 евро.",
+     "uz": "Ro'yxatdan o'tish paytida 100 yevro miqdorida majburiy omonat talab qilinadi.",
+     "en": "A deposit of 100 Euros is required at check-in."
+    },
+    {
+     "i": "🏊",
+     "w": true,
+     "ru": "Использование шапочки для плавания в бассейне обязательно для всех гостей.",
+     "uz": "Basseydan foydalanadigan barcha mehmonlar uchun suzish shapkasini taqish majburiy.",
+     "en": "Swim caps are mandatory for all guests using the pool."
+    },
+    {
+     "i": "📋",
+     "w": false,
+     "ru": "Для проживания пар свидетельство о браке не требуется.",
+     "uz": "Juftliklar uchun nikoh guvohnomasi talab qilinmaydi.",
+     "en": "No wedding certificate is required for couples to stay."
+    },
+    {
+     "i": "🚭",
+     "w": false,
+     "ru": "Курение разрешено в ограниченном количестве номеров для курящих при их наличии.",
+     "uz": "Chekish cheklangan miqdordagi chekiladigan xonalarda mavjudligiga qarab ruxsat etiladi.",
+     "en": "Smoking is allowed in a limited amount of smoking rooms upon availability."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Стандартное время заезда — после 14:00, выезда — до 12:00.",
+     "uz": "Standart ro'yxatdan o'tish vaqti 14:00 dan keyin va chiqish vaqti 12:00 gacha.",
+     "en": "Standard check in time is after 14:00 and check out time is before 12:00."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Завтрак «шведский стол» в ресторане Alesta",
+       "uz": "Alesta restoranida shved stoli nonushtasi",
+       "en": "Breakfast buffet at Alesta Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Аля карт меню на обед и ужин в ресторане Alesta",
+       "uz": "Alesta restoranida tushlik va kechki ovqat uchun à la carte menyusi",
+       "en": "À la carte menu for lunch and dinner at Alesta Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Легкие блюда и закуски в Titanic Coffee",
+       "uz": "Titanic Coffee'da engil taomlar va gazaklar",
+       "en": "Light meal or snacks at Titanic Coffee",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Полуолимпийский крытый бассейн с подогревом",
+       "uz": "Yarim olimpiya qizdiriladigan yopiq basseyn",
+       "en": "Semi-olympic heated indoor swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр с современным оборудованием",
+       "uz": "Zamonaviy jihozlangan fitness markazi",
+       "en": "State of the art equipped fitness center",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр BeFine Sports & Spa",
+       "uz": "BeFine Sports & Spa markazi",
+       "en": "BeFine Sports & Spa center",
+       "paid": false
+      },
+      {
+       "ru": "Уход за кожей и телом",
+       "uz": "Teri va tana parvarishi",
+       "en": "Skin and body care",
+       "paid": true
+      },
+      {
+       "ru": "Массаж и холистические терапии",
+       "uz": "Massaj va yaxlit terapiyalar",
+       "en": "Massage and holistic therapies",
+       "paid": true
+      },
+      {
+       "ru": "Комнаты отдыха и сна",
+       "uz": "Dam olish va uxlash xonalari",
+       "en": "Resting and sleeping rooms",
+       "paid": false
+      },
+      {
+       "ru": "Турецкие бани для мужчин и женщин",
+       "uz": "Erkaklar va ayollar uchun turk hammomlari",
+       "en": "Man / Woman Turkish Baths",
+       "paid": false
+      },
+      {
+       "ru": "Паровые бани",
+       "uz": "Bug‘ hammomlari",
+       "en": "Vapor baths",
+       "paid": false
+      },
+      {
+       "ru": "Сауны",
+       "uz": "Saunalar",
+       "en": "Saunas",
+       "paid": false
+      },
+      {
+       "ru": "Ледяные фонтаны",
+       "uz": " Muzli favvoralar",
+       "en": "Ice fountains",
+       "paid": false
+      },
+      {
+       "ru": "Шок-душ",
+       "uz": "Shok dush",
+       "en": "Shock showers",
+       "paid": false
+      },
+      {
+       "ru": "Джакузи",
+       "uz": "Jakuzi",
+       "en": "Jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "Витаминный бар",
+       "uz": "Vitamin bar",
+       "en": "Vitamin Bar",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Парковка для гостей отеля",
+       "uz": "Mehmonxona mehmonlari uchun avtoturargoh",
+       "en": "Parking facility free of charge for hotel guests",
+       "paid": false
+      },
+      {
+       "ru": "Услуги химчистки, глажки и прачечной",
+       "uz": "Kimyoviy tozalash, dazmollash va kir yuvish xizmatlari",
+       "en": "Dry cleaning, ironing and laundry services",
+       "paid": true
+      },
+      {
+       "ru": "Ранний заезд и поздний выезд",
+       "uz": "Erta ro'yxatdan o'tish va kech chiqish",
+       "en": "Early check in and late check out",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior City View Room",
+     "m2": 28,
+     "max": "3",
+     "x": {
+      "ru": "Вид на город, 1 двуспальная или 2 односпальные кровати, ковровое покрытие",
+      "uz": "Shahar manzarasi, 1 ta ikki kishilik yoki 2 ta bir kishilik yotoq, gilam qoplami",
+      "en": "City View, 1 Double or 2 Single beds, Carpeted Floor"
+     }
+    },
+    {
+     "n": "Superior Sea View Room",
+     "m2": 28,
+     "max": "3",
+     "x": {
+      "ru": "Вид на море, двуспальная или две односпальные кровати, ковровое покрытие",
+      "uz": "Dengiz manzarasi, ikki kishilik yoki ikkita bir kishilik yotoq, gilam qoplami",
+      "en": "Sea View, Double or Twin, Carpeted Floor"
+     }
+    },
+    {
+     "n": "Deluxe City View Room",
+     "m2": 30,
+     "max": "3",
+     "x": {
+      "ru": "Вид на город, высокие этажи, паркетный пол, после реновации",
+      "uz": "Shahar manzarasi, yuqori qavatlar, parket pol, yangilangan",
+      "en": "City View, Higher Floors, Double or Twin, Parquet Floors, newly refurbished"
+     }
+    },
+    {
+     "n": "Deluxe Sea View Room",
+     "m2": 30,
+     "max": "3",
+     "x": {
+      "ru": "Вид на море, высокие этажи, паркетный пол, после реновации",
+      "uz": "Dengiz manzarasi, yuqori qavatlar, parket pol, yangilangan",
+      "en": "Sea View, Higher Floors, Double or Twin, Parquet Floors, newly refurbished"
+     }
+    },
+    {
+     "n": "Executive Sea View Room",
+     "m2": 24,
+     "max": "2",
+     "x": {
+      "ru": "Вид на море, верхний этаж, балкон, бесплатный завтрак в номер",
+      "uz": "Dengiz manzarasi, yuqori qavat, balkon, xonada bepul nonushta",
+      "en": "Sea View, Higher Floors, top floor, Double bed, Balcony, Free Breakfast in Room"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 48,
+     "max": "3",
+     "x": {
+      "ru": "Кинг-сайз кровать, балкон, гостиная зона, кофемашина",
+      "uz": "King yotoq, balkon, o'tish joyi, kofe mashinasi",
+      "en": "King Bed, Balcony, Seating Area, Double Sink Bathroom, Coffee Machine"
+     }
+    },
+    {
+     "n": "One Bedroom Sea View Suite",
+     "m2": 58,
+     "max": "3",
+     "x": {
+      "ru": "Вид на море, крыша, кинг-сайз кровать, балкон, обеденный стол, кофемашина, гостиная",
+      "uz": "Dengiz manzarasi, tomi, King yotoq, balkon, ovqatlanish stoli, kofe mashinasi, yashash xonasi",
+      "en": "Sea View, rooftop, King Bed, Balcony, Rainfall Shower, Dining Table, Coffee Machine, Living Room"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Во всех номерах доступен бесплатный Wi-Fi.",
+    "uz": "Barcha xonalarda bepul Wi-Fi mavjud.",
+    "en": "All rooms have Wi-Fi included"
+   },
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.titanic.com.tr/titanic-port-bakirkoy",
+    "https://www.titanic.com.tr/titanic-port-bakirkoy/contact-location",
+    "https://www.titanic.com.tr/titanic-port-bakirkoy/accommodation",
+    "https://www.titanic.com.tr/titanic-port-bakirkoy/dining",
+    "https://www.titanic.com.tr/titanic-port-bakirkoy/befine-sports-spa",
+    "https://www.titanic.com.tr/titanic-port-bakirkoy/gallery",
+    "https://image-tc.galaxy.tf/wijpeg-dmizy8gdggjtm0z431134wtx1/home_og-image.jpg",
+    "https://image-tc.galaxy.tf/wijpeg-brjjz4hgjttw4tfnkoacacl9u/40-titanic-port-alesta-restaurant.jpg",
+    "https://image-tc.galaxy.tf/wijpeg-7o3b3mnnyrkndcxfw1owhapp4/titanic-port-bakirkoy-be-fine-club-18.jpg",
+    "https://image-tc.galaxy.tf/wijpeg-3bkaq0qxipblsujf9tuzhyuuo/accommodation_og-image.jpg"
+   ]
+  },
+  "grand-cevahir-hotel-convention-center": {
+   "name": "Grand Cevahir Hotel Convention Center",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Стамбул, Шишли, Турция",
+    "uz": "Istanbul, Shishli, Turkiya",
+    "en": "Istanbul, Shishli, Turkey"
+   },
+   "addr": "Halide Edip Adıvar Mah. Darülaceze Cad. No:5 Şişli / Istanbul / Türkiye",
+   "site": "https://www.gch.com.tr/",
+   "match": [
+    "grand cevahir hotel convention center",
+    "grand cevahir hotel convention center 5*"
+   ],
+   "imgs": [
+    "/img/hotels/grand-cevahir-hotel-convention-center-1.jpg",
+    "/img/hotels/grand-cevahir-hotel-convention-center-2.jpg",
+    "/img/hotels/grand-cevahir-hotel-convention-center-3.jpg",
+    "/img/hotels/grand-cevahir-hotel-convention-center-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "Первый 5-звездочный конгресс-отель Турции",
+     "uz": "Turkiyaning ilk 5 yulduzli kongress mehmonxonasi",
+     "en": "Turkey's first 5-star convention hotel"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция dry hotel (алкоголь не подается)",
+     "uz": "Dry hotel konsepsiyasi (alkogol berilmaydi)",
+     "en": "Dry hotel concept (no alcohol served)"
+    },
+    {
+     "i": "🚌",
+     "ru": "Бесплатный шаттл до площади Таксим, ТЦ Cevahir и метро",
+     "uz": "Taksim maydoni, Cevahir savdo markazi va metrogacha bepul shuttle",
+     "en": "Free shuttle to Taksim Square, Cevahir Mall, and metro"
+    },
+    {
+     "i": "✈️",
+     "ru": "35 км до Международного аэропорта Стамбула",
+     "uz": "Istanbul Xalqaro aeroportigacha 35 km",
+     "en": "35 km to Istanbul International Airport"
+    },
+    {
+     "i": "🏊",
+     "ru": "Открытый/крытый бассейны и SPA-центр",
+     "uz": "Ochiq/yopiq basseynlar va SPA markazi",
+     "en": "Indoor/outdoor pools and SPA center"
+    }
+   ],
+   "desc": {
+    "ru": "Отель подходит для семей и пар, ценящих комфортный и спокойный отдых в районе Шишли. В ресторанах и барах не подают алкогольные напитки, действует концепция dry hotel. К услугам гостей бассейна, SPA-центр и бесплатный трансфер до популярных мест города. До торговых центров Cevahir и Trump Towers всего 1 км.",
+    "uz": "Mehmonxona Shishli tumanida qulay va tinch hordiq chiqarishni qadrlaydigan oilalar va juftliklar uchun mos keladi. Restoran va barlarda alkogolli ichimliklar berilmaydi, dry hotel konsepsiyasi amal qiladi. Mehmonlar uchun basseynlar, SPA markazi va shaharning mashhur joylariga bepul transfer xizmatlari mavjud. Cevahir va Trump Towers savdo markazlarigacha atigi 1 km.",
+    "en": "The hotel is suitable for families and couples who appreciate a comfortable and peaceful stay in the Shishli district. No alcoholic beverages are served in restaurants and bars, operating under a dry hotel concept. Guests can enjoy pools, a SPA center, and a free shuttle service to popular city locations. Cevahir and Trump Towers shopping malls are just 1 km away."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🚫",
+     "w": true,
+     "ru": "Концепция dry hotel: в ресторанах и барах отеля алкогольные напитки не подаются.",
+     "uz": "Dry hotel konsepsiyasi: mehmonxona restoran va barlarida alkogolli ichimliklar berilmaydi.",
+     "en": "Dry hotel concept: no alcoholic beverages are served in the hotel's restaurants and bars."
+    },
+    {
+     "i": "🚌",
+     "w": false,
+     "ru": "Бесплатный шаттл курсирует по будням и субботам до площади Таксим, ТЦ Cevahir и станции метро Mecidiyeköy.",
+     "uz": "Bepul shattl ish kunlari va shanba kunlari Taqsim maydoni, Cevahir savdo markazi va Mecidiyeköy metro stansiyasigacha qatnovni amalga oshiradi.",
+     "en": "The free shuttle runs on weekdays and Saturdays to Taksim Square, Cevahir Shopping Mall, and Mecidiyeköy Metro Station."
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "На всей территории предоставляется высокоскоростной беспроводной интернет.",
+     "uz": "Butun hududda yuqori tezlikdagi simsiz internet taqdim etiladi.",
+     "en": "High-speed wireless internet is available throughout the property."
+    },
+    {
+     "i": "♿",
+     "w": false,
+     "ru": "В отеле есть специально оборудованные номера для гостей с ограниченными возможностями.",
+     "uz": "Mehmonxonada imkoniyati cheklangan mehmonlar uchun maxsus jihozlangan xonalar mavjud.",
+     "en": "The hotel features specially equipped rooms for guests with disabilities."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепция dry hotel (алкоголь не подается ни в ресторанах, ни в барах)",
+       "uz": "Dry hotel konsepsiyasi (restoran va barlarda alkogol berilmaydi)",
+       "en": "Dry hotel concept (no alcohol in restaurants or bars)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Sultan (блюда средиземноморской, турецкой и османской кухни)",
+       "uz": "Sultan restorani (O‘rta yer dengizi, turk va Usmonli oshxonasi)",
+       "en": "Sultan Restaurant (Mediterranean, Turkish and Ottoman cuisine)",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Deliz (завтраки)",
+       "uz": "Deliz restorani (nonushta)",
+       "en": "Deliz Restaurant (breakfast)",
+       "paid": true
+      },
+      {
+       "ru": "Lobby Lounge и Executive Club Lounge",
+       "uz": "Lobby Lounge va Executive Club Lounge",
+       "en": "Lobby Lounge and Executive Club Lounge",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый/крытый бассейн и крытый бассейн",
+       "uz": "Ochiq/yopiq basseyn va yopiq basseyn",
+       "en": "Indoor/outdoor pool and indoor pool",
+       "paid": false
+      },
+      {
+       "ru": "Sailing SPA (массажные комнаты, VIP-сюиты, хаммам, сауна, фитнес-центр)",
+       "uz": "Sailing SPA (massaj xonalari, VIP suite xonalar, hamom, sauna, fitnes markazi)",
+       "en": "Sailing SPA (massage rooms, VIP suites, hammam, sauna, fitness center)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высокоскоростной беспроводной интернет",
+       "uz": "Yuqori tezlikdagi simsiz internet",
+       "en": "High-speed wireless internet",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатный шаттл до площади Таксим, ТЦ Cevahir и метро (по будням и субботам)",
+       "uz": "Taksim maydoni, Cevahir savdo markazi va metrogacha bepul shuttle (ish kunlari va shanba)",
+       "en": "Free shuttle to Taksim Square, Cevahir Mall and metro (weekdays and Saturdays)",
+       "paid": false
+      },
+      {
+       "ru": "Специально оборудованные номера для гостей с ограниченными возможностями",
+       "uz": "Imkoniyati cheklangan mehmonlar uchun maxsus jihozlangan xonalar",
+       "en": "Specially equipped rooms for guests with disabilities",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной (Laundry)",
+       "uz": "Kir yuvish xizmatlari",
+       "en": "Laundry services",
+       "paid": true
+      },
+      {
+       "ru": "Услуги автомойки",
+       "uz": "Avtomobil yuvish xizmati",
+       "en": "Car wash service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "SUPERIOR ODA",
+     "m2": 30,
+     "max": "3",
+     "x": {
+      "ru": "272 номера",
+      "uz": "272 ta xona",
+      "en": "272 rooms"
+     }
+    },
+    {
+     "n": "EXECUTIVE ODALAR",
+     "m2": 120,
+     "max": "4",
+     "x": {
+      "ru": "10-13 этажи, вид на город",
+      "uz": "10-13 qavatlar, shahar manzarasi",
+      "en": "10th-13th floors, city view"
+     }
+    },
+    {
+     "n": "CORNER SUITE",
+     "m2": 50,
+     "max": "3",
+     "x": {
+      "ru": "18 номеров, состоят из 2 разных комнат",
+      "uz": "18 ta xona, 2 xil xonadan iborat",
+      "en": "18 rooms, consisting of 2 different rooms"
+     }
+    },
+    {
+     "n": "FAMILY SUITE",
+     "m2": 50,
+     "max": "4",
+     "x": {
+      "ru": "22 номера, 2-9 этажи, 2 спальни (родительская и детская с 2 кроватями)",
+      "uz": "22 ta xona, 2-9 qavatlar, 2 yotoq xonasi (ota-ona va bolalar uchun 2 ta alohida o‘rinli)",
+      "en": "22 rooms, 2nd-9th floors, 2 bedrooms (master and kids room with 2 beds)"
+     }
+    },
+    {
+     "n": "EXECUTIVE SUITE",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "10-13 этажи, вид на город",
+      "uz": "10-13 qavatlar, shahar manzarasi",
+      "en": "10th-13th floors, city view"
+     }
+    },
+    {
+     "n": "KING SUITE",
+     "m2": 100,
+     "max": null,
+     "x": {
+      "ru": "4 номера",
+      "uz": "4 ta xona",
+      "en": "4 rooms"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.gch.com.tr/",
+    "https://www.gch.com.tr/sailing-spa/",
+    "https://www.gch.com.tr/restaurant-lobby-lounge/",
+    "https://www.gch.com.tr/room/superior-oda/",
+    "https://www.gch.com.tr/room/executive-odalar/",
+    "https://www.gch.com.tr/room/corner-suite/",
+    "https://www.gch.com.tr/wp-content/uploads/2025/10/1-1.jpg",
+    "https://www.gch.com.tr/wp-content/uploads/2025/12/2.webp",
+    "https://www.gch.com.tr/wp-content/uploads/2025/10/3.webp",
+    "https://www.gch.com.tr/wp-content/uploads/2025/12/havuz-gorsel-1.webp"
+   ]
+  },
+  "legacy-ottoman-hotel": {
+   "name": "Legacy Ottoman Hotel",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Стамбул, Турция",
+    "uz": "Istanbul, Turkiya",
+    "en": "Istanbul, Turkey"
+   },
+   "addr": "Hobyar Mah. Hamidiye Cad. No:16 Sirkeci/Istanbul/Türkiye",
+   "site": "https://www.legacyottomanhotel.com/",
+   "match": [
+    "legacy ottoman hotel",
+    "legacy ottoman hotel 4*"
+   ],
+   "imgs": [
+    "/img/hotels/legacy-ottoman-hotel-1.jpg",
+    "/img/hotels/legacy-ottoman-hotel-2.jpg",
+    "/img/hotels/legacy-ottoman-hotel-3.jpg",
+    "/img/hotels/legacy-ottoman-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "5-звездочный отель 1911 года постройки",
+     "uz": "1911-yilda qurilgan 5 yulduzli mehmonxona",
+     "en": "5-star hotel built in 1911"
+    },
+    {
+     "i": "📍",
+     "ru": "Галатская башня в 10 минутах ходьбы",
+     "uz": "Galata minorasigacha 10 daqiqalik yo'l",
+     "en": "Galata Tower is 10 minutes away"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рестораны A la carte и Adella с блюдами турецкой и мировой кухни",
+     "uz": "Turk va xalqaro taomlarni taklif qiluvchi A la carte va Adella restoranlari",
+     "en": "A la carte and Adella restaurants serving Turkish and international dishes"
+    },
+    {
+     "i": "🏊",
+     "ru": "Закрытые бассейны для отдыха",
+     "uz": "Dam olish uchun yopiq hovuzlar",
+     "en": "Closed pools for relaxation"
+    }
+   ],
+   "desc": {
+    "ru": "Legacy Ottoman Hotel — это исторический 5-звездочный отель 1911 года постройки, расположенный в Стамбуле. Он отлично подходит для семей и пар, желающих комфортно отдохнуть недалеко от главных достопримечательностей. Башня Галата находится всего в 10 минутах ходьбы. Гостям предлагаются рестораны с турецкой и международной кухней, спа-услуги и закрытые бассейны.",
+    "uz": "Legacy Ottoman Hotel — Istanbulda joylashgan, 1911-yilda qurilgan tarixiy 5 yulduzli mehmonxona. U asosiy diqqatga sazovor joylar yaqinida qulay dam olishni istagan oilalar va juftliklar uchun juda mos keladi. Galata minorasi atigi 10 daqiqalik masofada joylashgan. Mehmonlarga turk va xalqaro oshxona restoranlari, spa xizmatlari hamda yopiq hovuzlar taklif etiladi.",
+    "en": "Legacy Ottoman Hotel is a historic 5-star hotel built in 1911, located in Istanbul. It is well-suited for families and couples looking for a comfortable stay near major attractions. Galata Tower is just a 10-minute walk away. Guests can enjoy restaurants featuring Turkish and international cuisine, spa services, and closed pools."
+   },
+   "facts": [
+    {
+     "i": "🏛️",
+     "ru": "Год постройки: 1911",
+     "uz": "Qurilgan yili: 1911",
+     "en": "Year built: 1911"
+    }
+   ],
+   "notes": [
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Трансфер из аэропорта доступен (бесплатно при бронировании на сайте при определенных условиях)",
+     "uz": "Aeroport transferi mavjud (saytda muayyan shartlar asosida bron qilinganda bepul)",
+     "en": "Airport transfer available (free when booking on the site under certain conditions)"
+    },
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж: нет",
+     "uz": "Plyaj: yo'q",
+     "en": "Beach: none"
+    },
+    {
+     "i": "🏙️",
+     "w": false,
+     "ru": "Береговая линия: город",
+     "uz": "Qirg'oq chizig'i: shahar",
+     "en": "Line: city"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан A la carte",
+       "uz": "A la carte restorani",
+       "en": "A la carte Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Adella",
+       "uz": "Adella restorani",
+       "en": "Adella Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая и международная кухня",
+       "uz": "Turk va xalqaro taomlar",
+       "en": "Turkish and international flavors",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Закрытые бассейны",
+       "uz": "Yopiq hovuzlar",
+       "en": "Closed pools",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая баня (хаммам)",
+       "uz": "Turk hammomi",
+       "en": "Turkish bath",
+       "paid": false
+      },
+      {
+       "ru": "Массаж",
+       "uz": "Massaj",
+       "en": "Massage",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Трансферные услуги",
+       "uz": "Transfer xizmatlari",
+       "en": "Transfer Services",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан",
+       "uz": "Restoran",
+       "en": "Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": true
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonaga xizmat ko'rsatish (room service)",
+       "en": "Room service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "GUEST ROOM",
+     "m2": 23,
+     "max": "2",
+     "x": {
+      "ru": "Кровать king или twin, мраморная ванная, вид на город или ограниченный вид на Босфор",
+      "uz": "King yoki twin to'shak, marmar hammom, shahar manzarasi yoki Bosfor bo'g'ozining qisman manzarasi",
+      "en": "King or twin bed, marble bathroom, city view or limited Bosphorus view"
+     }
+    },
+    {
+     "n": "SUPERIOR ROOM",
+     "m2": 25,
+     "max": "2",
+     "x": {
+      "ru": "Кровать king или две twin, мраморная ванная, вид на город",
+      "uz": "King yoki ikkita twin to'shak, marmar hammom, shahar manzarasi",
+      "en": "King or two twin beds, marble bathroom, city view"
+     }
+    },
+    {
+     "n": "DELUXE ROOM",
+     "m2": 30,
+     "max": "3",
+     "x": {
+      "ru": "Кровать king, мраморная ванная, вид на город или море",
+      "uz": "King to'shak, marmar hammom, shahar yoki dengiz manzarasi",
+      "en": "King bed, marble bathroom, city view or sea view"
+     }
+    },
+    {
+     "n": "DELUXE BOSPHORUS ROOM",
+     "m2": 30,
+     "max": "4",
+     "x": {
+      "ru": "1–3 этажи, кровать king, ванная с душем, вид на достопримечательности и пролив Босфор",
+      "uz": "1–3 qavatlar, king to'shak, dushli hammom, diqqatga sazovor joylar va Bosfor bo'g'ozi manzarasi",
+      "en": "1st-3rd floor, king bed, bathroom with shower, views of landmarks and Bosphorus strait"
+     }
+    },
+    {
+     "n": "FAMILY SUITE",
+     "m2": 60,
+     "max": "4",
+     "x": {
+      "ru": "Королевская и две односпальные кровати, ванная с джакузи и душем, вид на город",
+      "uz": "Katta va ikkita bir kishilik to'shak, jakuzi va dushli marmar hammom, shahar manzarasi",
+      "en": "Queen bed with two twin beds, marble bathroom with jacuzzi and shower, city view"
+     }
+    },
+    {
+     "n": "JUNIOR SUITE WITH JACUZZI",
+     "m2": 54,
+     "max": "4",
+     "x": {
+      "ru": "1–3 этажи, большая кровать или 2 twin, ванная с джакузи и душем, вид на Босфор",
+      "uz": "1–3 qavatlar, katta to'shak yoki 2 ta twin, jakuzi va dushli hammom, Bosfor manzarasi",
+      "en": "1st-3rd floor, large bed or 2 twin beds, bathroom with jacuzzi and shower, Bosphorus view"
+     }
+    },
+    {
+     "n": "BOSPHORUS SUITE",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "LEGACY OTTOMAN SUITE WITH WHIRLPOOL",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на Босфор, джакузи",
+      "uz": "Bosfor manzarasi, jakuzi",
+      "en": "Bosphorus view, jacuzzi"
+     }
+    },
+    {
+     "n": "DELUXE TRIPLE ROOM",
+     "m2": null,
+     "max": null,
+     "x": null
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.legacyottomanhotel.com/",
+    "https://www.legacyottomanhotel.com/rooms",
+    "https://www.legacyottomanhotel.com/legacy-ottoman-hotel-atrium-room",
+    "https://www.legacyottomanhotel.com/legacy-ottoman-hotel-deluxe-room",
+    "https://www.legacyottomanhotel.com/legacy-ottoman-hotel-sea-view-room",
+    "https://www.legacyottomanhotel.com/legacy-ottoman-hotel-family-suite",
+    "https://irp.cdn-website.com/99173d3f/dms3rep/multi/opt/Guest+Room-1-640h.jpg",
+    "https://irp.cdn-website.com/99173d3f/dms3rep/multi/opt/Superior+Room-1-640h.jpg",
+    "https://irp.cdn-website.com/99173d3f/dms3rep/multi/opt/Deluxe+Room-2-640h.jpg",
+    "https://irp.cdn-website.com/99173d3f/dms3rep/multi/opt/Deluxe+Bosphorus+Room-1-640h.jpg"
+   ]
+  },
+  "fairmont-the-palm": {
+   "name": "Fairmont The Palm",
+   "stars": null,
+   "c": "uae",
+   "city": {
+    "ru": "Дубай, ОАЭ",
+    "uz": "Dubay, BAO",
+    "en": "Dubai, UAE"
+   },
+   "addr": "Palm Jumeirah, Dubai, UAE",
+   "site": "https://www.fairmont.com/en/hotels/dubai/fairmont-the-palm.html",
+   "match": [
+    "fairmont the palm"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж на первой линии",
+     "uz": "Birinchi liniyadagi xususiy plyaj",
+     "en": "Private beach on the first line"
+    },
+    {
+     "ru": "Питание: завтраки и рестораны Мишлен",
+     "uz": "Ovqatlanish: nonushta va Mishel restoranlari",
+     "en": "Food: breakfast and Michelin restaurants"
+    },
+    {
+     "ru": "Есть детский клуб для семейного отдыха",
+     "uz": "Oilaviy hordiq uchun bolalar klubi mavjud",
+     "en": "Kids club available for family holidays"
+    },
+    {
+     "ru": "Открытые бассейны и спа-центр",
+     "uz": "Ochiq hovuzlar va spa markazi",
+     "en": "Outdoor pools and spa center"
+    }
+   ],
+   "desc": {
+    "ru": "Fairmont The Palm на искусственном острове Palm Jumeirah отлично подходит для семей с детьми и пар. Отель предлагает 391 номер, собственный пляж, несколько открытых бассейнов и рестораны высокой кухни, включая отмеченные гидом Мишлен. К услугам гостей также детский клуб, спортзал и мировой спа-центр.",
+    "uz": "Palm Jumeirah sun'iy orolidagi Fairmont The Palm oilalar va juftliklar uchun juda mos keladi. Mehmonxona 391 ta xona, xususiy plyaj, bir nechta ochiq hovuz va Mishel mukofotiga sazovor bo'lgan restoranlarni taklif etadi. Shuningdek, mehmonlar uchun bolalar klubi, sport zali va jahon darajasidagi spa markazi mavjud.",
+    "en": "Fairmont The Palm on Palm Jumeirah is great for families and couples. The hotel offers 391 rooms, a private beach, outdoor pools, and Michelin-starred dining. Guests can also enjoy a kids club, gym, and a world-class spa."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 391",
+     "uz": "Xonalar soni: 391",
+     "en": "Number of rooms: 391"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi liniya",
+     "en": "Beach: private, 1st line"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж",
+       "uz": "Xususiy plyaj",
+       "en": "Private beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак",
+       "uz": "Nonushta",
+       "en": "Breakfast",
+       "paid": false
+      },
+      {
+       "ru": "11 ресторанов и баров",
+       "uz": "11 ta restoran va bar",
+       "en": "11 restaurants and bars",
+       "paid": true
+      },
+      {
+       "ru": "Рестораны Мишлен",
+       "uz": "Mishel restoranlari",
+       "en": "Michelin Star Dining",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытые бассейны",
+       "uz": "Ochiq hovuzlar",
+       "en": "Outdoor pools",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр",
+       "uz": "Spa markazi",
+       "en": "World-class spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Спорт и отдых",
+       "uz": "Sport va hordiq",
+       "en": "Sports & Leisure",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajyor zali",
+       "en": "Gym",
+       "paid": false
+      },
+      {
+       "ru": "Доступ в лаундж Fairmont Gold",
+       "uz": "Fairmont Gold ta'minoti va lounge kirish",
+       "en": "Access to Fairmont Gold lounge",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Fairmont Heritage King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Арабский стиль, балкон с видом на резиденции Палм",
+      "uz": "Arabcha uslub, Palm rezidensiyalariga qaraydigan balkon",
+      "en": "Arabian-inspired, balcony overlooking Palm residences"
+     }
+    },
+    {
+     "n": "Fairmont Heritage Double Queen",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Арабский стиль, балкон с видом на резиденции Палм",
+      "uz": "Arabcha uslub, Palm rezidensiyalariga qaraydigan balkon",
+      "en": "Arabian-inspired, balcony overlooking Palm residences"
+     }
+    },
+    {
+     "n": "Deluxe King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на Палм и Дубай Марина, балкон",
+      "uz": "Palm va Dubay Marina manzarasi, balkon",
+      "en": "Views of Palm and Dubai Marina, balcony"
+     }
+    },
+    {
+     "n": "Deluxe Double Queen",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на Палм и Дубай Марина, балкон",
+      "uz": "Palm va Dubay Marina manzarasi, balkon",
+      "en": "Views of Palm and Dubai Marina, balcony"
+     }
+    },
+    {
+     "n": "Fairmont Serenity Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "С видом на море, доступ в Thermal Oasis, велнес-завтрак",
+      "uz": "Dengiz manzarali, Thermal Oasis ga kirish, wellness nonushta",
+      "en": "Sea facing, Thermal Oasis access, wellness breakfast"
+     }
+    },
+    {
+     "n": "Grand Family Heritage Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Два балкона с видом на резиденции Палм",
+      "uz": "Palm rezidensiyalariga qaraydigan ikkita balkon",
+      "en": "Two balconies overlooking Palm residences"
+     }
+    },
+    {
+     "n": "Deluxe Grand Family Heritage Palm Sea View Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "2 спальни, панорамный вид на Палм и Марина",
+      "uz": "2 ta yotoq xonasi, Palm va Marina manzarasi",
+      "en": "2 bedrooms, panoramic views of Palm and Marina"
+     }
+    },
+    {
+     "n": "Fairmont Gold Heritage King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Доступ в лаундж Fairmont Gold, балкон",
+      "uz": "Fairmont Gold lounge kirish, balkon",
+      "en": "Fairmont Gold lounge access, balcony"
+     }
+    },
+    {
+     "n": "Fairmont Gold Heritage Double Queen",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Доступ в лаундж Fairmont Gold, балкон",
+      "uz": "Fairmont Gold lounge kirish, balkon",
+      "en": "Fairmont Gold lounge access, balcony"
+     }
+    },
+    {
+     "n": "Fairmont Gold Double Queen",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на Палм и Марина, доступ в лаундж Fairmont Gold",
+      "uz": "Palm va Marina manzarasi, Fairmont Gold lounge kirish",
+      "en": "Palm and Marina views, Fairmont Gold lounge access"
+     }
+    },
+    {
+     "n": "Family 3 Bedroom Deluxe Palm Sea View Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "3 спальни, кухня, гостиная, панорамный вид",
+      "uz": "3 ta yotoq xonasi, oshxona, yashash xonasi, panoramik manzara",
+      "en": "3 bedrooms, kitchen, lounge, panoramic views"
+     }
+    },
+    {
+     "n": "Fairmont One Bedroom Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Балкон с видом на Палм и Марина",
+      "uz": "Palm va Marina manzarali balkon",
+      "en": "Balcony with Palm and Marina views"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.fairmont.com/en/hotels/dubai/fairmont-the-palm.html"
+   ]
   }
  },
  "skip": {
@@ -25684,6 +26874,30 @@
   "rixos pera istanbul 5*": "2026-12-13",
   "cvk park bosphorus hotel istanbul 5*": "2026-12-13",
   "the marmara taksim 5*": "2026-12-13",
-  "divan istanbul 5*": "2026-12-13"
+  "divan istanbul 5*": "2026-12-13",
+  "titanic city taksim 4*": "2026-12-14",
+  "ramada plaza by wyndham istanbul city center 5*": "2026-12-14",
+  "elite world grand istanbul basın ekspres 5*": "2026-12-14",
+  "elite world istanbul taksim 5*": "2026-12-14",
+  "point hotel taksim 5*": "2026-12-14",
+  "barcelo istanbul 5*": "2026-12-14",
+  "intercontinental istanbul 5*": "2026-12-14",
+  "golden tulip istanbul bayrampasa 5*": "2026-12-14",
+  "dosso dossi hotels & spa downtown 5*": "2026-12-14",
+  "akra istanbul 5*": "2026-12-14",
+  "orient express hotel by orka hotels 4*": "2026-12-14",
+  "sura hagia sophia hotel 5*": "2026-12-14",
+  "burj al arab jumeirah": "2026-12-14",
+  "jumeirah beach hotel": "2026-12-14",
+  "atlantis, the palm": "2026-12-14",
+  "rixos the palm dubai hotel & suites": "2026-12-14",
+  "habtoor grand resort, autograph collection": "2026-12-14",
+  "madinat jumeirah mina a'salam": "2026-12-14",
+  "atlantis the royal": "2026-12-14",
+  "w dubai - the palm": "2026-12-14",
+  "sofitel dubai the palm": "2026-12-14",
+  "five palm jumeirah dubai": "2026-12-14",
+  "one&only royal mirage": "2026-12-14",
+  "armani hotel dubai": "2026-12-14"
  }
 }
