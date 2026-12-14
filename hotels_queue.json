@@ -1309,6 +1309,121 @@
    "raw": "Lapita, Dubai Parks and Resorts, Autograph Collection",
    "c": "uae",
    "resort": "Дубай"
+  },
+  {
+   "raw": "Rixos Marina Abu Dhabi",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "The St. Regis Abu Dhabi",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "The St. Regis Saadiyat Island Resort",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Saadiyat Rotana Resort & Villas",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Jumeirah at Saadiyat Island Resort",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Park Hyatt Abu Dhabi Hotel and Villas",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "The Abu Dhabi Edition",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Conrad Abu Dhabi Etihad Towers",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "InterContinental Abu Dhabi",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Radisson Blu Hotel & Resort, Abu Dhabi Corniche",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Khalidiyah Palace Rayhaan by Rotana",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Shangri-La Qaryat Al Beri, Abu Dhabi",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Traders Hotel, Qaryat Al Beri, Abu Dhabi",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Le Meridien Abu Dhabi",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Sheraton Abu Dhabi Hotel & Resort",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Grand Hyatt Abu Dhabi Hotel & Residences Emirates Pearl",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Rosewood Abu Dhabi",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Four Seasons Hotel Abu Dhabi at Al Maryah Island",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "W Abu Dhabi - Yas Island",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Hilton Abu Dhabi Yas Island",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "DoubleTree by Hilton Abu Dhabi Yas Island Residences",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Crowne Plaza Abu Dhabi Yas Island",
+   "c": "uae",
+   "resort": "Абу-Даби"
+  },
+  {
+   "raw": "Yas Island Rotana",
+   "c": "uae",
+   "resort": "Абу-Даби"
   }
  ],
  "resorts_done": [
@@ -1325,6 +1440,7 @@
   "turkey|Кемер",
   "turkey|Бодрум",
   "turkey|Стамбул",
-  "uae|Дубай"
+  "uae|Дубай",
+  "uae|Абу-Даби"
  ]
 }

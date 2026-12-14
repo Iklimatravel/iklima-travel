@@ -26606,6 +26606,697 @@
    "src": [
     "https://www.fairmont.com/en/hotels/dubai/fairmont-the-palm.html"
    ]
+  },
+  "emirates-palace-mandarin-oriental-abu-dhabi": {
+   "name": "Emirates Palace Mandarin Oriental, Abu Dhabi",
+   "stars": 5,
+   "c": "uae",
+   "city": {
+    "ru": "Абу-Даби, ОАЭ",
+    "uz": "Abu-Dabi, BAO",
+    "en": "Abu Dhabi, UAE"
+   },
+   "addr": "West Corniche Road in the Ras Al Akhdar district of Abu Dhabi, United Arab Emirates",
+   "site": "https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace",
+   "match": [
+    "emirates palace mandarin oriental, abu dhabi"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Частный пляж протяженностью 1,3 км",
+     "uz": "1,3 kilometrlik xususiy plyaj",
+     "en": "1.3-kilometer private beach"
+    },
+    {
+     "i": "🍽️",
+     "ru": "12 ресторанов и баров на любой вкус",
+     "uz": "Har xil didga mos 12 ta restoran va bar",
+     "en": "12 restaurants and bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Kids Palace и акваприключения с горками",
+     "uz": "Kids Palace bolalar klubi va slaydlarga ega akva sarguzashtlari",
+     "en": "Kids Palace club and family water adventures"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Открытые бассейны и ленивая река",
+     "uz": "Ochiq basseynlar va dangasa daryo",
+     "en": "Outdoor pools and lazy river"
+    }
+   ],
+   "desc": {
+    "ru": "Роскошный пятизвездочный отель на Западном Корниче в Абу-Даби идеально подходит для пар и семейного отдыха. К услугам гостей собственный пляж, водные горки, разнообразные рестораны и спа-центр. Обратите внимание на возрастные ограничения для посещения спа и детских зон.",
+    "uz": "Abu-Dabidagi G‘arbiy Kornish ko‘chasida joylashgan 5 yulduzli hashamatli mehmonxona juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlar ixtiyorida xususiy plyaj, suv slaydlari, turli restoranlar va spa markaz mavjud. Spa va bolalar zonalari uchun yosh cheklovlariga e'tibor bering.",
+    "en": "A luxury 5-star hotel on West Corniche Road in Abu Dhabi, ideal for couples and families. Features a private beach, water slides, diverse dining, and spa facilities. Please note the age restrictions for spa and children's areas."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy hordiq uchun mos keladi.",
+     "en": "Family friendly hotel."
+    },
+    {
+     "i": "👶",
+     "w": true,
+     "ru": "Дети до 4 лет в детском клубе должны находиться в сопровождении родителя или няни.",
+     "uz": "4 yoshgacha bo'lgan bolalar bolalar klubida ota-ona yoki enaga hamrohligida bo'lishi shart.",
+     "en": "Children under 4 years old must be accompanied by a parent or nanny at all times."
+    },
+    {
+     "i": "👶",
+     "w": true,
+     "ru": "Минимальный возраст для самостоятельного посещения спа-центра — 16 лет.",
+     "uz": "Spa markaziga mustaqil kirish uchun minimal yosh — 16 yosh.",
+     "en": "Minimum age requirement for access to the spa is 16 years of age."
+    },
+    {
+     "i": "🤰",
+     "w": true,
+     "ru": "Термопроцедуры и водные процедуры в спа не рекомендуются беременным женщинам.",
+     "uz": "Spadagi issiqlik va suv muolajalari homilador ayollarga tavsiya etilmaydi.",
+     "en": "Heat and water facilities in the spa are not recommended for pregnant ladies."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж",
+       "uz": "Xususiy qumli plyaj",
+       "en": "Pristine private beach",
+       "paid": false
+      },
+      {
+       "ru": "Частная пляжная полоса 1,3 км",
+       "uz": "1,3 kilometrlik xususiy plyaj hududi",
+       "en": "1.3-kilometer private beachfront",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Brasserie & Bar Broadway",
+       "uz": "Brasserie & Bar Broadway restorani",
+       "en": "Brasserie & Bar Broadway",
+       "paid": true
+      },
+      {
+       "ru": "Японская кухня Strawfire by Ross Shonhan",
+       "uz": "Strawfire by Ross Shonhan yapon oshxonasi",
+       "en": "Japanese Cuisine Strawfire by Ross Shonhan",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан с открытым огнем Sand & Koal",
+       "uz": "Ochiq olovda pishirishga mo'ljallangan Sand & Koal restorani",
+       "en": "Open Fire Cooking Sand & Koal",
+       "paid": true
+      },
+      {
+       "ru": "Ливанская терраса (левантийская кухня)",
+       "uz": "Livan terasasi (levant oshxonasi)",
+       "en": "Levantine cuisine Lebanese Terrace",
+       "paid": true
+      },
+      {
+       "ru": "Итальянский ресторан Talea by Antonio Guida",
+       "uz": "Talea by Antonio Guida italyan restorani",
+       "en": "Contemporary Italian Talea by Antonio Guida",
+       "paid": true
+      },
+      {
+       "ru": "Китайский ресторан Hakkasan",
+       "uz": "Hakkasan xitoy restorani",
+       "en": "Chinese Hakkasan",
+       "paid": true
+      },
+      {
+       "ru": "Индийский ресторан Martabaan by Hemant Oberoi",
+       "uz": "Martabaan by Hemant Oberoi hind restorani",
+       "en": "Indian Fine Dining Martabaan by Hemant Oberoi",
+       "paid": true
+      },
+      {
+       "ru": "Лобби-лаунж Episodes",
+       "uz": "Episodes lobbi-loundji",
+       "en": "Lobby lounge Episodes",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан международной кухни Vendôme",
+       "uz": "Vendôme barcha kunlik ovqatlanish restorani",
+       "en": "All-day Dining Vendôme",
+       "paid": true
+      },
+      {
+       "ru": "Мексиканский ресторан ALMA",
+       "uz": "ALMA meksika restorani",
+       "en": "Mexican restaurant ALMA",
+       "paid": true
+      },
+      {
+       "ru": "Закуски у бассейна Cascades",
+       "uz": "Basseyn bo'yidagi Cascades taomlari",
+       "en": "Poolside favourites and healthy delights Cascades",
+       "paid": true
+      },
+      {
+       "ru": "Кафе Fountain",
+       "uz": "Fountain kafe",
+       "en": "Café Fountain",
+       "paid": true
+      },
+      {
+       "ru": "Flutterbites в детском дворце",
+       "uz": "Bolalar saroyidagi Flutterbites",
+       "en": "Flutterbites at Kids Palace",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Kids Palace (от 10 месяцев до 12 лет)",
+       "uz": "Kids Palace bolalar klubi (10 oylikdan 12 yoshgacha)",
+       "en": "Kids Palace (age 10 months to 12 years, open 8am - 6pm)",
+       "paid": false
+      },
+      {
+       "ru": "Спа-процедуры Mini Mo для детей от 6 лет",
+       "uz": "6 yoshdan oshgan bolalar uchun Mini Mo spa muolajalari",
+       "en": "Mini Mo Spa treatments for children (Mini MO Spa adventure for children aged 6 and above)",
+       "paid": true
+      },
+      {
+       "ru": "Семейные водные приключения с горками и ленивой рекой",
+       "uz": "Slaydlar va dangasa daryoga ega oilaviy akva sarguzashtlari",
+       "en": "Family Aqua Adventure with slides, lazy river, and pool",
+       "paid": false
+      },
+      {
+       "ru": "Виртуальная реальность Birdly в Kids Palace",
+       "uz": "Kids Palace’da Birdly virtual realligi",
+       "en": "Virtual Reality experience Birdly at Kids Palace",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытые бассейны",
+       "uz": "Ochiq basseynlar",
+       "en": "Outdoor Pools",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн Mandarin",
+       "uz": "Mandarin basseyni",
+       "en": "Mandarin Pool",
+       "paid": false
+      },
+      {
+       "ru": "Ленивая река",
+       "uz": "Dangasa daryo",
+       "en": "Lazy River",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр",
+       "uz": "Spa markazi",
+       "en": "The Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр (два круглосуточных тренажерных зала)",
+       "uz": "Fitness markazi (ikkita 20 soatlik zal)",
+       "en": "Fitness Centre (24-hour access to two gyms)",
+       "paid": false
+      },
+      {
+       "ru": "Водные виды спорта (каякинг, сапсёрфинг, вейкбординг)",
+       "uz": "Suv sporti turlari",
+       "en": "Watersports (catamarans, windsurfing boards, wakeboards, X-JetBlades, complimentary kayaking and paddle boarding)",
+       "paid": true
+      },
+      {
+       "ru": "Корты для паделя и тенниса",
+       "uz": "Padel va tennis kortlari",
+       "en": "Padel and tennis courts",
+       "paid": true
+      },
+      {
+       "ru": "Пляжный волейбол",
+       "uz": "Plyaj voleyboli",
+       "en": "Beach volleyball",
+       "paid": false
+      },
+      {
+       "ru": "Тропы для бега и велоспорта",
+       "uz": "Yugurish va velosiped yo'laklari",
+       "en": "Jogging and cycling trails (1.5 to 6.5 km)",
+       "paid": false
+      },
+      {
+       "ru": "Экскурсия по пчеловодству",
+       "uz": "Asalarichilik bo'yicha ekskursiya",
+       "en": "Beekeeping tour",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "24 soatlik xona xizmati",
+       "en": "In-room dining (24 hours)",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Club",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Клубный номер",
+      "uz": "Klub xonasi",
+      "en": "Club room"
+     }
+    },
+    {
+     "n": "Connecting Rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Соединенные номера",
+      "uz": "O'zaro bog'langan xonalar",
+      "en": "Connecting Rooms"
+     }
+    },
+    {
+     "n": "Connecting Suites",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Соединенные сьюты",
+      "uz": "O'zaro bog'langan suite xonalar",
+      "en": "Connecting Suites"
+     }
+    },
+    {
+     "n": "Suites",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Сьюты",
+      "uz": "Suite xonalari",
+      "en": "Suites"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace",
+    "https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace/wellness",
+    "https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace/family",
+    "https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace/gallery",
+    "https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace/stay/kids-palace",
+    "https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace/dine/in-room-dining"
+   ]
+  },
+  "fairmont-bab-al-bahr": {
+   "name": "Fairmont Bab Al Bahr",
+   "stars": 5,
+   "c": "uae",
+   "city": {
+    "ru": "Абу-Даби, ОАЭ",
+    "uz": "Abu-Dabi, BAO",
+    "en": "Abu Dhabi, UAE"
+   },
+   "addr": "Abu Dhabi",
+   "site": "https://www.fairmont.com/en/hotels/abu-dhabi/fairmont-bab-al-bahr.html",
+   "match": [
+    "fairmont bab al bahr"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный песчаный",
+     "uz": "Plyaj: xususiy qumli plyaj",
+     "en": "Beach: private sandy beach"
+    },
+    {
+     "i": "✈️",
+     "ru": "До аэропорта: 15 минут езды (Zayed International Airport)",
+     "uz": "Aeroportgacha: 15 daqiqalik yo'l (Zayed International Airport)",
+     "en": "Airport: 15 min drive (Zayed International Airport)"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: 8 ресторанов и баров, завтрак",
+     "uz": "Ovqatlanish: 8 ta restoran va bar, nonushta",
+     "en": "Food: 8 restaurants and bars, breakfast"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Для детей: семейные услуги",
+     "uz": "Bolalar uchun: oilaviy xizmatlar",
+     "en": "For kids: family-friendly services"
+    }
+   ],
+   "desc": {
+    "ru": "Fairmont Bab Al Bahr — отличный выбор для семей и пар, желающих отдохнуть в Абу-Даби. Отель предлагает роскошные номера, собственный песчаный пляж и развитую инфраструктуру для комфортного отдыха. Всего в распоряжении гостей 366 номеров, бассейны и множество ресторанов.",
+    "uz": "Fairmont Bab Al Bahr — Abu-Dabida dam olishni istagan oilalar va juftliklar uchun ajoyib tanlov. Mehmonxona dabdabali xonalar, xususiy qumli plyaj va qulay dam olish uchun rivojlangan infratuzilmani taklif etadi. Mehmonlar ixtiyorida jami 366 ta xona, basseynlar va ko'plab restoranlar mavjud.",
+    "en": "Fairmont Bab Al Bahr is an excellent choice for families and couples looking to relax in Abu Dhabi. The hotel offers luxurious rooms, a private sandy beach, and a developed infrastructure for a comfortable stay. Guests have 366 rooms, pools, and numerous restaurants at their disposal."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Количество номеров: 366",
+     "uz": "Xonalar soni: 366",
+     "en": "Rooms total: 366"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "У отеля собственный песчаный пляж.",
+     "uz": "Mehmonxonaning xususiy qumli plyaji mavjud.",
+     "en": "The hotel has a private sandy beach."
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "Отель расположен на 1-й береговой линии.",
+     "uz": "Mehmonxona 1-chi qirg'oq chizig'ida joylashgan.",
+     "en": "The hotel is located on the 1st coastline."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi.",
+     "en": "The hotel is great for families."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж",
+       "uz": "Xususiy qumli plyaj",
+       "en": "Private sandy beaches",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "8 ресторанов и баров",
+       "uz": "8 ta restoran va bar",
+       "en": "8 restaurants and bars",
+       "paid": false
+      },
+      {
+       "ru": "Завтрак",
+       "uz": "Nonushta",
+       "en": "Breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатный континентальный завтрак (Fairmont Gold)",
+       "uz": "Bepul kontinental nonushta (Fairmont Gold)",
+       "en": "Complimentary continental breakfast (Fairmont Gold)",
+       "paid": false
+      },
+      {
+       "ru": "Послеобеденный чай (Fairmont Gold)",
+       "uz": "Tushdan keyin choy (Fairmont Gold)",
+       "en": "Afternoon tea (Fairmont Gold)",
+       "paid": false
+      },
+      {
+       "ru": "Вечерние напитки (Fairmont Gold)",
+       "uz": "Kechki ichimliklar (Fairmont Gold)",
+       "en": "Evening drinks (Fairmont Gold)",
+       "paid": false
+      },
+      {
+       "ru": "Закуски (Fairmont Gold)",
+       "uz": "Gazaklar (Fairmont Gold)",
+       "en": "Hors d’oeuvres (Fairmont Gold)",
+       "paid": false
+      },
+      {
+       "ru": "Сладости (Fairmont Gold)",
+       "uz": "Shirinliklar (Fairmont Gold)",
+       "en": "Sweets (Fairmont Gold)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Семейные услуги",
+       "uz": "Oilaviy xizmatlar",
+       "en": "Family-friendly Services",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Олимпийский бассейн",
+       "uz": "Olimpiya basseyni",
+       "en": "Olympic lap pool",
+       "paid": false
+      },
+      {
+       "ru": "Плавательный бассейн",
+       "uz": "Suzish basseyni",
+       "en": "Swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Спорт и отдых",
+       "uz": "Sport va dam olish",
+       "en": "Sports & Leisure",
+       "paid": false
+      },
+      {
+       "ru": "Свадьбы",
+       "uz": "To'ylar",
+       "en": "Weddings",
+       "paid": false
+      },
+      {
+       "ru": "Конференции и встречи",
+       "uz": "Konferensiyalar va uchrashuvlar",
+       "en": "Conferences and Meetings",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes markazi",
+       "en": "Business center",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высоскоростной интернет",
+       "uz": "Yuqori tezlikdagi internet",
+       "en": "High-speed Internet access",
+       "paid": false
+      },
+      {
+       "ru": "Высоскоростной Wi-Fi",
+       "uz": "Yuqori tezlikdagi Wi-Fi",
+       "en": "High-speed Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Зона частной регистрации (Fairmont Gold)",
+       "uz": "Xususiy ro'yxatdan o'tish zonasi (Fairmont Gold)",
+       "en": "Private check-in/out area (Fairmont Gold)",
+       "paid": false
+      },
+      {
+       "ru": "Доступные номера для гостей с ограниченными возможностями",
+       "uz": "Imkoniyati cheklangan mehmonlar uchun xonalar",
+       "en": "Accessible Room Required",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Fairmont King Non Smoking",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Для некурящих, панельная отделка из орехового дерева",
+      "uz": "Chekmaydiganlar uchun, yong'oq yog'ochidan panel",
+      "en": "Non Smoking, walnut wood paneling"
+     }
+    },
+    {
+     "n": "Fairmont 2 Queen Non Smoking",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Для некурящих, 2 кровати Queen",
+      "uz": "Chekmaydiganlar uchun, 2 ta Queen to'shak",
+      "en": "2 Queen, Non Smoking"
+     }
+    },
+    {
+     "n": "Fairmont King Smoking",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Для курящих",
+      "uz": "Chekadiganlar uchun",
+      "en": "Smoking"
+     }
+    },
+    {
+     "n": "Fairmont Creek View King Non Smoking",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на залив, для некурящих",
+      "uz": "Kovush ko'rinishi, chekmaydiganlar uchun",
+      "en": "Creek View, King, Non Smoking"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Просторная жилая зона",
+      "uz": "Keng yashash maydoni",
+      "en": "Spacious living area"
+     }
+    },
+    {
+     "n": "One Bedroom Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Отдельная гостиная зона с диванами",
+      "uz": "Divanli alohida yashash maydoni",
+      "en": "Separate living space including sofas"
+     }
+    },
+    {
+     "n": "Presidential Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пентхаус, две спальни, вид на Абу-Даби Крик и мечеть Шейха Зайеда",
+      "uz": "Penthaus, ikkita yotoq xonasi, Abu-Dabi Krik va Shayx Zayd masjidining manzarasi",
+      "en": "Penthouse suite, two bedrooms, views of Abu Dhabi Creek and Sheikh Zayed Grand Mosque"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.fairmont.com/en/hotels/abu-dhabi/fairmont-bab-al-bahr.html"
+   ]
   }
  },
  "skip": {
@@ -26898,6 +27589,32 @@
   "sofitel dubai the palm": "2026-12-14",
   "five palm jumeirah dubai": "2026-12-14",
   "one&only royal mirage": "2026-12-14",
-  "armani hotel dubai": "2026-12-14"
+  "armani hotel dubai": "2026-12-14",
+  "address downtown": "2026-12-14",
+  "address sky view": "2026-12-14",
+  "palace downtown": "2026-12-14",
+  "vida downtown": "2026-12-14",
+  "grand hyatt dubai": "2026-12-14",
+  "sheraton grand hotel, dubai": "2026-12-14",
+  "hyatt regency dubai creek heights": "2026-12-14",
+  "roda al murooj": "2026-12-14",
+  "centara mirage beach resort dubai": "2026-12-14",
+  "ja the resort - ja beach hotel": "2026-12-14",
+  "jw marriott marquis hotel dubai": "2026-12-14",
+  "rixos marina abu dhabi": "2026-12-14",
+  "the st. regis saadiyat island resort": "2026-12-14",
+  "saadiyat rotana resort & villas": "2026-12-14",
+  "park hyatt abu dhabi hotel and villas": "2026-12-14",
+  "jumeirah at saadiyat island resort": "2026-12-14",
+  "the abu dhabi edition": "2026-12-14",
+  "conrad abu dhabi etihad towers": "2026-12-14",
+  "intercontinental abu dhabi": "2026-12-14",
+  "radisson blu hotel & resort, abu dhabi corniche": "2026-12-14",
+  "khalidiyah palace rayhaan by rotana": "2026-12-14",
+  "the st. regis abu dhabi": "2026-12-14",
+  "shangri-la qaryat al beri, abu dhabi": "2026-12-14",
+  "traders hotel, qaryat al beri, abu dhabi": "2026-12-14",
+  "le meridien abu dhabi": "2026-12-14",
+  "sheraton abu dhabi hotel & resort": "2026-12-14"
  }
 }
