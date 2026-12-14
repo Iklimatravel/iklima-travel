@@ -27736,6 +27736,1092 @@
     "https://assets.anantara.com/image/upload/q_auto,f_auto/media/minor/anantara/images/anantara-mina-al-arab-ras-al-khaimah-resort/02_accommodation/08_peninsula_sea_view_pool_villa/anantara_mina_al_arab_ras_al_khaimah_resort_guest_room_peninsula_sea_view_pool_villa_bedroom984x532.jpg",
     "https://assets.anantara.com/image/upload/q_auto,f_auto/media/minor/anantara/images/anantara-mina-al-arab-ras-al-khaimah-resort/02_accommodation/06_deluxe_suite_hk/anantara_mina_al_arab_ras_al_khaimah_resort_guest_room_deluxe_suite_bedroom_944x510.jpg"
    ]
+  },
+  "fairmont-fujairah-beach-resort": {
+   "name": "Fairmont Fujairah Beach Resort",
+   "stars": 5,
+   "c": "uae",
+   "city": {
+    "ru": "Дибба, Фуджейра, ОАЭ",
+    "uz": "Dibba, Fujayra, BAO",
+    "en": "Dibba, Fujairah, United Arab Emirates"
+   },
+   "addr": "Dibba, Fujairah, United Arab Emirates",
+   "site": "https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort.html",
+   "match": [
+    "fairmont fujairah beach resort",
+    "fairmont fujairah beach resort 5*"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Расположение на первой пляжной линии у Индийского океана с пляжным клубом Lava Beach Club",
+     "uz": "Hind okeani sohilida, Lava Beach Club plyaj klubi yaqinida birinchi qirg'oq chizig'ida joylashgan",
+     "en": "Beachfront location on the shores of the Indian Ocean with Lava Beach Club"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны рестораны, бары, завтраки и семейное питание",
+     "uz": "Restoranlar, barlar, nonushta va oilaviy ovqatlanish mavjud",
+     "en": "Restaurants, bars, breakfast, and family-friendly dining available"
+    },
+    {
+     "i": "👶",
+     "ru": "Условия для детей: детский клуб, игровая зона, аквагрим, игры и мероприятия",
+     "uz": "Bolalar uchun sharoitlar: bolalar klubi, o'yin maydoni, yuzga rasm chizish, o'yinlar va tadbirlar",
+     "en": "Kids facilities: kids club, play area, face painting, games, and engaging activities"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны, спа-центр, фитнес-центр и спортивные развлечения",
+     "uz": "Basseynlar, spa markazi, fitnes markazi va sport ko'ngilochar maskanlari",
+     "en": "Swimming pools, spa, fitness centre, and sports & leisure"
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный курорт Fairmont Fujairah Beach Resort отлично подходит для семей и пар, ценящих спокойный отдых на берегу Индийского океана. К услугам гостей 181 номер, частный пляжный клуб Lava Beach Club, рестораны, бассейны и детский клуб. Отель предлагает множество развлечений, включая спа, фитнес и вечерние программы.",
+    "uz": "Besh yulduzli Fairmont Fujairah Beach Resort kurorti Hind okeani sohilida sokin dam olishni qadrlaydigan oilalar va juftliklar uchun juda mos keladi. Mehmonlar ixtiyorida 181 ta xona, xususiy Lava Beach Club plyaj klubi, restoranlar, basseynlar va bolalar klubi mavjud. Mehmonxona spa, fitnes va kechki dasturlarni o'z ichiga olgan ko'plab ko'ngilochar tadbirlarni taklif etadi.",
+    "en": "The 5-star Fairmont Fujairah Beach Resort is ideal for families and couples valuing a tranquil stay on the shores of the Indian Ocean. Guests can enjoy 181 rooms, a private Lava Beach Club, restaurants, pools, and a kids club. The hotel offers plenty of leisure activities including a spa, fitness centre, and evening programs."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный (пляжная зона на первой линии у Индийского океана)",
+     "uz": "Plyaj: xususiy (Hind okeani sohilidagi birinchi qirg'oq chizig'idagi plyaj hududi)",
+     "en": "Beach: beachfront location on the tranquil shores of the Indian Ocean"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семей с детьми и пар",
+     "uz": "Mehmonxona bolali oilalar va juftliklar uchun mos keladi",
+     "en": "The hotel is suitable for families and couples"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Расположение на пляже у спокойных вод Индийского океана",
+       "uz": "Hind okeanining sokin suvlari bo'yida joylashgan",
+       "en": "Beachfront location on the tranquil shores of the Indian Ocean",
+       "paid": false
+      },
+      {
+       "ru": "Доступ к пляжному клубу Lava Beach Club",
+       "uz": "Lava Beach Club plyaj klubiga kirish",
+       "en": "Access to Lava Beach Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны и бары",
+       "uz": "Restoranlar va barlar",
+       "en": "Restaurants and bars",
+       "paid": false
+      },
+      {
+       "ru": "Завтрак",
+       "uz": "Nonushta",
+       "en": "Breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Послеобеденный чай Arteasan",
+       "uz": "Arteasan tushdan keyingi choyi",
+       "en": "Arteasan High Afternoon Tea",
+       "paid": true
+      },
+      {
+       "ru": "Романтический ужин в Canvas Rooftop Pool Bar",
+       "uz": "Canvas Rooftop Pool Bar da romantik kechki ovqat",
+       "en": "Romantic dinner at Canvas Rooftop Pool Bar",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids club",
+       "paid": false
+      },
+      {
+       "ru": "Игровая зона",
+       "uz": "O'yin maydoni",
+       "en": "Play area",
+       "paid": false
+      },
+      {
+       "ru": "Аквагрим",
+       "uz": "Yuzga rasm chizish",
+       "en": "Face painting",
+       "paid": false
+      },
+      {
+       "ru": "Игры и развлекательные мероприятия",
+       "uz": "O'yinlar va qiziqarli tadbirlar",
+       "en": "Games and engaging activities",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн",
+       "uz": "Basseyn",
+       "en": "Swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Бар у бассейна на крыше Canvas Rooftop Pool Bar",
+       "uz": "Canvas Rooftop Pool Bar tomidagi basseyn bari",
+       "en": "Canvas Rooftop Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр",
+       "uz": "Spa markazi",
+       "en": "Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitnes markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Караоке-вечер в Arena",
+       "uz": "Arena da karaoke kechasi",
+       "en": "Karaoke Night at Arena",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes markazi",
+       "en": "Business center",
+       "paid": true
+      },
+      {
+       "ru": "Конференции и встречи",
+       "uz": "Anjumanlar va uchrashuvlar",
+       "en": "Conferences and Meetings",
+       "paid": true
+      },
+      {
+       "ru": "Организация свадеб",
+       "uz": "To'ylarni tashkil etish",
+       "en": "Weddings",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Fairmont Marina View King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Одна кровать King Size, вид на марину, без курения",
+      "uz": "Bitta King Size yotoq, marina manzarasi, chekilmaydi",
+      "en": "One King Size Bed, Marina View, Non-Smoking"
+     }
+    },
+    {
+     "n": "Fairmont Marina View 2 Doubles",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати, частичный вид на океан, балкон, без курения",
+      "uz": "Ikkita bir kishilik yotoq, qisman okean manzarasi, balkon, chekilmaydi",
+      "en": "Two Twin Beds, Partial Ocean View, balcony, Non-Smoking"
+     }
+    },
+    {
+     "n": "Fairmont Ocean View King Size Bed Non",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Одна кровать King Size, вид на океан, без курения",
+      "uz": "Bitta King Size yotoq, okean manzarasi, chekilmaydi",
+      "en": "One King Size Bed, Ocean View, Non-Smoking"
+     }
+    },
+    {
+     "n": "Fairmont Ocean View 2 Doubles",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати, вид на океан, без курения",
+      "uz": "Ikkita bir kishilik yotoq, okean manzarasi, chekilmaydi",
+      "en": "Two Twin Beds, Ocean View, Non-Smoking"
+     }
+    },
+    {
+     "n": "Deluxe Ocean View King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Одна кровать King Size, вид на океан, терраса, без курения",
+      "uz": "Bitta King Size yotoq, okean manzarasi, terrasa, chekilmaydi",
+      "en": "One King Size Bed, Ocean View, private terrace, Non-Smoking"
+     }
+    },
+    {
+     "n": "Deluxe Ocean View 2 Doubles",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати, вид на океан, терраса, без курения",
+      "uz": "Ikkita bir kishilik yotoq, okean manzarasi, terrasa, chekilmaydi",
+      "en": "Two Twin Beds, Ocean View, private terrace, Non-Smoking"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Одна кровать King и две односпальные, бесплатный Wi-Fi",
+      "uz": "Bitta King va ikkita bir kishilik yotoq, bepul Wi-Fi",
+      "en": "1 King and 2 Twin Size beds, Free WIFI"
+     }
+    },
+    {
+     "n": "Two Bedroom Suite",
+     "m2": null,
+     "max": "4 adults and 2 children",
+     "x": {
+      "ru": "Одна кровать King и две Queen, соединенные номера, вид на марину, без курения",
+      "uz": "Bitta King va ikkita Queen yotoq, o'zaro bog'langan xonalar, marina manzarasi, chekilmaydi",
+      "en": "One King Bed and Two Queen Beds, Interconnecting rooms, Marina View, Non-Smoking"
+     }
+    },
+    {
+     "n": "Sultan Suite",
+     "m2": 60,
+     "max": null,
+     "x": {
+      "ru": "Большой люкс с одной спальней, панорамный вид на море, без курения",
+      "uz": "Katta bir xonali lyuks, dengizga panoramali manzarasi, chekilmaydi",
+      "en": "Large One-Bedroom Suite, panoramic sea view, Non-Smoking"
+     }
+    },
+    {
+     "n": "Presidential Suite",
+     "m2": 300,
+     "max": null,
+     "x": {
+      "ru": "Люкс с 2 спальнями, частная столовая, гостиная, без курения",
+      "uz": "2 yotoq xonali lyuks, xususiy oshxona, katta yashash xonasi, chekilmaydi",
+      "en": "2 Bedroom Suite, Private Dining Room, Large Living Room, Non-Smoking"
+     }
+    },
+    {
+     "n": "Deluxe Family Room",
+     "m2": 80,
+     "max": null,
+     "x": {
+      "ru": "Кровать King и 2 односпальные, вид на море, соединенные номера, терраса, без курения",
+      "uz": "King yotoq va 2 ta bir kishilik yotoq, dengiz manzarasi, o'zaro bog'langan, terrasa, chekilmaydi",
+      "en": "King Bed & 2 Twin Beds, Sea View, Interconnecting, Private Terrace, Non-Smoking"
+     }
+    },
+    {
+     "n": "One Bedroom Ocean View Suite King",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Одна кровать King, отдельная гостиная и спальня, вид на океан, без курения",
+      "uz": "Bitta King yotoq, alohida yashash xonasi va yotoqxona, okean manzarasi, chekilmaydi",
+      "en": "One King Size Bed, Separate spacious living area and bedroom, Ocean View, Non-Smoking"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Телевизор с плоским экраном 42\" и медиа-панель (в большинстве номеров)",
+    "uz": "42 dyuymli yassi ekranli televizor va media panel (ko'p xonalarda)",
+    "en": "42\" flat screen tv and media panel"
+   },
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort.html"
+   ]
+  },
+  "bm-beach-hotel": {
+   "name": "BM Beach Hotel",
+   "stars": null,
+   "c": "uae",
+   "city": {
+    "ru": "Рас-эль-Хайма",
+    "uz": "Ras Al-Xayma",
+    "en": "Ras Al Khaimah"
+   },
+   "addr": "Ras Al Khaimah",
+   "site": "https://www.bmhotelsresorts.com/bm-beach-hotel/",
+   "match": [
+    "bm beach hotel",
+    "bm beach hotel 4*"
+   ],
+   "imgs": [
+    "/img/hotels/bm-beach-hotel-1.jpg",
+    "/img/hotels/bm-beach-hotel-2.jpg",
+    "/img/hotels/bm-beach-hotel-3.jpg",
+    "/img/hotels/bm-beach-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание Ultimate All-inclusive Escape",
+     "uz": "Ultimate All-inclusive Escape ovqatlanish tizimi mavjud",
+     "en": "Ultimate All-inclusive Escape dining available"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Kiddos Club с творческими и научными занятиями",
+     "uz": "Ijodiy va ilmiy mashg'ulotlarga ega Kiddos Club bolalar klubi",
+     "en": "Kiddos Club with creative and science activities"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Большой бассейн и бассейн с тремя водными горками",
+     "uz": "Katta hovuz va uchta suv tejamkor tepalikka ega hovuz",
+     "en": "Sweeping pool and pool with three thrilling waterslides"
+    }
+   ],
+   "desc": {
+    "ru": "BM Beach Hotel в Рас-эль-Хайме прекрасно подходит для семейного отдыха и романтических пар. Гостей ждет собственный песчаный пляж длиной 300 метров, бассейны и разнообразные водные виды спорта. На территории работают рестораны, бары и детский клуб для увлекательного досуга юных путешественников.",
+    "uz": "Ras Al-Xaymadagi BM Beach Hotel oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonlarni 300 metrli xususiy qumli plyaj, hovuzlar va turli xil suv sporti turlari kutmoqda. Hududda restoranlar, barlar va bolalar uchun qiziqarli klub faoliyat yuritadi.",
+    "en": "BM Beach Hotel in Ras Al Khaimah is perfect for families and couples. Guests can enjoy a private 300-meter sandy beach, swimming pools, and various watersports. The property features restaurants, bars, and a kids' club for younger travelers."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi qator",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Family friendly hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж",
+       "uz": "Xususiy qumli plyaj",
+       "en": "Private sandy beach",
+       "paid": false
+      },
+      {
+       "ru": "Пляжная полоса 300 метров",
+       "uz": "300 metr uzunlikdagi plyaj",
+       "en": "300 meter stretch of beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепция Ultimate All-inclusive Escape",
+       "uz": "Ultimate All-inclusive Escape konsepsiyasi",
+       "en": "Ultimate All-inclusive Escape concept",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Al Rahala (завтрак, обед, ужин, меню à la carte)",
+       "uz": "Al Rahala restorani (nonushta, tushlik, kechki ovqat, a la carte)",
+       "en": "Al Rahala Restaurant (Breakfast, Lunch, Dinner, À la carte)",
+       "paid": false
+      },
+      {
+       "ru": "Кофейня Arcadia Coffee House",
+       "uz": "Arcadia Coffee House qahvaxonasi",
+       "en": "Arcadia Coffee House",
+       "paid": false
+      },
+      {
+       "ru": "Бар у бассейна Aqua Pool Bar",
+       "uz": "Aqua Pool Bar hovuz bar",
+       "en": "Aqua Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный бар Waves Beach bar",
+       "uz": "Waves Beach plyaj bari",
+       "en": "Waves Beach bar",
+       "paid": false
+      },
+      {
+       "ru": "Спортивный бар Pebbles Sports Bar",
+       "uz": "Pebbles Sports Bar sport bari",
+       "en": "Pebbles Sports Bar",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров (In Room Dining)",
+       "uz": "Xonalarga buyurtma berish (In Room Dining)",
+       "en": "In Room Dining",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Клуб Kiddos Club (аквагрим, научные эксперименты, творчество)",
+       "uz": "Kiddos Club (yuzni bo'yash, ilmiy tajribalar, san'at)",
+       "en": "Kiddos Club (face painting, science experiments, arts and crafts)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Обширный бассейн",
+       "uz": "Keng hovuz",
+       "en": "Sweeping pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн с тремя водными горками",
+       "uz": "Uchta suv nayzali hovuz",
+       "en": "Refreshing pool with three thrilling waterslides",
+       "paid": false
+      },
+      {
+       "ru": "Водные виды спорта (гидроциклы, водные лыжи, сапсборды, каяки и др.)",
+       "uz": "Suv sporti turlari (gidrotsikl, suv changʻisi, sup-bord va boshqalar)",
+       "en": "Watersports (jet skiing, water skiing, sup board rides, kayaking, etc.)",
+       "paid": true
+      },
+      {
+       "ru": "Сад",
+       "uz": "Bog'",
+       "en": "Garden",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Sport zali",
+       "en": "Gym",
+       "paid": false
+      },
+      {
+       "ru": "Живая музыка, спорт трансляции и игры в баре Pebbles",
+       "uz": "Jonli musiqa, sport translyatsiyalari va o'yinlar",
+       "en": "Live sports, live music, pub games at Pebbles Sports Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "wifi",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной",
+       "uz": "Kir yuvish xizmati",
+       "en": "Laundry service",
+       "paid": true
+      },
+      {
+       "ru": "Услуга побудки (Wake up service)",
+       "uz": "Uyg'otish xizmati",
+       "en": "Wake up service",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "Kunda 24 soat xonalarga xizmat ko'rsatish",
+       "en": "Room service 24 hours",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": 26.42,
+     "max": "3 Adults",
+     "x": {
+      "ru": "Первый этаж, king-size или 2 twin кровати, вид на море или город",
+      "uz": "Birinchi qavat, king-size yoki 2 ta twin to'shak, dengiz yoki shahar manzarasi",
+      "en": "First floor, king or twin beds, sea or city view"
+     }
+    },
+    {
+     "n": "Premium Room",
+     "m2": 26.42,
+     "max": "3 Adults",
+     "x": {
+      "ru": "King или 2 twin кровати, вид на море или город",
+      "uz": "King yoki twin to'shaklar, dengiz yoki shahar manzarasi",
+      "en": "King or twin beds, sea or city view"
+     }
+    },
+    {
+     "n": "Executive Suite",
+     "m2": 79.26,
+     "max": "3 Adults",
+     "x": {
+      "ru": "Четвертый этаж, спальня с king-size, гостиная и обеденная зона, 2 ванные, вид на море или город",
+      "uz": "To'rtinchi qavat, king-size to'shakli yotoqxona, mehmonxona va ovqatlanish zonasi, 2 ta hammom, dengiz yoki shahar manzarasi",
+      "en": "Fourth floor, master bedroom with king-size bed, separate lounge and dining area, two bathrooms, sea or city view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://www.bmhotelsresorts.com/bm-beach-hotel/",
+    "https://www.bmhotelsresorts.com/wp-content/uploads/2022/05/alldayglamper1-min-scaled.jpg",
+    "https://www.bmhotelsresorts.com/wp-content/uploads/2025/04/IMG_5378-Edit-min-scaled.webp",
+    "https://www.bmhotelsresorts.com/wp-content/uploads/2025/04/sundown-min-scaled.webp",
+    "https://www.bmhotelsresorts.com/wp-content/uploads/2025/04/IMG_3848-copy-min-scaled.webp"
+   ]
+  },
+  "al-bahar-hotel-resort": {
+   "name": "Al Bahar Hotel & Resort",
+   "stars": 5,
+   "c": "uae",
+   "city": {
+    "ru": "Фуджейра, ОАЭ",
+    "uz": "Fujayra, BAA",
+    "en": "Fujairah, UAE"
+   },
+   "addr": "Fujairah, UAE",
+   "site": "https://albaharhotelandresort.com",
+   "match": [
+    "al bahar hotel & resort",
+    "al bahar hotel & resort 4*"
+   ],
+   "imgs": [
+    "/img/hotels/al-bahar-hotel-resort-1.jpg",
+    "/img/hotels/al-bahar-hotel-resort-2.jpg",
+    "/img/hotels/al-bahar-hotel-resort-3.jpg",
+    "/img/hotels/al-bahar-hotel-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Побережье с частным пляжем",
+     "uz": "Xususiy plyajga ega qirg'oq",
+     "en": "Coastline with private beach"
+    },
+    {
+     "i": "✈️",
+     "ru": "Международный аэропорт Фуджейры находится в 4 км",
+     "uz": "Fujayra xalqaro aeroporti 4 km masofada joylashgan",
+     "en": "Fujairah International Airport is 4 km away"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны завтраки «шведский стол» и рестораны международной кухни",
+     "uz": "Shved stoli nonushtasi va xalqaro oshxona restoranlari mavjud",
+     "en": "Buffet breakfast and international cuisine restaurants available"
+    },
+    {
+     "i": "👶",
+     "ru": "Оборудована детская игровая площадка",
+     "uz": "Bolalar o'yin maydonchasi jihozlangan",
+     "en": "Children's outdoor play area is equipped"
+    }
+   ],
+   "desc": {
+    "ru": "Al Bahar Hotel & Resort отлично подходит для семей и пар, желающих отдохнуть на берегу моря. К услугам гостей собственный пляж, бассейны с регулируемой температурой воды, рестораны и просторные номера. Обратите внимание, что детская игровая площадка не охраняется персоналом.",
+    "uz": "Al Bahar Hotel & Resort dengiz bo'g'ida dam olishni istagan oilalar va juftliklar uchun juda mos keladi. Mehmonlar uchun xususiy plyaj, harorati nazorat qilinadigan basseynlar, restoranlar va keng xonalar mavjud. Bolalar o'yin maydonchasi xodimlar tomonidan nazorat qilinmasligini unutmang.",
+    "en": "Al Bahar Hotel & Resort is ideal for families and couples wanting to relax by the sea. Guests can enjoy a private beach, temperature-controlled pools, restaurants, and spacious rooms. Please note that the children's outdoor play area is not supervised."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Всего 377 номеров",
+     "uz": "Jami 377 ta xona",
+     "en": "Total of 377 rooms"
+    }
+   ],
+   "notes": [
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "Детская игровая площадка на открытом воздухе работает без присмотра персонала.",
+     "uz": "Ochiq kunduzgi bolalar o'yin maydonchasi xodimlar nazoratisiz ishlaydi.",
+     "en": "The outdoor children's play area is not supervised by staff."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель имеет собственный пляж на первой береговой линии.",
+     "uz": "Mehmonxona birinchi qirg'oq chizig'ida o'zining xususiy plyajiga ega.",
+     "en": "The hotel features a private beach on the first coastline."
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Бассейн оснащен системой контроля температуры воды.",
+     "uz": "Basseyn suv haroratini nazorat qilish tizimi bilan jihozlangan.",
+     "en": "The swimming pool is temperature-controlled."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На всей территории здания доступен бесплатный высокоскоростной интернет Wi-Fi.",
+     "uz": "Bino bo'ylab bepul yuqori tezlikdagi Wi-Fi internet mavjud.",
+     "en": "Free high-speed internet available throughout the building."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Частный доступ к пляжу",
+       "uz": "Xususiy plyajga kirish",
+       "en": "Private beach access",
+       "paid": false
+      },
+      {
+       "ru": "качели на пляже Аль-Бахар",
+       "uz": "Al Bahar plyajidagi arg'amchi",
+       "en": "flower-framed swing on Al Bahar's beach",
+       "paid": false
+      },
+      {
+       "ru": "деревянный игровой форт на пляже",
+       "uz": "plyajda yog'och o'yin qal'asi",
+       "en": "timber play fort by the beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ежедневный завтрак «шведский стол» 5 звезд",
+       "uz": "Har kuni 5 yulduzli shved stoli nonushtasi",
+       "en": "5-star buffet breakfast available daily",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Al Bahar All Day Dining",
+       "uz": "Al Bahar All Day Dining restorani",
+       "en": "Al Bahar All Day Dining Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Diwan",
+       "uz": "Diwan restorani",
+       "en": "Diwan Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Кофейня La Perla Julius Meinl",
+       "uz": "La Perla Julius Meinl qahvaxonasi",
+       "en": "La Perla Julius Meinl Coffee",
+       "paid": false
+      },
+      {
+       "ru": "Бар у бассейна и на пляже Amwaj",
+       "uz": "Amwaj basseyn va plyaj bari",
+       "en": "Amwaj Pool & Beach Bar",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров круглосуточно",
+       "uz": "Xonalarga xizmat ko'rsatish kecha-kunduz",
+       "en": "In-room dining 24/7",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Новая открытая детская игровая площадка (без присмотра)",
+       "uz": "Yangi ochiq bolalar o'yin maydonchasi (nazoratsiz)",
+       "en": "New Kids' Outdoor Play Area (not supervised)",
+       "paid": false
+      },
+      {
+       "ru": "Мини-футбольное поле",
+       "uz": "Mini futbol maydoni",
+       "en": "Mini football court",
+       "paid": false
+      },
+      {
+       "ru": "Настольные игры (шахматы, аэрохоккей, настольный футбол, бильярд, пинг-понг)",
+       "uz": "Stol o'yinlari (shaxmat, aeroxokkey, stol futboli, bilyard, ping-pong)",
+       "en": "Board games (chess, air hockey, soccer table, pool table, ping pong)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн с контролем температуры",
+       "uz": "Harorati nazorat qilinadigan basseyn",
+       "en": "Temperature-controlled Swimming Pool",
+       "paid": false
+      },
+      {
+       "ru": "Открытое джакузи",
+       "uz": "Ochiq jakuzi",
+       "en": "Outdoor Jacuzzi / Hot tubs",
+       "paid": false
+      },
+      {
+       "ru": "Спа и оздоровительный центр",
+       "uz": "Spa va sog'lomlashtirish markazi",
+       "en": "Spa and wellness facilities",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал и фитнес-центр",
+       "uz": "Trenajyor zali va fitnes markazi",
+       "en": "Gym & Fitness Center",
+       "paid": false
+      },
+      {
+       "ru": "Парная и сауна",
+       "uz": "Bug' xonasi va sauna",
+       "en": "Steam room and sauna",
+       "paid": false
+      },
+      {
+       "ru": "Салон красоты",
+       "uz": "Go'zallik saloni",
+       "en": "Salon with grooming services",
+       "paid": false
+      },
+      {
+       "ru": "Водные виды спорта и дайвинг (каякинг, гидроцикл)",
+       "uz": "Suv sporti turlari va dayving (kayak va gidrosikl)",
+       "en": "Water sports and diving (kayaking and jet ski)",
+       "paid": true
+      },
+      {
+       "ru": "Настольный теннис и водное поло",
+       "uz": "Stol tennisi va suv polosi",
+       "en": "Table tennis and water polo",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free WiFi",
+       "paid": false
+      },
+      {
+       "ru": "Безопасная бесплатная парковка",
+       "uz": "Xavfsiz bepul avtoturargoh",
+       "en": "Secure, complimentary parking facility",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "Kecha-kunduz ishlaydigan qabulxona",
+       "en": "24-hour front desk",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров 24/7",
+       "uz": "Xonalarga xizmat ko'rsatish 24/7",
+       "en": "Room service (24/7)",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной и химчистки",
+       "uz": "Kir yuvish va kimyoviy tozalash xizmatlari",
+       "en": "Laundry and dry-cleaning services",
+       "paid": true
+      },
+      {
+       "ru": "Обмен валюты",
+       "uz": "Valyuta ayirboshlash",
+       "en": "Currency exchange",
+       "paid": false
+      },
+      {
+       "ru": "Камера хранения багажа",
+       "uz": "Bagaj saqlash xonasi",
+       "en": "Baggage Storage",
+       "paid": false
+      },
+      {
+       "ru": "Бронирование туров и поездок",
+       "uz": "Turlar va safarlarni bron qilish",
+       "en": "Tours and travel requirements booking",
+       "paid": false
+      },
+      {
+       "ru": "Прокат автомобилей",
+       "uz": "Avtomobil ijarasi",
+       "en": "Car hire",
+       "paid": true
+      },
+      {
+       "ru": "Конференц-залы и бальный зал Emirates",
+       "uz": "Anjumanlar zallari va Emirates banket zali",
+       "en": "Meeting rooms and conference facilities, Emirates Ballroom",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Premium King Room Sea View",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "Кровать king-size, мраморная ванная, терраса, вид на Оманский залив и марину",
+      "uz": "King-size kottej, marmar hammom, terrassa, Omon qo'ltig'i va marina manzarasi",
+      "en": "King size bed, marble bathroom, terrace, Gulf of Oman and Marina view"
+     }
+    },
+    {
+     "n": "Deluxe Twin Room Sea View",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "Две кровати queen-size, мраморная ванная, терраса, вид на море и марину",
+      "uz": "Ikki ta queen-size krovat, marmar hammom, terrassa, dengiz va marina manzarasi",
+      "en": "Two queen-size beds, marble bathroom, terrace, sea and marina view"
+     }
+    },
+    {
+     "n": "Deluxe King Room Sea View",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Deluxe Twin Room Marina View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две кровати queen-size, вид на марину",
+      "uz": "Ikki ta queen-size krovat, marina manzarasi",
+      "en": "Two queen-size beds, marina view"
+     }
+    },
+    {
+     "n": "Deluxe King Room Marina View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Кровать king-size, вид на марину",
+      "uz": "King-size krovat, marina manzarasi",
+      "en": "King-size bed, marina view"
+     }
+    },
+    {
+     "n": "Premium Two Bedroom Apartment Seaview",
+     "m2": 155,
+     "max": null,
+     "x": {
+      "ru": "Для семей, мастер-спальня, вид на море",
+      "uz": "Oilalar uchun, master yotoqxona, dengiz manzarasi",
+      "en": "For families, master bedroom, seaview"
+     }
+    },
+    {
+     "n": "Premium One Bedroom Apartment Seaview",
+     "m2": 113,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Seaview"
+     }
+    },
+    {
+     "n": "Deluxe Two-Bedroom Apartment Seaview",
+     "m2": 155,
+     "max": null,
+     "x": {
+      "ru": "Для семей, мастер-спальня, вид на море",
+      "uz": "Oilalar uchun, master yotoqxona, dengiz manzarasi",
+      "en": "For families, master bedroom, seaview"
+     }
+    },
+    {
+     "n": "Deluxe One Bedroom Apartment Seaview",
+     "m2": 113,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Seaview"
+     }
+    },
+    {
+     "n": "Two Bedroom Apartment City view",
+     "m2": 155,
+     "max": null,
+     "x": {
+      "ru": "Для семей, мастер-спальня, вид на город",
+      "uz": "Oilalar uchun, master yotoqxona, shahar manzarasi",
+      "en": "For families, master bedroom, city view"
+     }
+    },
+    {
+     "n": "One Bedroom Apartment City View",
+     "m2": 113,
+     "max": null,
+     "x": {
+      "ru": "Вид на город",
+      "uz": "Shahar manzarasi",
+      "en": "City view"
+     }
+    },
+    {
+     "n": "Al Bahar Suite",
+     "m2": 241,
+     "max": null,
+     "x": {
+      "ru": "Расположен на 9 этаже",
+      "uz": "9-qavatda joylashgan",
+      "en": "Located on the 9th floor"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-14",
+   "src": [
+    "https://albaharhotelandresort.com",
+    "https://albaharhotelandresort.com/about-us/",
+    "https://albaharhotelandresort.com/accommodation/",
+    "https://albaharhotelandresort.com/dining/",
+    "https://albaharhotelandresort.com/facilities/",
+    "https://albaharhotelandresort.com/gallery/",
+    "https://albaharhotelandresort.com/wp-content/uploads/2022/06/02.jpeg",
+    "https://albaharhotelandresort.com/wp-content/uploads/2025/04/280013e6.webp",
+    "https://albaharhotelandresort.com/wp-content/uploads/2025/04/280013e6-1024x768.webp",
+    "https://albaharhotelandresort.com/wp-content/uploads/2025/04/d919eacde9d6cf8cd179b58001e3739f.webp"
+   ]
   }
  },
  "skip": {
@@ -28081,6 +29167,30 @@
   "acacia hotel ras al khaimah": "2026-12-14",
   "citymax hotel ras al khaimah": "2026-12-14",
   "golden tulip bay hotel": "2026-12-14",
-  "royal view hotel": "2026-12-14"
+  "royal view hotel": "2026-12-14",
+  "宫 palace hotel ras al khaimah": "2026-12-14",
+  "bm acacia hotel and apartments": "2026-12-14",
+  "le meridien al aqah beach resort 5*": "2026-12-14",
+  "cove rotana resort": "2026-12-14",
+  "radisson blu resort fujairah 5*": "2026-12-14",
+  "intercontinental fujairah resort 5*": "2026-12-14",
+  "miramar al aqah beach resort 5*": "2026-12-14",
+  "fujairah rotana resort & spa 5*": "2026-12-14",
+  "novotel fujairah 4*": "2026-12-14",
+  "ibis fujairah 3*": "2026-12-14",
+  "city tower hotel 4*": "2026-12-14",
+  "royal m hotel fujairah 5*": "2026-12-14",
+  "sandy beach hotel & resort 3*": "2026-12-14",
+  "oceanic khorfakkan resort & spa 4*": "2026-12-14",
+  "nour arjaan by rotana 4*": "2026-12-14",
+  "address beach resort fujairah 5*": "2026-12-14",
+  "palace beach resort fujairah 5*": "2026-12-14",
+  "doubletree by hilton resort & spa marjan island 5*": "2026-12-14",
+  "the cove rotana resort 5*": "2026-12-14",
+  "bm beach resort 4*": "2026-12-14",
+  "marjan island resort & spa 5*": "2026-12-14",
+  "rixos bab al bahr 5*": "2026-12-14",
+  "intercontinental residences fujairah 5*": "2026-12-14",
+  "mövenpick resort al marjan island 5*": "2026-12-14"
  }
 }
