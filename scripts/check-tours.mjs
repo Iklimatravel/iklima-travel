@@ -95,7 +95,8 @@ export function checkCatalog(data, today = todayTashkent(), { live = false } = {
     if (!isObj(t)) return E('тур должен быть объектом');
     // обязательные поля
     for (const k of ['c', 'ph', 'fb', 'hot', 'r', 'h', 'd', 'm', 'p', 'pp']) if (t[k] === undefined || t[k] === null || t[k] === '') E(`нет поля "${k}"`);
-    if (t.c && !COUNTRIES.includes(t.c)) E(`c="${t.c}" — неизвестное направление (${COUNTRIES.join('|')})`);
+    if (t.c && !/^[a-z][a-z-]*$/.test(t.c)) E(`c="${t.c}" — направление: латиницей в нижнем регистре, без пробелов (например china, malaysia)`);
+    else if (t.c && !COUNTRIES.includes(t.c)) W(`c="${t.c}" — нового направления нет в списке фильтра сайта (${COUNTRIES.join('|')}); тур покажется только во вкладке «Все»`);
     if (t.ph && !PHOTOS.includes(t.ph)) E(`ph="${t.ph}" — нет такого фото (${PHOTOS.join('|')}); новые фото не добавлять без согласования`);
     if (t.fb && !FALLBACKS.includes(t.fb)) E(`fb="${t.fb}" — неизвестный резервный рисунок`);
     if (t.hot !== undefined && t.hot !== 0 && t.hot !== 1) E('hot должен быть 1 (горящий) или 0 (раннее бронирование)');
