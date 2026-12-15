@@ -2286,11 +2286,6 @@
    "resort": "Бали"
   },
   {
-   "raw": "Viceroy Bali",
-   "c": "bali",
-   "resort": "Бали"
-  },
-  {
    "raw": "Alila Ubud",
    "c": "bali",
    "resort": "Бали"
@@ -2306,9 +2301,109 @@
    "resort": "Бали"
   },
   {
-   "raw": "The Seminyak Beach Resort & Spa",
-   "c": "bali",
-   "resort": "Бали"
+   "raw": "Hilton Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "JW Marriott Absheron Baku Hotel",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Four Seasons Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Marriott Baku Boulevard Hotel",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "The Ritz-Carlton Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Hyatt Regency Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "InterContinental Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Radisson Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Courtyard by Marriott Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Sheraton Baku Airport Hotel",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Ramada by Wyndham Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Wyndham Grand Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Altus Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Sapphire Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Ganjlik Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Baku Palace Hotel",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Meridia Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Central Park Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Austin Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Winter Park Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
+  },
+  {
+   "raw": "Rich Hotel Baku",
+   "c": "azer",
+   "resort": "Баку"
   }
  ],
  "resorts_done": [
@@ -2336,6 +2431,7 @@
   "thai|Самуи",
   "vietnam|Нячанг",
   "vietnam|Фукуок",
-  "bali|Бали"
+  "bali|Бали",
+  "azer|Баку"
  ]
 }

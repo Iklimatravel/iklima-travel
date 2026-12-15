@@ -49677,6 +49677,1530 @@
     "https://mayaresorts.com/assets/images/ubud/accommodation/heavenly-jacuzzi-villa/homepage-slider-thumbnail/20260121-heavenly-jacuzzi-villa-hst-2.jpg",
     "https://mayaresorts.com/assets/images/ubud/accommodation/heavenly-pool-villa/homepage-slider-thumbnail/20260309-heavenly-pool-villa-hst.jpg"
    ]
+  },
+  "fairmont-baku-flame-towers": {
+   "name": "Fairmont Baku Flame Towers",
+   "stars": 5,
+   "c": "azer",
+   "city": {
+    "ru": "Баку, Азербайджан",
+    "uz": "Boku, Ozarbayjon",
+    "en": "Baku, Azerbaijan"
+   },
+   "addr": "Flame Towers, 1A Mehdi Huseyn AZ1006 BAKU Azerbaijan",
+   "site": "https://www.fairmont.com/en/hotels/baku/fairmont-baku-flame-towers.html",
+   "match": [
+    "fairmont baku flame towers"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "5-звездочный отель, всего 299 номеров",
+     "uz": "5 yulduzli mehmonxona, jami 299 ta xona",
+     "en": "5-star hotel with 299 rooms"
+    },
+    {
+     "i": "🍳",
+     "ru": "Доступны завтраки и лаунж-сервис",
+     "uz": "Nonushta va launj xizmati mavjud",
+     "en": "Breakfast and lounge service available"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны на крыше и открытый с подогревом",
+     "uz": "Tomdagi basseyn va isitiladigan ochiq basseyn",
+     "en": "Rooftop pools and heated outdoor pool"
+    },
+    {
+     "i": "💆‍♀️",
+     "ru": "Первоклассный спа-центр с хаммамом и саунами",
+     "uz": "Hamom va saunali birinchi darajali spa markazi",
+     "en": "First-class spa center with hammam and saunas"
+    }
+   ],
+   "desc": {
+    "ru": "Fairmont Baku Flame Towers — роскошный 5-звездочный отель на 299 номеров, расположенный в знаменитых бакинских Пламенных башнях. Гостям предлагаются панорамные виды на город и Каспийское море, изысканные варианты питания, бассейны и спа-комплекс. Отель отлично подойдет для пар и семейного отдыха. Обратите внимание, что пляжа и удобств для детей в списке фактов нет.",
+    "uz": "Fairmont Baku Flame Towers — Boku shahrining mashhur Olov minoralarida joylashgan 299 xonali hashamatli 5 yulduzli mehmonxona. Mehmonlarga shahar va Kaspiy dengizining manzaralari, mazali ovqatlanish turlari, basseynlar va spa majmuasi taklif etiladi. Mehmonxona juftliklar va oilaviy hordiq uchun juda mos keladi. E'tibor bering, faktlar ro'yxatida plyaj va bolalar uchun sharoitlar mavjud emas.",
+    "en": "Fairmont Baku Flame Towers is a luxury 5-star hotel with 299 rooms located in the famous Baku Flame Towers. Guests can enjoy panoramic city and Caspian Sea views, exquisite dining options, pools, and a spa complex. The hotel is ideal for couples and families. Please note that beach and children's amenities are not listed in the facts."
+   },
+   "facts": [
+    {
+     "i": "🏢",
+     "ru": "Количество номеров: 299",
+     "uz": "Xonalar soni: 299",
+     "en": "Total rooms: 299"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж отсутствует.",
+     "uz": "Plyaj mavjud emas.",
+     "en": "No beach available."
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": true,
+     "ru": "Открытый бассейн с подогревом работает только с 15 декабря 2026 по 15 января 2027 года.",
+     "uz": "Isitiladigan ochiq basseyn faqat 2026-yil 15-dekabrdan 2027-yil 15-yanvargacha ishlaydi.",
+     "en": "Heated outdoor pool is available only from 15 December 2026 to 15 January 2027."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак",
+       "uz": "Nonushta",
+       "en": "Breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Fairmont Gold Lounge (бесплатный завтрак и дневные канапе, бар)",
+       "uz": "Fairmont Gold Lounge (bepul nonushta va kunduzgi kanapeler, bar)",
+       "en": "Fairmont Gold Lounge (complimentary breakfast & afternoon canapes, all-day honor bar)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн на крыше",
+       "uz": "Tomdagi basseyn",
+       "en": "Rooftop pool",
+       "paid": false
+      },
+      {
+       "ru": "Открытый бассейн с подогревом (с 15 декабря 2026 по 15 января 2027)",
+       "uz": "Isitiladigan ochiq basseyn (2026-yil 15-dekabrdan 2027-yil 15-yanvargacha)",
+       "en": "Heated outdoor pool (available from 15 December 2026 to 15 January 2027)",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Carol Joy Spa с хаммамом и саунами",
+       "uz": "Hamom va saunalarga ega Carol Joy Spa markazi",
+       "en": "Carol Joy Spa with hammam, saunas and rooftop pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Парковка включена",
+       "uz": "Avtoturargoh kiritilgan",
+       "en": "Parking included",
+       "paid": false
+      },
+      {
+       "ru": "Услуги консьержа",
+       "uz": "Konsyerj xizmati",
+       "en": "Dedicated concierge",
+       "paid": false
+      },
+      {
+       "ru": "Доступ в Fairmont Gold Lounge",
+       "uz": "Fairmont Gold Lounge kirish huquqi",
+       "en": "Fairmont Gold Lounge access",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe King Room City View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на город, кровать King Size, мраморная ванная",
+      "uz": "Shaharga manzara, King Size yotoq, marmar hammom",
+      "en": "City view, King Size bed, marble bathroom"
+     }
+    },
+    {
+     "n": "Deluxe Twin Room City View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на город, две раздельные кровати",
+      "uz": "Shaharga manzara, ikkita alohida yotoq",
+      "en": "City view, two separate beds"
+     }
+    },
+    {
+     "n": "Deluxe King Room Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, кровать King Size",
+      "uz": "Dengizga manzara, King-Size Yotoq",
+      "en": "Sea view, King-Size Bed"
+     }
+    },
+    {
+     "n": "Deluxe Twin Room Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, две раздельные кровати",
+      "uz": "Dengizga manzara, ikkita alohida yotoq",
+      "en": "Sea view, two separate beds"
+     }
+    },
+    {
+     "n": "Fairmont Gold City View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Включено чаепитие с десертом и специальный ужин",
+      "uz": "Shirinlik bilan choy ichish va maxsus kechki ovqat kiritilgan",
+      "en": "Inclusive tea time with dessert and special dinner"
+     }
+    },
+    {
+     "n": "Fairmont Gold Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Высокие этажи, вид на Каспийское море",
+      "uz": "Yuqori qavatlar, Kaspiy dengiziga manzara",
+      "en": "High floors, Caspian Sea view"
+     }
+    },
+    {
+     "n": "Dlx Accessible King Rm City View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Адаптированный номер, вид на город",
+      "uz": "Moslashtirilgan xona, shaharga manzara",
+      "en": "Accessible amenities, city view"
+     }
+    },
+    {
+     "n": "Deluxe Accessible KG Rm Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Адаптированный номер, вид на море",
+      "uz": "Moslashtirilgan xona, dengizga manzara",
+      "en": "Accessible amenities, sea view"
+     }
+    },
+    {
+     "n": "Fairmont Gold Accessible KG View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Адаптированный номер голд-класса, вид на море",
+      "uz": "Gold toifasidagi moslashtirilgan xona, dengizga manzara",
+      "en": "Gold access, sea view, accessible amenities"
+     }
+    },
+    {
+     "n": "Fairmont Gold Signature Suite City View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс, вид на город, отдельная гостиная и лаунж",
+      "uz": "Lyuks, shaharga manzara, alohida mehmonxona va launj",
+      "en": "Suite, city view, separate living room and lounge"
+     }
+    },
+    {
+     "n": "Fairmont Gold Signature Suite Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс, панорамный вид на море",
+      "uz": "Lyuks, dengizga panoramali manzara",
+      "en": "Suite, panoramic sea view"
+     }
+    },
+    {
+     "n": "Fairmont Gold One Bedroom Suite City View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс с одной спальней и гостиной, вид на город",
+      "uz": "Bir yotoqxonali va mehmonxonali lyuks, shaharga manzara",
+      "en": "One bedroom suite with living area, city view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.fairmont.com/en/hotels/baku/fairmont-baku-flame-towers.html"
+   ]
+  },
+  "viceroy-bali": {
+   "name": "Viceroy Bali",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Убуд, Бали, Индонезия",
+    "uz": "Ubud, Bali, Indoneziya",
+    "en": "Ubud, Bali, Indonesia"
+   },
+   "addr": "Br. Nagi, Jl. Lanyahan, Petulu, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571",
+   "site": "https://www.viceroybali.com/en/",
+   "match": [
+    "viceroy bali"
+   ],
+   "imgs": [
+    "/img/hotels/viceroy-bali-1.jpg",
+    "/img/hotels/viceroy-bali-2.jpg",
+    "/img/hotels/viceroy-bali-3.jpg",
+    "/img/hotels/viceroy-bali-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "5 звезд",
+     "uz": "5 yulduzli",
+     "en": "5 stars"
+    }
+   ],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Аэропорт Ngurah Rai в 90 минутах езды",
+     "uz": "Ngurah Rai aeroporti 90 daqiqalik masofada",
+     "en": "Ngurah Rai airport is 90 minutes away"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рестораны Apéritif и CasCades, а также бары",
+     "uz": "Apéritif va CasCades restoranlari hamda barlar",
+     "en": "Apéritif and CasCades restaurants and bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Услуги няни по запросу",
+     "uz": "So'rov bo'yicha enaga xizmati",
+     "en": "Baby-sitting service on request"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Все 40 номеров с подогреваемыми частными бассейнами",
+     "uz": "Barcha 40 ta xonada isitiladigan shaxsiy basseynlar mavjud",
+     "en": "All 40 rooms have heated private pools"
+    }
+   ],
+   "desc": {
+    "ru": "Viceroy Bali — роскошный пятизвездочный отель на 40 номеров, идеально подходящий для пар, семей и романтического отдыха. Гостей ждут частные подогреваемые бассейны в каждом номере, изысканные рестораны и спа-центр. Отель находится всего в 5 минутах от района Убуд.",
+    "uz": "Viceroy Bali — juftliklar va oilalar uchun mukammal bo'lgan 40 ta xonali hashamatli besh yulduzli mehmonxona. Mehmonlarni har bir xonadagi isitiladigan shaxsiy basseynlar, sara restoranlar va spa markaz kutmoqda. Mehmonxona Ubud tumanidan atigi 5 daqiqalik masofada joylashgan.",
+    "en": "Viceroy Bali is a luxury 5-star hotel with 40 rooms, ideal for couples, families, and romantic getaways. Guests can enjoy private heated pools in all rooms, fine dining restaurants, and a spa center. The hotel is located just 5 minutes from the Ubud area."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 40",
+     "uz": "Xonalar soni: 40",
+     "en": "Number of rooms: 40"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляжа у отеля нет",
+     "uz": "Mehmonxonaning o'z plyaji yo'q",
+     "en": "No beach"
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Бесплатный трансфер до/из Убуда",
+     "uz": "Ubudga va u yerdan bepul shatll xizmati",
+     "en": "Free shuttle to / from Ubud"
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Трансфер из аэропорта доступен (бесплатно для определенных бронирований или платно)",
+     "uz": "Aeroportdan transfer mavjud (ayrim bronlar uchun bepul yoki pulli)",
+     "en": "Airport transfer available (free for certain stays or paid)"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Family friendly hotel"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный высокоскоростной Wi-Fi",
+     "uz": "Bepul yuqori tezlikdagi Wi-Fi",
+     "en": "Free High Speed Wifi"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан высокой кухни Apéritif",
+       "uz": "Apéritif fine dining restorani",
+       "en": "Apéritif fine dining restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан CasCades",
+       "uz": "CasCades restorani",
+       "en": "CasCades restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Коктейль-бар Pinstripe",
+       "uz": "Pinstripe kokteyl bari",
+       "en": "Pinstripe Cocktail Bar",
+       "paid": true
+      },
+      {
+       "ru": "Бар CasCades",
+       "uz": "CasCades bari",
+       "en": "CasCades Bar",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Услуги няни по запросу",
+       "uz": "So'rov bo'yicha enaga xizmati",
+       "en": "Baby-sitting service on request",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Инфинити-бассейн",
+       "uz": "Cheksiz (infinity) basseyn",
+       "en": "Infinity Swimming Pool",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness Center",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Akoya",
+       "uz": "Akoya Spa markazi",
+       "en": "Akoya Spa",
+       "paid": true
+      },
+      {
+       "ru": "Частные занятия йогой",
+       "uz": "Shaxsiy yoga mashg'ulotlari",
+       "en": "Private Yoga",
+       "paid": true
+      },
+      {
+       "ru": "Бутик",
+       "uz": "Butik",
+       "en": "Boutique",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной высокоскоростной интернет",
+       "uz": "Bepul yuqori tezlikdagi Wi-Fi",
+       "en": "Free High Speed Wifi",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатный трансфер до/из Убуда",
+       "uz": "Ubudga va u yerdan bepul shatll",
+       "en": "Free shuttle to / from Ubud",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "24 soat ishlaydigan qabulxona",
+       "en": "24 Hours Front Desk",
+       "paid": false
+      },
+      {
+       "ru": "Охраняемая парковка",
+       "uz": "Qo'riqlanadigan avtoturargoh",
+       "en": "Secure Parking",
+       "paid": false
+      },
+      {
+       "ru": "Видеонаблюдение",
+       "uz": "Xavfsizlik videokuzatuvi",
+       "en": "Secure CCTV",
+       "paid": false
+      },
+      {
+       "ru": "Доступ для гостей на инвалидных колясках",
+       "uz": "Nogironlar aravachasidagilar uchun qulayliklar",
+       "en": "Wheelchair Accessible",
+       "paid": false
+      },
+      {
+       "ru": "Консьерж",
+       "uz": "Konserj xizmati",
+       "en": "Concierge",
+       "paid": false
+      },
+      {
+       "ru": "Химчистка",
+       "uz": "Kimyoviy tozalash",
+       "en": "Dry cleaning",
+       "paid": true
+      },
+      {
+       "ru": "Конференц-зал",
+       "uz": "Anjumanlar zali",
+       "en": "Conference Room",
+       "paid": true
+      },
+      {
+       "ru": "Ежедневная уборка номеров",
+       "uz": "Har kuni xonalarni tozalash",
+       "en": "Daily House Keeping",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров 24 часа",
+       "uz": "24 soat xonalarga xizmat ko'rsatish",
+       "en": "24 hour room service",
+       "paid": true
+      },
+      {
+       "ru": "Вечерняя подготовка номера ко сну",
+       "uz": "Kechki payt xonani uyquga tayyorlash xizmati",
+       "en": "Evening turn down service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Terrace Villa",
+     "m2": 12.25,
+     "max": null,
+     "x": {
+      "ru": "Вид на долину джунглей, традиционная беседка бале, частный бассейн с подогревом",
+      "uz": "Jungli vodiysi manzarasi, an'anaviy bale besedkasi, isitiladigan shaxsiy basseyn",
+      "en": "Jungle valley views, traditional balé, private heated pool"
+     }
+    },
+    {
+     "n": "Pool Suite",
+     "m2": 9.0,
+     "max": null,
+     "x": {
+      "ru": "Бассейн с подогревом, вид на джунгли, полуоткрытая ванная комната",
+      "uz": "Isitiladigan hovuzcha, jungli manzarasi, yarim ochiq hammom",
+      "en": "Heated plunge pool, jungle views, semi-outdoor bathroom"
+     }
+    },
+    {
+     "n": "Deluxe Terrace Villa",
+     "m2": 15.75,
+     "max": null,
+     "x": {
+      "ru": "Инфинити-бассейн с подогревом, открытая беседка бале, вид на долину",
+      "uz": "Isitiladigan cheksiz basseyn, ochiq bale besedkasi, vodiy manzarasi",
+      "en": "Heated infinity pool, outdoor balé, valley views"
+     }
+    },
+    {
+     "n": "Vice Regal Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две спальни, частично крытый частный бассейн с подогревом, вид на джунгли",
+      "uz": "Ikki yotoq xonasi, qisman yopiq isitiladigan shaxsiy basseyn, jungli manzarasi",
+      "en": "Two bedrooms, heated private pool partially covered, jungle views"
+     }
+    },
+    {
+     "n": "Elephant Villa",
+     "m2": 40.0,
+     "max": null,
+     "x": {
+      "ru": "Одна спальня, вид на долину, частный бассейн с подогревом",
+      "uz": "Bir yotoq xonasi, vodiy manzarasi, isitiladigan shaxsiy basseyn",
+      "en": "One bedroom, valley views, private heated pool"
+     }
+    },
+    {
+     "n": "The Viceroy Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две главные спальни, 15-метровый бассейн с подогревом, травяные сады, вид на долину",
+      "uz": "Ikki asosiy yotoq xonasi, 15 metrlik isitiladigan basseyn, maysazor bog'lar, vodiy manzarasi",
+      "en": "Two master bedrooms, 15-meter heated pool, grass gardens, valley views"
+     }
+    },
+    {
+     "n": "Premium Club Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на долину, инфинити-бассейн, открытая беседка бале",
+      "uz": "Vodiy manzarasi, cheksiz shaxsiy basseyn, ochiq bale",
+      "en": "Valley views, private infinity pool, outdoor bale"
+     }
+    },
+    {
+     "n": "Garden Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Расположена у ущелья реки Петуну, бассейн с подогревом",
+      "uz": "Petanu daryosi darasida joylashgan, isitiladigan hovuzcha",
+      "en": "Situated on the Petanu River gorge, heated plunge pool"
+     }
+    },
+    {
+     "n": "Deluxe Terrace Villa Two Bedroom",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Построена в 2022 году, большой инфинити-бассейн с подогревом, две спальни",
+      "uz": "2022 yilda qurilgan, katta isitiladigan cheksiz basseyn, ikki yotoq xonasi",
+      "en": "Designed and built in 2022, large heated infinity pool, two bedrooms"
+     }
+    },
+    {
+     "n": "Family Deluxe Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Соединенные номера, две спальни, два инфинити-бассейна с подогревом",
+      "uz": "O'zaro bog'langan, ikki yotoq xonasi, ikkita isitiladigan cheksiz basseyn",
+      "en": "Interconnecting, two bedrooms, two heated infinity pools"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.viceroybali.com/en/",
+    "https://www.viceroybali.com/en/bali-villa/",
+    "https://www.viceroybali.com/en/room/pool-suite/",
+    "https://www.viceroybali.com/en/room/terrace-villas/",
+    "https://www.viceroybali.com/en/room/deluxe-terrace-villa/",
+    "https://www.viceroybali.com/en/premium-club-pool/",
+    "https://www.viceroybali.com/wp-content/uploads/2025/07/Viceroy-Bali-Deluxe-Terrace-Villa-Bedroom.webp",
+    "https://www.viceroybali.com/wp-content/uploads/2025/07/Viceroy-Bali-Terrace-Villa-Jungle-view.webp",
+    "https://www.viceroybali.com/wp-content/uploads/2025/07/Viceroy-Bali-Pool-Suite-Villa-Outdoor.webp",
+    "https://www.viceroybali.com/wp-content/uploads/2025/07/Viceroy-Bali-Deluxe-Terrace-Villa-interior.webp"
+   ]
+  },
+  "the-seminyak-beach-resort-spa": {
+   "name": "The Seminyak Beach Resort & Spa",
+   "stars": null,
+   "c": "bali",
+   "city": {
+    "ru": "Семиньяк, Бали, Индонезия",
+    "uz": "Seminyak, Bali, Indoneziya",
+    "en": "Seminyak, Bali, Indonesia"
+   },
+   "addr": "Seminyak Beach, Bali, Indonesia",
+   "site": "https://www.theseminyak.com/",
+   "match": [
+    "the seminyak beach resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/the-seminyak-beach-resort-spa-1.jpg",
+    "/img/hotels/the-seminyak-beach-resort-spa-2.jpg",
+    "/img/hotels/the-seminyak-beach-resort-spa-3.jpg",
+    "/img/hotels/the-seminyak-beach-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Семиньяк с видами на океан и закаты",
+     "uz": "Seminyak plyaji okean manzaralari va quyosh botishi bilan",
+     "en": "Seminyak Beach with ocean views and sunsets"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны с азиатской и европейской кухней",
+     "uz": "Ovqatlanish: osiyo va Yevropa taomlari restoranlari",
+     "en": "Dining: restaurants with Asian and European cuisine"
+    },
+    {
+     "i": "🏊",
+     "ru": "Большой инфинити-бассейн и бары у воды",
+     "uz": "Katta infinity-hovuz va suv bo‘yidagi barlar",
+     "en": "Large infinity pool and sunken bars"
+    },
+    {
+     "i": "✨",
+     "ru": "Спа-центр Kahyangan и фитнес-зал",
+     "uz": "Kahyangan spa markazi va fitnes zali",
+     "en": "Kahyangan Spa and Fitness Centre"
+    }
+   ],
+   "desc": {
+    "ru": "The Seminyak Beach Resort & Spa подходит для пар и семейного отдыха на живописном пляже Семиньяк. Гостей ждет большой инфинити-бассейн, спа-центр, рестораны с европейской и азиатской кухней, а также приватные виллы и люксы. Отель расположен на первой линии у океана.",
+    "uz": "The Seminyak Beach Resort & Spa juftliklar va oilaviy hordiq uchun Seminyak plyajida joylashgan. Mehmonlarni katta infinity-hovuz, spa markazi, osiyo va Yevropa oshxonasi restoranlari hamda shaxsiy villalar kutmoqda. Mehmonxona okean bo‘yida, birinchi liniyada joylashgan.",
+    "en": "The Seminyak Beach Resort & Spa is ideal for couples and families at Seminyak Beach. Guests can enjoy a large infinity pool, spa centre, restaurants with Asian and European cuisine, and private villas and suites located on the beachfront."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos",
+     "en": "Family-friendly hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж Семиньяк с активной атмосферой и видами на серфинг и закаты",
+       "uz": "Faol muhit va syorfing manzaralariga ega Seminyak plyaji",
+       "en": "Seminyak Beach with vibrant atmosphere and surf views"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны Sanjantan и Sanje с азиатской и европейской кухней",
+       "uz": "Osiyo va Yevropa taomlari taklif etuvchi restoranlar",
+       "en": "Restaurants with Asian and European cuisine"
+      },
+      {
+       "ru": "Частные ужины Private Dining",
+       "uz": "Shaxsiy keki ovqatlari Private Dining",
+       "en": "Private Dining"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Инфинити-бассейн 10х45 м с барами у воды",
+       "uz": "10x45 m o‘lchamli infinity-hovuz va suv bo‘yidagi barlar",
+       "en": "Infinity pool 10m x 45m with sunken bars"
+      },
+      {
+       "ru": "Спа-центр Kahyangan и часовня Purnama",
+       "uz": "Kahyangan spa markazi va Purnama kapellasi",
+       "en": "Kahyangan Spa and Purnama Chapel"
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitnes markazi",
+       "en": "Fitness Centre"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi интернет",
+       "uz": "Wi-Fi internet",
+       "en": "Wi-Fi Internet Connection",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр и лаунж",
+       "uz": "Biznes-markaz va dam olish zali",
+       "en": "Business Centre and Hospitality Lounge",
+       "paid": false
+      },
+      {
+       "ru": "Частный трансфер на Toyota Innova или Alphard",
+       "uz": "Toyota Innova yoki Alphard mashinalarida shaxsiy transfer",
+       "en": "Private Transfer (Toyota Innova / Alphard)",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Garden Room",
+     "m2": 47,
+     "max": null,
+     "x": {
+      "ru": "Королевская или две раздельные кровати, через дорогу от главного корпуса",
+      "uz": "Qirollik yoki ikkita alohida karavot, asosiy korpus qarshisida",
+      "en": "King or Twin Bed, located across the street from the main resort"
+     }
+    },
+    {
+     "n": "Beach Room",
+     "m2": 47,
+     "max": null,
+     "x": {
+      "ru": "Королевская кровать",
+      "uz": "Qirollik karavoti",
+      "en": "King Bed"
+     }
+    },
+    {
+     "n": "Ocean Suites With Jacuzzi",
+     "m2": 75,
+     "max": null,
+     "x": {
+      "ru": "Королевская кровать, джакузи и панорамный вид на океан",
+      "uz": "Qirollik karavoti, jakuzi va okeanga panoramik manzara",
+      "en": "King Bed, Jacuzzi and panoramic ocean view"
+     }
+    },
+    {
+     "n": "One Bedroom Garden Pool Villas",
+     "m2": 190,
+     "max": null,
+     "x": {
+      "ru": "Королевская кровать, частный комплекс и бассейн 5х7 м",
+      "uz": "Qirollik karavoti, shaxsiy hovli va 5x7 m hovuz",
+      "en": "King Bed, private compound and 5x7-meter private pool"
+     }
+    },
+    {
+     "n": "One Bedroom Ocean Pool Villas",
+     "m2": 190,
+     "max": null,
+     "x": {
+      "ru": "Королевская кровать, вид на океан и бассейн 5х7 м",
+      "uz": "Qirollik karavoti, okeanga manzara va 5x7 m hovuz",
+      "en": "King Bed, ocean view and 5x7-meter private pool"
+     }
+    },
+    {
+     "n": "Two Bedroom Garden Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла с двумя спальнями",
+      "uz": "Ikki yotoqxonali villa",
+      "en": "Two bedroom villa"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.theseminyak.com/",
+    "https://www.theseminyak.com/about/",
+    "https://www.theseminyak.com/accommodation/",
+    "https://www.theseminyak.com/accommodation/the-room-garden-room/",
+    "https://www.theseminyak.com/accommodation/the-room-beach-room/",
+    "https://www.theseminyak.com/accommodation/the-ocean-suite-with-jacuzzi/",
+    "https://www.theseminyak.com/wp-content/uploads/2026/01/kahyangan-spa-main-page.jpg",
+    "https://www.theseminyak.com/wp-content/uploads/2019/05/home-wedding-ext.jpg",
+    "https://www.theseminyak.com/wp-content/uploads/2026/01/10.jpg",
+    "https://www.theseminyak.com/wp-content/uploads/2026/01/9.jpg"
+   ]
+  },
+  "novotel-baku": {
+   "name": "Novotel Baku",
+   "stars": 2,
+   "c": "azer",
+   "city": {
+    "ru": "Лион, Франция",
+    "uz": "Lion, Fransiya",
+    "en": "Lyon, France"
+   },
+   "addr": "24 Quai Perrache, 69002 LYON, France",
+   "site": "https://all.accor.com/hotel/9660/index.en.shtml",
+   "match": [
+    "novotel baku"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "📍",
+     "ru": "Расположен в 10 минутах от центра города и в 5 минутах от вокзала Лион Перраш",
+     "uz": "Shahar markazidan 10 daqiqalik va Lyon Perrache vokzalidan 5 daqiqalik masofada joylashgan",
+     "en": "Located 10 mins from the city center and 5 min to Lyon Perrache station"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: ресторан Auguste le Bistrot, бар и завтрак",
+     "uz": "Ovqatlanish: Auguste le Bistrot restorani, bar va nonushta",
+     "en": "Food: Auguste le Bistrot restaurant, bar, and breakfast"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Подходит для семейного отдыха и путешествий с детьми",
+     "uz": "Oilaviy hordiq va bolali sayohatlar uchun mos keladi",
+     "en": "Family friendly accommodation"
+    },
+    {
+     "i": "📶",
+     "ru": "Доступен Wi-Fi и кондиционер в номерах",
+     "uz": "Wi-Fi va xonalarda konditsioner mavjud",
+     "en": "Wi-Fi and air conditioning available"
+    }
+   ],
+   "desc": {
+    "ru": "Этот 2-звездочный отель отлично подходит для семей и пар, желающих исследовать Лион. Достопримечательности и вокзал находятся в нескольких минутах ходьбы. К услугам гостей ресторан, бар, парковка и разнообразные типы номеров. Обратите внимание, что парковка платная, а на территории отеля запрещено курить.",
+    "uz": "Ushbu 2 yulduzli mehmonxona Lionni kashf etishni istagan oilalar va juftliklar uchun juda mos keladi. Diqqatga sazovor joylar va vokzal piyoda masofasida joylashgan. Mehmonlar uchun restoran, bar, avtoturargoh va turli xil xonalar mavjud. Shuni yodda tutingki, avtoturargoh pullik va mehmonxona hududida chekish taqiqlangan.",
+    "en": "This 2-star hotel is great for families and couples wishing to explore Lyon. Landmarks and the station are within walking distance. Guests can enjoy a restaurant, bar, parking, and various room types. Please note that parking is paid and the property is 100% non-smoking."
+   },
+   "facts": [
+    {
+     "ru": "Звезды: 2",
+     "uz": "Yulduzlar: 2",
+     "en": "Stars: 2"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд с 14:00, выезд до 11:00",
+     "uz": "Ro'yxatdan o'tish 14:00 dan, chiqish 11:00 gacha",
+     "en": "Check-in from 02:00 PM - Check out up to 11:00 AM"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi",
+     "uz": "Bepul Wi-Fi",
+     "en": "Free Wi-Fi"
+    },
+    {
+     "i": "🚗",
+     "w": true,
+     "ru": "Парковка платная",
+     "uz": "Avtoturargoh pullik",
+     "en": "Paid parking"
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "Отель 100% для некурящих",
+     "uz": "Mehmonxona 100% chekmaydiganlar uchun",
+     "en": "100% Non Smoking Property"
+    },
+    {
+     "i": "🐾",
+     "w": false,
+     "ru": "Разрешено проживание с домашними животными",
+     "uz": "Uy hayvonlari bilan yashashga ruxsat beriladi",
+     "en": "Pets welcome"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Auguste le Bistrot",
+       "uz": "Auguste le Bistrot restorani",
+       "en": "Restaurant Auguste le Bistrot",
+       "paid": false
+      },
+      {
+       "ru": "Бар",
+       "uz": "Bar",
+       "en": "Bar",
+       "paid": false
+      },
+      {
+       "ru": "Завтрак",
+       "uz": "Nonushta",
+       "en": "Breakfast",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Парковка",
+       "uz": "Avtoturargoh",
+       "en": "Parking",
+       "paid": true
+      },
+      {
+       "ru": "Кондиционер",
+       "uz": "Konditsioner",
+       "en": "Air conditioning",
+       "paid": false
+      },
+      {
+       "ru": "Размещение с домашними животными",
+       "uz": "Uy hayvonlari bilan kelishga ruxsat berilgan",
+       "en": "Pets welcome",
+       "paid": false
+      },
+      {
+       "ru": "Доступно для гостей на инвалидных колясках",
+       "uz": "Nogironlar aravachasidagi mehmonlar uchun moslashtirilgan",
+       "en": "Wheelchair accessible",
+       "paid": false
+      },
+      {
+       "ru": "Конференц-залы",
+       "uz": "Anjumanlar zallari",
+       "en": "Meeting rooms",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "DOUBLE",
+     "m2": 11,
+     "max": "2 pers. max",
+     "x": {
+      "ru": "Вид на внутренний двор или реку",
+      "uz": "Ichki hovli yoki daryo manzarasi",
+      "en": "Courtyard View or River side"
+     }
+    },
+    {
+     "n": "Room with a double bed and a fold-down bed",
+     "m2": 11,
+     "max": "3 pers. max",
+     "x": {
+      "ru": "Вид на город или внутренний двор",
+      "uz": "Shahar yoki ichki hovli manzarasi",
+      "en": "City View or Courtyard View"
+     }
+    },
+    {
+     "n": "Twin",
+     "m2": 11,
+     "max": "2 pers. max",
+     "x": {
+      "ru": "Вид на внутренний двор",
+      "uz": "Ichki hovli manzarasi",
+      "en": "Courtyard View"
+     }
+    },
+    {
+     "n": "Single",
+     "m2": 12,
+     "max": "1 pers. max",
+     "x": {
+      "ru": "Одноместный номер",
+      "uz": "Bir kishilik xona",
+      "en": "Single room"
+     }
+    },
+    {
+     "n": "Classic Room for people with reduced mobility, with 1 double bed",
+     "m2": 15,
+     "max": "2 pers. max",
+     "x": {
+      "ru": "Номер для гостей с ограниченными возможностями",
+      "uz": "Imkoniyati cheklangan mehmonlar uchun xona",
+      "en": "Accessible room"
+     }
+    },
+    {
+     "n": "Standard Room with 2 single beds and retractable bed",
+     "m2": 13,
+     "max": "3 pers. max",
+     "x": {
+      "ru": "Стандартный номер с 3 спальными местами",
+      "uz": "3 o'rinli standart xona",
+      "en": "Standard room with 3 beds"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://all.accor.com/hotel/9660/index.en.shtml"
+   ]
+  },
+  "shah-palace-hotel-baku": {
+   "name": "Shah Palace Hotel Baku",
+   "stars": null,
+   "c": "azer",
+   "city": {
+    "ru": "Колката, Индия",
+    "uz": "Kolkata, Hindiston",
+    "en": "Kolkata, India"
+   },
+   "addr": "Kolkata, South Kolkata (between Alipore and Rash Behari Avenue)",
+   "site": "https://shahpalace.com/",
+   "match": [
+    "shah palace hotel baku"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Аэропорт в 24 км",
+     "uz": "Aeroport 24 km masofada",
+     "en": "Airport is 24 km away"
+    },
+    {
+     "i": "🍳",
+     "ru": "Бесплатный завтрак включен",
+     "uz": "Bepul nonushta kiritilgan",
+     "en": "Complimentary breakfast included"
+    },
+    {
+     "i": "🚇",
+     "ru": "Метро в шаговой доступности",
+     "uz": "Metrodan piyoda borish mumkin",
+     "en": "Metro within walking distance"
+    },
+    {
+     "i": "🚗",
+     "ru": "Доступен трансфер и аренда авто",
+     "uz": "Transfer va avtomobil ijarasi mavjud",
+     "en": "Transfer and car rental available"
+    }
+   ],
+   "desc": {
+    "ru": "Shah Palace Hotel Baku предлагает удобное размещение для пар, семей и деловых поездок в районе Южной Колкаты. К услугам гостей бесплатные завтраки, круглосуточная поддержка персонала и различные типы номеров с ванными комнатами. Отель расположен рядом со станцией метро и больницей, а трансфер из аэропорта организуется по запросу.",
+    "uz": "Shah Palace Hotel Baku Janubiy Kolkata tumanida juftliklar, oilalar va biznes safarlar uchun qulay sharoitlarni taklif etadi. Mehmonlarga bepul nonushta, kechayu kunduz ishlaydigan xodimlar va shaxsiy hammomli xonalar taqdim etiladi. Mehmonxona metro va shifoxona yaqinida joylashgan bo‘lib, aeroportdan transfer so‘rov bo‘yicha tashkil etiladi.",
+    "en": "Shah Palace Hotel Baku offers convenient accommodation for couples, families, and business travelers in South Kolkata. Guests can enjoy complimentary breakfast, 24-hour dedicated staff, and various room options with attached baths. The hotel is located near the metro station and hospital, with airport transfer available upon request."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy hordiq uchun mos keladi",
+     "en": "Family-friendly hotel"
+    },
+    {
+     "i": "🚇",
+     "w": false,
+     "ru": "Метро в 5–10 минутах ходьбы",
+     "uz": "Metrodan 5–10 daqiqalik piyoda masofada",
+     "en": "Metro within 5-10 minutes walking distance"
+    },
+    {
+     "i": "✈️",
+     "ru": "Трансфер из/в аэропорт предоставляется по запросу",
+     "uz": "Aeroportga transfer so‘rov bo‘yicha taqdim etiladi",
+     "en": "Airport transfer is provided upon request"
+    },
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж отсутствует (городское расположение)",
+     "uz": "Plyaj mavjud emas (shahar joylashuvi)",
+     "en": "No beach (city location)"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный завтрак",
+       "uz": "Bepul nonushta",
+       "en": "Complimentary breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Обед и ужин по запросу",
+       "uz": "Tushlik va kechki ovqat so‘rov bo‘yicha",
+       "en": "Lunch & dinner on request",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Аренда автомобиля по запросу",
+       "uz": "So‘rov bo‘yicha avtomobil ijarasi",
+       "en": "Car rental on request",
+       "paid": true
+      },
+      {
+       "ru": "Трансфер из/в аэропорт по запросу",
+       "uz": "So‘rov bo‘yicha aeroportga transfer",
+       "en": "Drop and pickup on request",
+       "paid": true
+      },
+      {
+       "ru": "Круглосуточный доступ в интернет",
+       "uz": "Kechayu kunduz internetdan foydalanish",
+       "en": "24 hour Internet Browsing",
+       "paid": true
+      },
+      {
+       "ru": "Международная и национальная связь, факс",
+       "uz": "Milliy va xalqaro aloqa, faks",
+       "en": "National and international phone, fax and email access",
+       "paid": true
+      },
+      {
+       "ru": "Круглосуточный персонал",
+       "uz": "Kechayu kunduz ishlaydigan xodimlar",
+       "en": "Round-the-clock dedicated staff",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "AC room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "с кондиционером, кабельное ТВ, ванная комната, горячая и холодная вода",
+      "uz": "konditsioner, kabel televideniyesi, hammom, issiq va sovuq suv",
+      "en": "AC, cable TV, attached bath, hot & cold water"
+     }
+    },
+    {
+     "n": "Non-AC room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "без кондиционера, кабельное ТВ, ванная комната, горячая и холодная вода",
+      "uz": "konditsionersiz, kabel televideniyesi, hammom, issiq va sovuq suv",
+      "en": "non-AC, cable TV, attached bath, hot & cold water"
+     }
+    },
+    {
+     "n": "Deluxe room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "номер Делюкс",
+      "uz": "Deluxe xona",
+      "en": "Deluxe room"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://shahpalace.com/",
+    "https://shahpalace.com/about.html"
+   ]
+  },
+  "amber-hotel-baku": {
+   "name": "Amber Hotel Baku",
+   "stars": null,
+   "c": "azer",
+   "city": {
+    "ru": "Баку",
+    "uz": "Boku",
+    "en": "Baku"
+   },
+   "addr": "Bakı",
+   "site": "https://amberhotel.az/",
+   "match": [
+    "amber hotel baku"
+   ],
+   "imgs": [
+    "/img/hotels/amber-hotel-baku-1.jpg",
+    "/img/hotels/amber-hotel-baku-2.jpg",
+    "/img/hotels/amber-hotel-baku-3.jpg",
+    "/img/hotels/amber-hotel-baku-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Питание: ресторан",
+     "uz": "Ovqatlanish: restoran",
+     "en": "Food: restaurant"
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейн на территории",
+     "uz": "Hududda suzish havzasi",
+     "en": "Swimming pool on site"
+    },
+    {
+     "i": "🛜",
+     "ru": "Бесплатный Wi-Fi",
+     "uz": "Bepul Wi-Fi",
+     "en": "Free Wi-Fi"
+    },
+    {
+     "i": "📞",
+     "ru": "Связь через WhatsApp и e-mail",
+     "uz": "WhatsApp va e-pochta orqali aloqa",
+     "en": "Contact via WhatsApp and e-mail"
+    }
+   ],
+   "desc": {
+    "ru": "Amber Hotel Baku расположен в Баку и подходит для пар и семейного отдыха. К услугам гостей ресторан, бассейн и оздоровительный сервис. Отель предлагает различные типы номеров, включая стандартные, люксы и трёхместные варианты. Доступен бесплатный Wi-Fi и удобная связь с администрацией.",
+    "uz": "Amber Hotel Baku Bokuda joylashgan bo‘lib, juftliklar va oilaviy dam olish uchun mos keladi. Mehmonlar uchun restoran, suzish havzasi va sog‘lomlashtirish xizmati mavjud. Mehmonxona standart, luks va uch kishilik xonalarni taklif etadi. Bepul Wi-Fi va ma'muriyat bilan qulay aloqa mavjud.",
+    "en": "Amber Hotel Baku is located in Baku and is suitable for couples and families. Guests can enjoy a restaurant, a swimming pool, and health services. The hotel offers various room types including standard, deluxe, and triple rooms. Free Wi-Fi and convenient contact with management are available."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Доступен бесплатный Wi-Fi",
+     "uz": "Pulsuz Wi-Fi mavjud",
+     "en": "Free Wi-Fi is available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан",
+       "uz": "Restoran",
+       "en": "Restaurant",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Suzish havzalari va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн",
+       "uz": "Üzgüçülük hovuzu",
+       "en": "Swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Путешествия и поездки",
+       "uz": "Səyahət",
+       "en": "Travel",
+       "paid": false
+      },
+      {
+       "ru": "Оздоровительный сервис",
+       "uz": "Sağlamlıq xidməti",
+       "en": "Health service",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Pulsuz Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Связь через WhatsApp: +994 50 758 31 31",
+       "uz": "WhatsApp vasitəsilə əlaqə: +994 50 758 31 31",
+       "en": "Contact via WhatsApp: +994 50 758 31 31",
+       "paid": false
+      },
+      {
+       "ru": "Связь по электронной почте: sales@amberhotel.az",
+       "uz": "E-poçt vasitəsilə əlaqə: sales@amberhotel.az",
+       "en": "Contact via e-mail: sales@amberhotel.az",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standart",
+     "m2": null,
+     "max": "2+1",
+     "x": {
+      "ru": "Цена: 70.00 AZN / ночь",
+      "uz": "Narx: 70.00 AZN / Gecə",
+      "en": "Price: 70.00 AZN / Night"
+     }
+    },
+    {
+     "n": "Deluxe",
+     "m2": null,
+     "max": "2+1",
+     "x": {
+      "ru": "Цена: 80.00 AZN / ночь",
+      "uz": "Narx: 80.00 AZN / Gecə",
+      "en": "Price: 80.00 AZN / Night"
+     }
+    },
+    {
+     "n": "Üçnəfərlik otaqlar",
+     "m2": null,
+     "max": "3+1",
+     "x": {
+      "ru": "Цена: 120.00 AZN / ночь",
+      "uz": "Narx: 120.00 AZN / Gecə",
+      "en": "Price: 120.00 AZN / Night"
+     }
+    },
+    {
+     "n": "Lux",
+     "m2": null,
+     "max": "2+1",
+     "x": {
+      "ru": "Цена: 100.00 AZN / ночь",
+      "uz": "Narx: 100.00 AZN / Gecə",
+      "en": "Price: 100.00 AZN / Night"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Кондиционер, кровать и постельные принадлежности, телевизор, шкаф или комод, стол и стулья, душ или ванна, туалет и раковина, фен, бесплатный Wi-Fi, сейф для ценностей, холодильник или мини-бар, чайник и чашки, двуспальная кровать.",
+    "uz": "Kondisioner, yataq və yataq dəsti, televizor, dolab və ya komod, stol və stullar, duş və ya vanna, tualet və əlüzyuyan, fen, pulsuz Wi-Fi, qiymətli əşyalar üçün seyf, soyuducu və ya minibar, çaydan və fincanlar, ikinəfərlik yataq.",
+    "en": "Air conditioning, bed and bedding, TV, wardrobe or chest of drawers, table and chairs, shower or bathtub, toilet and washbasin, hairdryer, free Wi-Fi, safe for valuables, refrigerator or minibar, kettle and cups, double bed."
+   },
+   "auto": "2026-12-15",
+   "src": [
+    "https://amberhotel.az/",
+    "https://amberhotel.az/faq",
+    "https://amberhotel.az/room-type/5/standart",
+    "https://amberhotel.az/room-type/6/deluxe",
+    "https://amberhotel.az/room-type/7/rooms-for-triples",
+    "https://amberhotel.az/room-type/8/luxe",
+    "https://amberhotel.az/assets/images/roomType/6427ef2512d391680338725.jpeg",
+    "https://amberhotel.az/assets/images/roomType/6427f3fd729d51680339965.jpeg",
+    "https://amberhotel.az/assets/images/roomType/6427f599c60d11680340377.jpeg",
+    "https://amberhotel.az/assets/images/roomType/6427f7a28cdd51680340898.jpg"
+   ]
   }
  },
  "skip": {
@@ -50175,6 +51699,28 @@
   "hilton bali resort": "2026-12-15",
   "hard rock hotel bali": "2026-12-15",
   "the stones hotel - legian bali autograph collection": "2026-12-15",
-  "sheraton bali kuta resort": "2026-12-15"
+  "sheraton bali kuta resort": "2026-12-15",
+  "komaneka at bisma ubud": "2026-12-15",
+  "alila ubud": "2026-12-15",
+  "samsaara resort & spa": "2026-12-15",
+  "w bali - seminyak": "2026-12-15",
+  "hilton baku": "2026-12-15",
+  "jw marriott absheron baku hotel": "2026-12-15",
+  "four seasons hotel baku": "2026-12-15",
+  "marriott baku boulevard hotel": "2026-12-15",
+  "the ritz-carlton baku": "2026-12-15",
+  "hyatt regency baku": "2026-12-15",
+  "intercontinental baku": "2026-12-15",
+  "radisson hotel baku": "2026-12-15",
+  "courtyard by marriott baku": "2026-12-15",
+  "sheraton baku airport hotel": "2026-12-15",
+  "ramada by wyndham baku": "2026-12-15",
+  "wyndham grand baku": "2026-12-15",
+  "altus hotel baku": "2026-12-15",
+  "sapphire hotel baku": "2026-12-15",
+  "baku palace hotel": "2026-12-15",
+  "meridia hotel baku": "2026-12-15",
+  "ganjlik hotel baku": "2026-12-15",
+  "central park hotel baku": "2026-12-15"
  }
 }
