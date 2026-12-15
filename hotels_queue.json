@@ -1831,37 +1831,7 @@
    "resort": "Пхукет"
   },
   {
-   "raw": "Dusit Thani Laguna Phuket",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
    "raw": "Angsana Laguna Phuket",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
-   "raw": "Phuket Graceland Resort and Spa",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
-   "raw": "Amari Phuket",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
-   "raw": "Diamond Resort Phuket",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
-   "raw": "Marina Gallery Resort Karon",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
-   "raw": "Andaman Embrace Patong",
    "c": "thai",
    "resort": "Пхукет"
   },
@@ -1876,11 +1846,6 @@
    "resort": "Пхукет"
   },
   {
-   "raw": "Grand Mercure Phuket Patong",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
    "raw": "Novotel Phuket Resort",
    "c": "thai",
    "resort": "Пхукет"
@@ -1891,27 +1856,7 @@
    "resort": "Пхукет"
   },
   {
-   "raw": "The Kee Resort & Spa",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
-   "raw": "Mandarava Resort and Spa Karon",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
-   "raw": "Centara Kata Resort Phuket",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
    "raw": "Beyond Resort Kata",
-   "c": "thai",
-   "resort": "Пхукет"
-  },
-  {
-   "raw": "Pullman Phuket Karon Beach Resort",
    "c": "thai",
    "resort": "Пхукет"
   },
@@ -1919,6 +1864,111 @@
    "raw": "Swissotel Phuket Kamala Beach",
    "c": "thai",
    "resort": "Пхукет"
+  },
+  {
+   "raw": "Ambassador City Jomtien Hotel",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Centara Grand Mirage Beach Resort Pattaya",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Hard Rock Hotel Pattaya",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Grand Jomtien Palace Hotel",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Cholchan Pattaya Beach Resort",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Garden Sea View Resort",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "A-One The Royal Cruise Hotel",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Pattaya Discovery Beach Hotel",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Mercure Pattaya Ocean Resort",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Amari Pattaya",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Grande Centre Point Hotel Pattaya",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Grande Centre Point Space Pattaya",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Siam@Siam Design Hotel Pattaya",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "D Varee Jomtien Beach, Pattaya",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Citrus Grande Hotel Pattaya",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Nova Gold Hotel",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Woodland Hotel and Resort",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "LK The Empress",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "The Zign Hotel",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Centara Pattaya Hotel",
+   "c": "thai",
+   "resort": "Паттайя"
+  },
+  {
+   "raw": "Sea Two Pool Villa Resort Pattaya",
+   "c": "thai",
+   "resort": "Паттайя"
   }
  ],
  "resorts_done": [
@@ -1941,6 +1991,7 @@
   "uae|Фуджейра",
   "uae|Шарджа",
   "maldives|Мальдивы",
-  "thai|Пхукет"
+  "thai|Пхукет",
+  "thai|Паттайя"
  ]
 }

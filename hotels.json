@@ -35520,6 +35520,4429 @@
     "https://webbox.imgix.net/images/vrwljpurutzinqve/8609e073-8373-41f9-84c2-5c08ccc70d2b.jpg?auto=format,compress&amp;fit=crop&amp;crop=entropy",
     "https://webbox.imgix.net/images/vrwljpurutzinqve/23267b80-2a79-47b1-b110-0017aebc20c3.jpg?auto=format,compress&amp;fit=crop&amp;crop=entropy"
    ]
+  },
+  "dusit-thani-laguna-phuket": {
+   "name": "Dusit Thani Laguna Phuket",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Puket, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "390 Moo1 Srisoontorn Road, Cherngtalay, Thalang, Phuket 83110",
+   "site": "https://www.dusit.com/dusitthani-lagunaphuket/",
+   "match": [
+    "dusit thani laguna phuket"
+   ],
+   "imgs": [
+    "/img/hotels/dusit-thani-laguna-phuket-1.jpg",
+    "/img/hotels/dusit-thani-laguna-phuket-2.jpg",
+    "/img/hotels/dusit-thani-laguna-phuket-3.jpg",
+    "/img/hotels/dusit-thani-laguna-phuket-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Банг Тао с белым песком на первой линии",
+     "uz": "Bang Tao plyaji, oq qumli, birinchi liniyada",
+     "en": "Bang Tao beach with white sands on the 1st line"
+    },
+    {
+     "i": "🍳",
+     "ru": "Концепции питания: шведский стол и меню a la carte",
+     "uz": "Ovqatlanish konsepsiyalari: shved stoli va a la carte menyusi",
+     "en": "Meal concepts: breakfast buffet and a la carte menu"
+    },
+    {
+     "i": "🚗",
+     "ru": "Бесплатный трансфер из аэропорта при бронировании от 6 ночей",
+     "uz": "6 kecha va undan ortiq bron qilganda aeroportdan bepul transfer",
+     "en": "Free airport transfer for bookings of 6+ nights"
+    }
+   ],
+   "desc": {
+    "ru": "Dusit Thani Laguna Phuket расположен на первой линии у пляжа Банг Тао с белым песком. Отель отлично подходит для пар и семейного отдыха. К услугам гостей рестораны с тайской, итальянской и международной кухней, бары, бассейн, спа и водные виды спорта. Пляж общественный.",
+    "uz": "Dusit Thani Laguna Phuket Bang Tao plyajining oq qumli birinchi liniyasida joylashgan. Mehmonxona juftliklar va oilaviy dam olish uchun juda mos keladi. Mehmonlarga Tailand, Italiya va xalqaro oshxona restoranlari, barlar, basseyn, spa va suv sporti turlari taqdim etiladi. Plyaj jamoat joyi.",
+    "en": "Dusit Thani Laguna Phuket is located on the 1st line at Bang Tao beach with white sands. The hotel is great for couples and families. Guests can enjoy Thai, Italian and international restaurants, bars, a pool, spa and watersports. The beach is public."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж общественный",
+     "uz": "Plyaj jamoat joyi",
+     "en": "Beach is public"
+    },
+    {
+     "i": "📍",
+     "w": false,
+     "ru": "Отель расположен на 1-й береговой линии",
+     "uz": "Mehmonxona 1-chi qirg‘oq chizig‘ida joylashgan",
+     "en": "Hotel is located on the 1st beach line"
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Бесплатный трансфер из аэропорта предоставляется при бронировании от 6 ночей",
+     "uz": "Aeroportdan bepul transfer 6 kecha va undan ortiq bron qilinganda taqdim etiladi",
+     "en": "Free airport transfer is provided for bookings of 6+ nights"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Hotel is suitable for family vacation"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Общественный пляж Банг Тао с белым песком, 1-я линия",
+       "uz": "Bang Tao jamoat plyaji oq qumli, 1-liniya",
+       "en": "Bang Tao public beach with white sands, 1st line",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепции питания: breakfast buffet, a la carte menu",
+       "uz": "Ovqatlanish konsepsiyalari: breakfast buffet, a la carte menu",
+       "en": "Meal concepts: breakfast buffet, a la carte menu",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны: Benjarong, La Trattoria, Casuarina Beach Club, Laguna Café",
+       "uz": "Restoranlar: Benjarong, La Trattoria, Casuarina Beach Club, Laguna Café",
+       "en": "Restaurants: Benjarong, La Trattoria, Casuarina Beach Club, Laguna Café",
+       "paid": false
+      },
+      {
+       "ru": "Бар Horizon Lounge",
+       "uz": "Horizon Lounge bari",
+       "en": "Horizon Lounge bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Частный бассейн 18 кв.м в вилле Two-Bedroom Pool Villa",
+       "uz": "Two-Bedroom Pool Villa'da 18 kv.m xususiy basseyn",
+       "en": "18-sq. m private pool in Two-Bedroom Pool Villa",
+       "paid": false
+      },
+      {
+       "ru": "Спа и массаж на пляже",
+       "uz": "Spa va plyajdagi massaj",
+       "en": "Spa and Beach Massage",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта и гольф-поле Laguna Phuket",
+       "uz": "Suv sporti turlari va Laguna Phuket golf maydoni",
+       "en": "Watersports and 18-hole Laguna Phuket golf course",
+       "paid": true
+      },
+      {
+       "ru": "Экскурсии Lam Krathing Sunset Adventure и Old Phuket Farm",
+       "uz": "Lam Krathing Sunset Adventure va Old Phuket Farm ekskursiyalari",
+       "en": "Lam Krathing Sunset Adventure and Old Phuket Farm",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный трансфер из аэропорта (при бронировании от 6 ночей)",
+       "uz": "Aeroportdan bepul transfer (6 kecha va undan ortiq bron qilinganda)",
+       "en": "Free airport transfer (6+ nights)",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": 32,
+     "max": null,
+     "x": {
+      "ru": "вид на сад, лагуну или море",
+      "uz": "bog‘, laguna yoki dengiz manzarasi",
+      "en": "garden setting, lagoon view, or sea-facing outlook"
+     }
+    },
+    {
+     "n": "Premier Ocean Front Room",
+     "m2": 32,
+     "max": null,
+     "x": {
+      "ru": "после реновации, вид на Андаманское море",
+      "uz": "yangilangan, Andaman dengizi manzarasi",
+      "en": "newly refurbished, views of the Andaman Sea"
+     }
+    },
+    {
+     "n": "Dusit Club Room",
+     "m2": 36,
+     "max": null,
+     "x": {
+      "ru": "вид на море, выход в сад, клубные привилегии",
+      "uz": "dengiz manzarasi, bog‘ga chiqish, klub imtiyozlari",
+      "en": "views of cannons/Andaman Sea, direct access to the garden, exclusive Dusit Club privileges"
+     }
+    },
+    {
+     "n": "Landmark Suite",
+     "m2": 64,
+     "max": null,
+     "x": {
+      "ru": "спальня, гостиная, обеденная зона, вид на океан, клубные привилегии",
+      "uz": "yotoqxona, mehmonxona, ovqatlanish joyi, okean manzarasi, klub imtiyozlari",
+      "en": "separate bedroom, living and dining areas, ocean views, exclusive Dusit Club Privileges"
+     }
+    },
+    {
+     "n": "Dusit Suite",
+     "m2": 72,
+     "max": null,
+     "x": {
+      "ru": "первый этаж, вид на Андаманское море, гостиная и обеденная зоны",
+      "uz": "birinchi qavat, Andaman dengizi manzarasi, mehmonxona va ovqatlanish joylari",
+      "en": "ground floor, views of the Andaman Sea, living and dining areas, spacious bedroom"
+     }
+    },
+    {
+     "n": "Two-Bedroom Pool Villa",
+     "m2": 252,
+     "max": null,
+     "x": {
+      "ru": "на озере или пляже, 3 этажа, частный бассейн на крыше",
+      "uz": "ko‘l yoki plyajda, 3 qavatli, tomda xususiy basseyn",
+      "en": "set on the lake or the beach, three-story, 18-sq. m private pool on the rooftop"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.dusit.com/dusitthani-lagunaphuket/",
+    "https://www.dusit.com/dusitthani-lagunaphuket/gallery/",
+    "https://www.dusit.com/dusitthani-lagunaphuket/accommodation/",
+    "https://www.dusit.com/dusitthani-lagunaphuket/dining/",
+    "https://www.dusit.com/dusitthani-lagunaphuket/spa/",
+    "https://www.dusit.com/dusitthani-lagunaphuket/offer_cat/rooms/",
+    "https://www.dusit.com/dusitthani-lagunaphuket/wp-content/uploads/sites/37/2020/02/41-800x600-1.jpg",
+    "https://www.dusit.com/dusitthani-lagunaphuket/wp-content/uploads/sites/37/2020/02/premier-ocean-front-king.jpg",
+    "https://www.dusit.com/dusitthani-lagunaphuket/wp-content/uploads/sites/37/2020/02/43-800x600-1.jpg",
+    "https://www.dusit.com/dusitthani-lagunaphuket/wp-content/uploads/sites/37/2020/02/45-800x600-1.jpg"
+   ]
+  },
+  "phuket-graceland-resort-and-spa": {
+   "name": "Phuket Graceland Resort and Spa",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Патонг, Пхукет",
+    "uz": "Patong, Puket",
+    "en": "Patong, Phuket"
+   },
+   "addr": "",
+   "site": "https://www.phuketgraceland.com/",
+   "match": [
+    "phuket graceland resort and spa"
+   ],
+   "imgs": [
+    "/img/hotels/phuket-graceland-resort-and-spa-1.jpg",
+    "/img/hotels/phuket-graceland-resort-and-spa-2.jpg",
+    "/img/hotels/phuket-graceland-resort-and-spa-3.jpg",
+    "/img/hotels/phuket-graceland-resort-and-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Первая линия, отель расположен у пляжа Патонг с чистым белым песком и видом на Андаманское море.",
+     "uz": "1-liniya, mehmonxona Patong plyaji yaqinida joylashgan bo‘lib, oppoq qumli va Andaman dengiziga qaragan.",
+     "en": "First line, located near Patong beach with clean white sand and views of the Andaman Sea."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание: рестораны международной и тайской кухни, шведский стол, бары и кафе.",
+     "uz": "Turli xil ovqatlanish: xalqaro va tay oshxonasi restoranlari, shved stoli, barlar va kafelar.",
+     "en": "Diverse dining options: international and Thai cuisine restaurants, buffet, bars and cafes."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "На территории работает несколько бассейнов, включая главный, закатный и частный инфинити-бассейн.",
+     "uz": "Hududda bir nechta basseynlar, jumladan asosiy, quyosh botishi va xususiy cheksiz basseynlar mavjud.",
+     "en": "Several pools on-site, including the main pool, sunset pool, and private infinity pool."
+    },
+    {
+     "i": "🏨",
+     "ru": "Большой выбор номерного фонда на 600 номеров для семей и пар.",
+     "uz": "Oila va juftliklar uchun 600 ta xonadan iborat keng tanlov mavjud.",
+     "en": "A wide choice of 600 rooms suitable for families and couples."
+    }
+   ],
+   "desc": {
+    "ru": "Phuket Graceland Resort and Spa отлично подходит для семейного отдыха и пар. Отель предлагает большой выбор номеров, развитую инфраструктуру с бассейнами, ресторанами и живой музыкой. Пляж общественный, находится на первой линии.",
+    "uz": "Phuket Graceland Resort and Spa oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonxona basseynlar, restoranlar va jonli musiqa bilan keng turdagi xonalarni taklif etadi. Plyaj jamoat joyi bo'lib, 1-liniyada joylashgan.",
+    "en": "Phuket Graceland Resort and Spa is a great fit for family vacations and couples. The hotel offers a wide selection of rooms, developed infrastructure with pools, restaurants, and live music. The beach is public, located on the first line."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж общественный, находится на 1-й береговой линии.",
+     "uz": "Plyaj jamoatga tegishli, 1-qirg'oq chizig'ida joylashgan.",
+     "en": "The beach is public, located on the 1st coastline."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi.",
+     "en": "The hotel is great for family holidays."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории предоставляется бесплатный Wi-Fi.",
+     "uz": "Hududda bepul Wi-Fi taqdim etiladi.",
+     "en": "Free Wi-Fi is provided on-site."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж Патонг",
+       "uz": "Patong plyaji",
+       "en": "Patong beach",
+       "paid": false
+      },
+      {
+       "ru": "Чистый белый песчаный пляж с кристально чистой синей водой",
+       "uz": "Toza oppoq qumli plyaj va tiniq moviy dengiz",
+       "en": "Clean white sandy beaches and crystal clear blue sea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны All-Day Dining, Buffet Breakfast, A La Carte",
+       "uz": "All-Day Dining, Buffet Breakfast, A La Carte restoranlari",
+       "en": "All-Day Dining, Buffet Breakfast, A La Carte restaurants",
+       "paid": true
+      },
+      {
+       "ru": "Кухня Bua Luang, Sunset и Flavor",
+       "uz": "Bua Luang, Sunset va Flavor oshxonalari",
+       "en": "Bua Luang Cuisine, Sunset Cuisine, Flavor Cuisine",
+       "paid": true
+      },
+      {
+       "ru": "Бары и кафе: Sunset Beer Cafe, The View Bar, Grace Cafe, Pool Bars",
+       "uz": "Barlar va kafelar: Sunset Beer Cafe, The View Bar, Grace Cafe, Pool Bars",
+       "en": "Sunset Beer Cafe, The View Bar, Grace Cafe at Lobby, Pool Bars",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Главный бассейн и бассейн Sunset",
+       "uz": "Asosiy basseyn va Sunset basseyni",
+       "en": "The Main Wing Pool and The Sunset Pool",
+       "paid": false
+      },
+      {
+       "ru": "Частный инфинити-бассейн на втором этаже",
+       "uz": "Ikkinchi qavatdagi xususiy cheksiz basseyn",
+       "en": "Private infinity-edge pool on the second floor",
+       "paid": false
+      },
+      {
+       "ru": "Живая музыка",
+       "uz": "Jonli musiqa",
+       "en": "Live Music",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Family Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный номер",
+      "uz": "Oila uchun xona",
+      "en": "Family Room"
+     }
+    },
+    {
+     "n": "Deluxe",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Стандартный номер Делюкс",
+      "uz": "Deluxe xonasi",
+      "en": "Deluxe Room"
+     }
+    },
+    {
+     "n": "Deluxe Pool View",
+     "m2": 42,
+     "max": "2-4",
+     "x": {
+      "ru": "Вид на бассейн, 1 двуспальная и 1 односпальная кровати, декор в южном тайском стиле",
+      "uz": "Basseyn manzarasi, 1 ta 2 kishilik va 1 ta 1 kishilik krovat",
+      "en": "Pool view, 1 Queen size bed + 1 Single bed, southern Thai-style decor"
+     }
+    },
+    {
+     "n": "Sunset Deluxe Pool View",
+     "m2": 54,
+     "max": "2-4",
+     "x": {
+      "ru": "Корпус Sunset Wing, вид на бассейн, 2 двуспальные или 1 королевская кровать + диван",
+      "uz": "Sunset Wing korpusi, basseyn manzarasi, 2 ta ikki kishilik yoki 1 ta qirollik krovati + divan",
+      "en": "Sunset Wing, pool view, 2 Double beds or 1 King size bed + sofa"
+     }
+    },
+    {
+     "n": "Sunset Grand Deluxe Pool Access",
+     "m2": 69,
+     "max": "2-5",
+     "x": {
+      "ru": "Корпус Sunset Wing, прямой выход к бассейну, частная терраса",
+      "uz": "Sunset Wing korpusi, basseynga to'g'ridan-to'g'ri chiqish, xususiy terrasa",
+      "en": "Sunset Wing, pool access, private terrace with steps to pool"
+     }
+    },
+    {
+     "n": "Sunset Deluxe Pool Access",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Выход к бассейну",
+      "uz": "Basseynga chiqish",
+      "en": "Pool access"
+     }
+    },
+    {
+     "n": "Family Pool Access",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный номер с выходом к бассейну",
+      "uz": "Basseynga chiqish imkoniyatiga ega oilaviy xona",
+      "en": "Family room with pool access"
+     }
+    },
+    {
+     "n": "Family Pool View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный номер с видом на бассейн",
+      "uz": "Basseyn manzarali oilaviy xona",
+      "en": "Family room with pool view"
+     }
+    },
+    {
+     "n": "Graceland Suite Seaview 2 Bedroom",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Двуспальный люкс с видом на море",
+      "uz": "Dengiz manzarali 2 xonali lyuks",
+      "en": "2 Bedroom suite with seaview"
+     }
+    },
+    {
+     "n": "Family Suite 2 Bedroom",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный люкс с двумя спальнями",
+      "uz": "Ikki yotoq xonali oilaviy lyuks",
+      "en": "2 Bedroom family suite"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.phuketgraceland.com/",
+    "https://www.phuketgraceland.com/page-accommodation.php",
+    "https://www.phuketgraceland.com/restaurants",
+    "https://www.phuketgraceland.com/gallery",
+    "https://www.phuketgraceland.com/room-FamilyRoom.php",
+    "https://www.phuketgraceland.com/basic/deluxe-pool-view",
+    "https://www.phuketgraceland.com/images/2142x800x500.jpg",
+    "https://www.phuketgraceland.com/images/1438x800x500.jpg",
+    "https://www.phuketgraceland.com/images/2345x800x500.jpg",
+    "https://www.phuketgraceland.com/images/2242x800x500.jpg"
+   ]
+  },
+  "amari-phuket": {
+   "name": "Amari Phuket",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Pxuket, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "2 Meun Ngern Road, Patong Beach, Kathu, Kathu, Phuket 83150 Thailand",
+   "site": "https://www.amari.com/phuket",
+   "match": [
+    "amari phuket"
+   ],
+   "imgs": [
+    "/img/hotels/amari-phuket-1.jpg",
+    "/img/hotels/amari-phuket-2.jpg",
+    "/img/hotels/amari-phuket-3.jpg",
+    "/img/hotels/amari-phuket-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта Пхукета — 40 км (50 минут)",
+     "uz": "Pxuket aeroportigacha masofa — 40 km (50 daqiqa)",
+     "en": "Distance to Phuket Airport is 40 km (50 min)"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Различные рестораны, бары и международные шведские столы",
+     "uz": "Turli xil restoranlar, barlar va xalqaro shved stollari",
+     "en": "Various restaurants, bars, and international buffets"
+    },
+    {
+     "i": "👶",
+     "ru": "Работает детский клуб для детей",
+     "uz": "Bolalar uchun bolalar klubi mavjud",
+     "en": "Kids club is available for children"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Amari Phuket прекрасно подходит для семейного отдыха и романтических поездок пар. Гостей ждет большая территория с 380 номерами, собственный пляж, три бассейна и развитая инфраструктура. Обратите внимание, что дополнительные кровати для детей и детские кроватки оплачиваются отдельно во время проживания.",
+    "uz": "Amari Phuket mehmonxonasi oilaviy hordiq va juftliklar uchun ajoyib tanlovdir. Mehmonlarni 380 ta xonali katta hudud, xususiy plyaj, uchta basseyn va rivojlangan infratuzilma kutmoqda. E'tibor bering, bolalar uchun qo'shma krovatlar va beshiklar qolish davomida alohida to'lanadi.",
+    "en": "Amari Phuket is ideal for family vacations and romantic couple getaways. Guests will enjoy a large area with 380 rooms, a private beach, three pools, and developed infrastructure. Please note that extra beds for children and baby cots are paid separately during your stay."
+   },
+   "facts": [
+    {
+     "i": "📅",
+     "ru": "Год открытия: 1984",
+     "uz": "Ochilgan yili: 1984",
+     "en": "Opened in: 1984"
+    },
+    {
+     "i": "🚪",
+     "ru": "Всего номеров: 380",
+     "uz": "Jami xonalar: 380",
+     "en": "Total rooms: 380"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я береговая линия",
+     "uz": "Plyaj: xususiy, 1-chi qirg'oq liniyasi",
+     "en": "Beach: private, 1st coastline"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб: есть",
+     "uz": "Bolalar klubi: mavjud",
+     "en": "Kids club: available"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель",
+     "uz": "Oila uchun mo'ljallangan mehmonxona",
+     "en": "Family hotel"
+    },
+    {
+     "i": "⏰",
+     "w": false,
+     "ru": "Время заезда: 15:00",
+     "uz": "Kirish vaqti: 15:00",
+     "en": "Check-in time: 15:00"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi",
+     "uz": "Bepul Wi-Fi",
+     "en": "Free Wi-Fi"
+    },
+    {
+     "i": "💳",
+     "w": true,
+     "ru": "При оплате кредитной картой необходимо предъявить физическую карту при заезде и подписать соответствующий счет",
+     "uz": "Kredit karta bilan to'langanda kelganda jismoniy kartani ko'rsatish va tegishli chekni imzolash talab qilinadi",
+     "en": "Credit Card: guests paying by credit card are required to present the physical card upon arrival and sign the corresponding bill"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Цены на детские кроватки и дополнительные кровати для детей не входят в общую стоимость и оплачиваются отдельно во время проживания",
+     "uz": "Beshiklar va bolalar uchun qo'shimcha krovatlar narxi umumiy narxga kiritilmagan va qolish davomida alohida to'lanishi kerak",
+     "en": "The prices for baby cot and extra beds for children are not included in the total price and will have to be paid for separately during your stay"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный белоснежный песчаный пляж",
+       "uz": "Xususiy oq qumli plyaj",
+       "en": "Private white-sanded beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Международные шведские столы и свежие морепродукты",
+       "uz": "Xalqaro shved stollari va yangi dengiz mahsulotlari",
+       "en": "International buffets and fresh seafood",
+       "paid": true
+      },
+      {
+       "ru": "Итальянская кухня в ресторане La Gritta",
+       "uz": "La Gritta restoranida italyan taomlari",
+       "en": "Italian cuisine at La Gritta restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Местные деликатесы и ежедневный буфет в Rim Talay",
+       "uz": "Rim Talay'da mahalliy taomlar va kundalik bufet",
+       "en": "Local delicacies and daily buffet at Rim Talay",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Детская кроватка для детей 0-2 лет (по запросу)",
+       "uz": "0-2 yoshdagi bolalar uchun beshik (so'rov bo'yicha)",
+       "en": "Baby cot for children aged 0-2 years (on request)",
+       "paid": false
+      },
+      {
+       "ru": "Дополнительная кровать для детей 3-11 лет",
+       "uz": "3-11 yoshdagi bolalar uchun qo'shimcha krovat",
+       "en": "Extra bed for children aged 3-11 years",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Три бассейна свободной формы",
+       "uz": "Uchta erkin shakldagi basseyn",
+       "en": "Three free-form swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Breeze Spa",
+       "uz": "Breeze Spa markazi",
+       "en": "Breeze Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр FIT Centre",
+       "uz": "FIT Centre fitnes markazi",
+       "en": "FIT Centre",
+       "paid": false
+      },
+      {
+       "ru": "Центр подводного плавания",
+       "uz": "Dayving markazi",
+       "en": "Scuba Diving Centre",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет Wi-Fi",
+       "uz": "Simsiz Wi-Fi internet",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "Kruglosutochnaya resepte",
+       "en": "24-hour front desk",
+       "paid": false
+      },
+      {
+       "ru": "Камера хранения багажа",
+       "uz": "Bagaj saqlash kamerasi",
+       "en": "Luggage storage",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная уборка номеров",
+       "uz": "Kunlik xonalarni tozalash xizmati",
+       "en": "Daily cleaning service / housekeeping",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Corner Suite Ocean Front Balcony",
+     "m2": 70,
+     "max": "2 adults and 1 child or 3 adults",
+     "x": {
+      "ru": "Вид на сад или частичный вид на море, раздельные гостиная и спальня",
+      "uz": "Bog' yoki qisman dengiz manzarasi, alohida yashash xonasi va yotoqxona",
+      "en": "Garden or partial ocean view, separate living and bedroom"
+     }
+    },
+    {
+     "n": "One Bedroom Deluxe Suite Ocean Front Balcony",
+     "m2": 70,
+     "max": "2 adults and 1 child or 3 adults",
+     "x": {
+      "ru": "Вид на море, раздельные гостиная и спальня",
+      "uz": "Dengiz manzarasi, alohida yashash xonasi va yotoqxona",
+      "en": "Ocean view, separate living and bedroom"
+     }
+    },
+    {
+     "n": "One Bedroom Suite Ocean Coral Lounge",
+     "m2": 44,
+     "max": "2 adults and 1 child or 3 adults",
+     "x": {
+      "ru": "Вид на сад, мини-кухня",
+      "uz": "Bog' manzarasi, kichik oshxona",
+      "en": "Garden view, kitchenette"
+     }
+    },
+    {
+     "n": "Club Beachfront Pool Suite",
+     "m2": 123,
+     "max": "2 adults (up to 3 adults or 2 adults + 1 child with an extra bed)",
+     "x": {
+      "ru": "Вид на море, частный бассейн и терраса, на пляже",
+      "uz": "Dengiz manzarasi, xususiy basseyn va terras, plyaj bo'yida",
+      "en": "Ocean view, private pool/terrace, beachfront"
+     }
+    },
+    {
+     "n": "Superior Ocean Front Balcony",
+     "m2": 33,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, балкон",
+      "uz": "Dengiz manzarasi, balkon",
+      "en": "Ocean view, balcony"
+     }
+    },
+    {
+     "n": "Superior Balcony",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Балкон",
+      "uz": "Balkon",
+      "en": "Balcony"
+     }
+    },
+    {
+     "n": "Deluxe Ocean Front Balcony",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, балкон",
+      "uz": "Dengiz manzarasi, balkon",
+      "en": "Ocean view, balcony"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.amari.com/phuket",
+    "https://www.amari.com/phuket/location",
+    "https://www.amari.com/phuket/about-us",
+    "https://www.amari.com/phuket/child-policy",
+    "https://www.amari.com/phuket/stay/corner-suite-ocean-front-balcony",
+    "https://www.amari.com/phuket/stay/one-bedroom-deluxe-suite-ocean-front-balcony",
+    "https://media.onyx-hospitality.com/-/media/project/amari/common/property/phuket/index/video-poster.jpg?rev=eaa46559ffbb41a9b00dbffe5c09345c",
+    "https://media.onyx-hospitality.com/-/media/project/amari/amari-phuket/festives/festive-acp.jpg?w=1200&rev=8bc978718a1943808e1737d6a9daefd1&hash=AD3A7E2C8D551945DDDF57F0610CF73D",
+    "https://media.onyx-hospitality.com/-/media/project/amari/amari-phuket/festives/festive-acp.jpg?w=768&rev=8bc978718a1943808e1737d6a9daefd1&hash=CC9383A172C703D47636E64AD6EBC057",
+    "https://media.onyx-hospitality.com/-/media/project/amari/common/promotion/2024/quick-escape/offer-beach.jpg?w=768&rev=25c0b56c4ea04efab546a341dca9d4d8&hash=AFD4900A746E82F5333F3944776F04EF"
+   ]
+  },
+  "andaman-embrace-patong": {
+   "name": "Andaman Embrace Patong",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Phuket, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "Patong, Phuket, Thailand",
+   "site": "https://www.andamanembrace.com/",
+   "match": [
+    "andaman embrace patong"
+   ],
+   "imgs": [
+    "/img/hotels/andaman-embrace-patong-1.jpg",
+    "/img/hotels/andaman-embrace-patong-2.jpg",
+    "/img/hotels/andaman-embrace-patong-3.jpg",
+    "/img/hotels/andaman-embrace-patong-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Патонг с белым песчаным входом находится в 2 минутах ходьбы.",
+     "uz": "Patong plyaji oq qumli kirish bilan piyoda 2 daqiqalik masofada joylashgan.",
+     "en": "Patong Beach with a white sandy entrance is a 2-minute walk away."
+    },
+    {
+     "i": "✈️",
+     "ru": "Дорога до международного аэропорта Пхукета занимает 45 минут на машине.",
+     "uz": "Phuket xalqaro aeroportigacha mashinada 45 daqiqalik yo'l.",
+     "en": "Phuket International Airport is a 45-minute drive away."
+    },
+    {
+     "i": "🍳",
+     "ru": "Доступно питание: завтраки, рестораны, бары и обслуживание номеров.",
+     "uz": "Ovqatlanish mavjud: nonushta, restoranlar, barlar va xizmat ko'rsatish.",
+     "en": "Meals available: breakfast, restaurants, bars, and room service."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей работают водные горки, игровая площадка и игровая комната.",
+     "uz": "Bolalar uchun suv slaydlari, o'yin maydonchasi va o'yin xonasi ishlaydi.",
+     "en": "Water slides, a playground, and a playroom are available for kids."
+    }
+   ],
+   "desc": {
+    "ru": "Отель Andaman Embrace Patong отлично подойдет для семей с детьми и пар. К услугам гостей 297 номеров, просторные бассейны с водными горками и разнообразные рестораны. Пляж Патонг расположен всего в 2 минутах ходьбы. Пляж общественный.",
+    "uz": "Andaman Embrace Patong mehmonxonasi oilalar va juftliklar uchun juda mos keladi. Mehmonlarda 297 ta xona, suv slaydlari bo'lgan hovuzlar va turli restoranlar mavjud. Patong plyaji atigi 2 daqiqalik piyoda masofada joylashgan. Plyaj jamoat joyi.",
+    "en": "Andaman Embrace Patong is great for families and couples. Guests have 297 rooms, large pools with water slides, and various restaurants. Patong Beach is just a 2-minute walk away. The beach is public."
+   },
+   "facts": [
+    {
+     "ru": "Всего номеров: 297",
+     "uz": "Jami xonalar: 297",
+     "en": "Total rooms: 297"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж общественный, 1-я линия, до моря 2 минуты пешком. Вход в море: песчаный пляж.",
+     "uz": "Plyaj jamoat joyi, 1-chi liniya, dengizgacha piyoda 2 daqiqa. Dengizga kirish: qumli plyaj.",
+     "en": "Public beach, 1st line, 2 minutes on foot to the sea. Sea entry: white sandy beach."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель ориентирован на семейный отдых.",
+     "uz": "Mehmonxona oilaviy hordiq uchun mo'ljallangan.",
+     "en": "The hotel is family-friendly."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд: круглосуточно (24 hrs).",
+     "uz": "Ro'yxatdan o'tish: 24 soat.",
+     "en": "Check-in: 24 hrs."
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Wi-Fi предоставляется бесплатно.",
+     "uz": "Wi-Fi bepul taqdim etiladi.",
+     "en": "Wi-Fi is free."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Patong Beach",
+       "uz": "Patong Beach",
+       "en": "Patong Beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак",
+       "uz": "Nonushta",
+       "en": "Breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Twigs",
+       "uz": "Twigs restorani",
+       "en": "Twigs Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Скай-бар Above Five",
+       "uz": "Above Five osmon bari",
+       "en": "Above Five Sky Bar",
+       "paid": true
+      },
+      {
+       "ru": "Бар у бассейна",
+       "uz": "Hovuz oldidagi bar",
+       "en": "Pool Bar",
+       "paid": true
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonaga buyurtma berish",
+       "en": "Room Service",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Игровая площадка (07:00 – 20:00)",
+       "uz": "O'yin maydonchasi (07:00 – 20:00)",
+       "en": "Playground (07.00 AM - 08.00 PM)",
+       "paid": false
+      },
+      {
+       "ru": "Игровая комната (07:00 – 20:00)",
+       "uz": "O'yin xonasi (07:00 – 20:00)",
+       "en": "Dedicated playroom (07.00 AM - 08.00 PM)",
+       "paid": false
+      },
+      {
+       "ru": "Водные горки (08:00 – 20:00)",
+       "uz": "Suv slaydlari (08:00 – 20:00)",
+       "en": "Water slides (08.00 AM - 08.00 PM)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн Zodiac Pool (08:00 – 20:00)",
+       "uz": "Zodiac Pool hovuzi (08:00 – 20:00)",
+       "en": "Zodiac Pool (08.00 AM - 08.00 PM)",
+       "paid": false
+      },
+      {
+       "ru": "Главный бассейн Main Pool (08:00 – 20:00)",
+       "uz": "Asosiy hovuz Main Pool (08:00 – 20:00)",
+       "en": "Main Pool (08.00 AM - 08.00 PM)",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр (07:00 – 20:00)",
+       "uz": "Fitness markazi (07:00 – 20:00)",
+       "en": "Fitness Center (07.00 a.m. – 08.00 p.m.)",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Embrace Spa (10:00 – 20:00)",
+       "uz": "Embrace Spa markazi (10:00 – 20:00)",
+       "en": "Embrace Spa (10.00 a.m. – 8.00 p.m.)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi Internet",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации и заезд",
+       "uz": "24 soatlik qabulxona",
+       "en": "24 hrs check in / 24 hour reception",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная парковка",
+       "uz": "Bepul avtoturargoh",
+       "en": "Free Parking",
+       "paid": false
+      },
+      {
+       "ru": "Услуги экскурсий и трансфера (09:00 – 20:00)",
+       "uz": "Ekskursiya va transfer xizmati (09:00 – 20:00)",
+       "en": "Tour & Transfer Service (09.00 a.m. – 08.00 p.m.)",
+       "paid": true
+      },
+      {
+       "ru": "Круглосуточная охрана",
+       "uz": "24 soatlik qo'riqlash",
+       "en": "24 Hour Security",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр (08:00 – 21:00)",
+       "uz": "Biznes markaz (08:00 – 21:00)",
+       "en": "Business center (08.00 a.m. – 09.00 p.m.)",
+       "paid": true
+      },
+      {
+       "ru": "Услуги прачечной",
+       "uz": "Kir yuvish xizmati",
+       "en": "Laundry service",
+       "paid": true
+      },
+      {
+       "ru": "Мини-маркет (09:00 – 20:00)",
+       "uz": "Mini-market (09:00 – 20:00)",
+       "en": "Mini Mart (09.00 a.m. – 8.00 p.m.)",
+       "paid": true
+      },
+      {
+       "ru": "Конференц-залы",
+       "uz": "Anjumanlar zallari",
+       "en": "Conference rooms",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Premier Wing Pool Access",
+     "m2": 61,
+     "max": null,
+     "x": {
+      "ru": "Premier Wing, первый этаж, полуприватный бассейн с выходом в Zodiac pool, двуспальная кровать",
+      "uz": "Premier Wing, birinchi qavat, Zodiac pool bilan bog'langan yarim xususiy hovuz, ikki kishilik yotoq",
+      "en": "Premier Wing, ground floor, semi-private pool with direct access to Zodiac pool, double bed"
+     }
+    },
+    {
+     "n": "Premier Wing Pool Access (Alternative listing)",
+     "m2": 61,
+     "max": null,
+     "x": {
+      "ru": "Premier Wing, полуприватный бассейн, двуспальная кровать",
+      "uz": "Premier Wing, yarim xususiy hovuz, ikki kishilik yotoq",
+      "en": "Premier Wing, semi-private pool, double bed"
+     }
+    },
+    {
+     "n": "Premier Balcony",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Premier Wing, вид на бассейн, балкон, раздельные или двуспальная кровати",
+      "uz": "Premier Wing, hovuz manzarasi, balkon, alohida yoki ikki kishilik yotoqlar",
+      "en": "Premier Wing, pool view, private balcony, twin or double bed"
+     }
+    },
+    {
+     "n": "Elite Balcony",
+     "m2": 38,
+     "max": null,
+     "x": {
+      "ru": "Andaman Wing, обновленный, вид на бассейн, балкон, раздельные или двуспальная кровати",
+      "uz": "Andaman Wing, yangilangan, hovuz manzarasi, balkon, alohida yoki ikki kishilik yotoqlar",
+      "en": "Andaman Wing, newly renovated, pool view, private balcony, twin or double bed"
+     }
+    },
+    {
+     "n": "Elite Balcony Seaview",
+     "m2": 38,
+     "max": null,
+     "x": {
+      "ru": "Andaman Wing, обновленный, вид на море, балкон, раздельные или двуспальная кровати",
+      "uz": "Andaman Wing, yangilangan, dengiz manzarasi, balkon, alohida yoki ikki kishilik yotoqlar",
+      "en": "Andaman Wing, newly renovated, seaview, private balcony, twin or double bed"
+     }
+    },
+    {
+     "n": "Andaman Deluxe",
+     "m2": 35.5,
+     "max": null,
+     "x": {
+      "ru": "Andaman Wing, вид на бассейн, раздельные или двуспальная кровати",
+      "uz": "Andaman Wing, hovuz manzarasi, alohida yoki ikki kishilik yotoqlar",
+      "en": "Andaman Wing, pool view, twin or double bed"
+     }
+    },
+    {
+     "n": "Family Suite",
+     "m2": 110,
+     "max": "2 adults and 2 children",
+     "x": {
+      "ru": "Andaman Wing, король-кровать, гостиная, балкон с видом на море, диван-кровать",
+      "uz": "Andaman Wing, qirol o'lchamli yotoq, mehmonxona, dengiz manzarali balkon, divan-krovat",
+      "en": "Andaman Wing, King Size bed, living room, private balcony with sea view, sofa bed"
+     }
+    },
+    {
+     "n": "Two Bedroom Embrace Suite",
+     "m2": 110,
+     "max": null,
+     "x": {
+      "ru": "Andaman Wing, две спальни, балкон с видом на море",
+      "uz": "Andaman Wing, ikkita yotoq xonasi, dengiz manzarali balkon",
+      "en": "Andaman Wing, two bedrooms, private balcony with sea view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.andamanembrace.com/",
+    "https://www.andamanembrace.com/premier-wing/pool-access/",
+    "https://www.andamanembrace.com/andaman-wing/family-suite/",
+    "https://www.andamanembrace.com/andaman-wing/2-bedroom-embrace-suite/",
+    "https://www.andamanembrace.com/facilities-services/",
+    "https://www.andamanembrace.com/wp-content/uploads/2022/09/Cover-Andaman-Embrace-Patong-e1669097796380.jpg",
+    "https://www.andamanembrace.com/wp-content/uploads/2022/09/RELAX-1.jpg",
+    "https://www.andamanembrace.com/wp-content/uploads/2022/09/FAMILIES-1.jpg",
+    "https://www.andamanembrace.com/wp-content/uploads/2022/09/COUPLE-1.jpg"
+   ]
+  },
+  "diamond-resort-phuket": {
+   "name": "Diamond Resort Phuket",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Бангтао, Пхукет, Таиланд",
+    "uz": "Bangtao, Pxuket, Tailand",
+    "en": "Bangtao, Phuket, Thailand"
+   },
+   "addr": "Bangtao, Phuket, Thailand",
+   "site": "https://diamondresortphuket.com/",
+   "match": [
+    "diamond resort phuket"
+   ],
+   "imgs": [
+    "/img/hotels/diamond-resort-phuket-1.jpg",
+    "/img/hotels/diamond-resort-phuket-2.jpg",
+    "/img/hotels/diamond-resort-phuket-3.jpg",
+    "/img/hotels/diamond-resort-phuket-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Бангтао в 700 метрах, длинная песчаная полоса",
+     "uz": "Bangtao plyaji 700 metr masofada, uzun qumli qirg'oq",
+     "en": "Bangtao Beach is 700 m away, long sandy beach"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта — 16 км",
+     "uz": "Aeroportgacha masofa — 16 km",
+     "en": "Distance to the airport — 16 km"
+    },
+    {
+     "i": "🍳",
+     "ru": "Завтраки подают с 6:30 до 11:00",
+     "uz": "Nonushta 6:30 dan 11:00 gacha beriladi",
+     "en": "Breakfast is served from 6:30 to 11:00 hrs"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей есть неглубокий бассейн",
+     "uz": "Bolalar uchun sayoz hovuz mavjud",
+     "en": "Shallow kids' pool is available for children"
+    }
+   ],
+   "desc": {
+    "ru": "Diamond Resort Phuket расположен в тихом районе Бангтао и отлично подходит для пар, семей с детьми и групп друзей. К услугам гостей большой олимпийский бассейн, ресторан тайской и международной кухни, фитнес-центр и бесплатный трансфер до пляжа и торговой зоны Boat Avenue. Обратите внимание, что отель находится на 2-й линии, а путь до пляжа составляет около 700 метров.",
+    "uz": "Diamond Resort Phuket Bangtao tumanida joylashgan bo'lib, juftliklar, bolali oilalar va do'stlar guruhlari uchun juda mos keladi. Mehmonlar ixtiyorida katta olimpiya hovuzi, Tailand va xalqaro oshxona restorani, fitnes markazi hamda plyaj va Boat Avenue savdo hududiga bepul qatnovchi transport mavjud. E'tibor bering, mehmonxona 2-chi liniyada joylashgan va plyajgacha masofa 700 metrni tashkil qiladi.",
+    "en": "Diamond Resort Phuket is located in the quiet Bangtao area and is great for couples, families with guests, and groups of friends. Guests can enjoy a large Olympic swimming pool, a restaurant serving Thai and international cuisine, a fitness center, and a free shuttle to the beach and Boat Avenue. Please note that the hotel is on the 2nd line and the walk to the beach is about 700 meters."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi",
+     "en": "The hotel is great for families"
+    },
+    {
+     "i": "🚌",
+     "w": false,
+     "ru": "Предоставляется бесплатный шаттл на пляж и к ТЦ Boat Avenue по расписанию",
+     "uz": "Jadval asosida plyajga va Boat Avenue savdo markaziga bepul transport qatnaydi",
+     "en": "Free shuttle service to the beach and Boat Avenue is provided on schedule"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории",
+     "uz": "Hududda bepul Wi-Fi mavjud",
+     "en": "Free Wi-Fi on-site"
+    },
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж общественный, вторая береговая линия, расстояние до моря 700 метров",
+     "uz": "Plyaj jamoat uchun ochiq, ikkinchi qirg'oq chizig'i, dengizgacha masofa 700 metr",
+     "en": "Public beach, 2nd coastline, distance to the sea is 700 meters"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж Бангтао (700 м)",
+       "uz": "Bangtao plyaji (700 m)",
+       "en": "Bangtao Beach (700 m)",
+       "paid": false
+      },
+      {
+       "ru": "Идиллический длинный песчаный пляж",
+       "uz": "Idillik uzun qumli plyaj",
+       "en": "Idyllic long sandy beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак с 6:30 до 11:00",
+       "uz": "Nonushta 6:30 dan 11:00 gacha",
+       "en": "Breakfast from 6:30 to 11:00 hrs",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Infuse: тайская, международная и классическая европейская кухня",
+       "uz": "Infuse restorani: Tailand, xalqaro va klassik Yevropa oshxonasi",
+       "en": "Infuse Restaurant: Thai, international and classical European cuisine",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Неглубокий детский бассейн",
+       "uz": "Sayoz bolalar hovuzi",
+       "en": "Shallow kids' pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Олимпийский бассейн 52 метра (7:00 – 22:00)",
+       "uz": "52 metrlik Olimpiya suv havzasi (7:00 – 22:00)",
+       "en": "52-meter Olympic swimming pool (7:00 – 22:00 hrs.)",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр (7:00 – 21:00)",
+       "uz": "Fitnes markazi (7:00 – 21:00)",
+       "en": "Fitness center (7:00 – 21:00 hrs.)",
+       "paid": false
+      },
+      {
+       "ru": "Сауна (7:00 – 19:00)",
+       "uz": " Sauna (7:00 – 19:00)",
+       "en": "Sauna (7:00 – 19:00 hrs.)",
+       "paid": false
+      },
+      {
+       "ru": "Массаж в номере (10:00 – 21:00)",
+       "uz": "Xonada massaj (10:00 – 21:00)",
+       "en": "In-Room Massage (10:00 – 21:00 hrs.)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатный ежедневный шаттл на пляж и к торговой зоне Boat Avenue по расписанию (8:00 – 21:40)",
+       "uz": "Plyajga va Boat Avenue savdo hududiga jadval asosida bepul qatnovchi transport (8:00 – 21:40)",
+       "en": "Free daily shuttle service to Bangtao Beach and Boat Avenue on schedule (8:00 – 21:40 hrs.)",
+       "paid": false
+      },
+      {
+       "ru": "Парковка на территории",
+       "uz": "Hududda avtoturargoh",
+       "en": "On-site parking",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Suite Double",
+     "m2": 33,
+     "max": "2",
+     "x": {
+      "ru": "Вид на горы",
+      "uz": "Tog' manzarasi",
+      "en": "Mountain view"
+     }
+    },
+    {
+     "n": "Deluxe Suite Double Pool View",
+     "m2": 33,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Hovuz manzarasi",
+      "en": "Pool View"
+     }
+    },
+    {
+     "n": "Grand Deluxe Suite Double",
+     "m2": 40,
+     "max": "2",
+     "x": {
+      "ru": "Вид на горы или сад",
+      "uz": "Tog' yoki bog' manzarasi",
+      "en": "Mountain or Garden View"
+     }
+    },
+    {
+     "n": "Grand Deluxe Suite Hollywood Twin",
+     "m2": 40,
+     "max": "2",
+     "x": {
+      "ru": "Вид на горы или сад",
+      "uz": "Tog' yoki bog' manzarasi",
+      "en": "Mountain or Garden View"
+     }
+    },
+    {
+     "n": "Grand Deluxe Suite Double Pool View",
+     "m2": 40,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Hovuz manzarasi",
+      "en": "Pool View"
+     }
+    },
+    {
+     "n": "Grand Deluxe Suite Hollywood Twin Pool View",
+     "m2": 40,
+     "max": "2",
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Hovuz manzarasi",
+      "en": "Pool View"
+     }
+    },
+    {
+     "n": "Grand Deluxe Suite Double Pool Terrace",
+     "m2": 40,
+     "max": "2",
+     "x": {
+      "ru": "Терраса у бассейна",
+      "uz": "Hovuz bo'yidagi terassa",
+      "en": "Pool Terrace"
+     }
+    },
+    {
+     "n": "Junior Suite Double",
+     "m2": 50,
+     "max": "2",
+     "x": {
+      "ru": "Вид на горы или сад",
+      "uz": "Tog' yoki bog' manzarasi",
+      "en": "Mountain or Garden View"
+     }
+    },
+    {
+     "n": "Two Bedroom Suite",
+     "m2": 50,
+     "max": "4",
+     "x": {
+      "ru": "Вид на горы или сад",
+      "uz": "Tog' yoki bog' manzarasi",
+      "en": "Mountain or Garden View"
+     }
+    },
+    {
+     "n": "Grand Two Bedroom Suite",
+     "m2": 66,
+     "max": "4",
+     "x": {
+      "ru": "Вид на горы",
+      "uz": "Tog' manzarasi",
+      "en": "Mountain View"
+     }
+    },
+    {
+     "n": "Grand Two Bedroom Suite with Bathtub",
+     "m2": 88,
+     "max": "4",
+     "x": {
+      "ru": "Природный вид",
+      "uz": "Tabiat manzarasi",
+      "en": "Natural View"
+     }
+    },
+    {
+     "n": "Grand Two Bedroom Pool Terrace",
+     "m2": 77,
+     "max": "4",
+     "x": {
+      "ru": "Терраса у бассейна",
+      "uz": "Hovuz bo'yidagi terassa",
+      "en": "Pool Terrace"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://diamondresortphuket.com/",
+    "https://diamondresortphuket.com/rooms/",
+    "https://diamondresortphuket.com/facilities/",
+    "https://diamondresortphuket.com/location/",
+    "https://diamondresortphuket.com/gallery/",
+    "https://diamondresortphuket.com/accommodation/deluxe-suite-double/",
+    "https://diamondresortphuket.com/wp-content/uploads/2023/06/home.jpg",
+    "https://diamondresortphuket.com/wp-content/uploads/2023/05/1_Diamond-Resort-Phuket_Deluxe-Suite-Double_Living-area.jpg",
+    "https://diamondresortphuket.com/wp-content/uploads/2023/06/1_Diamond-Resort-Phuket_Grand_Deluxe-Suite-Double-Pool-View_-Fully-equipped-kitchen.jpg",
+    "https://diamondresortphuket.com/wp-content/uploads/2023/06/1_Diamond-Resort-Phuket_Two-Bedroom-Suite_Living-area.jpg"
+   ]
+  },
+  "marina-gallery-resort-karon-phuket": {
+   "name": "Marina Gallery Resort - Karon - Phuket",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Puket, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "326/13 Phrabarami Road, Patong, Kathu, Phuket 83150, Thailand",
+   "site": "https://www.marinagalleryresort.com/",
+   "match": [
+    "marina gallery resort - karon - phuket",
+    "marina gallery resort karon"
+   ],
+   "imgs": [
+    "/img/hotels/marina-gallery-resort-karon-phuket-1.jpg",
+    "/img/hotels/marina-gallery-resort-karon-phuket-2.jpg",
+    "/img/hotels/marina-gallery-resort-karon-phuket-3.jpg",
+    "/img/hotels/marina-gallery-resort-karon-phuket-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🚗",
+     "ru": "5 минут на машине до пляжа Патонг",
+     "uz": "Patong plyajiga mashinada 5 daqiqa",
+     "en": "5 minutes by car to Patong Beach"
+    },
+    {
+     "i": "✈️",
+     "ru": "45 минут на машине до международного аэропорта Пхукета",
+     "uz": "Puket xalqaro aeroportigacha mashinada 45 daqiqa",
+     "en": "45 minutes by car to Phuket International Airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рестораны с блюдами Перанакан и местным меню, лаунж",
+     "uz": "Peranakan taomlari va mahalliy menyuga ega restoranlar, lunj",
+     "en": "Restaurants with Peranakan cuisine and local menu, lounge"
+    },
+    {
+     "i": "🏊",
+     "ru": "Изогнутый инфинити-бассейн и зона отдыха",
+     "uz": "Egri cheksiz basseyn va dam olish maydoni",
+     "en": "Curved infinity pool and poolside space"
+    }
+   ],
+   "desc": {
+    "ru": "Marina Gallery Resort — отель для пар и семейного отдыха. К услугам гостей 74 номера, рестораны с традиционной кухней, фитнес и бассейн. Дорога до пляжа Патонг занимает 5 минут на машине. Отличный выбор для спокойного отдыха на Пхукете.",
+    "uz": "Marina Gallery Resort juftliklar va oilaviy dam olish uchun mehmonxona. Mehmonlarga 74 ta xona, an'anaviy oshxonaga ega restoranlar, fitnes va basseyn taqdim etiladi. Patong plyajigacha yo'l mashinada 5 daqiqa davom etadi. Puketda tinch hordiq chiqarish uchun ajoyib tanlov.",
+    "en": "Marina Gallery Resort is a hotel for couples and family holidays. Guests have 74 rooms, restaurants with traditional cuisine, fitness and a pool. The road to Patong Beach takes 5 minutes by car. A great choice for a relaxing holiday in Phuket."
+   },
+   "facts": [
+    {
+     "ru": "Всего номеров: 74",
+     "uz": "Jami xonalar: 74",
+     "en": "Total rooms: 74"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos",
+     "en": "The hotel is suitable for family holidays"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Современная кухня Перанакан",
+       "uz": "Zamonaviy Peranakan oshxonasi",
+       "en": "Modern Peranakan cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Традиционное меню Пхукета",
+       "uz": "Puketskiy an'anaviy menyusi",
+       "en": "Traditional Phuket menu",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Laikraam",
+       "uz": "Laikraam restorani",
+       "en": "Laikraam Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Лобби-лаунж",
+       "uz": "Lobbi lunj",
+       "en": "Lobby Lounge",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Изогнутый инфинити-бассейн",
+       "uz": "Egri cheksiz basseyn",
+       "en": "Curved infinity pool",
+       "paid": false
+      },
+      {
+       "ru": "Зона у бассейна",
+       "uz": "Basseyn atrofi maydoni",
+       "en": "Poolside space",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес",
+       "uz": "Fitnes",
+       "en": "Fitness",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi (оптоволокно)",
+       "uz": "Wi-Fi (optik tolali)",
+       "en": "Wi-Fi (Fibre Internet)",
+       "paid": false
+      },
+      {
+       "ru": "Мини-бар",
+       "uz": "Mini bar",
+       "en": "Mini bar",
+       "paid": true
+      },
+      {
+       "ru": "Ежедневная уборка",
+       "uz": "Har kundalik xona tozalash",
+       "en": "Daily Housekeeping",
+       "paid": false
+      },
+      {
+       "ru": "Приложение HandiGo",
+       "uz": "HandiGo ilovasi",
+       "en": "HandiGo Application",
+       "paid": false
+      },
+      {
+       "ru": "Система контроля доступа по картам",
+       "uz": "Kartochkali kirishni boshqarish tizimi",
+       "en": "Card Access Control system",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Pool View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Basseyn manzarasi",
+      "en": "Pool View"
+     }
+    },
+    {
+     "n": "Seaview",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Seaview"
+     }
+    },
+    {
+     "n": "Pool Access",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Выход к бассейну",
+      "uz": "Basseyniga chiqish",
+      "en": "Pool Access"
+     }
+    },
+    {
+     "n": "Family Suites",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный",
+      "uz": "Oila uchun",
+      "en": "Family"
+     }
+    },
+    {
+     "n": "Deluxe",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Superior Room",
+     "m2": null,
+     "max": null,
+     "x": null
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.marinagalleryresort.com/",
+    "https://www.marinagalleryresort.com/space-and-facilities/",
+    "https://www.marinagalleryresort.com/gallery/",
+    "https://www.marinagalleryresort.com/wp-content/uploads/2023/12/mainslide-marinagalleryresort-1.jpg",
+    "https://www.marinagalleryresort.com/wp-content/uploads/2026/03/mainslide-marinagalleryresort-1-1.webp",
+    "https://www.marinagalleryresort.com/wp-content/uploads/2026/03/mainslide-marinagalleryresort-3.webp",
+    "https://www.marinagalleryresort.com/wp-content/uploads/2026/03/Marina_Overview-Kacha_Phuket.webp"
+   ]
+  },
+  "grand-mercure-phuket-patong": {
+   "name": "Grand Mercure Phuket Patong",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Puket, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "1 Soi Rat-U-Thit 200 Pi 2, Patong, Kathu, Phuket, Thailand 83150",
+   "site": "https://grandmercurephuketpatong.com/",
+   "match": [
+    "grand mercure phuket patong"
+   ],
+   "imgs": [
+    "/img/hotels/grand-mercure-phuket-patong-1.jpg",
+    "/img/hotels/grand-mercure-phuket-patong-2.jpg",
+    "/img/hotels/grand-mercure-phuket-patong-3.jpg",
+    "/img/hotels/grand-mercure-phuket-patong-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: Андаманское море",
+     "uz": "Plyaj: Andaman dengizi",
+     "en": "Beach: Andaman Sea"
+    },
+    {
+     "i": "🛏️",
+     "ru": "Всего 314 номеров и вилл",
+     "uz": "Jami 314 ta xona va villa",
+     "en": "Total 314 rooms and villas"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Ресторан Bubbles, магазин Chou Chou Deli Shop и бар Craft Beer Lounge",
+     "uz": "Bubbles restorani, Chou Chou Deli Shop do'koni va Craft Beer Lounge bari",
+     "en": "Bubbles Restaurant, Chou Chou Deli Shop and Craft Beer Lounge"
+    },
+    {
+     "i": "🏊",
+     "ru": "Лагунные бассейны на территории",
+     "uz": "Hududda laguna basseynlari",
+     "en": "Lagoon pools on site"
+    }
+   ],
+   "desc": {
+    "ru": "Grand Mercure Phuket Patong — это пятизвездочный отель с 314 номерами, отлично подходящий для пар, друзей и семей с детьми. К услугам гостей лагунные бассейны, спа-центр, несколько ресторанов и баров. Отель расположен рядом с пляжем Андаманского моря. Удобное расположение позволяет легко добраться до храмов и гольф-клуба.",
+    "uz": "Grand Mercure Phuket Patong — juftliklar, do'stlar va bolali oilalar uchun mos keladigan 314 ta xonali besh yulduzli mehmonxona. Mehmonlar ixtiyorida laguna basseynlari, spa markazi, bir nechta restoran va barlar mavjud. Mehmonxona Andaman dengizi plyaji yaqinida joylashgan.",
+    "en": "Grand Mercure Phuket Patong is a five-star hotel with 314 rooms, great for couples, friends, and families with children. Guests can enjoy lagoon pools, a spa center, several restaurants, and bars. The hotel is located near the beach of the Andaman Sea."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 314",
+     "uz": "Xonalar soni: 314",
+     "en": "Number of rooms: 314"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель",
+     "uz": "Oila uchun mo'ljallangan mehmonxona",
+     "en": "Family hotel"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi",
+     "uz": "Bepul Wi-Fi",
+     "en": "Complimentary Wi-Fi"
+    },
+    {
+     "i": "🏆",
+     "w": false,
+     "ru": "Награда Luxury LGBTQ-Friendly Hotel",
+     "uz": "Luxury LGBTQ-Friendly Hotel mukofoti",
+     "en": "Luxury LGBTQ-Friendly Hotel award"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Андаманское море",
+       "uz": "Andaman dengizi",
+       "en": "Andaman Sea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Bubbles",
+       "uz": "Bubbles restorani",
+       "en": "Bubbles Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Магазин Chou Chou Deli Shop",
+       "uz": "Chou Chou Deli Shop do'koni",
+       "en": "Chou Chou Deli Shop",
+       "paid": true
+      },
+      {
+       "ru": "Бар Craft Beer Lounge",
+       "uz": "Craft Beer Lounge bari",
+       "en": "Craft Beer Lounge",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Лагунные бассейны",
+       "uz": "Laguna basseynlari",
+       "en": "Lagoon pools",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Ryn Spa",
+       "uz": "Ryn Spa markazi",
+       "en": "Ryn Spa",
+       "paid": true
+      },
+      {
+       "ru": "Спа и фитнес",
+       "uz": "Spa va fitnes",
+       "en": "Spa & Fitness",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Интернет соединение 50 MB",
+       "uz": "50 MB internet ulanishi",
+       "en": "50 MB Wi-Fi connection",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Room",
+     "m2": 32,
+     "max": "2+1",
+     "x": {
+      "ru": "кровать king-size или две раздельные кровати, вид на бассейн",
+      "uz": "king-size yoki ikkita alohida to'shak, basseyn manzarasi",
+      "en": "king-sized bed or twin beds, view of the hotel swimming pool"
+     }
+    },
+    {
+     "n": "Deluxe Pool Access Room",
+     "m2": 34,
+     "max": "2+1",
+     "x": {
+      "ru": "прямой выход к лагунным бассейнам, кровать king-size или две раздельные кровати, частная терраса",
+      "uz": "laguna basseynlariga to'g'ridan-to'g'ri chiqish, king-size yoki ikkita alohida to'shak, xususiy terras",
+      "en": "direct access to lagoon pools, king-sized bed or twin beds, private sundeck"
+     }
+    },
+    {
+     "n": "Superior Suite",
+     "m2": 66,
+     "max": null,
+     "x": {
+      "ru": "на верхнем этаже, просторная гостиная с отдельной комнатой, кровать king-size",
+      "uz": "yuqori qavatda, alohida mehmonxonali keng joy, king-size to'shak",
+      "en": "located on the top floor, spacious living space with separate living room, king-sized bed"
+     }
+    },
+    {
+     "n": "Deluxe Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "на верхнем этаже, апартаменты с одной спальней и видом на лагунные бассейны",
+      "uz": "yuqori qavatda, laguna basseynlariga qaragan bir yotoqxonali kvartira",
+      "en": "located on the top floor, one bedroom apartment overlooking the lagoon pools"
+     }
+    },
+    {
+     "n": "One Bedroom Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "вилла с одной спальней",
+      "uz": "bir yotoqxonali villa",
+      "en": "one bedroom pool villa"
+     }
+    },
+    {
+     "n": "Two Bedroom Pool Villa",
+     "m2": 200,
+     "max": null,
+     "x": {
+      "ru": "вилла с двумя спальнями",
+      "uz": "ikki yotoqxonali villa",
+      "en": "two bedroom pool villa"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://grandmercurephuketpatong.com/",
+    "https://grandmercurephuketpatong.com/about-grand-mercure-phuket/gallery/",
+    "https://grandmercurephuketpatong.com/about-grand-mercure-phuket/location/",
+    "https://grandmercurephuketpatong.com/about-grand-mercure-phuket/grand-mercure-phuket-patong-resort-villasdestination/",
+    "https://grandmercurephuketpatong.com/about-grand-mercure-phuket/awards-recognition/",
+    "https://grandmercurephuketpatong.com/rooms-villas/",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/126/2017/06/15052054/Rooms-Villas-Room-Detail-One-Bedroom-Pool-Villa.jpg",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/126/2017/06/15052054/Rooms-Villas-Room-Detail-One-Bedroom-Pool-Villa-700x700.jpg",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/126/2018/05/28091820/Phuket%E2%80%99s-Distilled-Rum-Mojito-.jpg",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/126/2018/05/28091820/Phuket%E2%80%99s-Distilled-Rum-Mojito--700x700.jpg"
+   ]
+  },
+  "the-kee-resort-spa": {
+   "name": "The Kee Resort & Spa",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Патонг Бич, Таиланд",
+    "uz": "Patong Bich, Tailand",
+    "en": "Patong Beach, Thailand"
+   },
+   "addr": "Patong Beach, Thailand",
+   "site": "https://www.thekeeresort.com/",
+   "match": [
+    "the kee resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/the-kee-resort-spa-1.jpg",
+    "/img/hotels/the-kee-resort-spa-2.jpg",
+    "/img/hotels/the-kee-resort-spa-3.jpg",
+    "/img/hotels/the-kee-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Патонг в 240 метрах от отеля, береговая линия: 2",
+     "uz": "Patong bichi 240 metr masofada, qirg'oq chizig'i: 2",
+     "en": "Patong Beach is 240 meters away, beach line: 2"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание: континентальный шведский стол, рестораны, бары",
+     "uz": "Ovqatlanish mavjud: kontinental shved stoli, restoranlar, barlar",
+     "en": "Dining available: continental buffet, restaurants, bars"
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейны: лагунный, Т-образный, фонтан и джакузи",
+     "uz": "Basseynlar: laguna uslubidagi, T-simon, favvora va jakuzi",
+     "en": "Pools: lagoon-style, T-shaped, fountain and jacuzzi"
+    }
+   ],
+   "desc": {
+    "ru": "Отель The Kee Resort & Spa подходит для пар, семей и молодоженов. Расположен на пляже Патонг, в шаговой доступности от Бангла-Роуд. К услугам гостей бассейна, рестораны, спа и комфортабельные номера. Пляж общественный, находится на 2-й линии в 240 метрах.",
+    "uz": "The Kee Resort & Spa mehmonxonasi juftliklar, oilalar va yosh oilalar uchun mos keladi. Patong bichda, Bangla-Road yaqinida joylashgan. Mehmonlar uchun basseynlar, restoranlar, spa va qulay xonalar mavjud. Plaj jamoat joyi bo'lib, 2-chi qatorda 240 metr masofada joylashgan.",
+    "en": "The Kee Resort & Spa is suitable for couples, families, and honeymooners. Located at Patong Beach, within walking distance of Bangla Road. Features pools, restaurants, spa, and comfortable rooms. The beach is public, located on the 2nd line at 240 meters."
+   },
+   "facts": [
+    {
+     "ru": "Всего номеров: 255",
+     "uz": "Jami xonalar: 255",
+     "en": "Total rooms: 255"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж общественный, 2-я линия, до моря 240 метров",
+     "uz": "Plaj jamoat, 2-chi qator, dengizgacha 240 metr",
+     "en": "Public beach, 2nd line, 240 meters to the sea"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Халяльные и вегетарианские блюда предоставляются по запросу (в Kee Sky Lounge)",
+     "uz": "Halol va vegetarian taomlari so'rov bo'yicha taqdim etiladi (Kee Sky Lounge'da)",
+     "en": "Halal and vegetarian options on request at Kee Sky Lounge"
+    },
+    {
+     "i": "🍸",
+     "ru": "Алкоголь доступен на территории (коктейли, пиво, вино)",
+     "uz": "Hududda alkogol mavjud (kokteyllar, pivo, vino)",
+     "en": "Alcohol available (cocktails, beer, wine, etc.)"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Family friendly hotel"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный высокоскоростной Wi-Fi на всей территории курорта",
+     "uz": "Resort hududida bepul yuqori tezlikdagi Wi-Fi",
+     "en": "Free high-speed WiFi available throughout the resort"
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд с 14:00, выезд до 12:00 (гарантированные ранний заезд или поздний выезд доступны за дополнительную плату)",
+     "uz": "Kirish 14:00 dan, chiqish 12:00 gacha (kafolatlangan erta kirish yoki kech chiqish qo'shimcha haq evaziga)",
+     "en": "Check-in at 2 pm, check-out before noon (guaranteed early check-in/late check-out subject to surcharge)"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж Патонг (общественный)",
+       "uz": "Patong bichi (jamoat)",
+       "en": "Patong Beach (public)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Континентальный шведский стол из блюд европейской, тайской и итальянской кухни",
+       "uz": "Yevropa, tay va italyan oshxonasi taomlaridan iborat kontinental shved stoli",
+       "en": "Continental Buffet of European, Thai and Fusion Italian Cuisine",
+       "paid": true
+      },
+      {
+       "ru": "Kee Kitchen (ресторан)",
+       "uz": "Kee Kitchen (restoran)",
+       "en": "Kee Kitchen",
+       "paid": true
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonaga buyurtma berish",
+       "en": "In-Room Dining",
+       "paid": true
+      },
+      {
+       "ru": "Bubble Me Up",
+       "uz": "Bubble Me Up",
+       "en": "Bubble Me Up",
+       "paid": true
+      },
+      {
+       "ru": "Kee Pool Bar (бар у бассейна)",
+       "uz": "Kee Pool Bar (basseyn bar)",
+       "en": "Kee Pool Bar",
+       "paid": true
+      },
+      {
+       "ru": "Kee Sky Lounge (скай-лаундж с халяльными и вегетарианскими блюдами по запросу)",
+       "uz": "Kee Sky Lounge (so'rov bo'yicha halol va vegetarian taomlari bor sky-lounge)",
+       "en": "Kee Sky Lounge",
+       "paid": true
+      },
+      {
+       "ru": "Lobby Bar (лобби-бар)",
+       "uz": "Lobby Bar (lobbi-bar)",
+       "en": "Lobby Bar",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Лагунный бассейн",
+       "uz": "Laguna basseyni",
+       "en": "Lagoon-style swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Т-образный бассейн",
+       "uz": "T-simon basseyn",
+       "en": "T-shaped swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Фонтан Grand Fountain",
+       "uz": "Grand Fountain favvorasi",
+       "en": "Grand Fountain",
+       "paid": false
+      },
+      {
+       "ru": "Гидромассажная терраса на крыше",
+       "uz": "Tomdagi jakuzi terasasi",
+       "en": "Rooftop jacuzzi terrace",
+       "paid": false
+      },
+      {
+       "ru": "Kee Spa",
+       "uz": "Kee Spa",
+       "en": "Kee Spa",
+       "paid": true
+      },
+      {
+       "ru": "Kee Fitness (тренажерный зал)",
+       "uz": "Kee Fitness (trenajor zali)",
+       "en": "Kee Fitness",
+       "paid": false
+      },
+      {
+       "ru": "Kee Plaza (торговый комплекс)",
+       "uz": "Kee Plaza (savdo majmuasi)",
+       "en": "Kee Plaza",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi на территории курорта",
+       "uz": "Resort hududida Wi-Fi",
+       "en": "Free high-speed WiFi",
+       "paid": false
+      },
+      {
+       "ru": "Kee Executive Lounge",
+       "uz": "Kee Executive Lounge",
+       "en": "Kee Executive Lounge",
+       "paid": true
+      },
+      {
+       "ru": "Парковка на территории",
+       "uz": "Hududdagi avtoturargoh",
+       "en": "On-site parking",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер",
+       "uz": "Transfer",
+       "en": "Transfer",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Plaza Room",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Крыло Kee Plaza, 3 этажа, ванная с душем, большая кушетка",
+      "uz": "Kee Plaza qanoti, 3 qavat, dushli vanna, katta divan",
+      "en": "Kee Plaza wing, 3 floors, en-suite bathroom with shower, large daybed"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Главное крыло и городское крыло, вид на Патонг, терраса",
+      "uz": "Asosiy va shahar qanoti, Patong manzarasi, terras",
+      "en": "Main wing and Urban wing, Patong skyline view, outdoor terrace"
+     }
+    },
+    {
+     "n": "Deluxe Urban Room",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Городское крыло, вид на бассейн или здание, терраса",
+      "uz": "Shahar qanoti, basseyn yoki bino manzarasi, terras",
+      "en": "Urban wing, resort building or partial T-shaped pool view, outdoor terrace"
+     }
+    },
+    {
+     "n": "Deluxe Pool View Room",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Главное здание, вид на бассейн, терраса",
+      "uz": "Asosiy bino, basseyn manzarasi, terras",
+      "en": "Main building, pool views, outdoor terrace"
+     }
+    },
+    {
+     "n": "Deluxe Jacuzzi Room",
+     "m2": 48,
+     "max": null,
+     "x": {
+      "ru": "Крытая терраса с джакузи, для пар и молодоженов",
+      "uz": "Jakuzili yopiq terras, juftliklar uchun",
+      "en": "Covered jacuzzi terrace, for honeymooners or couples"
+     }
+    },
+    {
+     "n": "Deluxe Urban Pool Access Room",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Городское крыло, прямой выход к Т-образному бассейну",
+      "uz": "Shahar qanoti, T-simon basseyniga to'g'ridan-to'g'ri kirish",
+      "en": "Urban wing, direct access to T-shaped pool, balcony with air jets"
+     }
+    },
+    {
+     "n": "Deluxe Pool Access Room",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Прямой выход к лагунному бассейну",
+      "uz": "Laguna basseyniga to'g'ridan-to'g'ri kirish",
+      "en": "Direct access to lagoon-style swimming pool, balcony with jets"
+     }
+    },
+    {
+     "n": "Sea View Suite",
+     "m2": 80,
+     "max": null,
+     "x": {
+      "ru": "Верхние этажи, вид на море, гостиная зона, спа-ванна",
+      "uz": "Yuqori qavatlar, dengiz manzarasi, mehmonxona zonasi, spa-vanna",
+      "en": "Top floors, sea view, living areas, Spa Bath with bay view window"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.thekeeresort.com/",
+    "https://www.thekeeresort.com/hotel-rooms-suites-patong-beach.php",
+    "https://www.thekeeresort.com/5-star-hotel-facility-phuket.php",
+    "https://www.thekeeresort.com/kee-spa.php",
+    "https://www.thekeeresort.com/where-to-eat-drink-patong-beach.php",
+    "https://www.thekeeresort.com/restaurant-near-patong-beach.php",
+    "https://www.thekeeresort.com/images/HealthSafetyPrograms.jpg",
+    "https://www.thekeeresort.com/images/open-now-final.jpg?t=1797303334",
+    "https://www.thekeeresort.com/images/Kee-Sky-Lounge-25.jpg",
+    "https://www.thekeeresort.com/images/Kee-Kitchen-025.jpg"
+   ]
+  },
+  "mandarava-resort-and-spa-karon": {
+   "name": "Mandarava Resort and Spa Karon",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Карон Бич, Пхукет, Таиланд",
+    "uz": "Karon Beach, Pxuket, Tailand",
+    "en": "Karon Beach, Phuket, Thailand"
+   },
+   "addr": "Karon Beach, Phuket, Thailand",
+   "site": "https://www.mandaravaresort.com/",
+   "match": [
+    "mandarava resort and spa karon"
+   ],
+   "imgs": [
+    "/img/hotels/mandarava-resort-and-spa-karon-1.jpg",
+    "/img/hotels/mandarava-resort-and-spa-karon-2.jpg",
+    "/img/hotels/mandarava-resort-and-spa-karon-3.jpg",
+    "/img/hotels/mandarava-resort-and-spa-karon-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж в 700 метрах, есть бесплатный трансфер",
+     "uz": "Plaj 700 metr masofada, bepul shattl bor",
+     "en": "Beach is 700 meters away, free shuttle available"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "5 инфинити-бассейнов на территории",
+     "uz": "Hududda 5 ta cheksiz basseyn mavjud",
+     "en": "5 infinity pools located around the resort"
+    },
+    {
+     "i": "📶",
+     "ru": "Бесплатный Wi-Fi для всех гостей",
+     "uz": "Barcha mehmonlar uchun bepul Wi-Fi",
+     "en": "Free Wi-Fi for all guests"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего 232 номера в отеле",
+     "uz": "Mehmonxonada jami 232 ta xona mavjud",
+     "en": "Total of 232 rooms at the resort"
+    }
+   ],
+   "desc": {
+    "ru": "Mandarava Resort and Spa Karon отлично подходит для семей и пар. Отель предлагает 5 инфинити-бассейнов, спа-центр и фитнес-услуги. До прекрасного пляжа Карон можно прогуляться пешком за 700 метров или доехать на бесплатном автобусе. Обратите внимание, что пляж находится на расстоянии.",
+    "uz": "Mandarava Resort and Spa Karon oilalar va juftliklar uchun juda mos keladi. Mehmonxona 5 ta cheksiz basseyn, spa markazi va fitnes xizmatlarini taklif etadi. Go'zal Karon plajiga piyoda 700 metr yurish yoki bepul avtobusda borish mumkin. Plaj biroz masofada joylashganini e'tiborga oling.",
+    "en": "Mandarava Resort and Spa Karon is great for families and couples. The resort offers 5 infinity pools, a spa center, and fitness facilities. The magnificent Karon Beach is a 700-meter walk or a free shuttle ride away. Please note that the beach is at a distance."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 232",
+     "uz": "Xonalar soni: 232",
+     "en": "Number of rooms: 232"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🚌",
+     "w": false,
+     "ru": "Бесплатный трансфер на автобусе до пляжа",
+     "uz": "Plajga bepul avtobus xizmati",
+     "en": "Free shuttle bus service to the beach"
+    },
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж находится в 700 метрах от отеля",
+     "uz": "Plaj mehmonxonadan 700 metr masofada joylashgan",
+     "en": "The beach is 700 meters away from the resort"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi",
+     "uz": "Bepul Wi-Fi",
+     "en": "Free Wi-Fi"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Вид на великолепный пляж Карон",
+       "uz": "Ajoyib Karon plajiga manzara",
+       "en": "Overlooking the magnificent Karon Beach",
+       "paid": false
+      },
+      {
+       "ru": "Пляж в 700 метрах ходьбы",
+       "uz": "Plaj 700 metr piyoda masofada",
+       "en": "A scenic walk to the beach is only 700 meters away",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Бар",
+       "uz": "Bar",
+       "en": "Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "5 инфинити-бассейнов на склонах курорта",
+       "uz": "Resort qiyaliklarida 5 ta cheksiz basseyn",
+       "en": "5 infinity pools scattered on different slopes around the resort",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-услуги",
+       "uz": "Fitnes xizmatlari",
+       "en": "Fitness facilities",
+       "paid": false
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi для всех гостей",
+       "uz": "Barcha mehmonlar uchun bepul Wi-Fi",
+       "en": "Free wi-fi for all guests",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатный трансфер на автобусе до пляжа",
+       "uz": "Plajga bepul avtobus qatnovi",
+       "en": "Free shuttle bus service to the beach",
+       "paid": false
+      },
+      {
+       "ru": "Семинарский центр",
+       "uz": "Seminar markazi",
+       "en": "Seminar center",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Tropicana Superior Room",
+     "m2": 55,
+     "max": null,
+     "x": {
+      "ru": "Нижний этаж двухэтажной виллы; вид на бассейн или джунгли",
+      "uz": "Ikki qavatli villa pastki qavati; basseyn yoki o'rmon manzarasi",
+      "en": "Bottom floor of a two storeys villa; pool or jungle views"
+     }
+    },
+    {
+     "n": "Panoramic Deluxe Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Верхний этаж двухэтажных вилл; вид на курорт и тропические джунгли",
+      "uz": "Ikki qavatli villalar yuqori qavati; kurort va tropik o'rmon manzarasi",
+      "en": "Top floor of two-storey villas; view of resort and tropical jungle"
+     }
+    },
+    {
+     "n": "Seafan Deluxe Room",
+     "m2": 55,
+     "max": null,
+     "x": {
+      "ru": "Двухэтажное бунгало",
+      "uz": "Ikki qavatli butgalo",
+      "en": "Two stories bungalow"
+     }
+    },
+    {
+     "n": "Family Seafan Room with Bath",
+     "m2": null,
+     "max": "2 adults and 2 children under 12 years old",
+     "x": {
+      "ru": "Семейный номер",
+      "uz": "Oila xonasi",
+      "en": "Family room"
+     }
+    },
+    {
+     "n": "Horizon Grand Deluxe Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Одноэтажные виллы в окружении тропических джунглей",
+      "uz": "Tropik o'rmon bilan o'ralgan bir qavatli villalar",
+      "en": "Single storey villas surrounded by natural tropical jungle"
+     }
+    },
+    {
+     "n": "Aqua Deluxe Pool Access Room",
+     "m2": 55,
+     "max": null,
+     "x": {
+      "ru": "Первый этаж с прямым выходом в бассейн",
+      "uz": "Basseyinga to'g'ridan-to'g'ri kirish imkoniyati bor birinchi qavat",
+      "en": "Ground floor with a private direct entrance into the swimming pool"
+     }
+    },
+    {
+     "n": "Sea Pearl Private Pool Access",
+     "m2": 55,
+     "max": null,
+     "x": {
+      "ru": "Первый этаж с прямым выходом в бассейн",
+      "uz": "Basseyinga to'g'ridan-to'g'ri kirish imkoniyati bor birinchi qavat",
+      "en": "Ground floor with a private direct entrance into the swimming pool"
+     }
+    },
+    {
+     "n": "Andaman Private Pool Villa",
+     "m2": 120,
+     "max": null,
+     "x": {
+      "ru": "Частный бассейн 3х9 м; спальня отделена от гостиной",
+      "uz": "3x9 m hajmli xususiy basseyn; yotoqxona mehmonxonadan ajratilgan",
+      "en": "Private swimming pool at size of 3x9 m; bedroom separated from living room"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.mandaravaresort.com/",
+    "https://www.mandaravaresort.com/gallery/",
+    "https://www.mandaravaresort.com/rooms/",
+    "https://www.mandaravaresort.com/rooms/tropicana-superior-room/",
+    "https://www.mandaravaresort.com/rooms/panoramic-deluxe-room/",
+    "https://www.mandaravaresort.com/rooms/seafan-deluxe-room/",
+    "https://www.mandaravaresort.com/wp-content/uploads/2021/11/mandaravaresort-tropicana-superior-room-s.jpg",
+    "https://www.mandaravaresort.com/wp-content/uploads/2018/12/mandaravaresort-panoramic-deluxe-room-s.jpg",
+    "https://www.mandaravaresort.com/wp-content/uploads/2018/12/seafan-deluxe-room-fe-01.jpg",
+    "https://www.mandaravaresort.com/wp-content/uploads/2021/11/mandaravaresort-horizon-grand-deluxe-room-s.jpg"
+   ]
+  },
+  "centara-kata-resort-phuket": {
+   "name": "Centara Kata Resort Phuket",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Puket, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "502/3 Patak Road, Karon Beach, Muang, Phuket 83100, Thailand",
+   "site": "https://www.centarahotelsresorts.com/centara/ckr",
+   "match": [
+    "centara kata resort phuket"
+   ],
+   "imgs": [
+    "/img/hotels/centara-kata-resort-phuket-1.jpg",
+    "/img/hotels/centara-kata-resort-phuket-2.jpg",
+    "/img/hotels/centara-kata-resort-phuket-3.jpg",
+    "/img/hotels/centara-kata-resort-phuket-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Общественный пляж Карон на второй береговой линии",
+     "uz": "Ikkinchi qirg'oq chizig'idagi jamoat Karon plyaji",
+     "en": "Public Karon Beach on the second coastline"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание: шведский стол на завтрак и рестораны международной кухни",
+     "uz": "Ovqatlanish: nonushta shved stoli va xalqaro oshxona restoranlari",
+     "en": "Food available: breakfast buffet and international cuisine restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб, игровые площадки и водные горки",
+     "uz": "Bolalar klubi, o'yin maydonchalari va suv slaydlari",
+     "en": "Kids' club, playgrounds and water slides"
+    },
+    {
+     "i": "🚗",
+     "ru": "Трансфер из аэропорта организуется по предварительному запросу",
+     "uz": "Aeroportdan transfer oldindan so'rov bo'yicha tashkil etiladi",
+     "en": "Airport transfer can be arranged upon advance request"
+    }
+   ],
+   "desc": {
+    "ru": "Отличный вариант для семейного отдыха и пар, расположенный на пляже Карон. К услугам гостей бассейнами с водными горками, спа-центр и несколько ресторанов. Отель находится на второй линии от моря, а пляж является общественным. Территория предлагает комфортное проживание в номерах и виллах с разнообразными видами.",
+    "uz": "Karon plyajida joylashgan oilaviy hordiq va juftliklar uchun ajoyib variant. Mehmonlar uchun suv slaydlari bo'lgan hovuzlar, spa markazi va bir nechta restoranlar mavjud. Mehmonxona dengizdan ikkinchi liniyada joylashgan va plyaj jamoat hisoblanadi.",
+    "en": "A great option for family holidays and couples located at Karon Beach. Guests can enjoy swimming pools with water slides, a spa centre, and multiple restaurants. The hotel is situated on the second line from the sea, and the beach is public."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж общественный, вторая береговая линия",
+     "uz": "Plyaj jamoat joyi, ikkinchi qirg'oq chizig'i",
+     "en": "Public beach, second coastline"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Дети до 12 лет могут проживать бесплатно при размещении на имеющихся кроватях (до двух детей в зависимости от типа номера)",
+     "uz": "12 yoshgacha bo'lgan bolalar mavjud o'rinlarda bepul qolishlari mumkin (xonaga qarab ikki nafargacha)",
+     "en": "Children under 12 years old can stay for free when sharing existing bedding (up to two children depending on room type)"
+    },
+    {
+     "i": "👶",
+     "w": true,
+     "ru": "Услуги няни предоставляются только для детей старше 3 лет и требуют предварительного бронирования",
+     "uz": "Nenya xizmatlari faqat 3 yoshdan oshgan bolalar uchun va oldindan buyurtma talab etiladi",
+     "en": "Babysitting service is for children over 3 years old only and requires advance booking"
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд с 15:00, выезд до 12:00",
+     "uz": "Kirish soat 15:00 dan, chiqish soat 12:00 gacha",
+     "en": "Check-in from 15:00, check-out until 12:00"
+    },
+    {
+     "i": "💵",
+     "w": true,
+     "ru": "При отмене бронирования менее чем за 48 часов до заезда взимается плата в размере стоимости одной ночи",
+     "uz": "Kelishdan 48 soat oldin bekor qilinganda bir kecha narxi miqdorida to'lov olinadi",
+     "en": "Cancellation less than 48 hours prior to arrival is charged one night fee"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории",
+     "uz": "Hududda bepul Wi-Fi mavjud",
+     "en": "Free WiFi available"
+    },
+    {
+     "i": "🍷",
+     "w": false,
+     "ru": "Алкоголь подается в барах и ресторанах (коктейли, пиво, вино)",
+     "uz": "Spirtli ichimliklar barlar va restoranlarda beriladi (kokteyllar, pivo, vino)",
+     "en": "Alcohol is served in bars and restaurants (cocktails, beer, wine)"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Общественный пляж Karon Beach на второй линии",
+       "uz": "Ikkinchi liniyadagi jamoat Karon Beach plyaji",
+       "en": "Public Karon Beach on the second line",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак шведский стол",
+       "uz": "Nonushta shved stoli",
+       "en": "Breakfast buffet",
+       "paid": false
+      },
+      {
+       "ru": "Bistro Grill & Bar (международная и тайская кухня)",
+       "uz": "Bistro Grill & Bar (xalqaro va tay oshxonasi)",
+       "en": "Bistro Grill & Bar (international and Thai cuisine)",
+       "paid": true
+      },
+      {
+       "ru": "Escape Pool Club (итальянские блюда и гриль)",
+       "uz": "Escape Pool Club (italian taomlari va gril)",
+       "en": "Escape Pool Club (Italian specialities and grill)",
+       "paid": true
+      },
+      {
+       "ru": "Pink Social (лаундж-бар, кофе, выпечка, коктейли)",
+       "uz": "Pink Social (lounge bar, kofe, pishiriqlar, kofteyl)",
+       "en": "Pink Social (lounge bar, coffee, pastries, cocktails)",
+       "paid": true
+      },
+      {
+       "ru": "Бары у бассейнов Tropix, Koh Kool, Splash Deck",
+       "uz": "Hovuz oldi barlar Tropix, Koh Kool, Splash Deck",
+       "en": "Poolside bars Tropix, Koh Kool, Splash Deck",
+       "paid": true
+      },
+      {
+       "ru": "Обслуживание номеров (In-room dining)",
+       "uz": "Xonaga ovqat buyurtma qilish (In-room dining)",
+       "en": "In-room dining",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Kids’ Club с играми и общением",
+       "uz": "O'yinlar va muloqot bilan Kids' Club",
+       "en": "Kids' Club with communication and games",
+       "paid": false
+      },
+      {
+       "ru": "Услуги няни (для детей старше 3 лет)",
+       "uz": " enya xizmati (3 yoshdan oshgan bolalar uchun)",
+       "en": "Babysitting service (for children over 3 years old)",
+       "paid": true
+      },
+      {
+       "ru": "Открытая игровая площадка с песочницей и игрушками",
+       "uz": "Qumdon va o'yinchoqli ochiq o'yin maydonchasi",
+       "en": "Outdoor playground with a sandbox and toys",
+       "paid": false
+      },
+      {
+       "ru": "2 детских бассейна",
+       "uz": "2 ta bolalar hovuzi",
+       "en": "2 children's pools",
+       "paid": false
+      },
+      {
+       "ru": "Аквааэробика и пенная вечеринка",
+       "uz": "Akvaaerobika va ko'pikli ziyofat",
+       "en": "Aqua aerobics and foam party",
+       "paid": false
+      },
+      {
+       "ru": "Детские кроватки по запросу бесплатно",
+       "uz": "So'rov bo'yicha bepul bolalar krovatlari",
+       "en": "Baby cots complimentary upon request",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "3 бассейна (Terrace Pool, Lagoon Pool, Tropicale Pool)",
+       "uz": "3 ta hovuz (Terrace Pool, Lagoon Pool, Tropicale Pool)",
+       "en": "3 swimming pools (Terrace Pool, Lagoon Pool, Tropicale Pool)",
+       "paid": false
+      },
+      {
+       "ru": "Лагунный бассейн с водными горками",
+       "uz": "Suv slaydlari bo'lgan Lagun hovuzi",
+       "en": "Lagoon Pool with water slides",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Let’s Relax Spa (тайский массаж, сауна, парная)",
+       "uz": "Let’s Relax Spa markazi (tay uqshasi, sauna, bug' xonasi)",
+       "en": "Let’s Relax Spa center (Thai massage, sauna, steam room)",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр с современным оборудованием",
+       "uz": "Zamonaviy jihozlangan fitness markazi",
+       "en": "Fitness centre with modern equipment",
+       "paid": false
+      },
+      {
+       "ru": "Уроки тайской кулинарии",
+       "uz": "Tay oshxonasi darslari",
+       "en": "Thai cooking classes",
+       "paid": true
+      },
+      {
+       "ru": "Живая музыка и тематические вечеринки",
+       "uz": "Jonli musiqa va mavzuli ziyofatlar",
+       "en": "Live music and themed parties",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free WiFi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта по предварительному заказу",
+       "uz": "Oldindan buyurtma asosida aeroportdan transfer",
+       "en": "Airport transfer upon advance booking",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior City View Room",
+     "m2": 28,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на город, балкон, корпус Terrace Building",
+      "uz": "Shahar manzarasi, balkon, Terrace Building binosi",
+      "en": "City view, balcony, Terrace Building"
+     }
+    },
+    {
+     "n": "Superior Ocean View Room",
+     "m2": 28,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на океан / панорамный вид на залив Карон",
+      "uz": "Okean manzarasi / Karon qo'ltig'ining panoramali manzarasi",
+      "en": "Ocean view / panoramic views of Karon Bay"
+     }
+    },
+    {
+     "n": "Deluxe City View Room",
+     "m2": 36,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на оживленный Карон",
+      "uz": "Qaynoq Karon manzarasi",
+      "en": "Views over bustling Karon"
+     }
+    },
+    {
+     "n": "Deluxe Ocean View Room",
+     "m2": 36,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Deluxe Pool View Room",
+     "m2": 36,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на бассейн и сад, балкон или терраса, ванна и душ, крыло Lagoon Wing",
+      "uz": "Hovuz va bog' manzarasi, balkon yoki terras, vanna va dush, Lagoon Wing",
+      "en": "Pool view and gardens, balcony or terrace, bathtub and shower, Lagoon Wing"
+     }
+    },
+    {
+     "n": "Deluxe Family Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Включает двухъярусные кровати, крыло Lagoon Wing",
+      "uz": "Ikki qavatli krovatlar mavjud, Lagoon Wing",
+      "en": "Includes bunk beds, Lagoon Wing"
+     }
+    },
+    {
+     "n": "Premium Deluxe Pool View Room",
+     "m2": 38,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на бассейн и тропический сад, меблированный балкон или терраса",
+      "uz": "Hovuz va tropik bog' manzarasi, jihozlangan balkon yoki terras",
+      "en": "Pool view and tropical garden, furnished balcony or terrace"
+     }
+    },
+    {
+     "n": "Villas (1-bedroom, 2-bedroom, and 3-bedroom pool villas)",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Зона вилл, приватное размещение",
+      "uz": "Villar zonasi, xususiy joylashuv",
+      "en": "The Villas zone, private and exclusive accommodation"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.centarahotelsresorts.com/centara/ckr",
+    "https://www.centarahotelsresorts.com/centara/ckr/faqs",
+    "https://www.centarahotelsresorts.com/centara/ckr/accommodation",
+    "https://www.centarahotelsresorts.com/centara/ckr/restaurants-and-bars",
+    "https://www.centarahotelsresorts.com/centara/ckr/spa",
+    "https://www.centarahotelsresorts.com/centara/ckr/gallery",
+    "https://www.centarahotelsresorts.com/centara/sites/centara-centara/files/styles/1440x700/public/2025-04/DJI_0739-Edit%201.jpg.webp?itok=HRVvrnUR",
+    "https://www.centarahotelsresorts.com/centara/sites/centara-centara/files/styles/850x472/public/2025-01/02-ckr-superior-ocean-view-king-01.jpg.webp?itok=6EatEux9",
+    "https://www.centarahotelsresorts.com/centara/sites/centara-centara/files/styles/850x472/public/2025-01/03-ckr-deluxe-city-view-01.jpg.webp?itok=X_DQIjAP",
+    "https://www.centarahotelsresorts.com/centara/sites/centara-centara/files/styles/850x472/public/2025-01/04-ckr-deluxe-ocean-view-king-01_2.jpg.webp?itok=4SbcbEoh"
+   ]
+  },
+  "pullman-phuket-karon-beach-resort": {
+   "name": "Pullman Phuket Karon Beach Resort",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Пхукет, Таиланд",
+    "uz": "Puket, Tailand",
+    "en": "Phuket, Thailand"
+   },
+   "addr": "333 Patak Road, Karon Beach, Muang, 83100 Phuket, Thailand",
+   "site": "https://www.pullmanphuketkaron.com/",
+   "match": [
+    "pullman phuket karon beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/pullman-phuket-karon-beach-resort-1.jpg",
+    "/img/hotels/pullman-phuket-karon-beach-resort-2.jpg",
+    "/img/hotels/pullman-phuket-karon-beach-resort-3.jpg",
+    "/img/hotels/pullman-phuket-karon-beach-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Карон через дорогу от отеля",
+     "uz": "Karon plyaji mehmonxonadan ko‘chib o‘tiladigan masofada",
+     "en": "Karon Beach across the road from the hotel"
+    },
+    {
+     "i": "✈️",
+     "ru": "До аэропорта около 50 минут на машине",
+     "uz": "Aeroportgacha mashinada taxminan 50 daqiqa",
+     "en": "About 50 minutes by car to the airport"
+    },
+    {
+     "i": "🍳",
+     "ru": "Доступны завтраки «шведский стол», тайская и международная кухня",
+     "uz": "Shved stoli nonushtasi, tayland va xalqaro oshxona mavjud",
+     "en": "Buffet breakfast, international and local Thai cuisine available"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб, водная горка и детский бассейн",
+     "uz": "Bolalar klubi, suv slaydi va bolalar havzasi",
+     "en": "Kids club, water slide, and children's pool"
+    }
+   ],
+   "desc": {
+    "ru": "Прекрасный курорт для семейного отдыха и пар на первой линии пляжа Карон. На обширной территории к вашим услугам 5 бассейнов, рестораны, спа-центр и отличные условия для детей. Обратите внимание, что пляж общественный и к нему нужно перейти дорогу.",
+    "uz": "Karon plyajining birinchi liniyasida oilaviy hordiq va juftliklar uchun ajoyib dam olish maskani. Keng hududda sizning xizmatingizda 5 ta hovuz, restoranlar, spa markazi va bolalar uchun sharoitlar mavjud. Plyaj jamoatga ochiq ekanligiga va unga borish uchun yo‘lni kesib o‘tish kerakligiga e'tibor qarating.",
+    "en": "A wonderful resort for families and couples on the first line of Karon Beach. Across a spacious area, it offers 5 pools, restaurants, a spa, and great facilities for children. Please note that the beach is public and requires crossing the road."
+   },
+   "facts": [
+    {
+     "i": "📐",
+     "ru": "Площадь территории: 303 514 кв.м",
+     "uz": "Hududi maydoni: 303 514 kv.m",
+     "en": "Area: 303,514 sqm"
+    },
+    {
+     "i": "🚪",
+     "ru": "Всего номеров: 662",
+     "uz": "Jami xonalar: 662",
+     "en": "Total rooms: 662"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж общественный, чтобы добраться до него, нужно перейти дорогу (1-я береговая линия).",
+     "uz": "Plyaj jamoatga ochiq, unga borish uchun yo‘lni kesib o‘tish kerak (1-chi qirg‘oq liniyasi).",
+     "en": "The beach is public and requires crossing the road to get there (1st coastline)."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семей с детьми и пар.",
+     "uz": "Mehmonxona bolali oilalar va juftliklar uchun juda mos keladi.",
+     "en": "The hotel is great for families with children and couples."
+    },
+    {
+     "i": "🧸",
+     "w": false,
+     "ru": "Бесплатный доступ в детский игровой клуб The Peacock Playhouse.",
+     "uz": "The Peacock Playhouse bolalar o'yin klubiga bepul kirish.",
+     "en": "Free access to Kids’ Playground (The Peacock Playhouse kids club)."
+    },
+    {
+     "i": "🚕",
+     "w": true,
+     "ru": "Трансфер из/в аэропорт предоставляется за дополнительную плату по запросу круглосуточно.",
+     "uz": "Aeroportdan/aeroportga transfer so‘rov bo‘yicha qo‘shimcha haq evaziga 24 soat davomida taqdim etiladi.",
+     "en": "Airport shuttle can be arranged on request for a surcharge 24 hours."
+    },
+    {
+     "i": "🚬",
+     "w": true,
+     "ru": "Все номера для некурящих, имеются специально отведенные места для курения.",
+     "uz": "Barcha xonalar chekmaydiganlar uchun, chekish uchun maxsus joylar ajratilgan.",
+     "en": "Guest rooms are non-smoking, with designated smoking areas available."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда в отель — с 15:00.",
+     "uz": "Mehmonxonaga kirish vaqti — soat 15:00 dan.",
+     "en": "Check-in time is from 3:00 PM."
+    },
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Минимальный возраст для самостоятельного заезда — 18 лет.",
+     "uz": "Mustaqil ravishda ro'yxatdan o'tish uchun minimal yosh — 18 yosh.",
+     "en": "Minimum check-in age is 18."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен во всех номерах и на общественных зонах.",
+     "uz": "Barcha xonalar va jamoat joylarida bepul Wi-Fi mavjud.",
+     "en": "Complimentary Wi-Fi in all rooms and public areas."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Песчаный пляж Карон с кристально чистой водой",
+       "uz": "Kristal toza suvli qumli Karon plyaji",
+       "en": "Karon Beach with crystal clear waters",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food & Drink"
+     },
+     "items": [
+      {
+       "ru": "Завтрак «шведский стол»",
+       "uz": "Shved stoli nonushtasi",
+       "en": "Buffet breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны и бары: Malaengpor, Antica Beach House, Thai Thai Karon, Café Karon и другие",
+       "uz": "Restoran va barlar: Malaengpor, Antica Beach House, Thai Thai Karon, Café Karon va boshqalar",
+       "en": "Restaurants and bars: Malaengpor, Antica Beach House, Thai Thai Karon, Café Karon and others",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For Kids"
+     },
+     "items": [
+      {
+       "ru": "Детская игровая площадка и клуб The Peacock Playhouse",
+       "uz": "Bolalar maydonchasi va The Peacock Playhouse klubi",
+       "en": "Children’s Playground and The Peacock Playhouse kids club",
+       "paid": false
+      },
+      {
+       "ru": "Неглубокий детский бассейн с водной горкой",
+       "uz": "Suv slaydi bo'lgan sayoz bolalar havzasi",
+       "en": "Shallow kids’ pool with a waterslide",
+       "paid": false
+      },
+      {
+       "ru": "Услуги няни под присмотром",
+       "uz": "Nazorat ostidagi enaga xizmatlari",
+       "en": "Supervised childcare available",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools & Leisure"
+     },
+     "items": [
+      {
+       "ru": "5 плавательных бассейнов на территории",
+       "uz": "Hududda 5 ta suv havzasi",
+       "en": "Five swimming pools across the grounds",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Pullman Spa и тренажерный зал Pullman FIT",
+       "uz": "Pullman Spa markazi va Pullman FIT trenajor zali",
+       "en": "Pullman Spa and Pullman FIT gym",
+       "paid": true
+      },
+      {
+       "ru": "Аренда велосипедов и электросамокатов",
+       "uz": "Velosiped va elektr samokatlarni ijaraga olish",
+       "en": "Bike and electric scooter rentals",
+       "paid": true
+      },
+      {
+       "ru": "Кулинарные мастер-классы по тайской кухне",
+       "uz": "Tayland oshxonasi bo'yicha pazandachilik darslari",
+       "en": "Thai Cooking Class",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi в номерах и на общественных зонах",
+       "uz": "Xonalar va jamoat joylarida bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi in rooms and public areas",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная парковка",
+       "uz": "Bepul avtoturargoh",
+       "en": "Free self-parking on site",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер от/до аэропорта",
+       "uz": "Aeroportdan/aeroportga transfer",
+       "en": "Airport shuttle service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Garden View",
+     "m2": 44,
+     "max": null,
+     "x": {
+      "ru": "вид на сад",
+      "uz": "bog' manzarasi",
+      "en": "garden view"
+     }
+    },
+    {
+     "n": "Deluxe Sea View",
+     "m2": 44,
+     "max": null,
+     "x": {
+      "ru": "вид на море",
+      "uz": "dengiz manzarasi",
+      "en": "sea view"
+     }
+    },
+    {
+     "n": "Junior Suite Garden View",
+     "m2": 62,
+     "max": null,
+     "x": {
+      "ru": "вид на сад",
+      "uz": "bog' manzarasi",
+      "en": "garden view"
+     }
+    },
+    {
+     "n": "Junior Suite Sea View",
+     "m2": 62,
+     "max": null,
+     "x": {
+      "ru": "вид на море",
+      "uz": "dengiz manzarasi",
+      "en": "sea view"
+     }
+    },
+    {
+     "n": "Superior Suite",
+     "m2": 84,
+     "max": null,
+     "x": {
+      "ru": "улучшенный люкс",
+      "uz": "yuqori darajadagi lyuks",
+      "en": "superior suite"
+     }
+    },
+    {
+     "n": "Executive Suite",
+     "m2": 84,
+     "max": null,
+     "x": {
+      "ru": "панорамный вид",
+      "uz": "panoramali ko'rinish",
+      "en": "panoramic views"
+     }
+    },
+    {
+     "n": "Superior Suite Sea View",
+     "m2": 84,
+     "max": null,
+     "x": {
+      "ru": "в тайском стиле, вид на море",
+      "uz": "tay uslubida, dengiz manzarasi",
+      "en": "Thai inspired, sea view"
+     }
+    },
+    {
+     "n": "Deluxe Suite Sea View",
+     "m2": 138,
+     "max": null,
+     "x": {
+      "ru": "вид на море, частный балкон",
+      "uz": "dengiz manzarasi, xususiy balkon",
+      "en": "sea view, private balcony"
+     }
+    },
+    {
+     "n": "Presidential Suite",
+     "m2": 170,
+     "max": null,
+     "x": {
+      "ru": "верхний этаж",
+      "uz": "yuqori qavat",
+      "en": "top floor"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.pullmanphuketkaron.com/",
+    "https://www.pullmanphuketkaron.com/welcome-to-pullman-phuket-karon-beach-resort/frequently-asked-questions/",
+    "https://www.pullmanphuketkaron.com/welcome-to-pullman-phuket-karon-beach-resort/photo-gallery/",
+    "https://www.pullmanphuketkaron.com/welcome-to-pullman-phuket-karon-beach-resort/experience/",
+    "https://www.pullmanphuketkaron.com/welcome-to-pullman-phuket-karon-beach-resort/sustainable-action/",
+    "https://www.pullmanphuketkaron.com/welcome-to-pullman-phuket-karon-beach-resort/find-us/",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/292/2024/09/20104334/Drone_Shot.jpg",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/292/2025/02/18102059/Hero-Shot-2025.jpg",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/292/2025/02/18102054/Deluxe-King-Sea-View-Banner.jpg",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/292/2025/02/06070518/Tennis-Pickelball-Centre.jpg"
+   ]
+  },
+  "pullman-pattaya-hotel-g": {
+   "name": "Pullman Pattaya Hotel G",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "445/3 Moo 5 Wong Amart Beach Pattaya - Naklua Road Soi 16 , 20150 Chonburi Thailand",
+   "site": "https://www.pullmanpattayahotelg.com/",
+   "match": [
+    "pullman pattaya hotel g"
+   ],
+   "imgs": [
+    "/img/hotels/pullman-pattaya-hotel-g-1.jpg",
+    "/img/hotels/pullman-pattaya-hotel-g-2.jpg",
+    "/img/hotels/pullman-pattaya-hotel-g-3.jpg",
+    "/img/hotels/pullman-pattaya-hotel-g-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "5 звезд",
+     "uz": "5 yulduzli",
+     "en": "5 stars"
+    },
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi liniya",
+     "en": "1st beach line"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на первой береговой линии и имеет собственный пляж Вонгамат.",
+     "uz": "Mehmonxona birinchi qirg'oq chizig'ida joylashgan va Wongamat xususiy plyajiga ega.",
+     "en": "The hotel is located on the first coastline and has its own Wongamat beach."
+    },
+    {
+     "i": "💆",
+     "ru": "Для отдыха гости могут посетить спа-комплекс Aisawan Spa.",
+     "uz": "Dam olish uchun mehmonlar Aisawan Spa majmuasiga tashrif buyurishlari mumkin.",
+     "en": "For recreation, guests can visit the Aisawan Spa complex."
+    },
+    {
+     "i": "🚗",
+     "ru": "На территории отеля предусмотрена зарядная станция для электромобилей.",
+     "uz": "Mehmonxona hududida elektromobillar uchun zaryadlash stansiyasi mavjud.",
+     "en": "An EV charging station is provided on site."
+    }
+   ],
+   "desc": {
+    "ru": "Pullman Pattaya Hotel G — это пятизвездочный курортный отель, расположенный на первой береговой линии с собственным пляжем Вонгамат. К услугам гостей рестораны международной и местной кухни, а также спа-комплекс. Отель предлагает комфортные номера категорий Deluxe и Executive.",
+    "uz": "Pullman Pattaya Hotel G — bu birinchi qirg'oq chizig'ida joylashgan va o'zining Vongamat xususiy plyajiga ega besh yulduzli kurort mehmonxonasi. Mehmonlarga xalqaro va mahalliy oshxona restoranlari hamda spa majmuasi taklif etiladi. Mehmonxona Deluxe va Executive toifasidagi qulay xonalarni taqdim etadi.",
+    "en": "Pullman Pattaya Hotel G is a five-star resort hotel located on the first beach line with a private Wongamat beach. Guests can enjoy international and local cuisine restaurants and a spa complex. The hotel offers comfortable Deluxe and Executive rooms."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "Все иностранные путешественники, въезжающие в Таиланд, обязаны заполнить цифровую карту прибытия (TDAC) до приезда.",
+     "uz": "Tailandga kiruvchi barcha xorijiy sayohatchilar kelishidan oldin raqamli kelish kartasini (TDAC) to'ldirishlari shart.",
+     "en": "All international travellers entering Thailand are required to complete the Thailand Digital Arrival Card (TDAC) prior to arrival."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Прямой выход к пляжу",
+       "uz": "Plyajga to'g'ridan-to'g'ri chiqish",
+       "en": "Direct access to the beach",
+       "paid": false
+      },
+      {
+       "ru": "Собственный пляж Вонгамат",
+       "uz": "Vongamat xususiy plyaji",
+       "en": "Private Wongamat Beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан All-Day dining",
+       "uz": "All-Day dining restorani",
+       "en": "All-Day dining restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Блюда местной и международной кухни",
+       "uz": "Mahalliy va xalqaro oshxona taomlari",
+       "en": "Local and international cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан The Beach Club Restaurant",
+       "uz": "The Beach Club Restaurant restorani",
+       "en": "The Beach Club Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Бар The Beach Club Bar",
+       "uz": "The Beach Club Bar",
+       "en": "The Beach Club Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Спа-комплекс Aisawan Spa",
+       "uz": "Aisawan Spa majmuasi",
+       "en": "Aisawan Spa complex",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Зарядная станция для электромобилей",
+       "uz": "Elektromobillar uchun zaryadlash stansiyasi",
+       "en": "EV charging station",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Executive Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Номер Executive Room",
+      "uz": "Executive Room xonasi",
+      "en": "Executive Room"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Номер Deluxe Room",
+      "uz": "Deluxe Room xonasi",
+      "en": "Deluxe Room"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.pullmanpattayahotelg.com/",
+    "https://www.pullmanpattayahotelg.com/5-star-beachfront-hotel-beach-resort-pullman-pattaya-g/gallery/",
+    "https://www.pullmanpattayahotelg.com/5-star-beachfront-hotel-beach-resort-pullman-pattaya-g/virtual-reality/",
+    "https://www.pullmanpattayahotelg.com/5-star-beachfront-hotel-beach-resort-pullman-pattaya-g/location/",
+    "https://www.pullmanpattayahotelg.com/5-star-beachfront-hotel-beach-resort-pullman-pattaya-g/contact/",
+    "https://www.pullmanpattayahotelg.com/5-star-beachfront-hotel-beach-resort-pullman-pattaya-g/sharing-is-caring/",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/29/2026/11/12115801/01_Exterior-1.jpg",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/29/2026/11/12115739/07_SwimmingPool.jpg",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/29/2024/08/16135000/JRH_9111.jpeg",
+    "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/29/2019/05/27110804/pullman_pattaya_hotel_g_2019_0731-copy.jpg"
+   ]
+  },
+  "long-beach-garden-hotel-spa": {
+   "name": "Long Beach Garden Hotel & Spa",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "499/7 Moo 5, 16 Naklua Rd., Banglamung, Chonburi 20150 Thailand",
+   "site": "https://www.longbeachgardenhotel.com/",
+   "match": [
+    "long beach garden hotel & spa"
+   ],
+   "imgs": [
+    "/img/hotels/long-beach-garden-hotel-spa-1.jpg",
+    "/img/hotels/long-beach-garden-hotel-spa-2.jpg",
+    "/img/hotels/long-beach-garden-hotel-spa-3.jpg",
+    "/img/hotels/long-beach-garden-hotel-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на первой пляжной линии у пляжа Паттайи.",
+     "uz": "Mehmonxona Pattaya plyajining 1-chi qirg'oq chizig'ida joylashgan.",
+     "en": "The hotel is located on the first beach line at Pattaya Beach."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "На территории есть большой бассейн с водопадом.",
+     "uz": "Hududda sharsharali katta basseyn mavjud.",
+     "en": "There is a large swimming pool with a waterfall on-site."
+    },
+    {
+     "i": "📶",
+     "ru": "На всей территории предоставляется бесплатный Wi-Fi.",
+     "uz": "Butun hududda bepul Wi-Fi taqdim etiladi.",
+     "en": "Free WiFi is available throughout the property."
+    },
+    {
+     "i": "📍",
+     "ru": "Удобное расположение рядом с достопримечательностями и ресторанами.",
+     "uz": "Diqqatga sazovor joylar va restoranlar yaqinida qulay joylashgan.",
+     "en": "Convenient location close to attractions and restaurants."
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный отель Long Beach Garden Hotel & Spa отлично подходит для семейного отдыха и романтических поездок пар. Комплекс включает в себя 670 номеров различной площади и категории, расположенных на первой пляжной линии. Гостям предлагается комфортное размещение у моря и развитая инфраструктура с открытым бассейном. Рядом с отелем находятся популярные рестораны и туристические объекты.",
+    "uz": "Besh yulduzli Long Beach Garden Hotel & Spa mehmonxonasi oilaviy dam olish va juftliklar uchun ajoyib tanlovdir. Majmua birinchi qirg'oq chizig'ida joylashgan bo'lib, turli toifadagi 670 ta xonani o'z ichiga oladi. Mehmonlarga dengiz bo'yida qulay joylashuv va ochiq basseyn taklif etiladi. Mehmonxona yaqinida mashhur restoranlar va diqqatga sazovor joylar mavjud.",
+    "en": "The 5-star Long Beach Garden Hotel & Spa is great for family vacations and romantic trips for couples. The complex includes 670 rooms of various categories located on the first beach line. Guests are offered comfortable accommodation by the sea and infrastructure with an outdoor pool. Popular restaurants and attractions are located near the hotel."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 670",
+     "uz": "Xonalar soni: 670",
+     "en": "Number of rooms: 670"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "1-я пляжная линия.",
+     "uz": "1-chi qirg'oq chizig'i.",
+     "en": "1st beach line."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда: 14:00, время выезда: 12:00.",
+     "uz": "Kirish vaqti: 14:00, chiqish vaqti: 12:00.",
+     "en": "Check-in time: 14:00, check-out time: 12:00."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен бесплатный Wi-Fi.",
+     "uz": "Hududda bepul Wi-Fi mavjud.",
+     "en": "Free Wi-Fi is available on-site."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Первая линия, собственный пляж",
+       "uz": "Birinchi qator, xususiy plyaj",
+       "en": "First line, beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый бассейн с водопадом",
+       "uz": "Sharsharali ochiq basseyn",
+       "en": "Outdoor swimming pool with waterfall",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free WiFi",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Room",
+     "m2": 36,
+     "max": "2+1",
+     "x": {
+      "ru": "Стандартный номер",
+      "uz": "Standard xona",
+      "en": "Standard room"
+     }
+    },
+    {
+     "n": "Superior Sea View Room",
+     "m2": 36,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea View"
+     }
+    },
+    {
+     "n": "Deluxe Double Bed",
+     "m2": 40,
+     "max": "2+1",
+     "x": {
+      "ru": "Двуспальная кровать",
+      "uz": "Ikki kishilik karavot",
+      "en": "Double Bed"
+     }
+    },
+    {
+     "n": "Mini Suite Room",
+     "m2": 60,
+     "max": "2+1",
+     "x": {
+      "ru": "Мини-люкс",
+      "uz": "Mini lyuks",
+      "en": "Mini Suite"
+     }
+    },
+    {
+     "n": "Junior Suite Panoramic View",
+     "m2": 72,
+     "max": "2+1",
+     "x": {
+      "ru": "Панорамный вид",
+      "uz": "Panoramik manzara",
+      "en": "Panoramic View"
+     }
+    },
+    {
+     "n": "Junior Suite Plus",
+     "m2": 80,
+     "max": "2+1",
+     "x": {
+      "ru": "Улучшенный полулюкс",
+      "uz": "Kengaytirilgan yarim lyuks",
+      "en": "Junior Suite Plus"
+     }
+    },
+    {
+     "n": "Royal Suite Panoramic View",
+     "m2": 104,
+     "max": "2+1",
+     "x": {
+      "ru": "Панорамный вид, королевский люкс",
+      "uz": "Panoramik manzara, qirollik lyuksi",
+      "en": "Panoramic View, Royal Suite"
+     }
+    },
+    {
+     "n": "President Suite Panoramic View",
+     "m2": 144,
+     "max": "2+1",
+     "x": {
+      "ru": "Панорамный вид, президентский люкс",
+      "uz": "Panoramik manzara, prezidentlik lyuksi",
+      "en": "Panoramic View, President Suite"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.longbeachgardenhotel.com/",
+    "https://www.longbeachgardenhotel.com/accommodation.php",
+    "https://www.longbeachgardenhotel.com/mini-suite.php",
+    "https://www.longbeachgardenhotel.com/junior-suite.php",
+    "https://www.longbeachgardenhotel.com/junior-suite-plus.php",
+    "https://www.longbeachgardenhotel.com/royal-suite.php",
+    "https://www.longbeachgardenhotel.com/images/accom/superior/sup-01.jpg",
+    "https://www.longbeachgardenhotel.com/images/accom/sup-sea/sup-sea-1.jpg",
+    "https://www.longbeachgardenhotel.com/images/accom/deluxe/deluxe-1.jpg",
+    "https://www.longbeachgardenhotel.com/images/accom/mini/mini-01.jpg"
+   ]
+  },
+  "royal-cliff-beach-hotel": {
+   "name": "Royal Cliff Beach Hotel",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "Pattaya, Thailand",
+   "site": "https://www.royalcliff.com/",
+   "match": [
+    "royal cliff beach hotel"
+   ],
+   "imgs": [
+    "/img/hotels/royal-cliff-beach-hotel-1.jpg",
+    "/img/hotels/royal-cliff-beach-hotel-2.jpg",
+    "/img/hotels/royal-cliff-beach-hotel-3.jpg",
+    "/img/hotels/royal-cliff-beach-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный золотистый пляж с эксклюзивным доступом.",
+     "uz": "Ikkinchi qavatli eksklyuziv ikki xususiy plyaj va toza oltin qirg'oqlar.",
+     "en": "Exclusive access to two private pristine golden beaches."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Шведский стол на завтрак, рестораны международной, азиатской и европейской кухни.",
+     "uz": "Nonushta bufeti, xalqaro, osiyo va yevropa oshxonasi restoranlari.",
+     "en": "Breakfast buffet, international, Asian, and European cuisine restaurants."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "7 потрясающих бассейнов, включая панорамные и инфинити.",
+     "uz": "7 ta ajoyib basseyn, shu jumladan panorama va infiniti basseynlari.",
+     "en": "7 stunning swimming pools including panorama and infinity pools."
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Funtasea и тайская кулинарная школа для детей.",
+     "uz": "Funtasea bolalar klubi va bolalar uchun Tailand oshpazlik maktabi.",
+     "en": "Funtasea Kids Club and Thai Cooking School for children."
+    }
+   ],
+   "desc": {
+    "ru": "Royal Cliff Beach Hotel — это отель 5 звезд в Паттайе, открытый в 1974 году. Он отлично подходит для пар, семей и бизнес-путешественников. Гостей ждут собственные частные пляжи, разнообразные рестораны, спа-центр и множество бассейнов.",
+    "uz": "Royal Cliff Beach Hotel — Pattaya shahridagi 5 yulduzli mehmonxona bo'lib, 1974 yilda ochilgan. U juftliklar, oilalar va biznes sayohatchilar uchun juda mos keladi. Mehmonlarni xususiy plyajlar, turli xil restoranlar, spa markazi va ko'plab basseynlar kutmoqda.",
+    "en": "Royal Cliff Beach Hotel is a 5-star hotel in Pattaya, opened in 1974. It is great for couples, families, and business travelers. Guests can enjoy private beaches, various restaurants, a spa center, and multiple pools."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1974",
+     "uz": "Ochilgan yili: 1974",
+     "en": "Opened: 1974"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, 1-я береговая линия.",
+     "uz": "Plyaj xususiy, 1-qirg'oq liniyasi.",
+     "en": "Private beach, 1st coastline."
+    },
+    {
+     "i": "🚌",
+     "w": false,
+     "ru": "Предоставляется бесплатный трансфер до центра города.",
+     "uz": "Shahar markaziga bepul transfer taqdim etiladi.",
+     "en": "Free shared shuttle transfer to city centre is provided."
+    },
+    {
+     "i": "🧸",
+     "w": true,
+     "ru": "Детский клуб Funtasea закрыт по понедельникам.",
+     "uz": "Funtasea bolalar klubi dushanba kunlari yopiq.",
+     "en": "Funtasea Kids Club is closed on Mondays."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Эксклюзивный доступ к двум частным пляжам с чистым золотым песком",
+       "uz": "Toza oltin qumli ikkita xususiy plyajga eksklyuziv kirish",
+       "en": "Exclusive access to two private pristine golden beaches",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтраки «шведский стол»",
+       "uz": "Nonushta bufeti",
+       "en": "Breakfasts Buffet",
+       "paid": false
+      },
+      {
+       "ru": "Международное меню, морепродукты и фьюжн",
+       "uz": "Xalqaro menyu, dengiz mahsulotlari va fyuzyn oshxonasi",
+       "en": "International menu, Seafood & fusion cuisine",
+       "paid": true
+      },
+      {
+       "ru": "Рестораны европейской, китайской, японской и индийской кухни",
+       "uz": "Yevropa, xitoy, yapon va hind oshxonasi restoranlari",
+       "en": "European, Chinese, Japanese, and Indian cuisine",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Funtasea",
+       "uz": "Funtasea bolalar klubi",
+       "en": "Funtasea – Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Тайская кулинарная школа для детей Nah Pah",
+       "uz": "Bolalar uchun Nah Pah Tailand oshpazlik maktabi",
+       "en": "Nah Pah – Thai Cooking School (For children)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "7 бассейнов (включая Royal Wing, инфинити и Sky Aquarium)",
+       "uz": "7 ta basseyn (jumladan Royal Wing, infiniti va Sky Aquarium)",
+       "en": "7 swimming pools including Royal Wing, infinity and Sky Aquarium",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Cliff Spa",
+       "uz": "Cliff Spa markazi",
+       "en": "Cliff Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр Fitz Club (тренажерный зал, сауна, теннис, сквош)",
+       "uz": "Fitz Club fitnes markazi (trenajor zali, sauna, tennis, skvosh)",
+       "en": "Fitz Club – Fitness Centre (Gym, Sauna & Steam, Tennis Courts, Squash Courts)",
+       "paid": true
+      },
+      {
+       "ru": "Игровая зона The Verge и торговая галерея",
+       "uz": "The Verge o'yin zonasi va savdo majmuasi",
+       "en": "The Verge – Game Zone and Shopping Arcade",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный общий трансфер до центра города",
+       "uz": "Shahar markaziga bepul umumiy transfer",
+       "en": "FREE SHARED SHUTTLE TRANSFER TO CITY CENTRE",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes-markaz",
+       "en": "Business Centre",
+       "paid": true
+      },
+      {
+       "ru": "Отельная клиника",
+       "uz": "Mehmonxona klinikasi",
+       "en": "Hotel Clinic",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Grand Ocean Pearl rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Высокий этаж / панорамный вид на океан",
+      "uz": "Yuqori qavat / okeanning panoramali manzarasi",
+      "en": "High floor / panoramic ocean views"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.royalcliff.com/",
+    "https://www.royalcliff.com/main/facilities-hours/",
+    "https://www.royalcliff.com/wp-content/uploads/2022/09/14_Royal-Cliff-Beach-Hotel-Swimming-Pool-scaled.jpg",
+    "https://www.royalcliff.com/wp-content/uploads/2026/12/RC_Pool-Beach-05.webp",
+    "https://www.royalcliff.com/wp-content/uploads/2026/12/RC_Pool-Beach-05-2048x1365.webp",
+    "https://www.royalcliff.com/wp-content/uploads/2026/03/RC_Regency-Suite-1-02-1.jpg"
+   ]
+  },
+  "cape-dara-resort": {
+   "name": "Cape Dara Resort",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "256 Na Kluea 20 Alley, Muang Pattaya, Bang Lamung District, Chon Buri 20150",
+   "site": "https://capedarapattaya.com/",
+   "match": [
+    "cape dara resort"
+   ],
+   "imgs": [
+    "/img/hotels/cape-dara-resort-1.jpg",
+    "/img/hotels/cape-dara-resort-2.jpg",
+    "/img/hotels/cape-dara-resort-3.jpg",
+    "/img/hotels/cape-dara-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж Dara Beach",
+     "uz": "Xususiy Dara Beach plyaji",
+     "en": "Private Dara Beach"
+    },
+    {
+     "i": "✈️",
+     "ru": "118 км от аэропорта Суварнабхуми",
+     "uz": "Suvarnabhumi aeroportigacha 118 km",
+     "en": "118 km from Suvarnabhumi airport"
+    },
+    {
+     "i": "🍳",
+     "ru": "Ежедневный завтрак включен в ресторане Radius",
+     "uz": "Kundalik nonushta Radius restoranida kiritilgan",
+     "en": "Daily breakfast is included at the Radius restaurant"
+    },
+    {
+     "i": "👶",
+     "ru": "Есть детская игровая комната",
+     "uz": "Bolalar o'yin xonasi mavjud",
+     "en": "Playroom available for kids"
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный отель Cape Dara Resort расположен на первой линии в Паттайе и отлично подходит для пар и семей с детьми. К услугам гостей собственный пляж, бассейны, рестораны и спа-центр. Обратите внимание, что курение в номерах строго запрещено и облагается штрафом, а также в отеле действуют правила против продуктов с сильным запахом.",
+    "uz": "Besh yulduzli Cape Dara Resort mehmonxonasi Pattayada birinchi liniyada joylashgan bo'lib, juftliklar va bolali oilalar uchun juda mos keladi. Mehmonlarga xususiy plyaj, basseynlar, restoranlar va spa-markaz taqdim etiladi. Shuni yodda tutingki, xonalarda chekish qat'iyan taqiqlangan va jarima solinadi, shuningdek mehmonxonada o'tkir hidli mahsulotlarga qarshi qoidalar mavjud.",
+    "en": "The 5-star Cape Dara Resort is located on the beachfront in Pattaya and is ideal for couples and families with children. Guests can enjoy a private beach, swimming pools, restaurants, and a spa center. Please note that smoking in guest rooms is strictly prohibited and subject to a fine, and rules against strong-smelling foods also apply."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда: 15:00",
+     "uz": "Ro'yxatdan o'tish vaqti (check-in): 15:00",
+     "en": "Check-in time: 15:00"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории",
+     "uz": "Hududda bepul Wi-Fi",
+     "en": "Complimentary Wi-Fi"
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "В номерах курение запрещено. Штраф за курение в номерах — 5 000 бат.",
+     "uz": "Xonalarda chekish taqiqlangan. Xonalarda chekkanlik uchun jarima — 5 000 baht.",
+     "en": "Smoking is not allowed in guest rooms. A fine of 5,000 Baht will be charged for smoking inside."
+    },
+    {
+     "i": "🦨",
+     "w": true,
+     "ru": "Еда, фрукты и напитки с сильным запахом строго запрещены. Штраф — 2 000 бат.",
+     "uz": "O'tkir hidli oziq-ovqat, mevalar va ichimliklar qat'iyan taqiqlangan. Jarima — 2 000 baht.",
+     "en": "Food, fruits, and drinks with strong smell are strictly prohibited. A fine of 2,000 Baht will be charged."
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Размещение с домашними животными не допускается.",
+     "uz": "Uy hayvonlari bilan kelish taqiqlangan.",
+     "en": "Pets are not allowed in the property."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж Dara Beach",
+       "uz": "Xususiy Dara Beach plyaji",
+       "en": "Private Dara Beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ежедневный завтрак включен в ресторане Radius",
+       "uz": "Radius restoranida har kunlik nonushta kiritilgan",
+       "en": "Daily Breakfast included at Radius",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Radius",
+       "uz": "Radius restorani",
+       "en": "Radius Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Ming Xing",
+       "uz": "Ming Xing restorani",
+       "en": "Ming Xing Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Кафе Mellow Bakery",
+       "uz": "Mellow Bakery kafesi",
+       "en": "Mellow Bakery Cafe",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Игровая комната",
+       "uz": "O'yin xonasi",
+       "en": "Playroom",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны",
+       "uz": "Basseynlar",
+       "en": "Swimming Pools",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness Centre",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Luminous Spa",
+       "uz": "Luminous Spa markazi",
+       "en": "Luminous Spa",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорты Суварнабхуми, Дон Мыанг и У-Тапао (доступен при бронировании)",
+       "uz": "Suvarnabhumi, Don Mueang va U-Tapao aeroportlaridan/aeroportlariga transfer (bron qilish jarayonida qo'shimcha sifatida mavjud)",
+       "en": "Airport transfers to/from airports available as an add-on in the booking process",
+       "paid": true
+      },
+      {
+       "ru": "Индивидуальная регистрация заезда и выезда в Top Star Private Pool Residence",
+       "uz": "Top Star Private Pool Residence'da shaxsiy ro'yxatdan o'tish",
+       "en": "Private check-in & out at Top Star Private Pool Residence",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room Sea View",
+     "m2": 46,
+     "max": "3",
+     "x": {
+      "ru": "С видом на море, с 5-го этажа и выше",
+      "uz": "Dengiz manzarali, 5-qatdan boshlab",
+      "en": "Sea view, located from 5th floor up"
+     }
+    },
+    {
+     "n": "Deluxe King Room Sea View",
+     "m2": 46,
+     "max": "3",
+     "x": {
+      "ru": "С видом на море, с 5-го этажа и выше",
+      "uz": "Dengiz manzarali, 5-qatdan boshlab",
+      "en": "Sea view, located from 5th floor up"
+     }
+    },
+    {
+     "n": "Deluxe Corner Room Sea View",
+     "m2": 59,
+     "max": "3",
+     "x": {
+      "ru": "Угловой номер с видом на море",
+      "uz": "Dengiz manzarali burchak xona",
+      "en": "Corner room with sea view"
+     }
+    },
+    {
+     "n": "Deluxe Corner King Room Sea View",
+     "m2": 59,
+     "max": "3",
+     "x": {
+      "ru": "Угловой номер с видом на море",
+      "uz": "Dengiz manzarali burchak xona",
+      "en": "Corner room with sea view"
+     }
+    },
+    {
+     "n": "Deluxe Terrace Room Sea View and City View",
+     "m2": 61,
+     "max": "3",
+     "x": {
+      "ru": "С видом на море и город, терраса",
+      "uz": "Dengiz va shahar manzarali, terrasali",
+      "en": "Sea and city view, with terrace"
+     }
+    },
+    {
+     "n": "Dara Deluxe Room Sea View",
+     "m2": 45,
+     "max": "3",
+     "x": {
+      "ru": "С видом на море, передний угловой номер",
+      "uz": "Dengiz manzarali, oldingi burchak xona",
+      "en": "Sea view, front-corner position"
+     }
+    },
+    {
+     "n": "Dara Suite Sea View",
+     "m2": 59,
+     "max": "3",
+     "x": {
+      "ru": "Студия с панорамным видом на море 180 градусов",
+      "uz": "180 daraja dengiz manzarali studiya",
+      "en": "Studio style, 180 degree sea views"
+     }
+    },
+    {
+     "n": "Dara Beachfront Suite Sea View",
+     "m2": 47,
+     "max": "3",
+     "x": {
+      "ru": "В 5-этажном здании у пляжа, с видом на море",
+      "uz": "Plyaj bo'yidagi 5 qavatli binoda, dengiz manzarali",
+      "en": "Located in 5 storey beachfront building, sea view"
+     }
+    },
+    {
+     "n": "Dara Private Pool Suite Sea View",
+     "m2": 44,
+     "max": "3",
+     "x": {
+      "ru": "На первом этаже прибрежного здания, с видом на море",
+      "uz": "Plyaj bo'yidagi binoning birinchi qavatida, dengiz manzarali",
+      "en": "First floor of beachfront building, sea view"
+     }
+    },
+    {
+     "n": "Junior Family Suite",
+     "m2": 91,
+     "max": "4",
+     "x": {
+      "ru": "1 спальня и 1 гостиная",
+      "uz": "1 ta yotoqxona va 1 ta mehmonxona",
+      "en": "1 bedroom and 1 living room"
+     }
+    },
+    {
+     "n": "Family Suite Sea View",
+     "m2": 148,
+     "max": "6",
+     "x": {
+      "ru": "2 спальни, 2 ванные комнаты, с видом на море",
+      "uz": "2 ta yotoqxona, 2 ta hammom, dengiz manzarali",
+      "en": "2 bedrooms, 2 bathrooms, sea view"
+     }
+    },
+    {
+     "n": "Duplex Suite Sea View",
+     "m2": 108,
+     "max": "5",
+     "x": {
+      "ru": "Двухуровневый, 2 спальни и 2 ванные комнаты",
+      "uz": "Ikki qavatli, 2 ta yotoqxona va 2 ta hammom",
+      "en": "Duplex, 2 bedrooms and 2 bathrooms"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://capedarapattaya.com/",
+    "https://capedarapattaya.com/about/",
+    "https://capedarapattaya.com/information/",
+    "https://capedarapattaya.com/restaurants/",
+    "https://capedarapattaya.com/rooms/",
+    "https://capedarapattaya.com/spa/",
+    "https://capedarapattaya.com/img/3af4014421c31f45.webp",
+    "https://capedarapattaya.com/img/1ad626ec34962c9b.webp",
+    "https://capedarapattaya.com/img/50f69029cd779e27.webp",
+    "https://capedarapattaya.com/img/05dd94ab6d32d938.webp"
+   ]
   }
  },
  "skip": {
@@ -35925,6 +40348,19 @@
   "le meridien phuket beach resort": "2026-12-14",
   "riu atoll": "2026-12-14",
   "sawaddi patong resort & spa by deragatzki": "2026-12-14",
-  "novotel phuket kata avista resort and spa": "2026-12-14"
+  "novotel phuket kata avista resort and spa": "2026-12-14",
+  "sunwing bangtao beach": "2026-12-15",
+  "angsana laguna phuket": "2026-12-15",
+  "banthai beach resort": "2026-12-15",
+  "patong resort hotel": "2026-12-15",
+  "novotel phuket resort": "2026-12-15",
+  "twinpalms phuket": "2026-12-15",
+  "beyond resort kata": "2026-12-15",
+  "swissotel phuket kamala beach": "2026-12-15",
+  "ambassador city jomtien hotel": "2026-12-15",
+  "centara grand mirage beach resort pattaya": "2026-12-15",
+  "hard rock hotel pattaya": "2026-12-15",
+  "grand jomtien palace hotel": "2026-12-15",
+  "cholchan pattaya beach resort": "2026-12-15"
  }
 }
