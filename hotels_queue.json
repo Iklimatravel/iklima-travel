@@ -2206,11 +2206,6 @@
    "resort": "Фукуок"
   },
   {
-   "raw": "Cassia Cottage",
-   "c": "vietnam",
-   "resort": "Фукуок"
-  },
-  {
    "raw": "Dusit Princess Moonrise Beach Resort",
    "c": "vietnam",
    "resort": "Фукуок"
@@ -2222,11 +2217,6 @@
   },
   {
    "raw": "Amour Resort Phu Quoc",
-   "c": "vietnam",
-   "resort": "Фукуок"
-  },
-  {
-   "raw": "Sunset Sanato Resort & Villas",
    "c": "vietnam",
    "resort": "Фукуок"
   },
@@ -2249,6 +2239,76 @@
    "raw": "The Shells Resort & Spa Phu Quoc",
    "c": "vietnam",
    "resort": "Фукуок"
+  },
+  {
+   "raw": "Grand Mirage Resort & Thalasso Bali",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "Melia Bali",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "The Westin Resort Nusa Dua Bali",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "Grand Hyatt Bali",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "Hilton Bali Resort",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "Hard Rock Hotel Bali",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "The Stones Hotel - Legian Bali Autograph Collection",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "Sheraton Bali Kuta Resort",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "Komaneka at Bisma Ubud",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "Viceroy Bali",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "Alila Ubud",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "Samsaara Resort & Spa",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "W Bali - Seminyak",
+   "c": "bali",
+   "resort": "Бали"
+  },
+  {
+   "raw": "The Seminyak Beach Resort & Spa",
+   "c": "bali",
+   "resort": "Бали"
   }
  ],
  "resorts_done": [
@@ -2275,6 +2335,7 @@
   "thai|Паттайя",
   "thai|Самуи",
   "vietnam|Нячанг",
-  "vietnam|Фукуок"
+  "vietnam|Фукуок",
+  "bali|Бали"
  ]
 }

@@ -45684,6 +45684,3999 @@
     "https://salindaresort.com/uploads/banners/3/banner-1.jpg",
     "https://salindaresort.com/uploads/banners/4/banner-2.jpg"
    ]
+  },
+  "cassia-cottage": {
+   "name": "Cassia Cottage",
+   "stars": null,
+   "c": "vietnam",
+   "city": {
+    "ru": "Фукуок, Вьетнам",
+    "uz": "Phu Quoc, Vyetnam",
+    "en": "Phu Quoc, Vietnam"
+   },
+   "addr": "Phu Quoc, Vietnam",
+   "site": "https://cassiacottage.com/",
+   "match": [
+    "cassia cottage"
+   ],
+   "imgs": [
+    "/img/hotels/cassia-cottage-1.jpg",
+    "/img/hotels/cassia-cottage-2.jpg",
+    "/img/hotels/cassia-cottage-3.jpg",
+    "/img/hotels/cassia-cottage-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Ба Кео с мягким песком прямо у отеля, между ними нет дорог",
+     "uz": "Mehmonxona oldida yumshoq qumli Ba Keo plyaji, ular orasida yo‘llar yo‘q",
+     "en": "Ba Keo beach with soft sand right by the hotel, zero roads in between"
+    },
+    {
+     "ru": "До аэропорта 15 минут",
+     "uz": "Aeroportgacha 15 daqiqa",
+     "en": "15 minutes to the airport",
+     "i": "✈️"
+    },
+    {
+     "ru": "Ресторан The Spice House с местными и западными блюдами",
+     "uz": "The Spice House restorani mahalliy va g‘arbiy taomlar bilan",
+     "en": "The Spice House restaurant with local and Western dishes",
+     "i": "🍽️"
+    },
+    {
+     "ru": "Для детей есть отдельный бассейн",
+     "uz": "Bolalar uchun alohida hovuz mavjud",
+     "en": "Family-friendly kid's pool available",
+     "i": "👶"
+    }
+   ],
+   "desc": {
+    "ru": "Cassia Cottage на острове Фукуок отлично подходит для семейного отдыха и пар. Гостей ждут 58 номеров, три бассейна и собственный пляж. Обратите внимание, что в номерах намеренно нет телевизоров для полноценного цифрового детокса.",
+    "uz": "Phu Quok orolidagi Cassia Cottage oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonlarni 58 ta xona, uchta hovuz va xususiy plyaj kutmoqda. E'tibor bering, to'liq raqamli detoks uchun xonalarda ataylab televizorlar yo'q.",
+    "en": "Cassia Cottage in Phu Quoc is great for families and couples. Guests will enjoy 58 rooms, three swimming pools, and a private beach. Please note that rooms are intentionally built without televisions to promote a complete digital detox."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1999",
+     "uz": "Ochilgan yili: 1999",
+     "en": "Opened in: 1999"
+    },
+    {
+     "ru": "Всего номеров: 58",
+     "uz": "Jami xonalar: 58",
+     "en": "Total rooms: 58"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, 1-я линия",
+     "uz": "Xususiy plyaj, 1-chi liniya",
+     "en": "Private beach, 1st line"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi",
+     "uz": "Bepul Wi-Fi",
+     "en": "Complimentary Wifi"
+    },
+    {
+     "i": "📺",
+     "w": true,
+     "ru": "В номерах и коттеджах намеренно нет телевизоров для полного цифрового детокса",
+     "uz": "To'liq raqamli detoks uchun xonalar va kottejlarda ataylab televizorlar yo'q",
+     "en": "Rooms and cottages are intentionally built without televisions to promote a complete digital detox"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж Ба Кео с мягким песком",
+       "uz": "Yumshoq qumli Ba Keo plyaji",
+       "en": "Ba Keo Beach with soft sand",
+       "paid": false
+      },
+      {
+       "ru": "Между отелем и пляжем нет дорог и движения транспорта",
+       "uz": "Mehmonxona va plyaj o'rtasida yo'llar va transport harakati yo'q",
+       "en": "Zero roads or traffic between the hotel and the beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан The Spice House",
+       "uz": "The Spice House restorani",
+       "en": "The Spice House Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Бар на пляже The Malabar by the Sea",
+       "uz": "Plyajdagi The Malabar by the Sea bari",
+       "en": "The Malabar by the Sea beachfront bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский бассейн, дружелюбный для семей",
+       "uz": "Oilalar uchun mo'ljallangan bolalar hovuzi",
+       "en": "Family-friendly kid's pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Три бассейна, включая инфинити-бассейн, бассейн для взрослых и два тихих садовых бассейна",
+       "uz": "Uchta hovuz, shu jumladan cheksiz hovuz, kattalar uchun hovuz va ikkita tinch bog' hovuzi",
+       "en": "Three swimming pools including infinity pool, adults-only pool, and two quiet garden pools",
+       "paid": false
+      },
+      {
+       "ru": "Йога, медитация и дыхательные практики",
+       "uz": "Yoga, meditatsiya va nafas olish mashqlari",
+       "en": "Yoga, meditation, and breathwork sessions",
+       "paid": false
+      },
+      {
+       "ru": "Традиционный массаж",
+       "uz": "An'anaviy massaj",
+       "en": "Traditional massages",
+       "paid": true
+      },
+      {
+       "ru": "Травы и спа-процедуры с горячими камнями",
+       "uz": "Issiq toshlar bilan spa muolajalari",
+       "en": "Hot-stone treatments",
+       "paid": true
+      },
+      {
+       "ru": "Тренажерный зал с видом на сад",
+       "uz": "Bog' manzarali trenajor zali",
+       "en": "Garden-view gym",
+       "paid": false
+      },
+      {
+       "ru": "Каякинг и сапбординг",
+       "uz": " Kayaking va sup-serfing",
+       "en": "Kayaking and stand-up paddleboarding",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет Wi-Fi",
+       "uz": "Simsiz internet Wi-Fi",
+       "en": "Complimentary Wifi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта",
+       "uz": "Aeroportdan transfer",
+       "en": "Airport transfer",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Garden Deluxe",
+     "m2": 32,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад / Корпуса наследственного сада / 6 единиц",
+      "uz": "Bog' manzarasi / Meros bog' binolari / 6 ta xona",
+      "en": "Garden View / Heritage garden buildings / 6 units"
+     }
+    },
+    {
+     "n": "Premium Sea Front",
+     "m2": 60,
+     "max": null,
+     "x": {
+      "ru": "Перед пляжем / Вид на океан или частичный вид",
+      "uz": "Plyaj ro'parasida / Okean yoki qisman okean manzarasi",
+      "en": "In front of the beach / Ocean or partial ocean view"
+     }
+    },
+    {
+     "n": "The Beach House",
+     "m2": 175,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан / Крыло наследия / 2 спальни / 2 единицы",
+      "uz": "Okean manzarasi / Meros qanoti / 2 ta yotoqxona / 2 ta xona",
+      "en": "Ocean View / Heritage Wing / 2 bedrooms / 2 units"
+     }
+    },
+    {
+     "n": "Standard Seaview",
+     "m2": 30,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан / Сиамский залив / 2 единицы",
+      "uz": "Okean manzarasi / Tailand qo'ltig'i / 2 ta xona",
+      "en": "Ocean View / Gulf of Thailand / 2 units"
+     }
+    },
+    {
+     "n": "Large Seaview",
+     "m2": 70,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан / Сад наследия / 2 единицы",
+      "uz": "Okean manzarasi / Meros bog'i / 2 ta xona",
+      "en": "Ocean View / Heritage garden / 2 units"
+     }
+    },
+    {
+     "n": "Garden Cottage",
+     "m2": 38,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад / 12 единиц",
+      "uz": "Bog' manzarasi / 12 ta xona",
+      "en": "Garden View / 12 units"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://cassiacottage.com/",
+    "https://cassiacottage.com/rooms_and_cottages/garden-deluxe/",
+    "https://cassiacottage.com/rooms-cottage/premium-sea-front/",
+    "https://cassiacottage.com/rooms-cottage/the-beach-houses/",
+    "https://cassiacottage.com/rooms-cottage/standard-seaview/",
+    "https://cassiacottage.com/rooms-cottage/large-seaview/",
+    "https://cassiacottage.com/wp-content/uploads/2024/10/cassia-cottage-1.jpg",
+    "https://cassiacottage.com/wp-content/uploads/2024/12/Premium-seafront.jpg",
+    "https://cassiacottage.com/wp-content/uploads/2024/12/Premium-sea-front.jpg",
+    "https://cassiacottage.com/wp-content/uploads/2024/12/Premium-sea-front-2.jpg"
+   ]
+  },
+  "sunset-sanato-resort-villas": {
+   "name": "Sunset Sanato Resort & Villas",
+   "stars": null,
+   "c": "vietnam",
+   "city": {
+    "ru": "Фукуок, Вьетнам",
+    "uz": "Phu Quoc, Vetnam",
+    "en": "Phu Quoc, Vietnam"
+   },
+   "addr": "Đường Bào, Dương Tơ, Phú Quốc, An Giang, Vietnam",
+   "site": "https://www.sunsetsanato.com/en/",
+   "match": [
+    "sunset sanato resort & villas"
+   ],
+   "imgs": [
+    "/img/hotels/sunset-sanato-resort-villas-1.jpg",
+    "/img/hotels/sunset-sanato-resort-villas-2.jpg",
+    "/img/hotels/sunset-sanato-resort-villas-3.jpg",
+    "/img/hotels/sunset-sanato-resort-villas-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: 400 метров песчаного пляжа на первой линии, вид на закат.",
+     "uz": "Plyaj: Birinchi liniyada 400 metrlik qumli plyaj, quyosh botish manzarasi.",
+     "en": "Beach: 400m beachfront on the first line with sunset views."
+    },
+    {
+     "i": "✈️",
+     "ru": "Аэропорт: в 5 км от отеля.",
+     "uz": "Aeroport: mehmonxonadan 5 km masofada.",
+     "en": "Airport: 5 km from the hotel."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны с местной, итальянской и международной кухней, бары.",
+     "uz": "Ovqatlanish: mahalliy, italyan va xalqaro oshxona restoranlari, barlar.",
+     "en": "Dining: restaurants featuring local, Italian, and international cuisine, and bars."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб для детей 4–12 лет и аквапарк.",
+     "uz": "Bolalar uchun: 4–12 yoshli bolalar uchun bolalar klubi va akvapark.",
+     "en": "For kids: kids club for ages 4–12 and a water park."
+    }
+   ],
+   "desc": {
+    "ru": "Sunset Sanato Resort & Villas идеально подходит для семейного отдыха и пар. К услугам гостей собственный пляж, аквапарк, рестораны и разнообразные виллы с собственными бассейнами. Отель расположен всего в 5 км от аэропорта Фукуок. Доступны халяльные требования по предварительному запросу.",
+    "uz": "Sunset Sanato Resort & Villas oilaviy dam olish va juftliklar uchun juda mos keladi. Mehmonlar ixtiyorida xususiy plyaj, akvapark, restoranlar va shaxsiy basseynli turar joylar mavjud. Mehmonxona Phu Quoc aeroportidan atigi 5 km masofada joylashgan. Halol talablar oldindan xabar berish orqali taqdim etiladi.",
+    "en": "Sunset Sanato Resort & Villas is ideal for families and couples. Guests can enjoy a private beach, water park, restaurants, and various villas with private pools. The hotel is located just 5 km from Phu Quoc airport. Halol-friendly requirements are available upon advance communication."
+   },
+   "facts": [
+    {
+     "ru": "Всего 400 номеров и вилл",
+     "uz": "Jami 400 ta xona va villa",
+     "en": "Total of 400 rooms and villas"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный песчаный пляж на первой линии.",
+     "uz": "Birinchi liniyada xususiy qumli plyaj.",
+     "en": "Private sandy beach on the first line."
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": false,
+     "ru": "Аквапарк Sanato входит в стоимость проживания для гостей курорта.",
+     "uz": "Sanato akvaparki kurort mehmonlari uchun bepul kiritilgan.",
+     "en": "Sanato Water Park is included for resort guests."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб работает ежедневно с 09:00 до 17:00 для детей 4–12 лет.",
+     "uz": "Bolalar klubi har kuni soat 09:00 dan 17:00 gacha 4–12 yoshli bolalar uchun ishlaydi.",
+     "en": "Kids Club is open daily from 09:00 to 17:00 for children aged 4–12."
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "Халяльные требования могут быть учтены при предварительном запросе.",
+     "uz": "Oldindan xabar berish orqali halol talablar taqdim etilishi mumkin.",
+     "en": "Halol-friendly requirements can be arranged upon advance communication."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд с 15:00, выезд до 12:00.",
+     "uz": "Ro'yxatdan o'tish 15:00 dan, chiqish 12:00 gacha.",
+     "en": "Check-in from 3:00 PM, check-out by 12:00 PM."
+    },
+    {
+     "i": "👔",
+     "w": false,
+     "ru": "В отеле действует повседневный стиль одежды (resort casual).",
+     "uz": "Mehmonxonada kundalik kiyim qoidasi (resort casual) amal qiladi.",
+     "en": "Dress code is resort casual."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж протяженностью 400 м (Bai Truong)",
+       "uz": "400 m uzunlikdagi xususiy qumli plyaj (Bai Truong)",
+       "en": "400m private sandy beach on Bai Truong",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны вьетнамской, итальянской и международной кухни",
+       "uz": "Vetnam, italyan va xalqaro oshxona restoranlari",
+       "en": "Vietnamese, Italian, and international cuisine restaurants",
+       "paid": true
+      },
+      {
+       "ru": "Барбекю из морепродуктов и бары",
+       "uz": "Dengiz mahsulotlaridan barbekyu va barlar",
+       "en": "Seafood BBQ and bars",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб для детей 4–12 лет (творчество, игры)",
+       "uz": "4–12 yoshli bolalar uchun klub (ijod, o‘yinlar)",
+       "en": "Kids Club for ages 4–12 (arts, games)",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк Sanato с горками и детскими зонами",
+       "uz": "Tepaliklar va bolalar zonalari bo'lgan Sanato akvaparki",
+       "en": "Sanato Water Park with slides and kids areas",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Аквапарк с водными горками",
+       "uz": "Suv slaydlari bo'lgan akvapark",
+       "en": "Water park with water slides",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный клуб с фотозонами",
+       "uz": "Suratga tushish zonalari bo'lgan plyaj klubi",
+       "en": "Beach club with photo spots",
+       "paid": true
+      },
+      {
+       "ru": "СПА-центр (массаж, уход)",
+       "uz": "SPA markazi (massaj, parvarish)",
+       "en": "Spa center (massage, treatments)",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта (каякинг, гидроциклы)",
+       "uz": "Suv sporti turlari (kayak, gidrotsikl)",
+       "en": "Water sports (kayaking, jet ski)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi интернет",
+       "uz": "Wi-Fi internet",
+       "en": "Wi-Fi internet",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная уборка номеров",
+       "uz": "Xonalarni kundalik tozalash",
+       "en": "Daily housekeeping",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт",
+       "uz": "Aeroportga va aeroportdan transfer",
+       "en": "Airport transfer",
+       "paid": true
+      },
+      {
+       "ru": "Заказ частного шеф-повара на виллу",
+       "uz": "Villaga shaxsiy bosh oshpazni buyurtma qilish",
+       "en": "Private chef arrangements in villa",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "VIP Beachfront Villa",
+     "m2": 309,
+     "max": "8",
+     "x": {
+      "ru": "4 спальни, вид на пляж, частный бассейн",
+      "uz": "4 ta yotoqxona, plyaj manzarasi, shaxsiy basseyn",
+      "en": "4 bedrooms, beachfront view, private pool"
+     }
+    },
+    {
+     "n": "1-Bedroom Villa",
+     "m2": 130,
+     "max": "2",
+     "x": {
+      "ru": "1 спальня, вид на сад, частный бассейн",
+      "uz": "1 ta yotoqxona, bog' manzarasi, shaxsiy basseyn",
+      "en": "1 bedroom, garden view, private pool"
+     }
+    },
+    {
+     "n": "2-Bedroom Villa",
+     "m2": 160,
+     "max": "4",
+     "x": {
+      "ru": "2 спальни, вид на сад, частный бассейн",
+      "uz": "2 ta yotoqxona, bog' manzarasi, shaxsiy basseyn",
+      "en": "2 bedrooms, garden view, private pool"
+     }
+    },
+    {
+     "n": "3-Bedroom Villa",
+     "m2": 190,
+     "max": "6",
+     "x": {
+      "ru": "3 спальни, вид на океан и сад, частный бассейн",
+      "uz": "3 ta yotoqxona, okean va bog' manzarasi, shaxsiy basseyn",
+      "en": "3 bedrooms, ocean and garden view, private pool"
+     }
+    },
+    {
+     "n": "4-Bedroom Villa",
+     "m2": 231,
+     "max": "8",
+     "x": {
+      "ru": "4 спальни, вид на сад, частный бассейн",
+      "uz": "4 ta yotoqxona, bog' manzarasi, shaxsiy basseyn",
+      "en": "4 bedrooms, garden view, private pool"
+     }
+    },
+    {
+     "n": "5-Bedroom Villa",
+     "m2": 309,
+     "max": "10",
+     "x": {
+      "ru": "5 спален, вид на сад, частный бассейн",
+      "uz": "5 ta yotoqxona, bog' manzarasi, shaxsiy basseyn",
+      "en": "5 bedrooms, garden view, private pool"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Полная кухня (на виллах)",
+    "uz": "To'liq oshxona (villalarda)",
+    "en": "Full kitchen (in villas)"
+   },
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.sunsetsanato.com/en/",
+    "https://www.sunsetsanato.com/en/villas/",
+    "https://www.sunsetsanato.com/en/dining/",
+    "https://www.sunsetsanato.com/en/gallery/",
+    "https://www.sunsetsanato.com/en/villas/vip-beachfront/",
+    "https://www.sunsetsanato.com/en/villas/1br/",
+    "https://www.sunsetsanato.com/og-default.jpg",
+    "https://www.sunsetsanato.com/images/hero-sunset-mobile.webp",
+    "https://www.sunsetsanato.com/images/hero-sunset.webp",
+    "https://www.sunsetsanato.com/images/villa-vip-beachfront.webp"
+   ]
+  },
+  "mulia-resort": {
+   "name": "Mulia Resort",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Нуса-Дуа, Бали, Индонезия",
+    "uz": "Nusa Dua, Bali, Indoneziya",
+    "en": "Nusa Dua, Bali, Indonesia"
+   },
+   "addr": "Jl. Raya Nusa Dua Selatan, Kawasan Sawangan Nusa Dua 80362 Bali, Indonesia",
+   "site": "https://www.themulia.com/",
+   "match": [
+    "mulia resort",
+    "mulya resort"
+   ],
+   "imgs": [
+    "/img/hotels/mulia-resort-1.jpg",
+    "/img/hotels/mulia-resort-2.jpg",
+    "/img/hotels/mulia-resort-3.jpg",
+    "/img/hotels/mulia-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный, первая береговая линия, спокойная вода",
+     "uz": "Plyaj: xususiy, birinchi qirg'oq chizig'i, tinch suv",
+     "en": "Beach: private, first coastline, calm waters"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: 9 ресторанов и баров, шведские столы и авторская кухня",
+     "uz": "Ovqatlanish: 9 ta restoran va bar, shved stoli va mualliflik taomlari",
+     "en": "Dining: nine restaurants and bars, buffets and fine dining"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детские клубы, игровая зона и бассейн с горками",
+     "uz": "Bolalar uchun: bolalar klublari, o'yin zonasi va sirpanchiqli basseyn",
+     "en": "For kids: kids' clubs, gaming zone and splash pool with water slides"
+    }
+   ],
+   "desc": {
+    "ru": "Роскошный курорт для семей и пар на берегу океана. К услугам гостей собственный пляж с живописными видами на рассвет, множество бассейнов, ресторанов и спа-комплекс. Для детей предусмотрены клубы по возрасту и аквазона.",
+    "uz": "Oila va juftliklar uchun okean qirg'og'idagi hashamatli dam olish maskani. Mehmonlar uchun xususiy plyaj, ko'plab basseynlar, restoranlar va spa markazi mavjud. Bolalar uchun yoshiga mos klublar va akvazona tayyorlangan.",
+    "en": "A luxury resort for families and couples on the oceanfront. Guests can enjoy a private beach with sunrise views, multiple pools, restaurants, and a spa. Kids' clubs and a water play area are available for children."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi",
+     "en": "The hotel is great for family holidays"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Уединенный пляж длиной 1 км со спокойной водой",
+       "uz": "Tinch suvli 1 km uzunlikdagi xususiy plyaj",
+       "en": "Secluded 1 km beach with calm waters"
+      },
+      {
+       "ru": "Пляж Гегер",
+       "uz": "Geger plyaji",
+       "en": "Geger beach"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Международные шведские столы",
+       "uz": "Xalqaro shved stollari",
+       "en": "International buffets",
+       "paid": false
+      },
+      {
+       "ru": "Девять ресторанов и баров",
+       "uz": "To'qqizta restoran va bar",
+       "en": "Nine restaurants and bars",
+       "paid": false
+      },
+      {
+       "ru": "Комната десертов",
+       "uz": "Desertlar xonasi",
+       "en": "Dessert Room",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Mulia Kidz Club (3-8 лет)",
+       "uz": "Mulia Kidz Club bolalar klubi (3-8 yosh)",
+       "en": "Mulia Kidz Club (ages 3-8)",
+       "paid": false
+      },
+      {
+       "ru": "Клуб Mulia Kidz Explorer (8-12 лет)",
+       "uz": "Mulia Kidz Explorer klubi (8-12 yosh)",
+       "en": "Mulia Kidz Explorer (ages 8-12)",
+       "paid": false
+      },
+      {
+       "ru": "Игровая зона T-Zone для подростков (9-15 лет)",
+       "uz": "O'smirlar uchun T-Zone o'yin zonasi (9-15 yosh)",
+       "en": "T-Zone Gaming for teenagers aged 9 to 15",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн Splash Pool с водными горками (3-12 лет)",
+       "uz": "Suv sirpanchiqlari bo'lgan Splash Pool basseyni (3-12 yosh)",
+       "en": "Splash Pool with water slides (ages 3-12)",
+       "paid": false
+      },
+      {
+       "ru": "Йога для детей (4-10 лет)",
+       "uz": "Bolalar uchun yoga (4-10 yosh)",
+       "en": "Kids Yoga (ages 4-10)",
+       "paid": true
+      },
+      {
+       "ru": "Уроки плавания для детей (от 6 лет)",
+       "uz": "Bolalar uchun suzish darslari (6 yoshdan oshgan)",
+       "en": "Kids Swimming Lesson (above age 6)",
+       "paid": true
+      },
+      {
+       "ru": "Теннисная академия для детей (5-13 лет)",
+       "uz": "Bolalar uchun tennis akademiyasi (5-13 yosh)",
+       "en": "Kids Tennis Academy (ages 5-13)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Океанский бассейн",
+       "uz": "Okean basseyni",
+       "en": "Ocean Pool",
+       "paid": false
+      },
+      {
+       "ru": "Дворовый бассейн",
+       "uz": "Hovli basseyni",
+       "en": "Courtyard Pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Mulia Spa",
+       "uz": "Mulia Spa markazi",
+       "en": "Mulia Spa",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness Centre",
+       "paid": false
+      },
+      {
+       "ru": "Аэройога",
+       "uz": "Aeroyoga",
+       "en": "Aerial Yoga",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Услуги батлера",
+       "uz": "Batler xizmati",
+       "en": "Butler service",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes markaz",
+       "en": "Business Centre",
+       "paid": false
+      },
+      {
+       "ru": "Аренда надувных матрасов",
+       "uz": "Pufakli matraslar ijarasi",
+       "en": "Floaties For Rent",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Family Villa",
+     "m2": 600,
+     "max": "4",
+     "x": {
+      "ru": "Вилла с двумя спальнями, вид на океан или сад",
+      "uz": "Ikki yotoqxonali villa, okean yoki bog' manzarasi",
+      "en": "Two-bedroom villa with ocean or garden views"
+     }
+    },
+    {
+     "n": "The Earl",
+     "m2": 130,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид 180° на океан, сад или прямой доступ к лагунному бассейну",
+      "uz": "Okean, bog' manzarasi yoki lagun basseyniga to'g'ridan-to'g'ri kirish",
+      "en": "180° views of the ocean, garden, or direct lagoon pool access"
+     }
+    },
+    {
+     "n": "Royal Suite",
+     "m2": 83,
+     "max": "3",
+     "x": {
+      "ru": "Вид на сад, внутренний двор, пляж или прямой доступ к лагуне",
+      "uz": "Bog', hovli, plyaj manzarasi yoki lagunaga to'g'ridan-to'g'ri kirish",
+      "en": "Garden, courtyard, beachfront views, or direct lagoon access"
+     }
+    },
+    {
+     "n": "Marquess Villa",
+     "m2": 1010,
+     "max": "4",
+     "x": {
+      "ru": "Панорамный вид 180° на Индийский океан или сад",
+      "uz": "Hind okeani yoki bog'ning 180° panaramali manzarasi",
+      "en": "Panoramic 180° views of the Indian Ocean or garden"
+     }
+    },
+    {
+     "n": "One-bedroom Villa",
+     "m2": 505,
+     "max": "2",
+     "x": {
+      "ru": "Вид на океан или сад",
+      "uz": "Okean yoki bog' manzarasi",
+      "en": "Ocean or Garden View"
+     }
+    },
+    {
+     "n": "Mulia Mansion",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Ультра-роскошная вилла с шестью сьютами",
+      "uz": "Oltita suite xonali o'ta hashamatli villa",
+      "en": "Six-suite ultra-luxury villa"
+     }
+    },
+    {
+     "n": "Presidential Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Ультра-роскошная вилла с тремя сьютами",
+      "uz": "Uchta suite xonali o'ta hashamatli villa",
+      "en": "3-Suite ultra-luxury villa"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.themulia.com/",
+    "https://www.themulia.com/bali/mulia-villas",
+    "https://www.themulia.com/bali/experiences/family",
+    "https://www.themulia.com/bali/experiences/mulia-spa",
+    "https://www.themulia.com/bali/experiences/facilities",
+    "https://www.themulia.com/jakarta/the-suites",
+    "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/66a2139cf7043192bf76567a_247f1035f2b5bb26d55bf46d0adf2238_MB-TMB-Oasis%20Pool%20revised.webp",
+    "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/66fd1a486b970fc6ebca28c8_home-hero-image-mulia.webp",
+    "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/6699e61ff563b0f7e8192780_HMS-1920.webp",
+    "https://cdn.prod.website-files.com/6624ff6a5db57a668993dd4c/686cc1ce622705ab1dc8db37_MB.webp"
+   ]
+  },
+  "ayodya-resort-bali": {
+   "name": "Ayodya Resort Bali",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Нуса-Дуа, Бали",
+    "uz": "Nusa Dua, Bali",
+    "en": "Nusa Dua, Bali"
+   },
+   "addr": "Nusa Dua Bali",
+   "site": "https://ayodyaresortbali.com/",
+   "match": [
+    "ayodya resort bali"
+   ],
+   "imgs": [
+    "/img/hotels/ayodya-resort-bali-1.jpg",
+    "/img/hotels/ayodya-resort-bali-2.jpg",
+    "/img/hotels/ayodya-resort-bali-3.jpg",
+    "/img/hotels/ayodya-resort-bali-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Менгиат длиной 300 метров с белым песком и видом на Индийский океан",
+     "uz": "Mengiat qumli plyaji (300 metr) va Hind okeani manzarasi",
+     "en": "300-meter Mengiat white sand beach with Indian Ocean views"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступен пакет «Все включено» и множество ресторанов",
+     "uz": "All Inclusive paketi va ko'plab restoranlar mavjud",
+     "en": "All Inclusive Package and multiple restaurants available"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Для детей: клуб Camp Ananda, водные горки и игровая зона",
+     "uz": "Bolalar uchun: Camp Ananda klubi, suv slaydlari va o'yin maydonchasi",
+     "en": "For kids: Camp Ananda Kids Club, water slides and splash pad"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Главный семейный бассейн длиной 70 метров и инфинити-бассейн",
+     "uz": "70 metrli asosiy oilaviy basseyn va infiniti basseyn",
+     "en": "70-meter family main pool and infinity pool"
+    }
+   ],
+   "desc": {
+    "ru": "Ayodya Resort Bali — это пятизвездочный курорт на первой линии пляжа Нуса-Дуа, идеально подходящий для семейного отдыха и пар. Отель предлагает широкий выбор ресторанов, большие бассейны и развитую инфраструктуру для детей, включая клуб и водные горки. Из ограничений: трансфер из аэропорта предоставляется только при длительном проживании от 7 ночей.",
+    "uz": "Ayodya Resort Bali — Nusa Dua 1-chi liniyasida joylashgan besh yulduzli kurort bo'lib, oilaviy dam olish va juftliklar uchun juda mos keladi. Mehmonxona turli xil restoranlar, katta basseynlar va bolalar uchun klub hamda suv slaydlari kabi qulayliklarni taklif etadi. Cheklovlardan: aeroportdan transfer faqat 7 kechadan ortiq uzoq muddatli qolishlarda taqdim etiladi.",
+    "en": "Ayodya Resort Bali is a five-star resort on the first line of Nusa Dua beach, ideal for families and couples. The hotel offers a wide selection of restaurants, large pools, and kids' facilities including a club and water slides. Limitations: airport transfer is offered only with long stay offers of minimum 7 nights."
+   },
+   "facts": [
+    {
+     "i": "⭐",
+     "ru": "5 звезд",
+     "uz": "5 yulduz",
+     "en": "5 stars"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, 1-я береговая линия",
+     "uz": "Xususiy plyaj, 1-chi qirg'oq liniyasi",
+     "en": "Private beach, 1st coastline"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель ориентирован на семейный отдых",
+     "uz": "Mehmonxona oilaviy dam olishga mo'ljallangan",
+     "en": "Family-oriented hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Песчаный пляж Менгиат (300 метров)",
+       "uz": "Mengiat qumli plyaji (300 metr)",
+       "en": "Mengiat sandy beach (300 meters)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Пакет «Все включено»",
+       "uz": "All Inclusive paketi",
+       "en": "All Inclusive Package",
+       "paid": false
+      },
+      {
+       "ru": "Индонезийский и балийский ресторан Waterfall",
+       "uz": "Waterfall indonez va balin restoranlari",
+       "en": "Waterfall Indonesian & Balinese Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан японской кухни GENJI",
+       "uz": "GENJI yapon restorani",
+       "en": "GENJI Japanese Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Индийский ресторан Ganesha Ek Sanskriti",
+       "uz": "Ganesha Ek Sanskriti hind restorani",
+       "en": "Ganesha Ek Sanskriti Indian Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Вегетарианский ресторан Vegan Deli",
+       "uz": "Vegan Deli vegetarian restorani",
+       "en": "Vegan Deli",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров (24 часа)",
+       "uz": "Xonaga xizmat ko'rsatish (24 soat)",
+       "en": "In-Room Dining (24 Hours)",
+       "paid": true
+      },
+      {
+       "ru": "Мороженое Häagen-Dazs",
+       "uz": "Häagen-Dazs muzqaymog'i",
+       "en": "Häagen-Dazs Ice Cream",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Camp Ananda",
+       "uz": "Camp Ananda bolalar klubi",
+       "en": "Camp Ananda Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Водные горки и брызгальный бассейн",
+       "uz": "Suv slaydlari va bolalar hovuzi",
+       "en": "The Kids Water Slides & Splash Pad",
+       "paid": false
+      },
+      {
+       "ru": "Услуги няни",
+       "uz": " Nany xizmati",
+       "en": "Baby Sitting Service",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools & Leisure"
+     },
+     "items": [
+      {
+       "ru": "Главный семейный бассейн (70х10 метров)",
+       "uz": "Asosiy oilaviy basseyn (70x10 metr)",
+       "en": "Family Pool / main pool (70x10 meters)",
+       "paid": false
+      },
+      {
+       "ru": "Инфинити-бассейн",
+       "uz": "Infiniti basseyn",
+       "en": "Infinity Pool",
+       "paid": false
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajyor zali",
+       "en": "Gym",
+       "paid": false
+      },
+      {
+       "ru": "Корты для падел-тенниса",
+       "uz": "Padel tennisi kortlari",
+       "en": "Padel Courts",
+       "paid": true
+      },
+      {
+       "ru": "Спа-центр (балийский массаж, скрабы, уход за лицом)",
+       "uz": "Spa markazi (balin massaji, skrablar)",
+       "en": "Spa (traditional Balinese massages, scrubs, facials)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Свадебные услуги",
+       "uz": "To'y xizmatlari",
+       "en": "Wedding venues and services",
+       "paid": true
+      },
+      {
+       "ru": "Трансфер из аэропорта (при бронировании от 7 ночей)",
+       "uz": "Aeroportdan transfer (7 kechadan boshlab)",
+       "en": "Airport transfer (with Long Stay Offers Min 7 Nights)",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Classic Deluxe Room",
+     "m2": 48,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад/лагуну, 2 односпальные или 1 двуспальная кровать",
+      "uz": "Bog'/laguna manzarasi, 2 ta bir kishilik yoki 1 ta katta krovat",
+      "en": "Garden/Lagoon view, 2 twins / 1 king"
+     }
+    },
+    {
+     "n": "Classic Family Room",
+     "m2": 48,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад/лагуну, 1 двуспальная кровать и 1 диван-кровать",
+      "uz": "Bog'/laguna manzarasi, 1 ta katta krovat va 1 ta divan-krovat",
+      "en": "Garden/Lagoon view, 1 king & 1 Sofa Bed"
+     }
+    },
+    {
+     "n": "Classic Grande Room",
+     "m2": 56,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн/сад/лагуну, балкон, 2 односпальные или 1 двуспальная кровать",
+      "uz": "Basseyn/bog'/laguna manzarasi, balkon",
+      "en": "Pool/Garden/Lagoon view, private balcony"
+     }
+    },
+    {
+     "n": "Family Interconnecting Room",
+     "m2": 48,
+     "max": null,
+     "x": {
+      "ru": "Смежные номера, вид на сад/лагуну, кровати и диваны-кровати",
+      "uz": "Uzatma xonalar, bog'/laguna manzarasi",
+      "en": "Interconnecting room, Garden/Lagoon view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://ayodyaresortbali.com/",
+    "https://ayodyaresortbali.com/facilities/",
+    "https://ayodyaresortbali.com/rooms/",
+    "https://ayodyaresortbali.com/dining/",
+    "https://ayodyaresortbali.com/spa/",
+    "https://ayodyaresortbali.com/gallery/",
+    "https://ayodyaresortbali.com/wp-content/uploads/2024/02/water-park-02-1.webp",
+    "https://ayodyaresortbali.com/wp-content/uploads/2024/02/water-park-02-1-1024x683.webp",
+    "https://ayodyaresortbali.com/wp-content/uploads/2025/01/Manda-Villa-BR-1.webp",
+    "https://ayodyaresortbali.com/wp-content/uploads/2024/03/Couple_dining_at_ganesha_Ayodya_bali.jpg"
+   ]
+  },
+  "intercontinental-bali-resort": {
+   "name": "InterContinental Bali Resort",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Джимбаран, Бали",
+    "uz": "Jimbaran, Bali",
+    "en": "Jimbaran Bay, Bali"
+   },
+   "addr": "Jimbaran Bay, Bali",
+   "site": "https://bali.intercontinental.com/",
+   "match": [
+    "intercontinental bali resort"
+   ],
+   "imgs": [
+    "/img/hotels/intercontinental-bali-resort-1.jpg",
+    "/img/hotels/intercontinental-bali-resort-2.jpg",
+    "/img/hotels/intercontinental-bali-resort-3.jpg",
+    "/img/hotels/intercontinental-bali-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: чистый белый песок, расположен в заливе Джимбаран рядом с известной рыбацкой деревней.",
+     "uz": "Plyaj: oq qumli, baliqchilar qishlog‘i yonida joylashgan.",
+     "en": "Beach: prime white sand beach, shared with a famous fishing village."
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта: 15 минут на машине.",
+     "uz": "Aeroportgacha masofa: mashinada 15 daqiqa.",
+     "en": "Airport distance: 15-minute drive."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: ежедневный завтрак, рестораны индонезийской, японской, итальянской, средиземноморской и международной кухонь.",
+     "uz": "Ovqatlanish: har kuni nonushta,indoneziya, yapon, italyan va xalqaro oshxonalar.",
+     "en": "Food: daily breakfast, Indonesian, Japanese, Italian, Mediterranean and international cuisines."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб Planet Trekkers для детей до 12 лет, бассейны и горки.",
+     "uz": "Bolalar uchun: 12 yoshgacha bo‘lgan bolalar uchun Planet Trekkers klubi, basseynlar va tizma.",
+     "en": "Kids: Planet Trekkers club for children under 12, pools and slides."
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный курорт InterContinental Bali Resort прекрасно подходит для семей с детьми и пар. Гостей ждет отличный отдых на песчаном пляже, разнообразные рестораны, спа-центр и большой выбор бассейнов. Обратите внимание, что во всех номерах курение запрещено, курить разрешено только на балконе.",
+    "uz": "Besh yulduzli InterContinental Bali Resort oilalar va juftliklar uchun juda mos keladi. Mehmonlarni qumli plyaj, turli restorantlar, spa markaz va basseynlar kutmoqda. E'tibor bering, barcha xonalarda chekish taqiqlangan, faqat balkonda chekish mumkin.",
+    "en": "InterContinental Bali Resort is a five-star hotel ideal for families and couples. Guests can enjoy a sandy beach, diverse restaurants, a spa, and multiple pools. Please note that all rooms are non-smoking, with smoking permitted only on the balcony."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Количество номеров: 425",
+     "uz": "Xonalar soni: 425",
+     "en": "Rooms total: 425"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "Все номера для некурящих. Курение разрешено только на балконе.",
+     "uz": "Barcha xonalar chekmaydiganlar uchun. Faqat balkonda chekishga ruxsat etiladi.",
+     "en": "All rooms are non-smoking. Smoking is only permitted on the balcony."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, 1-я береговая линия.",
+     "uz": "Xususiy plyaj, 1-chi qirg'oq chizig'i.",
+     "en": "Private beach, 1st coastline."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Работает детский клуб Planet Trekkers для детей до 12 лет.",
+     "uz": "12 yoshgacha bo'lgan bolalar uchun Planet Trekkers bolalar klubi mavjud.",
+     "en": "Planet Trekkers kids club for children under 12 years old is available."
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Бесплатный трансфер из/в аэропорт предоставляется при бронировании от 7 ночей.",
+     "uz": "7 kecha va undan ortiq muddatga qolsangiz, aeroportga bepul transfer beriladi.",
+     "en": "Complimentary return airport transfers are provided for stays of 7 nights or more."
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Бесплатный высокоскоростной Wi-Fi в номерах и на всей территории курорта.",
+     "uz": "Xonalarda va kurort hududida bepul yuqori tezlikdagi Wi-Fi.",
+     "en": "Complimentary high-speed Wi-Fi in rooms and throughout the resort."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж с белым песком",
+       "uz": "Oq qumli xususiy plyaj",
+       "en": "Private white sand beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ежедневный завтрак и рестораны разных кухонь мира",
+       "uz": "Har kundalik nonushta va turli oshxona restoranlari",
+       "en": "Daily breakfast and various world cuisine restaurants",
+       "paid": true
+      },
+      {
+       "ru": "Обслуживание номеров (In-Room dining)",
+       "uz": "Xonaga buyurtma berish (In-Room dining)",
+       "en": "In-Room dining",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Planet Trekkers для детей до 12 лет",
+       "uz": "12 yoshgacha bolalar uchun Planet Trekkers klubi",
+       "en": "Planet Trekkers kids club for children under 12",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны и горки",
+       "uz": "Bolalar basseynlari va tizma",
+       "en": "Children's pools and slides",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Шесть бассейнов",
+       "uz": "Oltita basseyn",
+       "en": "Six pools",
+       "paid": false
+      },
+      {
+       "ru": "Теннисные корты",
+       "uz": "Tennis kortlari",
+       "en": "Tennis courts",
+       "paid": true
+      },
+      {
+       "ru": "Спа-центр Spa Uluwatu",
+       "uz": "Spa Uluwatu markazi",
+       "en": "Spa Uluwatu",
+       "paid": true
+      },
+      {
+       "ru": "Круглосуточный фитнес-центр",
+       "uz": "24 soatlik fitnes markazi",
+       "en": "24-hour Fitness Centre",
+       "paid": false
+      },
+      {
+       "ru": "Салон красоты",
+       "uz": "Go‘zallik saloni",
+       "en": "Beauty Salon",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный высокоскоростной Wi-Fi",
+       "uz": "Bepul yuqori tezlikdagi Wi-Fi",
+       "en": "Complimentary high speed Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт (бесплатно при проживании от 7 ночей)",
+       "uz": "Aeroport transferi (7 kecha va undan ko'p qolganda bepul)",
+       "en": "Airport transfers (complimentary for stays of 7 nights or more)",
+       "paid": true
+      },
+      {
+       "ru": "Парковочные места",
+       "uz": "Avtoturargoh joylari",
+       "en": "Parking spaces",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточный консьерж-сервис",
+       "uz": "24 soatlik konsyerj xizmati",
+       "en": "24-hour Concierge",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Classic Room Garden View",
+     "m2": 49,
+     "max": "3 persons",
+     "x": {
+      "ru": "балкон, вид на сад",
+      "uz": "balkon, bog' manzarasi",
+      "en": "balcony, garden view"
+     }
+    },
+    {
+     "n": "Classic Room Singaraja Space Access",
+     "m2": 49,
+     "max": "3 persons",
+     "x": {
+      "ru": "вид на сад, доступ в Singaraja Space",
+      "uz": "bog' manzarasi, Singaraja Space kirish",
+      "en": "garden-facing, Singaraja Space access"
+     }
+    },
+    {
+     "n": "Premium Mezzanine Singaraja Space Access",
+     "m2": 79,
+     "max": "4 persons",
+     "x": {
+      "ru": "двухуровневый номер, доступ в Singaraja Space",
+      "uz": "ikki qavatli xona, Singaraja Space kirish",
+      "en": "split level Duplex room, Singaraja Space access"
+     }
+    },
+    {
+     "n": "Premium Club Lounge Access Garden View",
+     "m2": 58,
+     "max": null,
+     "x": {
+      "ru": "балкон, доступ в Club Lounge",
+      "uz": "balkon, Club Lounge kirish",
+      "en": "balcony, Club Lounge access"
+     }
+    },
+    {
+     "n": "Premium Mezzanine Club Lounge Access",
+     "m2": 84,
+     "max": null,
+     "x": {
+      "ru": "двухуровневый номер, доступ в Club Lounge",
+      "uz": "ikki qavatli xona, Club Lounge kirish",
+      "en": "split level Duplex room, Club Lounge access"
+     }
+    },
+    {
+     "n": "One Bedroom Suite Club Lounge Access",
+     "m2": 87,
+     "max": null,
+     "x": {
+      "ru": "спальня, гостиная и столовая, балкон, кофемашина",
+      "uz": " yotoqxona, mehmonxona, balkon, kofe mashinasi",
+      "en": "bedroom, living and dining area, balcony, espresso machine"
+     }
+    },
+    {
+     "n": "Balinese Suite Club Lounge Access",
+     "m2": 101,
+     "max": null,
+     "x": {
+      "ru": "королевская кровать, гостиная, балкон",
+      "uz": "qirollik karavoti, mehmonxona, balkon",
+      "en": "king bed, living area, balcony"
+     }
+    },
+    {
+     "n": "Uluwatu Suite Club Lounge Access",
+     "m2": 103,
+     "max": null,
+     "x": {
+      "ru": "люкс, королевская кровать, гостиная, балкон",
+      "uz": "lyuks, qirollik karavoti, mehmonxona, balkon",
+      "en": "suite, king bed, living area, balcony"
+     }
+    },
+    {
+     "n": "Sanctuary Suite Club Lounge Access",
+     "m2": 124,
+     "max": null,
+     "x": {
+      "ru": "люкс, королевская кровать, гостиная, балкон",
+      "uz": "lyuks, qirollik karavoti, mehmonxona, balkon",
+      "en": "suite, king bed, living area, balcony"
+     }
+    },
+    {
+     "n": "Bukit Suite Club Lounge Access",
+     "m2": 152,
+     "max": null,
+     "x": {
+      "ru": "люкс, королевская кровать, гостиная, балкон",
+      "uz": "lyuks, qirollik karavoti, mehmonxona, balkon",
+      "en": "suite, king bed, living area, balcony"
+     }
+    },
+    {
+     "n": "Pecatu Suite Club Lounge Access",
+     "m2": 152,
+     "max": null,
+     "x": {
+      "ru": "люкс, королевская кровать, гостиная, балкон",
+      "uz": "lyuks, qirollik karavoti, mehmonxona, balkon",
+      "en": "suite, king bed, living area, balkon"
+     }
+    },
+    {
+     "n": "Classica Villa Club Lounge Access",
+     "m2": 378,
+     "max": null,
+     "x": {
+      "ru": "вилла с 2 спальнями, частный бассейн",
+      "uz": "2 yotoqxonali villa, shaxsiy basseyn",
+      "en": "2-bedroom villa, private pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://bali.intercontinental.com/",
+    "https://bali.intercontinental.com/accommodation",
+    "https://bali.intercontinental.com/dining",
+    "https://bali.intercontinental.com/wellness-spa",
+    "https://bali.intercontinental.com/press-room",
+    "https://bali.intercontinental.com/accommodation/classic-room-garden-view",
+    "https://storage.guirez.com/ic-balijimbaran/ic-bali-intro-1.webp",
+    "https://storage.guirez.com/ic-balijimbaran/ic-bali-intro-3.webp",
+    "https://storage.guirez.com/ic-balijimbaran/ic-bali-intro-2.webp",
+    "https://storage.guirez.com/ic-balijimbaran/ic-bali-intro-4-new.webp"
+   ]
+  },
+  "the-apurva-kempinski-bali": {
+   "name": "The Apurva Kempinski Bali",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Нуса-Дуа, Бали, Индонезия",
+    "uz": "Nusa Dua, Bali, Indoneziya",
+    "en": "Nusa Dua, Bali, Indonesia"
+   },
+   "addr": "Nusa Dua - Bali, Indonesia",
+   "site": "https://www.kempinski.com/en/the-apurva-kempinski-bali",
+   "match": [
+    "the apurva kempinski bali"
+   ],
+   "imgs": [
+    "/img/hotels/the-apurva-kempinski-bali-1.jpg",
+    "/img/hotels/the-apurva-kempinski-bali-2.jpg",
+    "/img/hotels/the-apurva-kempinski-bali-3.jpg",
+    "/img/hotels/the-apurva-kempinski-bali-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны с современной и международной кухней, бары",
+     "uz": "Ovqatlanish: zamonaviy va xalqaro oshxona restoranlari, barlar",
+     "en": "Food: restaurants with modern and international cuisine, bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: клуб FuntaSea (4-12 лет), детские бассейны и горки",
+     "uz": "Bolalar uchun: FuntaSea klubi (4-12 yosh), bolalar basseynlari va tirkashlar",
+     "en": "For kids: FuntaSea club (4-12 years), children's pools and slides"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего 465 номеров для комфортного отдыха",
+     "uz": "Qulay dam olish uchun jami 465 ta xona",
+     "en": "Total of 465 rooms for a comfortable stay"
+    }
+   ],
+   "desc": {
+    "ru": "The Apurva Kempinski Bali — престижный 5-звездочный отель на первой линии с собственным пляжем. Отлично подходит для семей, пар и деловых путешественников. Гостей ждут рестораны изысканной кухни, лагунные бассейны и детский клуб. Обратите внимание, что налоги не включены в рекламную стоимость и оплачиваются дополнительно.",
+    "uz": "The Apurva Kempinski Bali — xususiy plyajga ega birinchi liniyadagi nufuzli 5 yulduzli mehmonxona. Oilalar, juftliklar va ishbilarmon sayohatchilar uchun juda mos keladi. Mehmonlarni nafis oshxona restoranlari, laguna basseynlari va bolalar klubi kutmoqda. E'tibor bering, soliqlar reklama narxiga kiritilmagan va qo'shimcha ravishda to'lanadi.",
+    "en": "The Apurva Kempinski Bali is a prestigious 5-star beachfront hotel with a private beach. It is great for families, couples, and business travelers. Guests will enjoy fine dining restaurants, lagoon pools, and a kids' club. Please note that taxes are additional and not included in the advertised rate."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 465",
+     "uz": "Xonalar soni: 465",
+     "en": "Number of rooms: 465"
+    }
+   ],
+   "notes": [
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Налоги не включены в рекламную стоимость и оплачиваются дополнительно.",
+     "uz": "Soliqlar reklama narxiga kiritilmagan va qo'shimcha ravishda to'lanadi.",
+     "en": "Tax is additional and not included in the advertised rate."
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "Во всех номерах отеля курение запрещено.",
+     "uz": "Mehmonxona barcha xonalarida chekish taqiqlangan.",
+     "en": "All accommodation at The Apurva Kempinski Bali is non-smoking."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда: 15:00.",
+     "uz": "Kirish vaqti: 15:00.",
+     "en": "Check-in: 15:00."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж на 1-й линии",
+       "uz": "1-liniyada xususiy plyaj",
+       "en": "Private beach on the 1st line",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны Koral, Izakaya by Oku, Bai Yun, L'Atelier by Cyril Kongo и Reef Beach Club",
+       "uz": "Koral, Izakaya by Oku, Bai Yun, L'Atelier by Cyril Kongo va Reef Beach Club restoranlari",
+       "en": "Koral, Izakaya by Oku, Bai Yun, L'Atelier by Cyril Kongo and Reef Beach Club restaurants",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб FuntaSea (для детей от 4 до 12 лет)",
+       "uz": "FuntaSea bolalar klubi (4 yoshdan 12 yoshgacha bo'lgan bolalar uchun)",
+       "en": "FuntaSea kids club (for children aged 4 to 12 years)",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны и горки",
+       "uz": "Bolalar basseynlari va tirkashlar",
+       "en": "Children's pools and slides",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны, включая бирюзовый лагунный бассейн",
+       "uz": "Basseynlar, shu jumladan feruza rangli laguna basseyni",
+       "en": "Pools, including turquoise lagoon pool",
+       "paid": false
+      },
+      {
+       "ru": "Apurva Spa (массаж и оздоровительные техники Lulur и Jamu)",
+       "uz": "Apurva Spa (massaj va Lulur hamda Jamu sog'lomlashtirish texnikalari)",
+       "en": "Apurva Spa (massage and Lulur and Jamu wellness techniques)",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр (бесплатно при бронировании по Advance Booking Offer)",
+       "uz": "Fitnes markazi (Advance Booking Offer bo'yicha bron qilinganda bepul)",
+       "en": "Fitness center (free when booking via Advance Booking Offer)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер",
+       "uz": "Transfer",
+       "en": "Transfer",
+       "paid": false
+      },
+      {
+       "ru": "Парковка",
+       "uz": "Avtoturargoh",
+       "en": "Parking",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Grand Deluxe Room",
+     "m2": 65,
+     "max": "3",
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden view"
+     }
+    },
+    {
+     "n": "Grand Deluxe Ocean Court Room",
+     "m2": 65,
+     "max": "3",
+     "x": {
+      "ru": "Вид на сад, балкон",
+      "uz": "Bog' manzarasi, balkon",
+      "en": "Garden view, balcony"
+     }
+    },
+    {
+     "n": "Grand Deluxe Lagoon Room",
+     "m2": 80,
+     "max": "3",
+     "x": {
+      "ru": "Вид на сад, прямой выход к лагунному бассейну с террасы",
+      "uz": "Bog' manzarasi, terassadan laguna basseyniga to'g'ridan-to'g'ri kirish",
+      "en": "Garden view, direct access to turquoise lagoon pool from the terrace"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.kempinski.com/en/the-apurva-kempinski-bali",
+    "https://www.kempinski.com/en/the-apurva-kempinski-bali/overview",
+    "https://www.kempinski.com/en/the-apurva-kempinski-bali/overview/offers/family-escape-offer",
+    "https://www.kempinski.com/en/the-apurva-kempinski-bali/overview/offers/suite-indulgence-offer",
+    "https://www.kempinski.com/en/the-apurva-kempinski-bali/overview/offers/long-stay-offer",
+    "https://www.kempinski.com/en/the-apurva-kempinski-bali/overview/offers/advance-booking-offer",
+    "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down/ki-cms-prod/images/1/8/8/8/78881-1-eng-GB/d4c4483e10aa-73669239_4K.jpg",
+    "https://www.kempinski.com/var/site/storage/images/4/4/9/9/18549944-2-eng-GB/c346dfe1fbcf-84153245_4K.jpg",
+    "https://www.kempinski.com/var/site/storage/images/1/9/5/0/80591-1-eng-GB/d1a42bf20e93-73660623_4K.jpg",
+    "https://www.kempinski.com/var/site/storage/images/8/0/5/3/17923508-2-eng-GB/6a5db100fca3-84153055_4K.jpg"
+   ]
+  },
+  "sofitel-bali-nusa-dua-beach-resort": {
+   "name": "Sofitel Bali Nusa Dua Beach Resort",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Нуса-Дуа, Бали",
+    "uz": "Nusa-Dua, Bali",
+    "en": "Nusa Dua, Bali"
+   },
+   "addr": "ITDC Nusa Dua Complex, Bali",
+   "site": "https://sofitelbalinusadua.com/",
+   "match": [
+    "sofitel bali nusa dua beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/sofitel-bali-nusa-dua-beach-resort-1.jpg",
+    "/img/hotels/sofitel-bali-nusa-dua-beach-resort-2.jpg",
+    "/img/hotels/sofitel-bali-nusa-dua-beach-resort-3.jpg",
+    "/img/hotels/sofitel-bali-nusa-dua-beach-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-liniya",
+     "en": "Beachfront"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "Family friendly"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж находится всего в 100 метрах от отеля",
+     "uz": "Plyaj mehmonxonadan atigi 100 metr masofada joylashgan",
+     "en": "The beach is just 100 meters from the hotel"
+    },
+    {
+     "i": "✈️",
+     "ru": "Дорога до аэропорта занимает 15 минут",
+     "uz": "Aeroportgacha yo'l 15 daqiqa davom etadi",
+     "en": "The airport is 15 minutes away"
+    },
+    {
+     "i": "🍳",
+     "ru": "Доступны различные типы питания, включая халяльные блюда",
+     "uz": "Turli xil ovqatlanish turlari, jumladan halol taomlar mavjud",
+     "en": "Various meal types available, including halal food"
+    },
+    {
+     "i": "👶",
+     "ru": "Работает детский клуб для детей от 0 до 12 лет",
+     "uz": "0 dan 12 yoshgacha bo'lgan bolalar uchun bolalar klubi ishlaydi",
+     "en": "Kids club operates for children aged 0 to 12"
+    }
+   ],
+   "desc": {
+    "ru": "Современный 5-звездочный курортный отель на побережье Нуса-Дуа отлично подходит для спокойного семейного отдыха и романтических поездок пар. К услугам гостей просторные номера, разнообразные рестораны с халяльным меню, бассейны и детский клуб. Отель расположен всего в 100 метрах от пляжа и в 15 минутах от аэропорта.",
+    "uz": "Nusa-Dua qirg'og'idagi zamonaviy 5 yulduzli kurort mehmonxonasi tinch oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonlarga keng xonalar, halol taomlar mavjud restoranlar, basseynlar va bolalar klubi taqdim etiladi. Mehmonxona plyajdan atigi 100 metr va aeroportdan 15 daqiqa masofada joylashgan.",
+    "en": "A modern 5-star beachfront resort in Nusa Dua, ideal for family vacations and couples. Features spacious rooms, diverse dining with halal options, pools, and a kids club. The hotel is located just 100 meters from the beach and 15 minutes from the airport."
+   },
+   "facts": [
+    {
+     "i": "🏢",
+     "ru": "Всего номеров: 413",
+     "uz": "Jami xonalar: 413",
+     "en": "Total rooms: 413"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "1-я береговая линия, расстояние до моря 100 метров.",
+     "uz": "1-qirg'oq chizig'i, dengizgacha masofa 100 metr.",
+     "en": "1st coastline, distance to the sea 100 meters."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны варианты халяльного завтрака.",
+     "uz": "Halol nonushta variantlari mavjud.",
+     "en": "Halal breakfast options available."
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб принимает детей от 0 до 12 лет (дети 0-4 лет под присмотром взрослых).",
+     "uz": "Bolalar klubi 0 dan 12 yoshgacha bo'lgan bolalarni qabul qiladi (0-4 yoshli bolalar kattalar nazoratida).",
+     "en": "Kids club accepts children aged 0 to 12 (ages 0-4 must be accompanied by adults)."
+    },
+    {
+     "i": "⏰",
+     "ru": "Время заезда: с 15:00.",
+     "uz": "Ro'yxatdan o'tish vaqti: 15:00 dan.",
+     "en": "Check-in time: from 3:00 PM."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж в 100 м от отеля с прекрасным видом на море",
+       "uz": "Dengiz manzarali plyaj mehmonxonadan 100 m masofada",
+       "en": "Beach 100 m from the hotel with sea views",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Халяльное питание",
+       "uz": "Halol ovqatlanish",
+       "en": "Halal food options",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны Kwee Zeen, Cucina, Toya Beach Bar & Grill",
+       "uz": "Kwee Zeen, Cucina, Toya Beach Bar & Grill restoranlari",
+       "en": "Restaurants Kwee Zeen, Cucina, Toya Beach Bar & Grill",
+       "paid": true
+      },
+      {
+       "ru": "Бары L’Oh Pool Bar и Le Bar",
+       "uz": "L’Oh Pool Bar va Le Bar barlari",
+       "en": "Bars L’Oh Pool Bar and Le Bar",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб для детей 0–12 лет (первые 2 часа бесплатно)",
+       "uz": "0-12 yoshli bolalar uchun klub (dastlabki 2 soat bepul)",
+       "en": "Kids club for ages 0-12 (first 2 hours complimentary)",
+       "paid": false
+      },
+      {
+       "ru": "Услуги няни",
+       "uz": " enaga xizmatlari",
+       "en": "Nanny services",
+       "paid": true
+      },
+      {
+       "ru": "Открытый детский бассейн",
+       "uz": "Ochiq bolalar basseyni",
+       "en": "Outdoor kids pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Главный бассейн, лагуна-бассейны, открытые бассейны",
+       "uz": "Asosiy basseyn, laguna basseynlari, ochiq basseynlar",
+       "en": "Main pool, lagoon pools, outdoor pools",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness center",
+       "paid": true
+      },
+      {
+       "ru": "Спа и массаж",
+       "uz": "Spa va massaj",
+       "en": "Spa and massage",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Парковка на территории",
+       "uz": "Hududda avtoturargoh",
+       "en": "Parking on site",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт",
+       "uz": "Aeroport transferi",
+       "en": "Airport shuttle",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "LUXURY ROOM, 1 King Size Bed",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "1 кровать King",
+      "uz": "1 ta King o'lchamli yotoq",
+      "en": "1 King Bed"
+     }
+    },
+    {
+     "n": "LUXURY ROOM, 1 King Size Bed, Ocean View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан",
+      "uz": "Okeanga manzara",
+      "en": "Ocean View"
+     }
+    },
+    {
+     "n": "LUXURY ROOM, 1 King Size Bed, Plunge Pool",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Собственный мини-бассейн",
+      "uz": "Shaxsiy mini-basseyn",
+      "en": "Plunge Pool"
+     }
+    },
+    {
+     "n": "HONEYMOON SUITE, Club Millesime Access, 1 King Size Bed, Ocean View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Для молодоженов, вид на океан",
+      "uz": "Yosh oilalar uchun, okeanga manzara",
+      "en": "Honeymoon, Ocean View"
+     }
+    },
+    {
+     "n": "POOL VILLA, 1 Bedroom, Club Millésime Access",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла с 1 спальней",
+      "uz": "1 yotoqxonali villa",
+      "en": "1 Bedroom Villa"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://sofitelbalinusadua.com/",
+    "https://sofitelbalinusadua.com/luxury-accommodations-bali/",
+    "https://sofitelbalinusadua.com/food-beverages/",
+    "https://sofitelbalinusadua.com/activities/",
+    "https://sofitelbalinusadua.com/happy-hour-lebar/",
+    "https://sofitelbalinusadua.com/faq/",
+    "https://sofitelbalinusadua.com/wp-content/uploads/2024/08/Screen-Shot-2024-08-06-at-17.11.56.jpg",
+    "https://sofitelbalinusadua.com/wp-content/uploads/2022/11/Luxury-Room-Pool-Access-1.jpg",
+    "https://sofitelbalinusadua.com/wp-content/uploads/2022/11/room-2021-Honeymoon-Suite-Plunge-Pool-Bedroom.jpg",
+    "https://sofitelbalinusadua.com/wp-content/uploads/2026/05/One-Bedroom-Villa.jpg"
+   ]
+  },
+  "rimba-jimbaran-bali-by-ayana": {
+   "name": "RIMBA Jimbaran Bali by AYANA",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Джимбаран, Бали",
+    "uz": "Jimbaran, Bali",
+    "en": "Jimbaran, Bali"
+   },
+   "addr": "Jimbaran, Bali",
+   "site": "https://www.ayana.com/bali/rimba-by-ayana/",
+   "match": [
+    "rimba jimbaran bali by ayana"
+   ],
+   "imgs": [
+    "/img/hotels/rimba-jimbaran-bali-by-ayana-1.jpg",
+    "/img/hotels/rimba-jimbaran-bali-by-ayana-2.jpg",
+    "/img/hotels/rimba-jimbaran-bali-by-ayana-3.jpg",
+    "/img/hotels/rimba-jimbaran-bali-by-ayana-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта — 12 км",
+     "uz": "Aeroportgacha masofa — 12 km",
+     "en": "Distance to airport is 12 km"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание: международный шведский стол и рестораны по меню",
+     "uz": "Turfa xil ovqatlanish: xalqaro shved stoli va menyu bo'yicha restoranlar",
+     "en": "Diverse dining: international buffet and a la carte restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Крупнейший детский клуб на Бали и Монтессори",
+     "uz": "Balidagi eng yirik bolalar klubi va Montessori",
+     "en": "Bali's largest kids club and Montessori"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны RIMBA Forest Pool и бассейн с бугенвиллеями",
+     "uz": "RIMBA Forest Pool basseyni va bugenvilletar bilan bezatilgan basseyn",
+     "en": "RIMBA Forest Pool and bougainvillea-adorned pool"
+    }
+   ],
+   "desc": {
+    "ru": "RIMBA Jimbaran Bali by AYANA — это пятизвездочный отель, который отлично подходит для пар и семейного отдыха. К услугам гостей просторные номера и сьюты, разнообразные рестораны, бассейны и самый большой детский клуб на острове. Дорога до аэропорта занимает всего 12 км.",
+    "uz": "RIMBA Jimbaran Bali by AYANA — juftliklar va oilaviy hordiq uchun mos keladigan besh yulduzli mehmonxona. Mehmonlarga keng xonalar va lyuslar, turli restoranlar, hovuzlar va oroldagi eng katta bolalar klubi taqdim etiladi. Aeroportgacha yo'l atigi 12 km.",
+    "en": "RIMBA Jimbaran Bali by AYANA is a 5-star hotel well-suited for couples and families. Guests can enjoy spacious rooms and suites, various restaurants, pools, and the largest kids club on the island. The airport is just 12 km away."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда: с 15:00, время выезда: до 12:00",
+     "uz": "Kirish vaqti: 15:00 dan, chiqish vaqti: 12:00 gacha",
+     "en": "Check-in: 3:00 PM, Check-out: 12:00 PM"
+    },
+    {
+     "i": "🚗",
+     "w": true,
+     "ru": "Трансфер из аэропорта предоставляется по запросу и оплачивается отдельно в отеле (от 580,800 до 935,000 рупий в одну сторону)",
+     "uz": "Aeroport transferi so'rov bo'yicha taqdim etiladi va mehmonxonada alohida to'lanadi (bir tomonga 580,800 - 935,000 rupiya)",
+     "en": "Airport transfer is available upon request and paid at the hotel (Rp 580,800 - Rp 935,000 per way)"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Международный шведский стол в ресторанах Padi, Karang и To'Ge",
+       "uz": "Padi, Karang va To'Ge restoranlarida xalqaro shved stoli",
+       "en": "International buffet breakfast at Padi, Karang, or To'Ge Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Меню à la carte в ресторане DAVA",
+       "uz": "DAVA restoranida à la carte menyusi",
+       "en": "A la carte menu at DAVA Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан морепродуктов Liu Li Palace",
+       "uz": "Liu Li Palace dengiz mahsulotlari restorani",
+       "en": "Liu Li Palace Seafood Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Индонезийская кухня в Kampoeng Bali",
+       "uz": "Kampoeng Balida indoneziya oshxonasi",
+       "en": "Kampoeng Bali traditional Indonesian cuisine",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Крупнейший детский клуб на Бали и Монтессори",
+       "uz": "Balidagi eng yirik bolalar klubi va Montessori",
+       "en": "Bali's Largest Kids Club & Montessori",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Лесной бассейн RIMBA Forest Pool",
+       "uz": "RIMBA Forest Pool o'rmon basseyni",
+       "en": "RIMBA Forest Pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн с кабанами и цветущими бугенвиллеями",
+       "uz": "Kabanalar va gullagan bugenvilletar bilan bezatilgan basseyn",
+       "en": "Cabana pool adorned with blooming bougainvillea",
+       "paid": false
+      },
+      {
+       "ru": "Ужин и шоу Kampoeng Bali с традиционными танцами",
+       "uz": "An'anaviy raqslar bilan Kampoeng Bali kechki ovqati va shousi",
+       "en": "Kampoeng Bali Dinner & Show with traditional dance",
+       "paid": true
+      },
+      {
+       "ru": "Танец Кечак",
+       "uz": "Kecak raqsi",
+       "en": "Kecak dance",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Трансфер из/в аэропорт на минивэне или Hiace",
+       "uz": "Miniven yoki Hiace mashinasida aeroport transferi",
+       "en": "Airport transfers by minivan or Hiace",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "One Bedroom",
+     "m2": 53,
+     "max": "2-3",
+     "x": {
+      "ru": "Стандартный номер с балконом; виды: Pool Access, Jimbaran Bay View, Resort View, Wana Pool Access, Wana Ocean View, Wana Resort View, Wana Garden View",
+      "uz": "Balkonli standart xona; turlari: Pool Access, Jimbaran Bay View, Resort View, Wana Pool Access, Wana Ocean View, Wana Resort View, Wana Garden View",
+      "en": "Standard room with balcony; types include Pool Access, Jimbaran Bay View, Resort View, Wana Pool Access, Wana Ocean View, Wana Resort View, Wana Garden View"
+     }
+    },
+    {
+     "n": "One Bedroom Suite",
+     "m2": 82,
+     "max": "3",
+     "x": {
+      "ru": "Просторный сьют с открытой планировкой, подходит для пар; виды: Pool Access Suite, Resort View Suite",
+      "uz": "Ochiq rejadagi keng syut, juftliklar uchun mos; turlari: Pool Access Suite, Resort View Suite",
+      "en": "Spacious open-layout suite, great for couples; types include Pool Access Suite, Resort View Suite"
+     }
+    },
+    {
+     "n": "Two Bedroom",
+     "m2": 108,
+     "max": "4-6",
+     "x": {
+      "ru": "Роскошный двухкомнатный номер для семей; виды: Wana Ocean View, Wana Resort View, Resort View",
+      "uz": "Oila uchun hashamatli ikki xonali joy; turlari: Wana Ocean View, Wana Resort View, Resort View",
+      "en": "Luxurious two-bedroom space for families; types include Wana Ocean View, Wana Resort View, Resort View"
+     }
+    },
+    {
+     "n": "Two Bedroom Suite",
+     "m2": 124,
+     "max": "6",
+     "x": {
+      "ru": "Сьют с видом на лес и просторным балконом, есть коннект-номера; виды: Resort View Suite",
+      "uz": "O'rmonga qaragan va keng balkonli syut, oilalar uchun tutash xonalar mavjud; turlari: Resort View Suite",
+      "en": "Suite overlooking the forest with spacious balcony, connecting rooms available; types include Resort View Suite"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.ayana.com/bali/rimba-by-ayana/",
+    "https://www.ayana.com/bali/rimba-by-ayana/rooms/",
+    "https://files-r2.ayana.com/r/kv-01_p67isg.webp",
+    "https://files-r2.ayana.com/r/kv-02_ec6Hkw.webp",
+    "https://files-r2.ayana.com/r/chapter-01_UHX39Q.webp",
+    "https://files-r2.ayana.com/r/chapter-01_UHX39Q_2148x2577.webp"
+   ]
+  },
+  "ayana-resort-bali": {
+   "name": "AYANA Resort Bali",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Джимбаран, Бали",
+    "uz": "Jimbaran, Bali",
+    "en": "Jimbaran, Bali"
+   },
+   "addr": "Jimbaran, Bali",
+   "site": "https://www.ayana.com/bali/",
+   "match": [
+    "ayana resort bali"
+   ],
+   "imgs": [
+    "/img/hotels/ayana-resort-bali-1.jpg",
+    "/img/hotels/ayana-resort-bali-2.jpg",
+    "/img/hotels/ayana-resort-bali-3.jpg",
+    "/img/hotels/ayana-resort-bali-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Кубу (Kubu Beach) на первой линии.",
+     "uz": "Birinchi liniyada Kubu plyaji (Kubu Beach).",
+     "en": "Kubu Beach on the first line."
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта — 12 км.",
+     "uz": "Aeroportgacha masofa — 12 km.",
+     "en": "Distance to the airport is 12 km."
+    },
+    {
+     "i": "🍽️",
+     "ru": "31 ресторан и бар, включая международный буфет и меню а ля карт.",
+     "uz": "31 ta restoran va bar, jumladan xalqaro bufet va a la carte menyusi.",
+     "en": "31 restaurants and bars, including international buffet and a la carte menu."
+    },
+    {
+     "i": "👶",
+     "ru": "Детская программа Montessori и детский бассейн AYANA.",
+     "uz": "Montessori bolalar dasturi va AYANA bolalar basseyni.",
+     "en": "Montessori Kids Program and AYANA Kids Pool."
+    }
+   ],
+   "desc": {
+    "ru": "AYANA Resort Bali — идеальный выбор для пар, семей и больших групп, предлагающий масштабный отдых на огромной территории в 900 000 кв.м. Гостей ждут 14 бассейнов, пляж Кубу, 31 ресторан и бар, а также разнообразные спа-процедуры и активности. Обратите внимание, что трансфер из аэропорта является платным.",
+    "uz": "AYANA Resort Bali — juftliklar, oilalar va katta guruhlar uchun mukammal tanlov bo'lib, 900 000 kv.m ulkan hududda keng ko'lamli dam olishni taklif etadi. Mehmonlarni 14 ta basseyn, Kubu plyaji, 31 ta restoran va bar, shuningdek turli xil spa muolajalari va faoliyatlar kutmoqda. Aeroportdan transfer pulli ekanligiga e'tibor bering.",
+    "en": "AYANA Resort Bali is an ideal choice for couples, families, and large groups, offering a large-scale holiday on a vast 900,000 sq.m area. Guests can enjoy 14 pools, Kubu Beach, 31 restaurants and bars, as well as various spa treatments and activities. Please note that airport transfer is paid."
+   },
+   "facts": [
+    {
+     "i": "📐",
+     "ru": "Площадь территории: 900 000 кв.м",
+     "uz": "Hududi maydoni: 900 000 kv.m",
+     "en": "Area size: 900,000 sq.m"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy hordiq uchun mos keladi.",
+     "en": "The hotel is suitable for family holidays."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, 1-я береговая линия.",
+     "uz": "Xususiy plyaj, 1-qirg'oq liniyasi.",
+     "en": "Private beach, 1st coastline."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Трансфер из/в аэропорт платный, оплачивается в отеле.",
+     "uz": "Aeroportdan/aeroportga transfer pulli, mehmonxonada to'lanadi.",
+     "en": "Airport transfer is paid, payable at the hotel."
+    },
+    {
+     "i": "⏰",
+     "w": false,
+     "ru": "Заезд с 15:00, выезд до 12:00.",
+     "uz": "Kirish soat 15:00 dan, chiqish soat 12:00 gacha.",
+     "en": "Check-in from 15:00, check-out until 12:00."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Kubu Beach (собственный, 1-я линия)",
+       "uz": "Kubu Beach (xususiy, 1-liniya)",
+       "en": "Kubu Beach (private, 1st line)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Международный буфет на завтрак (в ресторанах Padi, Karang, To'Ge)",
+       "uz": "Nonushta uchun xalqaro bufet (Padi, Karang, To'Ge restoranlarida)",
+       "en": "International breakfast buffet (in Padi, Karang, To'Ge restaurants)",
+       "paid": false
+      },
+      {
+       "ru": "А ля карт меню на завтрак (в ресторане DAVA)",
+       "uz": "Nonushta uchun a la carte menyusi (DAVA restoranida)",
+       "en": "A la carte breakfast menu (in DAVA restaurant)",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны и бары (всего 31): Rock Bar, Damar Terrace, Forest Bar, Honzen, I.C.E & All things nice, Kampoeng Bali, Kisik Seafood & Grill, To'Ge, Kubu Beach Club, Scusa, RIMBA Pool Bar, Sami Sami, DAVA Steak & Seafood, Unique Rooftop Bar & Restaurant, After Rock, AYANA Pool Deck, Sumizen, Padi, Martini Bar, KISIK Lounge",
+       "uz": "Restoran va barlar (jami 31 ta): Rock Bar, Damar Terrace, Forest Bar, Honzen, I.C.E & All things nice, Kampoeng Bali, Kisik Seafood & Grill, To'Ge, Kubu Beach Club, Scusa, RIMBA Pool Bar, Sami Sami, DAVA Steak & Seafood, Unique Rooftop Bar & Restaurant, After Rock, AYANA Pool Deck, Sumizen, Padi, Martini Bar, KISIK Lounge",
+       "en": "Restaurants and bars (total 31): Rock Bar, Damar Terrace, Forest Bar, Honzen, I.C.E & All things nice, Kampoeng Bali, Kisik Seafood & Grill, To'Ge, Kubu Beach Club, Scusa, RIMBA Pool Bar, Sami Sami, DAVA Steak & Seafood, Unique Rooftop Bar & Restaurant, After Rock, AYANA Pool Deck, Sumizen, Padi, Martini Bar, KISIK Lounge",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Montessori Kids Program / Montessori Kids Camp",
+       "uz": "Montessori bolalar dasturi / Montessori Kids Camp",
+       "en": "Montessori Kids Program / Montessori Kids Camp",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн AYANA Kids Pool",
+       "uz": "AYANA Kids Pool bolalar basseyni",
+       "en": "AYANA Kids Pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "14 бассейнов и пляжей (включая Ocean Beach Pool, Segara pool, RIMBA Cabana Pool, Kubu Beach, AYANA Kids Pool, River Pool, Thalassotherapy Pool)",
+       "uz": "14 ta basseyn va plyaj (shu jumladan Ocean Beach Pool, Segara pool, RIMBA Cabana Pool, Kubu Beach, AYANA Kids Pool, River Pool, Thalassotherapy Pool)",
+       "en": "14 pools and beaches (including Ocean Beach Pool, Segara pool, RIMBA Cabana Pool, Kubu Beach, AYANA Kids Pool, River Pool, Thalassotherapy Pool)",
+       "paid": false
+      },
+      {
+       "ru": "AYANA Spa (более 40 процедур)",
+       "uz": "AYANA Spa (40 dan ortiq muolajalar)",
+       "en": "AYANA Spa (over 40 treatments)",
+       "paid": false
+      },
+      {
+       "ru": "Thalassotherapy Pool",
+       "uz": "Thalassotherapy Pool",
+       "en": "Thalassotherapy Pool",
+       "paid": false
+      },
+      {
+       "ru": "Spa on the Rocks",
+       "uz": "Spa on the Rocks",
+       "en": "Spa on the Rocks",
+       "paid": false
+      },
+      {
+       "ru": "Treatment Villas & Rooms",
+       "uz": "Treatment Villas & Rooms",
+       "en": "Treatment Villas & Rooms",
+       "paid": false
+      },
+      {
+       "ru": "50+ активностей",
+       "uz": "50+ faoliyatlar",
+       "en": "50+ activities",
+       "paid": false
+      },
+      {
+       "ru": "DJ и авторские коктейли в After Rock",
+       "uz": "After Rock'da DJ va mualliflik kokteyllari",
+       "en": "DJ and signature cocktails at After Rock",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт (минивэн 2-3 человека — Rp 580,800 в одну сторону, Hiace до 8 человек — Rp 935,000 в одну сторону)",
+       "uz": "Aeroportdan/aeroportga transfer (miniven 2-3 kishi — bir tomonga Rp 580,800, Hiace 8 kishigacha — bir tomonga Rp 935,000)",
+       "en": "Airport transfer (minivan 2-3 people — Rp 580,800 one way, Hiace up to 8 people — Rp 935,000 one way)",
+       "paid": true
+      },
+      {
+       "ru": "Трамвай (tram), циркулирующий по курорту AYANA Bali",
+       "uz": "AYANA Bali kurorti bo'ylab harakatlanuvchi tramvay (tram)",
+       "en": "Tram circulating around the AYANA Bali resort",
+       "paid": false
+      },
+      {
+       "ru": "Услуги дворецкого (butler service)",
+       "uz": "Hyuzmatkor xizmatlari (butler service)",
+       "en": "Butler service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "One Bedroom Ocean Front Villa",
+     "m2": 500,
+     "max": "2+1",
+     "x": {
+      "ru": "Villas",
+      "uz": "Villas",
+      "en": "Villas"
+     }
+    },
+    {
+     "n": "One Bedroom Ocean View Cliff Villa",
+     "m2": 500,
+     "max": "2+1",
+     "x": {
+      "ru": "Villas",
+      "uz": "Villas",
+      "en": "Villas"
+     }
+    },
+    {
+     "n": "One Bedroom Ocean Front Cliff Villa",
+     "m2": 500,
+     "max": "2+1",
+     "x": {
+      "ru": "Villas",
+      "uz": "Villas",
+      "en": "Villas"
+     }
+    },
+    {
+     "n": "One Bedroom Ocean View Villa",
+     "m2": 500,
+     "max": "2+1",
+     "x": {
+      "ru": "Villas",
+      "uz": "Villas",
+      "en": "Villas"
+     }
+    },
+    {
+     "n": "Two Bedroom Ocean Front Villa",
+     "m2": 530,
+     "max": "4+2",
+     "x": {
+      "ru": "Villas, диапазон размера в таблице 500-530м²",
+      "uz": "Villas, jadvaldagi o'lcham oralig'i 500-530m²",
+      "en": "Villas, size range in table 500-530m²"
+     }
+    },
+    {
+     "n": "Two Bedroom Ocean View Villa",
+     "m2": 530,
+     "max": "4+2",
+     "x": {
+      "ru": "Villas, диапазон размера в таблице 500-530м²",
+      "uz": "Villas, jadvaldagi o'lcham oralig'i 500-530m²",
+      "en": "Villas, size range in table 500-530m²"
+     }
+    },
+    {
+     "n": "Presidential Suite (The AYANA Villa)",
+     "m2": 3000,
+     "max": "6+3",
+     "x": {
+      "ru": "Villas",
+      "uz": "Villas",
+      "en": "Villas"
+     }
+    },
+    {
+     "n": "One Bedroom Ocean View Room (Segara)",
+     "m2": 65,
+     "max": "2+1",
+     "x": {
+      "ru": "Segara, диапазон размера 58-65м²",
+      "uz": "Segara, o'lcham oralig'i 58-65m²",
+      "en": "Segara, size range 58-65m²"
+     }
+    },
+    {
+     "n": "One Bedroom Resort View Room (Segara)",
+     "m2": 65,
+     "max": "2+1",
+     "x": {
+      "ru": "Segara, диапазон размера 58-65м²",
+      "uz": "Segara, o'lcham oralig'i 58-65m²",
+      "en": "Segara, size range 58-65m²"
+     }
+    },
+    {
+     "n": "One Bedroom Jimbaran Bay Room (Segara)",
+     "m2": 65,
+     "max": "2+1",
+     "x": {
+      "ru": "Segara, диапазон размера 58-65м²",
+      "uz": "Segara, o'lcham oralig'i 58-65m²",
+      "en": "Segara, size range 58-65m²"
+     }
+    },
+    {
+     "n": "One Bedroom Suite Resort View (Segara)",
+     "m2": 93,
+     "max": "2+1",
+     "x": {
+      "ru": "Segara",
+      "uz": "Segara",
+      "en": "Segara"
+     }
+    },
+    {
+     "n": "Two Bedroom Ocean View Room (Segara)",
+     "m2": 130,
+     "max": "4+2",
+     "x": {
+      "ru": "Segara",
+      "uz": "Segara",
+      "en": "Segara"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.ayana.com/bali/",
+    "https://www.ayana.com/bali/dining/",
+    "https://www.ayana.com/bali/spa/",
+    "https://www.ayana.com/bali/ayana-villas/",
+    "https://www.ayana.com/bali/ayana-villas/rooms/",
+    "https://www.ayana.com/bali/ayana-segara/rooms/",
+    "https://files-r2.ayana.com/r/kv-01_N2DY3A.webp",
+    "https://files-r2.ayana.com/u/prod/mov/pc/main-bg@webp.webp",
+    "https://www.ayana.com/img/bali/aerial-start.jpg",
+    "https://www.ayana.com/img/bali/aerial-end.jpg"
+   ]
+  },
+  "discovery-kartika-plaza-hotel": {
+   "name": "Discovery Kartika Plaza Hotel",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Кута, Бали",
+    "uz": "Kuta, Bali",
+    "en": "Kuta, Bali"
+   },
+   "addr": "in the heart of Kuta, Bali",
+   "site": "https://www.discoverykartikaplaza.com/",
+   "match": [
+    "discovery kartika plaza hotel"
+   ],
+   "imgs": [
+    "/img/hotels/discovery-kartika-plaza-hotel-1.jpg",
+    "/img/hotels/discovery-kartika-plaza-hotel-2.jpg",
+    "/img/hotels/discovery-kartika-plaza-hotel-3.jpg",
+    "/img/hotels/discovery-kartika-plaza-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж на первой линии у океана.",
+     "uz": "Okean bo‘yida shaxsiy qumli plyaj, 1-chi liniya.",
+     "en": "Private sandy beach on the first line by the ocean."
+    },
+    {
+     "i": "✈️",
+     "ru": "Дорога до аэропорта Нгурах-Рай занимает всего 5 минут езды.",
+     "uz": "Ngurah Rai xalqaro aeroportigacha atigi 5 daqiqalik masofa.",
+     "en": "A 5-minute drive from Ngurah Rai International Airport."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Работает 3 ресторана, 4 бара и местная и международная кухня.",
+     "uz": "3 ta restoran, 4 ta bar hamda mahalliy va xalqaro taomlar mavjud.",
+     "en": "3 restaurants, 4 bars, and local and international cuisine."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей предусмотрен крытый и открытый детский клуб.",
+     "uz": "Bolalar uchun yopiq va ochiq bolalar klubi mavjud.",
+     "en": "An outdoor and indoor kids club is available for children."
+    }
+   ],
+   "desc": {
+    "ru": "Discovery Kartika Plaza Hotel 5* расположен в сердце Куты на Бали и идеально подходит для семейного отдыха и пар. На территории в 100 000 кв.м гостей ждет собственный пляж, бассейны, рестораны и развитая инфраструктура для отдыхающих с детьми. Отель открылся в 1990 году и предлагает 316 комфортабельных номеров.",
+    "uz": "Discovery Kartika Plaza Hotel 5* Bali orolidagi Kuta markazida joylashgan bo‘lib, oilaviy dam olish va juftliklar uchun juda mos keladi. 100 000 kv.m hududda shaxsiy plyaj, basseynlar, restoranlar va bolali mehmonlar uchun qulayliklar mavjud. Mehmonxona 1990-yilda ochilgan va 316 ta xonani taklif etadi.",
+    "en": "Discovery Kartika Plaza Hotel 5* is located in the heart of Kuta, Bali, and is ideal for families and couples. Set on a 100,000 sq.m area, the hotel offers a private beach, pools, restaurants, and great facilities for families. Opened in 1990, it features 316 rooms."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1990",
+     "uz": "Ochilgan yili: 1990",
+     "en": "Opened in: 1990"
+    },
+    {
+     "ru": "Площадь территории: 100 000 кв.м",
+     "uz": "Hududi: 100 000 kv.m",
+     "en": "Area: 100,000 sq.m"
+    },
+    {
+     "ru": "Всего номеров: 316",
+     "uz": "Jami xonalar soni: 316",
+     "en": "Total rooms: 316"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi.",
+     "en": "The hotel is suitable for families."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия.",
+     "uz": "Xususiy plyaj, 1-chi qirg'oq chizig'i.",
+     "en": "Private beach, 1st coastline."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "На территории работает крытый и открытый детский клуб.",
+     "uz": "Hududda yopiq va ochiq bolalar klubi ishlaydi.",
+     "en": "An outdoor and indoor kids club is available on site."
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории.",
+     "uz": "Hududda bepul Wi-Fi mavjud.",
+     "en": "Free Wi-Fi is available."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж на первой линии",
+       "uz": "1-chi liniyadagi xususiy qumli plyaj",
+       "en": "Private sandy beach on the first line",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны и бары (3 ресторана, 4 бара, 7 точек питания)",
+       "uz": "Restoran va barlar (3 ta restoran, 4 ta bar, 7 ta ovqatlanish nuqtasi)",
+       "en": "Restaurants and bars (3 restaurants, 4 bars, 7 Food and Beverage Outlets)",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан The Pond",
+       "uz": "The Pond restorani",
+       "en": "The Pond Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан и бар Sokube",
+       "uz": "Sokube restorani va bari",
+       "en": "Sokube Restaurant and Bar",
+       "paid": true
+      },
+      {
+       "ru": "Стейкхаус El Jardin by Andrea Peresthu",
+       "uz": "El Jardin Steakhouse by Andrea Peresthu",
+       "en": "El Jardin Steakhouse by Andrea Peresthu",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Открытый и крытый детский клуб",
+       "uz": "Ochiq va yopiq bolalar klubi",
+       "en": "Outdoor and indoor kids club",
+       "paid": false
+      },
+      {
+       "ru": "Детская игровая площадка",
+       "uz": "Bolalar maydonchasi",
+       "en": "Kids Playground",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый бассейн с видом на океан",
+       "uz": "Okeanga qaraydigan ochiq basseyn",
+       "en": "Beautiful swimming pool overlooking the ocean",
+       "paid": false
+      },
+      {
+       "ru": "Дополнительный открытый бассейн",
+       "uz": "Qo‘shimcha ochiq basseyn",
+       "en": "Outdoor swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр и оздоровительный клуб Discovery",
+       "uz": "Discovery Spa va sog‘lomlashtirish markazi",
+       "en": "Discovery Spa and health club",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта",
+       "uz": "Suv sporti turlari",
+       "en": "Water sports",
+       "paid": true
+      },
+      {
+       "ru": "Аренда велосипедов",
+       "uz": "Velosiped ijarasi",
+       "en": "Bike Rental",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной (скидка 20%, кроме химчистки)",
+       "uz": "Kir yuvish xizmati (kimyoviy tozalashdan tashqari 20% chegirma)",
+       "en": "Laundry services (20% off, excluding dry cleaning)",
+       "paid": true
+      },
+      {
+       "ru": "Вертолетная площадка",
+       "uz": "Vertolyot maydonchasi",
+       "en": "Helipad",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Discovery Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс",
+      "uz": "Lyuks",
+      "en": "Suite"
+     }
+    },
+    {
+     "n": "Deluxe Ocean View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан",
+      "uz": "Okeanga manzara",
+      "en": "Ocean view"
+     }
+    },
+    {
+     "n": "Grand Deluxe Oceanfront",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "На берегу океана",
+      "uz": "Okean bo‘yida",
+      "en": "Oceanfront"
+     }
+    },
+    {
+     "n": "Deluxe Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на тропический сад",
+      "uz": "Tropik bog‘ga manzara",
+      "en": "Lush tropical gardens view"
+     }
+    },
+    {
+     "n": "Family Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный люкс",
+      "uz": "Oila uchun lyuks",
+      "en": "Family suite"
+     }
+    },
+    {
+     "n": "2 Bedroom Beachfront Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла на пляже с 2 спальнями",
+      "uz": "2 ta yotoqxonali plyaj bo‘yidagi villa",
+      "en": "Beachfront villa"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Младший люкс",
+      "uz": "Kichik lyuks",
+      "en": "Junior suite"
+     }
+    },
+    {
+     "n": "Presidential Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Президентский люкс",
+      "uz": "Prezident lyuksi",
+      "en": "Presidential suite"
+     }
+    },
+    {
+     "n": "Deluxe Garden Access",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "С выходом в сад",
+      "uz": "Bog‘ga chiqish imkoniyati bilan",
+      "en": "Garden access"
+     }
+    },
+    {
+     "n": "Deluxe Pool View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Basseyniga manzara",
+      "en": "Pool view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.discoverykartikaplaza.com/",
+    "https://www.discoverykartikaplaza.com/topic/special-offers/room-promotion/12-12-flash-sale/",
+    "https://www.discoverykartikaplaza.com/topic/special-offers/room-promotion/blissful-honeymoon-getaway-2-nights-stay/",
+    "https://www.discoverykartikaplaza.com/topic/special-offers/room-promotion/spice-up-your-life-7-nights-stay/",
+    "https://www.discoverykartikaplaza.com/topic/special-offers/room-promotion/spice-up-your-life-5-nights-stay/",
+    "https://www.discoverykartikaplaza.com/wp-content/uploads/2024/02/DKPH_Home.jpg",
+    "https://www.discoverykartikaplaza.com/wp-content/uploads/2020/03/Discovery_Suite2.jpg",
+    "https://www.discoverykartikaplaza.com/wp-content/uploads/2020/03/Discovery_Suite1.jpg",
+    "https://www.discoverykartikaplaza.com/wp-content/uploads/2024/06/DKPH_Deluxe_Ocean_View_Twin.jpg"
+   ]
+  },
+  "padma-resort-ubud": {
+   "name": "Padma Resort Ubud",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Паянган, Убуд, Бали",
+    "uz": "Payangan, Ubud, Bali",
+    "en": "Payangan, Ubud, Bali"
+   },
+   "addr": "Payangan, north of Ubud, Bali",
+   "site": "https://padmaresortubud.com/",
+   "match": [
+    "padma resort ubud"
+   ],
+   "imgs": [
+    "/img/hotels/padma-resort-ubud-1.jpg",
+    "/img/hotels/padma-resort-ubud-2.jpg",
+    "/img/hotels/padma-resort-ubud-3.jpg",
+    "/img/hotels/padma-resort-ubud-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "5-звездочный курортный отель, всего 149 номеров.",
+     "uz": "5 yulduzli kurort mehmonxonasi, jami 149 ta xona.",
+     "en": "5-star resort hotel with a total of 149 rooms."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "89-метровый панорамный инфинити-бассейн с подогревом.",
+     "uz": "89 metrlik isitiladigan panaramali cheksiz basseyn.",
+     "en": "89-meter heated infinity swimming pool with panoramic views."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Ресторан The Puhu и первоклассная мировая кухня.",
+     "uz": "The Puhu restorani va yuqori darajadagi jahon oshxonasi.",
+     "en": "The Puhu Restaurant and world-class dining."
+    },
+    {
+     "i": "🧘",
+     "ru": "Спа-центр The Spa для отдыха.",
+     "uz": "Dam olish uchun The Spa markazi.",
+     "en": "The Spa for relaxation."
+    }
+   ],
+   "desc": {
+    "ru": "Padma Resort Ubud расположен на севере Убуда и отлично подходит для семейного отдыха и пар. К услугам гостей панорамный бассейн с подогревом, рестораны мировой кухни и первоклассный спа-комплекс. Обратите внимание, что пляжа на территории нет.",
+    "uz": "Padma Resort Ubud Ubudning shimolida joylashgan bo'lib, oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonlar ixtiyorida isitiladigan panoramali basseyn, jahon oshxonasi restoranlari va birinchi darajali spa-kompleks mavjud. E'tibor bering, hududda plyaj yo'q.",
+    "en": "Padma Resort Ubud is located in northern Ubud and is great for families and couples. Guests have access to a heated infinity pool, world-class restaurants, and a first-class spa. Please note that there is no beach on-site."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Категория отеля: 5 звезд",
+     "uz": "Mehmonxona toifasi: 5 yulduz",
+     "en": "Hotel category: 5 stars"
+    },
+    {
+     "i": "🚪",
+     "ru": "Всего 149 номеров",
+     "uz": "Jami 149 ta xona",
+     "en": "Total of 149 rooms"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж на территории отеля отсутствует.",
+     "uz": "Mehmonxona hududida plyaj mavjud emas.",
+     "en": "There is no beach on the hotel grounds."
+    },
+    {
+     "i": "👶",
+     "w": true,
+     "ru": "Во время вечерних коктейлей (Evening Cocktail Hours) детям до 13 лет запрещено находиться в лаундже и около него.",
+     "uz": "Kechki kokteyl soatlarida 13 yoshgacha bo'lgan bolalarga lunjda va uning atrofida bo'lish taqiqlanadi.",
+     "en": "During Evening Cocktail Hours, children below the age of 13 years old are not to be in or around the Lounge."
+    },
+    {
+     "i": "🍷",
+     "w": true,
+     "ru": "Алкогольные напитки не подаются гостям младше 18 лет.",
+     "uz": "18 yoshga to'lmagan mehmonlarga alkogolli ichimliklar berilmaydi.",
+     "en": "Alcoholic beverages will not be served for guest under 18 years old."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Беспроводной высокоскоростной интернет (Wi-Fi) в номерах предоставляется бесплатно.",
+     "uz": "Xonalarda bepul yuqori tezlikdagi internet (Wi-Fi) taqdim etiladi.",
+     "en": "Complimentary in-room broadband internet (Wi-Fi) is available."
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "В отеле есть подогреваемый инфинити-бассейн.",
+     "uz": "Mehmonxonada isitiladigan cheksiz basseyn mavjud.",
+     "en": "The hotel features a heated infinity pool."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан The Puhu",
+       "uz": "The Puhu restorani",
+       "en": "The Puhu Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Мировая кухня высокого класса",
+       "uz": "Yuqori darajadagi jahon oshxonasi",
+       "en": "World-class dining",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "89-метровый инфинити-бассейн с панорамным видом",
+       "uz": "Panaramali manzaraga ega 89 metrlik cheksiz basseyn",
+       "en": "89-metre infinity swimming pool with panoramic views",
+       "paid": false
+      },
+      {
+       "ru": "89-метровый инфинити-бассейн с подогревом и видом на долину",
+       "uz": "Vodiy manzarali 89 metrlik isitiladigan cheksiz basseyn",
+       "en": "89m heated infinity pool with breathtaking views over the valley",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр The Spa",
+       "uz": "The Spa markazi",
+       "en": "The Spa",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi (беспроводной интернет в номере)",
+       "uz": "Wi-Fi (xonada bepul keng polosali internet)",
+       "en": "Wi-Fi (Complimentary in-room broadband internet)",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров круглосуточно",
+       "uz": "Kruglosutochnoe obslujivanie nomerov",
+       "en": "24-Hour Room Service",
+       "paid": true
+      },
+      {
+       "ru": "Уборка номеров",
+       "uz": "Xonalarni tozalash xizmati",
+       "en": "Housekeeping service",
+       "paid": false
+      },
+      {
+       "ru": "Подготовка номера ко сну (Turndown Service)",
+       "uz": "Xonani uyquga tayyorlash xizmati",
+       "en": "Turndown Service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Premier Room",
+     "m2": 59,
+     "max": "3A or 2A+1C or 1A+2C",
+     "x": {
+      "ru": "Вид на сад, 1-4 этажи",
+      "uz": "Bog' manzarasi, 1, 2, 3, 4-qavatlar",
+      "en": "Garden view, 1st, 2nd, 3rd, 4th floors"
+     }
+    },
+    {
+     "n": "Premier Deluxe Room",
+     "m2": 59,
+     "max": "2A+1C+1I or 2A+2I or 3A",
+     "x": {
+      "ru": "Вид на сад, 1-4 этажи, некоторые с выходом в сад",
+      "uz": "Bog' manzarasi, 1, 2, 3, 4-qavatlar, ba'zilari bog'ga chiqish imkoniyati bilan",
+      "en": "Garden view, 1st, 2nd, 3rd, 4th floors, several with direct garden access"
+     }
+    },
+    {
+     "n": "Premier Twin Room",
+     "m2": 59,
+     "max": "2A + 2C",
+     "x": {
+      "ru": "Вид на сад, две кровати, 1-4 этажи",
+      "uz": "Bog' manzarasi, ikkita yotoq, 1, 2, 3, 4-qavatlar",
+      "en": "Garden view, twin beds, 1st, 2nd, 3rd, 4th floors"
+     }
+    },
+    {
+     "n": "Premier Club Room",
+     "m2": 59,
+     "max": "3A or 2A+1C or 1A+2C",
+     "x": {
+      "ru": "Вид на сад и долину, 1-4 этажи, доступ в Club",
+      "uz": "Bog' va vodiy manzarasi, 1, 2, 3, 4-qavatlar, Club kirish huquqi",
+      "en": "Garden and Valley view, 1st, 2nd, 3rd, 4th floors, Club Access"
+     }
+    },
+    {
+     "n": "Premier Club Pool View",
+     "m2": 59,
+     "max": "3A or 2A+1C or 1A+2C",
+     "x": {
+      "ru": "Вид на инфинити-бассейн и долину, 2-3 этажи, доступ в Club",
+      "uz": "Cheksiz basseyn va vodiy manzarasi, 2 va 3-qavatlar, Club kirish huquqi",
+      "en": "Infinity Pool and Valley view, 2nd and 3rd floors, Club Access"
+     }
+    },
+    {
+     "n": "Family Premier Room",
+     "m2": 118,
+     "max": "2A + 2C (up to 17) + 2C (up to 12)",
+     "x": {
+      "ru": "Вид на сад, соединенные номера, 1-4 этажи",
+      "uz": "Bog' manzarasi, tutash xonalar, 1, 2, 3, 4-qavatlar",
+      "en": "Garden view, connecting room, 1st, 2nd, 3rd, 4th floors"
+     }
+    },
+    {
+     "n": "Premier Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Упоминание в списке слайдера",
+      "uz": "Slayder ro'yxatida eslatib o'tilgan",
+      "en": "Slider list mention"
+     }
+    },
+    {
+     "n": "One-Bedroom Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс с одной спальней",
+      "uz": "Bir xonali lyuks",
+      "en": "One-Bedroom Suite"
+     }
+    },
+    {
+     "n": "Two-Bedroom Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс с двумя спальнями",
+      "uz": "Ikki xonali lyuks",
+      "en": "Two-Bedroom Suite"
+     }
+    },
+    {
+     "n": "Family Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный люкс",
+      "uz": "Oila uchun lyuks",
+      "en": "Family Suite"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://padmaresortubud.com/",
+    "https://padmaresortubud.com/rooms/rooms-suites.php",
+    "https://padmaresortubud.com/rooms/premier-room.php",
+    "https://padmaresortubud.com/rooms/premier-deluxe-room.php",
+    "https://padmaresortubud.com/rooms/premier-twin-room.php",
+    "https://padmaresortubud.com/rooms/premier-club-room.php",
+    "https://padmaresortubud.com/images/content/pru-og-pool.webp",
+    "https://padmaresortubud.com/images/content/main-photo-festive.webp",
+    "https://padmaresortubud.com/images/slider/Padma_Resident_main.webp",
+    "https://padmaresortubud.com/images/content/pru-banner-agroforestry-2025.webp"
+   ]
+  },
+  "padma-resort-legian": {
+   "name": "Padma Resort Legian",
+   "stars": 5,
+   "c": "bali",
+   "city": {
+    "ru": "Легиан, Бали",
+    "uz": "Legian, Bali",
+    "en": "Legian, Bali"
+   },
+   "addr": "Legian, Bali",
+   "site": "https://padmaresortlegian.com/",
+   "match": [
+    "padma resort legian"
+   ],
+   "imgs": [
+    "/img/hotels/padma-resort-legian-1.jpg",
+    "/img/hotels/padma-resort-legian-2.jpg",
+    "/img/hotels/padma-resort-legian-3.jpg",
+    "/img/hotels/padma-resort-legian-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: 1-я линия, отель расположен на побережье в центре Легиана.",
+     "uz": "Plyaj: 1-liniya, mehmonxona Legian markazidagi qirg'oqda joylashgan.",
+     "en": "Beach: 1st line, located in the heart of Legian beachfront."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны SKAI Bar & Grill, Tenkai (перуанско-японская кухня), DONBIU и круглосуточное обслуживание номеров.",
+     "uz": "Ovqatlanish: SKAI Bar & Grill, Tenkai (peru-yapon oshxonasi), DONBIU restoranlari va 24 soatlik xona xizmati.",
+     "en": "Food: SKAI Bar & Grill, Tenkai (Peruvian-Japanese cuisine), DONBIU, and 24-Hour Room Service."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб с играми, семейные номера с двухъярусными кроватями и угощения.",
+     "uz": "Bolalar uchun: o'yinlar markaziga ega bolalar klubi, ikki qavatli krovatli oilaviy xonalar va taomlar.",
+     "en": "Kids: Kids Club & Games Centre, family rooms with bunk-beds, and refreshments."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны: лагунный бассейн длиной 104 метра и выделенные мелкие зоны.",
+     "uz": "Basseynlar: 104 metrlik laguna basseyni va alohida sayoz hududlar.",
+     "en": "Pools: sweeping 104m Lagoon Pool and dedicated shallow areas."
+    }
+   ],
+   "desc": {
+    "ru": "Padma Resort Legian 5* на Бали — это отличный выбор для пар и семейного отдыха. Курорт находится в районе с красивыми закатами, ресторанами и магазинами. К услугам гостей просторная территория, бассейны и разнообразные рестораны. Обратите внимание на возрастные ограничения для детей при посещении лагунных номеров и лаунжа.",
+    "uz": "Balidagi Padma Resort Legian 5* juftliklar va oilaviy hordiq uchun ajoyib tanlovdir. Kurort go'zal quyosh botishi, restoranlar va do'konlari bilan mashhur hududda joylashgan. Mehmonlar uchun keng hudud, basseynlar va turli restoranlar mavjud. Laguna xonalari va ta'til vaqtida bolalar uchun yosh cheklovlariga e'tibor bering.",
+    "en": "Padma Resort Legian 5* in Bali is an excellent choice for couples and family getaways. Located in an area renowned for sunsets and shopping. Guests can enjoy a spacious area, pools, and restaurants. Please note age restrictions for children regarding certain rooms and lounge access."
+   },
+   "facts": [
+    {
+     "i": "🌳",
+     "ru": "Площадь территории: 96 000 кв.м",
+     "uz": "Hududi maydoni: 96 000 kv.m",
+     "en": "Area: 96,000 sq.m"
+    },
+    {
+     "i": "⭐",
+     "ru": "Категория отеля: 5 звезд",
+     "uz": "Mehmonxona toifasi: 5 yulduz",
+     "en": "Hotel category: 5 stars"
+    }
+   ],
+   "notes": [
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "Безопасность номеров с выходом к лагуне: размещение с детьми до 6 лет возможно только после подписания формы согласия и декларации о принятии рисков.",
+     "uz": "Lagunaga chiqish xonalarida xavfsizlik: 6 yoshgacha bo'lgan bolalar bilan joylashish faqat rozilik shakli va xavflarni o'z zimmasiga olish deklaratsiyasi imzolangandan so'ng mumkin.",
+     "en": "Lagoon Access Room safety: not available to guests with children under 6 unless a consent form is pre-signed."
+    },
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "Правила лаунжа: во время вечерних коктейлей нахождение детей до 13 лет в лаунже и вокруг него запрещено.",
+     "uz": "Lounge qoidalari: kechki kokteyl soatlarida 13 yoshgacha bo'lgan bolalarning zalda va uning atrofida bo'lishi taqiqlanadi.",
+     "en": "During Evening Cocktail Hours, children below 13 are not allowed in or around the lounge."
+    },
+    {
+     "i": "ℹ️",
+     "w": false,
+     "ru": "Пляж: общественный, первая береговая линия.",
+     "uz": "Plyaj: jamoat joyi, birinchi qirg'oq chizig'i.",
+     "en": "Beach: public, 1st line."
+    },
+    {
+     "i": "ℹ️",
+     "w": false,
+     "ru": "Алкоголь: лицам младше 18 лет алкогольные напитки не подаются.",
+     "uz": "Alkogol: 18 yoshga to'lmaganlarga spirtli ichimliklar berilmaydi.",
+     "en": "Alcohol beverages will not be served for guests under 18 years old."
+    },
+    {
+     "i": "ℹ️",
+     "w": false,
+     "ru": "Интернет: бесплатный широкополосный Wi-Fi в номерах.",
+     "uz": "Internet: xonalarda bepul keng polosali Wi-Fi.",
+     "en": "Wi-Fi: Complimentary in-room broadband internet."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Расположен на первой линии в центре Легиана",
+       "uz": "Legian markazida birinchi liniyada joylashgan",
+       "en": "Prime beachfront location in the heart of Legian"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан SKAI Bar & Grill",
+       "uz": "SKAI Bar & Grill restorani",
+       "en": "SKAI Bar & Grill"
+      },
+      {
+       "ru": "Перуанско-японская кухня в Tenkai",
+       "uz": "Tenkai restoranda peru-yapon oshxonasi",
+       "en": "Peruvian-Japanese cuisine (Tenkai)"
+      },
+      {
+       "ru": "Ресторан DONBIU",
+       "uz": "DONBIU restorani",
+       "en": "DONBIU"
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "24 soatlik xona xizmati",
+       "en": "24-Hour Room Service"
+      },
+      {
+       "ru": "Тематический ужин «шведский стол»",
+       "uz": "Tematik shved stoli kechki ovqati",
+       "en": "Themed Buffet Dinner"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб и игровой центр",
+       "uz": "Bolalar klubi va o'yin markazi",
+       "en": "Kids Club & Games Centre"
+      },
+      {
+       "ru": "Семейный номер со стильными двухъярусными кроватями",
+       "uz": "Zamonaviy ikki qavatli krovatli oilaviy xona",
+       "en": "Family room with stylish bunk-beds"
+      },
+      {
+       "ru": "Присмотр за детьми и угощения в детском клубе",
+       "uz": "Bolalar klubida nazorat ostida o'yinlar va taomlar",
+       "en": "Supervised playtime and complimentary refreshments at Kids Club"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools & Leisure"
+     },
+     "items": [
+      {
+       "ru": "Плавательные бассейны",
+       "uz": "Suzish basseynlari",
+       "en": "Swimming pools"
+      },
+      {
+       "ru": "Большой лагунный бассейн длиной 104 метра",
+       "uz": "104 metrlik katta laguna basseyni",
+       "en": "Sweeping 104m Lagoon Pool"
+      },
+      {
+       "ru": "Отдельная безопасная мелкая зона для купания",
+       "uz": "Alohida va xavfsiz sayoz basseyn",
+       "en": "Dedicated and segregated shallow pool"
+      },
+      {
+       "ru": "Общественное искусство на территории",
+       "uz": "Hududdagi ommaviy san'at asarlari",
+       "en": "Stunning public art"
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет в номерах",
+       "uz": "Xonalarda simsiz internet",
+       "en": "Complimentary in-room broadband internet",
+       "paid": false
+      },
+      {
+       "ru": "Доступ в клубный лаунж (Club Lounge)",
+       "uz": "Klub zaliga (Club Lounge) kirish",
+       "en": "Club Lounge",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной",
+       "uz": "Kir yuvish xizmati",
+       "en": "Laundry service",
+       "paid": true
+      },
+      {
+       "ru": "Мини-бар",
+       "uz": "Mini-bar",
+       "en": "Minibar set up",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": 38,
+     "max": "3A or 2A+1C or 1A+2C",
+     "x": {
+      "ru": "Вид на сад, 2-й, 3-й и 4-й этажи",
+      "uz": "Bog' manzarasi, 2-, 3- va 4-qavatlar",
+      "en": "Garden view, 2nd, 3rd and 4th floors"
+     }
+    },
+    {
+     "n": "Deluxe Lagoon View",
+     "m2": 38,
+     "max": "3A or 2A+1C or 1A+2C",
+     "x": {
+      "ru": "Вид на бассейн, 2-й, 3-й и 4-й этажи",
+      "uz": "Basseyn manzarasi, 2-, 3- va 4-qavatlar",
+      "en": "Pool view, 2nd, 3rd and 4th floors"
+     }
+    },
+    {
+     "n": "Deluxe Chalet",
+     "m2": 47.28,
+     "max": "3A or 2A+1C or 1A+2C",
+     "x": {
+      "ru": "Вид на сад, первый или верхний этаж",
+      "uz": "Bog' manzarasi, birinchi yoki yuqori qavat",
+      "en": "Garden view, ground or upper floor"
+     }
+    },
+    {
+     "n": "Premier Double Double",
+     "m2": 44.3,
+     "max": "2A+1C, 1A+2C or 2A+2C",
+     "x": {
+      "ru": "Первый этаж возле лагунного бассейна, вид на сад, две двуспальные кровати",
+      "uz": "Laguna basseyni yaqinidagi birinchi qavat, bog' manzarasi, ikkita ikki kishilik krovat",
+      "en": "Ground floor near the Lagoon Pool, garden view, two queen beds"
+     }
+    },
+    {
+     "n": "Garden Club Chalet",
+     "m2": 47.28,
+     "max": "3A or 2A+1C or 1A+2C",
+     "x": {
+      "ru": "Вид на сад, с доступом в клубный лаунж",
+      "uz": "Bog' manzarasi, klub zaliga kirish imkoniyati bilan",
+      "en": "Garden view, with Club Lounge access"
+     }
+    },
+    {
+     "n": "Lagoon Access Room",
+     "m2": 42,
+     "max": "3A or 2A+1C or 1A+2C",
+     "x": {
+      "ru": "Прямой выход к лагунному бассейну, первый этаж, с доступом в клубный лаунж",
+      "uz": "Laguna basseyniga to'g'ridan-to'g'ri chiqish, birinchi qavat, klub zaliga kirish imkoniyati bilan",
+      "en": "Direct access to Lagoon Pool, ground floor, with Club Lounge access"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Беспроводной интернет, мини-бар",
+    "uz": "Simsiz internet, mini-bar",
+    "en": "Broadband internet, minibar set up"
+   },
+   "auto": "2026-12-15",
+   "src": [
+    "https://padmaresortlegian.com/",
+    "https://padmaresortlegian.com/rooms/rooms-suites.php",
+    "https://padmaresortlegian.com/rooms/deluxe-room.php",
+    "https://padmaresortlegian.com/rooms/deluxe-lagoon-view.php",
+    "https://padmaresortlegian.com/rooms/deluxe-chalet.php",
+    "https://padmaresortlegian.com/rooms/premier-double-double.php",
+    "https://padmaresortlegian.com/images/slider/TA24.webp",
+    "https://padmaresortlegian.com/images/content/celestial-banner4.webp",
+    "https://padmaresortlegian.com/images/slider/Padma_Resident_main.webp",
+    "https://padmaresortlegian.com/images/content/lagoon-pool-index-291025.webp"
+   ]
+  },
+  "maya-ubud-resort-spa": {
+   "name": "Maya Ubud Resort & Spa",
+   "stars": null,
+   "c": "bali",
+   "city": {
+    "ru": "Убуд, Бали, Индонезия",
+    "uz": "Ubud, Bali, Indoneziya",
+    "en": "Ubud, Bali, Indonesia"
+   },
+   "addr": "Jalan Gunung Sari, Peliatan, Ubud 80571, Bali - Indonesia",
+   "site": "https://mayaresorts.com/ubud",
+   "match": [
+    "maya ubud resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/maya-ubud-resort-spa-1.jpg",
+    "/img/hotels/maya-ubud-resort-spa-2.jpg",
+    "/img/hotels/maya-ubud-resort-spa-3.jpg",
+    "/img/hotels/maya-ubud-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта Нгурах-Рай — 38 км",
+     "uz": "Ngurah Ray xalqaro aeroportigacha masofa — 38 km",
+     "en": "Ngurah Rai International Airport is 38 km away"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: шведский стол, рестораны, бары и тематические ужины",
+     "uz": "Ovqatlanish: shved stoli, restoranlar, barlar va mavzuli kechki ovqatlar",
+     "en": "Food: buffet, restaurants, bars, and themed dinners"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб и детский бассейн",
+     "uz": "Bolalar uchun: bolalar klubi va bolalar havzasi",
+     "en": "For kids: Kids Club and Kids Pool"
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейны: лесной инфинити-бассейн, речной инфинити-бассейн и частные бассейны в виллах",
+     "uz": "Basseynlar: o‘rmon cheksiz basseyni, daryo cheksiz basseyni va villalardagi shaxsiy basseynlar",
+     "en": "Pools: Infinity Forest Pool, Infinity Riverside Pool, and private villa pools"
+    }
+   ],
+   "desc": {
+    "ru": "Прекрасный курорт для семей и пар на Бали, предлагающий просторные виллы и люксы. К услугам гостей бассейны, спа-центр, рестораны и детский клуб. Удобное расположение позволяет легко добраться до центра Убуда на бесплатном шаттле. Обратите внимание, что пляжа на территории нет.",
+    "uz": "Bali orolida oilalar va juftliklar uchun ajoyib dam olish maskani, keng turar joy va villalarni taklif etadi. Mehmonlar uchun basseynlar, spa markazi, restoranlar va bolalar klubi mavjud. Qulay joylashuvi tufayli bepul shattl yordamida Ubud markaziga osongina borish mumkin. E'tibor bering, hududda plyaj mavjud emas.",
+    "en": "A wonderful resort for families and couples in Bali offering spacious suites and villas. Guests can enjoy pools, a spa center, restaurants, and a kids' club. The convenient location allows easy access to Ubud center via a complimentary shuttle. Please note there is no beach on-site."
+   },
+   "facts": [
+    {
+     "ru": "Площадь территории: 180 000 кв.м",
+     "uz": "Hududi maydoni: 180 000 kv.m",
+     "en": "Area size: 180,000 sqm"
+    },
+    {
+     "ru": "Всего номеров: 108",
+     "uz": "Jami xonalar: 108",
+     "en": "Total rooms: 108"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж на территории отсутствует",
+     "uz": "Hududda plyaj mavjud emas",
+     "en": "No beach on-site"
+    },
+    {
+     "i": "🚐",
+     "w": false,
+     "ru": "Предоставляется бесплатный трансфер до центра Убуда",
+     "uz": "Ubud markazigacha bepul transport xizmati ko'rsatiladi",
+     "en": "Complimentary shuttle to Ubud Centre is provided"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории",
+     "uz": "Hududda bepul Wi-Fi mavjud",
+     "en": "Complimentary Wi-Fi available"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Работает детский клуб",
+     "uz": "Bolalar klubi ishlaydi",
+     "en": "Kids Club is available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак «шведский стол» и блюда по меню",
+       "uz": "Shved stoli nonushtasi va menyudagi taomlar",
+       "en": "Breakfast buffet and a la carte specialties",
+       "paid": false
+      },
+      {
+       "ru": "Тематические культурные ужины",
+       "uz": "Mavzuli madaniy kechki ovqatlar",
+       "en": "Themed cultural dinners",
+       "paid": true
+      },
+      {
+       "ru": "Послеобеденный чай",
+       "uz": "Tushdan keyingi choy",
+       "en": "Afternoon tea",
+       "paid": true
+      },
+      {
+       "ru": "Рестораны и бары: Mayasari, Tree Bar, The River Café",
+       "uz": "Restoran va barlar: Mayasari, Tree Bar, The River Café",
+       "en": "Restaurants and bars: Mayasari, Tree Bar, The River Café",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн",
+       "uz": "Bolalar havzasi",
+       "en": "Kids Pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Лесной инфинити-бассейн",
+       "uz": "O‘rmon cheksiz basseyni",
+       "en": "Infinity Forest Pool",
+       "paid": false
+      },
+      {
+       "ru": "Речной инфинити-бассейн",
+       "uz": "Daryo cheksiz basseyni",
+       "en": "Infinity Riverside Pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр, фитнес-центр и йога",
+       "uz": "Spa markazi, fitness markazi va yoga",
+       "en": "Spa, Fitness Centre and Yoga",
+       "paid": true
+      },
+      {
+       "ru": "Кулинарные и коктейльные мастер-классы",
+       "uz": "Kulinariya va kokteyl mahorat darslari",
+       "en": "Cooking and Mixology Classes",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатный трансфер до центра Убуда",
+       "uz": "Ubud markazigacha bepul transport",
+       "en": "Free Shuttle to Ubud Centre",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная парковка",
+       "uz": "Bepul avtoturargoh",
+       "en": "Complimentary parking",
+       "paid": false
+      },
+      {
+       "ru": "Услуги батлера",
+       "uz": "Batler xizmati",
+       "en": "Butler Service",
+       "paid": false
+      },
+      {
+       "ru": "Медицинская клиника в отеле и врач по вызову",
+       "uz": "Mehmonxonadagi tibbiyot markazi va chaqiruv bo'yicha shifokor",
+       "en": "In-house guest clinic and doctor on call",
+       "paid": true
+      },
+      {
+       "ru": "Прачечная и камера хранения багажа",
+       "uz": "Kir yuvish xizmati va yuk saqlash xonasi",
+       "en": "Laundry services and luggage storage room",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Impressive Forest Suite",
+     "m2": 48,
+     "max": "4 adults",
+     "x": {
+      "ru": "Частный балкон, услуги батлера",
+      "uz": "Shaxsiy balkon, batler xizmati",
+      "en": "Private Balcony, Butler Service"
+     }
+    },
+    {
+     "n": "Impressive Forest Corner Suite",
+     "m2": 56,
+     "max": "4 adults",
+     "x": {
+      "ru": "Два балкона, вид на рисовые поля или реку Петану, услуги батлера",
+      "uz": "Ikkita balkon, guruch dalalari yoki Petanu daryosi manzarasi, batler xizmati",
+      "en": "Two Balconies, View of Rice Paddy Field / Petanu River, Butler Service"
+     }
+    },
+    {
+     "n": "Heavenly Jacuzzi Villa",
+     "m2": 245,
+     "max": "4 adults",
+     "x": {
+      "ru": "Гидромассажная ванна на улице, балийский сад и терраса, услуги батлера",
+      "uz": "Ochiq havoda gidromasajli vanna, balicha bog' va terrasa, batler xizmati",
+      "en": "Outdoor Whirlpool Tub, Balinese Garden & Terrace, Butler Service"
+     }
+    },
+    {
+     "n": "Heavenly Pool Villa",
+     "m2": 360,
+     "max": "4 adults",
+     "x": {
+      "ru": "Частный бассейн 14 кв.м, сад, тропический душ на улице, услуги батлера",
+      "uz": "14 kv.m shaxsiy basseyn, bog', ochiq havoda yomg'irli dush, batler xizmati",
+      "en": "14sqm Private Pool, Balinese Garden & Terrace, Outdoor Rainforest Shower, Butler Service"
+     }
+    },
+    {
+     "n": "Heavenly Two Bedroom Pool Villa",
+     "m2": 385,
+     "max": "8 adults",
+     "x": {
+      "ru": "Две спальни, бассейн 21 кв.м, гостиная, джакузи, услуги батлера",
+      "uz": "Ikki yotoq xona, 21 kv.m basseyn, mehmonxona, jakuzi, batler xizmati",
+      "en": "Two Bedrooms, 21sqm Private Pool, Living room, Outdoor Whirlpool tub, Butler Service"
+     }
+    },
+    {
+     "n": "Maya Presidential Villa",
+     "m2": 950,
+     "max": "8 adults",
+     "x": {
+      "ru": "Бассейн 30 кв.м, гостиная для мероприятий, мини-бар по приезде, услуги батлера",
+      "uz": "30 kv.m basseyn, tadbirlar uchun mehmonxona, kelishda bir martalik minibar, batler xizmati",
+      "en": "30sqm Private Pool, Separate Living Area, One-time Complimentary Minibar Upon Arrival, Butler Service"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://mayaresorts.com/ubud",
+    "https://mayaresorts.com/ubud/accommodation",
+    "https://mayaresorts.com/ubud/restaurant",
+    "https://mayaresorts.com/ubud/spa",
+    "https://mayaresorts.com/ubud/facility",
+    "https://mayaresorts.com/ubud/location",
+    "https://mayaresorts.com/assets/images/ubud/accommodation/impressive-forest-suite/homepage-slider-thumbnail/20260121-impressive-forest-suite-hst2.jpg",
+    "https://mayaresorts.com/assets/images/ubud/accommodation/impressive-forest-corner-suite/homepage-slider-thumbnail/20260121-impressive-forest-corner-suite-hst-2.jpg",
+    "https://mayaresorts.com/assets/images/ubud/accommodation/heavenly-jacuzzi-villa/homepage-slider-thumbnail/20260121-heavenly-jacuzzi-villa-hst-2.jpg",
+    "https://mayaresorts.com/assets/images/ubud/accommodation/heavenly-pool-villa/homepage-slider-thumbnail/20260309-heavenly-pool-villa-hst.jpg"
+   ]
   }
  },
  "skip": {
@@ -46167,6 +50160,21 @@
   "novotel villas": "2026-12-15",
   "wyndham grand phu quoc": "2026-12-15",
   "sheraton phu quoc long beach resort": "2026-12-15",
-  "pullman phu quoc beach resort": "2026-12-15"
+  "pullman phu quoc beach resort": "2026-12-15",
+  "dusit princess moonrise beach resort": "2026-12-15",
+  "amour resort phu quoc": "2026-12-15",
+  "lahana resort phu quoc & spa": "2026-12-15",
+  "regent phu quoc": "2026-12-15",
+  "new world phu quoc resort": "2026-12-15",
+  "crowne plaza phu quoc starbay": "2026-12-15",
+  "the shells resort & spa phu quoc": "2026-12-15",
+  "melia bali": "2026-12-15",
+  "the westin resort nusa dua bali": "2026-12-15",
+  "grand mirage resort & thalasso bali": "2026-12-15",
+  "grand hyatt bali": "2026-12-15",
+  "hilton bali resort": "2026-12-15",
+  "hard rock hotel bali": "2026-12-15",
+  "the stones hotel - legian bali autograph collection": "2026-12-15",
+  "sheraton bali kuta resort": "2026-12-15"
  }
 }
