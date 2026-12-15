@@ -70,6 +70,31 @@
    "dep": "2026-12-17"
   },
   {
+   "c": "azer",
+   "ph": "baku",
+   "fb": "custom",
+   "hot": 1,
+   "r": {
+    "ru": "Баку",
+    "uz": "Boku",
+    "en": "Baku"
+   },
+   "h": "Antique Hotel Baku",
+   "d": {
+    "ru": "17–25 декабря 2026 · 8 ночей, перелёт из Ташкента, трансфер и страховка; цена при 2-местном размещении (за двоих — 728 $)",
+    "uz": "2026-yil 17–25-dekabr · 8 kecha, Toshkentdan parvoz, transfer va sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 728 $)",
+    "en": "17–25 Dec 2026 · 8 nights, flight from Tashkent, transfer and insurance; price per person in a double room (for two — 728 $)"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": "364 $",
+   "pp": "pp",
+   "dep": "2026-12-17"
+  },
+  {
    "c": "uae",
    "ph": "uae",
    "fb": "uae",
@@ -362,6 +387,31 @@
     "en": "breakfast"
    },
    "p": "1 030 $",
+   "pp": "pp",
+   "dep": "2026-12-24"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Хайнань, Санья, Новый год",
+    "uz": "Xaynan, Sanya, Yangi yil",
+    "en": "Hainan, Sanya, New Year"
+   },
+   "h": "Mangrove Tree Resort World Sanya Bay 5★",
+   "d": {
+    "ru": "24–31 декабря 2026 · 7 ночей, с перелётом, трансфер и страховка; цена при 2-местном размещении (за двоих — 1 820 $)",
+    "uz": "2026-yil 24–31-dekabr · 7 kecha, parvoz bilan, transfer va sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 820 $)",
+    "en": "24–31 Dec 2026 · 7 nights, flight incl., transfer and insurance; price per person in a double room (for two — 1 820 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "910 $",
    "pp": "pp",
    "dep": "2026-12-24"
   },
