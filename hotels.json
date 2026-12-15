@@ -39943,6 +39943,3618 @@
     "https://capedarapattaya.com/img/50f69029cd779e27.webp",
     "https://capedarapattaya.com/img/05dd94ab6d32d938.webp"
    ]
+  },
+  "garden-sea-view-resort-pattaya": {
+   "name": "Garden Sea View Resort Pattaya",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "207/1 M.5 Pattaya-Naklua Rd., Pattaya City, Chonburi 20150",
+   "site": "https://www.gardenseaviewresort.com/",
+   "match": [
+    "garden sea view resort",
+    "garden sea view resort pattaya"
+   ],
+   "imgs": [
+    "/img/hotels/garden-sea-view-resort-pattaya-1.jpg",
+    "/img/hotels/garden-sea-view-resort-pattaya-2.jpg",
+    "/img/hotels/garden-sea-view-resort-pattaya-3.jpg",
+    "/img/hotels/garden-sea-view-resort-pattaya-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на первой береговой линии и имеет собственный пляж с двух сторон.",
+     "uz": "Mehmonxona birinchi qirg'oq chizig'ida joylashgan va ikki tomonida xususiy plyajga ega.",
+     "en": "The hotel is located on the first coastline and has a private beach on two sides."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "На территории есть большой открытый бассейн, работающий ежедневно с 07:00 до 19:00.",
+     "uz": "Hududda har kuni 07:00 dan 19:00 gacha ishlaydigan katta ochiq basseyn mavjud.",
+     "en": "There is a large outdoor pool on-site, open daily from 07:00 am to 07:00 pm."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рядом работают рестораны и бары: Amarelo Summer House, Cheung Pha Restaurant и Aqua Beach Bar.",
+     "uz": "Yaqin atrofda restoran va barlar ishlaydi: Amarelo Summer House, Cheung Pha Restaurant va Aqua Beach Bar.",
+     "en": "Restaurants and bars nearby include Amarelo Summer House, Cheung Pha Restaurant, and Aqua Beach Bar."
+    },
+    {
+     "i": "🌳",
+     "ru": "Для активного отдыха предусмотрен парк для пробежек, открытый с 06:00 до 10:00.",
+     "uz": "Faol hordiq chiqarish uchun 06:00 dan 10:00 gacha ochiq bo'lgan yugurish parki mavjud.",
+     "en": "For recreation, there is a jogging park open daily from 06:00 am to 10:00 am."
+    },
+    {
+     "i": "📶",
+     "ru": "На территории отеля гостям предоставляется беспроводной интернет Wi-Fi.",
+     "uz": "Mehmonxona hududida mehmonlarga Wi-Fi simsiz internet taqdim etiladi.",
+     "en": "Wireless internet Wi-Fi is provided to guests on-site."
+    }
+   ],
+   "desc": {
+    "ru": "Garden Sea View Resort Pattaya находится в живописной пляжной зоне Паттайи и отлично подходит для спокойного семейного отдыха или поездки вдвоем. К услугам гостей собственный пляж с двух сторон, большой бассейн и ухоженная зеленая территория с тропической флорой. Разнообразить досуг можно в местных ресторанах, барах или на утренней пробежке в парке. Отель имеет сертификат безопасности SHA Plus.",
+    "uz": "Garden Sea View Resort Pattaya Pattamning go'zal plyaj zonasida joylashgan bo'lib, tinch oilaviy hordiq yoki juftliklar uchun ajoyib tanlovdir. Mehmonlar ixtiyorida ikki tomonlama xususiy plyaj, katta basseyn va tropik o'simliklarga boy yashil hudud mavjud. Mahalliy restoranlar, barlar yoki parkdagi tonggi yugurish bilan vaqtingizni mazmunli o'tkazishingiz mumkin. Mehmonxona SHA Plus xavfsizlik sertifikatiga ega.",
+    "en": "Garden Sea View Resort Pattaya is located in a scenic beach area of Pattaya and is great for a relaxing family vacation or a trip for couples. Guests can enjoy a private beach on two sides, a large pool, and well-kept green grounds with tropical flora. You can spend your time at local restaurants, bars, or enjoy a morning jog in the park. The hotel is SHA Plus Certified."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель имеет собственный пляж на первой береговой линии.",
+     "uz": "Mehmonxona birinchi qirg'oq chizig'ida o'zining xususiy plyajiga ega.",
+     "en": "The hotel has a private beach on the first coastline."
+    },
+    {
+     "i": "📜",
+     "w": false,
+     "ru": "Отель имеет сертификат безопасности SHA Plus.",
+     "uz": "Mehmonxona SHA Plus xavfsizlik sertifikatiga ega.",
+     "en": "The hotel is SHA Plus Certificated."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Вонпрачан Бич, собственный пляж с двух сторон",
+       "uz": "Vongprachan plyaji, ikki tomonlama xususiy plyaj",
+       "en": "Wongprachan Beach, private beach on two of its sides",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Amarelo Summer House",
+       "uz": "Amarelo Summer House",
+       "en": "Amarelo Summer House",
+       "paid": false
+      },
+      {
+       "ru": "Cheung Pha Restaurant",
+       "uz": "Cheung Pha Restaurant",
+       "en": "Cheung Pha Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Aqua Beach Bar",
+       "uz": "Aqua Beach Bar",
+       "en": "Aqua Beach Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Большой бассейн и открытый плавательный бассейн (ежедневно с 07:00 до 19:00)",
+       "uz": "Katta basseyn va ochiq suzish havzasi (har kuni 07:00 dan 19:00 gacha)",
+       "en": "Large pool and swimming pool (Open daily 07:00 am. - 07:00 pm.)",
+       "paid": false
+      },
+      {
+       "ru": "Парк для пробежек (ежедневно с 06:00 до 10:00)",
+       "uz": "Yugurish parki (har kuni 06:00 dan 10:00 gacha)",
+       "en": "Jogging Park (Open daily 06:00 am. - 10:00 am.)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wifi",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior City View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на город, письменный стол с лампой, собственный балкон",
+      "uz": "Shahar manzarasi, chiroqli yozuv stoli, xususiy balkon",
+      "en": "City View, writing desk with lamp, private balcony"
+     }
+    },
+    {
+     "n": "Deluxe Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, просторный балкон",
+      "uz": "Dengiz manzarasi, keng balkon",
+      "en": "Sea View, spacious balcony"
+     }
+    },
+    {
+     "n": "Premium Ocean View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Корпус Bay Wing, вид на океан, собственный балкон",
+      "uz": "Bay Wing korpusi, okean manzarasi, xususiy balkon",
+      "en": "Bay Wing, Ocean View, private balcony"
+     }
+    },
+    {
+     "n": "Villa Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад, среди тропической флоры, несколько минут пешком до пляжа",
+      "uz": "Bog' manzarasi, tropik o'simliklar orasida, plyajgacha piyoda bir necha daqiqa",
+      "en": "Garden View, nestled among tropical flora, minutes’ walk to the beach"
+     }
+    },
+    {
+     "n": "Chalet Garden",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Расположен во внутреннем дворе, в окружении зелени",
+      "uz": "Ichki hovlida joylashgan, ko'katlar bilan o'ralgan",
+      "en": "located in the courtyard, surrounded with greeneries"
+     }
+    },
+    {
+     "n": "Grand Chalet",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "В тропическом саду",
+      "uz": "Tropik bog'da",
+      "en": "in the tropical garden"
+     }
+    },
+    {
+     "n": "Mini Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан, собственный балкон",
+      "uz": "Okean manzarasi, xususiy balkon",
+      "en": "Ocean View, private balcony"
+     }
+    },
+    {
+     "n": "Junior Suite One Bedroom",
+     "m2": 80,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, гостиная, спальня, ванная комната, балкон",
+      "uz": "Dengiz manzarasi, yashash xonasi, yotoqxona, hammom, balkon",
+      "en": "Sea View, living room, bedroom, bathroom, balcony"
+     }
+    },
+    {
+     "n": "Royal Suite 2 Bedrooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, главное здание, с видом на бассейн, две спальни (king size и twin), отдельная гостиная",
+      "uz": "Dengiz manzarasi, asosiy bino, basseyniga qaragan, ikkita yotoqxona (king size va twin), shaxsiy yashash xonasi",
+      "en": "Sea View, main hotel building, overlooking the swimming pool, two bedrooms with king size bed and twin bed room, private living area"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.gardenseaviewresort.com/",
+    "https://www.gardenseaviewresort.com/accomodations/villa-garden-view",
+    "https://www.gardenseaviewresort.com/accomodations/mini-suite",
+    "https://www.gardenseaviewresort.com/accomodations/junior-suite-one-bedroom",
+    "https://www.gardenseaviewresort.com/accomodations/royal-suite-2-bedrooms",
+    "https://www.gardenseaviewresort.com/facilities",
+    "https://www.gardenseaviewresort.com/images/1235.jpg",
+    "https://www.gardenseaviewresort.com/images/1236.jpg",
+    "https://www.gardenseaviewresort.com/images/1237.jpg",
+    "https://www.gardenseaviewresort.com/images/1238.jpg"
+   ]
+  },
+  "grande-centre-point-pattaya": {
+   "name": "Grande Centre Point Pattaya",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Северная Паттайя, Таиланд",
+    "uz": "Shimoliy Pattaya, Tailand",
+    "en": "North Pattaya, Thailand"
+   },
+   "addr": "North Pattaya",
+   "site": "https://www.grandecentrepointpattaya.com/",
+   "match": [
+    "grande centre point hotel pattaya",
+    "grande centre point pattaya"
+   ],
+   "imgs": [
+    "/img/hotels/grande-centre-point-pattaya-1.jpg",
+    "/img/hotels/grande-centre-point-pattaya-2.jpg",
+    "/img/hotels/grande-centre-point-pattaya-3.jpg",
+    "/img/hotels/grande-centre-point-pattaya-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "Всего 396 номеров с видом на море и панорамой",
+     "uz": "Jami 396 ta dengiz manzarali va panoramali xonalar",
+     "en": "Total 396 rooms with sea views and panoramic sights"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Отлично подходит для семей с детьми и пар",
+     "uz": "Bolali oilalar va juftliklar uchun juda mos keladi",
+     "en": "Great for families with children and couples"
+    },
+    {
+     "i": "🌊",
+     "ru": "На территории есть аквапарк и бассейны",
+     "uz": "Hududda akvapark va basseynlar mavjud",
+     "en": "Water park and pools are available on site"
+    },
+    {
+     "i": "☕",
+     "ru": "Доступны рестораны, кафе и бесплатный приветственный кофе",
+     "uz": "Restoranlar, kafelar va bepul xush kelibsiz qahvasi mavjud",
+     "en": "Restaurants, cafes and free welcome coffee are available"
+    }
+   ],
+   "desc": {
+    "ru": "Grande Centre Point Pattaya расположен в Северной Паттайе и идеально подходит для семейного отдыха, пар и путешественников. Отель предлагает 396 комфортабельных номеров, аквапарк, спа-центр и прямой доступ к торговому центру Terminal21 Pattaya. Здесь есть всё необходимое для насыщенного и комфортного отдыха.",
+    "uz": "Grande Centre Point Pattaya Shimoliy Pattayada joylashgan bo'lib, oilaviy hordiq, juftliklar va sayohatchilar uchun juda mos keladi. Mehmonxona 396 ta qulay xona, akvapark, spa-markaz va Terminal21 Pattaya savdo markaziga to'g'ridan-to'g'ri kirish imkoniyatini taqdim etadi. Bu yerda mazmunli va qulay dam olish uchun barcha sharoitlar mavjud.",
+    "en": "Grande Centre Point Pattaya is located in North Pattaya and is ideal for family holidays, couples, and travelers. The hotel offers 396 comfortable rooms, a water park, a spa center, and direct access to the Terminal21 Pattaya shopping mall. It has everything needed for an eventful and comfortable stay."
+   },
+   "facts": [
+    {
+     "i": "🛏️",
+     "ru": "Количество номеров: 396",
+     "uz": "Xonalar soni: 396",
+     "en": "Number of rooms: 396"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🛍️",
+     "w": false,
+     "ru": "Прямой доступ к торговому центру Terminal21 Pattaya Shopping Mall",
+     "uz": "Terminal21 Pattaya Shopping Mall savdo markaziga to'g'ridan-to'g'ri kirish imkoniyati",
+     "en": "Direct access to Terminal21 Pattaya Shopping Mall"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на всей территории",
+     "uz": "Butun hududda bepul Wi-Fi",
+     "en": "Free Wi-Fi connection throughout"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Waves & Wind",
+       "uz": "Waves & Wind restorani",
+       "en": "Waves & Wind restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан The Sky 32",
+       "uz": "The Sky 32 restorani",
+       "en": "The Sky 32 restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Бесплатный приветственный кофе и чай самообслуживания",
+       "uz": "Bepul o'z-o'ziga xizmat ko'rsatish xush kelibsiz qahva va choyi",
+       "en": "Self service welcome coffee & tea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк и бассейн для малышей",
+       "uz": "Akvapark va kichkintoylar uchun basseyn hududi",
+       "en": "Water Park and pool area for little ones",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Water Park",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн",
+       "uz": "Basseyn hududi",
+       "en": "Pool area",
+       "paid": false
+      },
+      {
+       "ru": "Открытый джакузи",
+       "uz": "Ochiq Jakuzi",
+       "en": "Outdoor jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Let’s Relax Spa",
+       "uz": "Let’s Relax Spa markazi",
+       "en": "Let’s Relax Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-клуб The Fit Club",
+       "uz": "The Fit Club fitness klubi",
+       "en": "The Fit Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной Wi-Fi на всей территории отеля",
+       "uz": "Mehmonxona bo'ylab bepul Wi-Fi ulanishi",
+       "en": "Free Wifi connection throughout the hotel",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатные закуски и безалкогольные напитки с ежедневным пополнением",
+       "uz": "Bepul gazaklar va alkogolsiz ichimliklar kundalik to'ldiriladi",
+       "en": "Free snacks and soft drinks replenish daily",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная парковка",
+       "uz": "Bepul avtoturargoh",
+       "en": "Free parking",
+       "paid": false
+      },
+      {
+       "ru": "Автоматы со льдом и вендинговые автоматы на каждом этаже",
+       "uz": "Har bir qavatda muz tayyorlash va savdo avtomatlari mavjud",
+       "en": "An ice making and vending machine are available on every floor",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Seaview",
+     "m2": 34,
+     "max": "3 persons",
+     "x": {
+      "ru": "Вид на море, раздельные или одна большая кровать, балкон",
+      "uz": "Dengiz manzarasi, ikkita alohida yoki bitta katta yotoq, balkon",
+      "en": "Sea views, Hollywood twin or King, private balcony"
+     }
+    },
+    {
+     "n": "Deluxe Seaview",
+     "m2": 34,
+     "max": "3 persons",
+     "x": {
+      "ru": "Высокие этажи, вид на море, балкон",
+      "uz": "Yuqori qavatlar, dengiz manzarasi, shaxsiy balkon",
+      "en": "High floors, sea views, private balcony"
+     }
+    },
+    {
+     "n": "Deluxe Corner Seaview",
+     "m2": 34,
+     "max": "3 persons",
+     "x": {
+      "ru": "Угловой вид, западный балкон, есть номера для гостей на инвалидных креслах",
+      "uz": "Burchak ko'rinishi, g'arbga qaragan balkon, nogironlar aravachasidagi mehmonlar uchun xonalar mavjud",
+      "en": "Private corner view, private balcony facing west, wheelchair accessible rooms available"
+     }
+    },
+    {
+     "n": "Panoramic Suite Seaview",
+     "m2": 64,
+     "max": "3 persons",
+     "x": {
+      "ru": "Панорамный вид на залив Паттайя и район Вонг Амат, большая кровать",
+      "uz": "Pattaya qo'ltig'i va Vong Amat hududining panoramali manzarasi, katta yotoq",
+      "en": "Panoramic views of Pattaya bay and Wong Amat area, King bed"
+     }
+    },
+    {
+     "n": "Deluxe Family Connecting",
+     "m2": 68,
+     "max": "6 persons",
+     "x": {
+      "ru": "2 спальни, раздельные ванные комнаты, балкон",
+      "uz": "2 ta yotoq xonasi, alohida hammomlar, shaxsiy balkon",
+      "en": "2 bedrooms, separate en-suite bathrooms, private balcony"
+     }
+    },
+    {
+     "n": "Two-Bedroom Panoramic Suite",
+     "m2": 98,
+     "max": "6 persons",
+     "x": {
+      "ru": "2 спальни, ванная комната, балкон, крытое и открытое пространство",
+      "uz": "2 ta yotoq xonasi, hammom, shaxsiy balkon, yopiq va ochiq maydon",
+      "en": "2 bedrooms, en-suite bathroom, private balcony, indoor and outdoor space"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.grandecentrepointpattaya.com/",
+    "https://www.grandecentrepointpattaya.com/rooms-&-suites",
+    "https://www.grandecentrepointpattaya.com/rooms/superior-seaview",
+    "https://www.grandecentrepointpattaya.com/rooms/deluxe-seaview",
+    "https://www.grandecentrepointpattaya.com/rooms/deluxe-corner-seaview",
+    "https://www.grandecentrepointpattaya.com/rooms/panoramic-suite-seaview",
+    "https://www.grandecentrepointpattaya.com/upload/rooms/superior-seaview-800px.jpg?v=76",
+    "https://www.grandecentrepointpattaya.com/upload/rooms/deluxe-seaview-800px.jpg?v=76",
+    "https://www.grandecentrepointpattaya.com/upload/rooms/deluxe-corner-seaview-800px.jpg?v=76",
+    "https://www.grandecentrepointpattaya.com/upload/rooms/panoramic-suite-seaview-800px.jpg?v=76"
+   ]
+  },
+  "amari-pattaya": {
+   "name": "Amari Pattaya",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "240 Pattaya Beach Road, Naklua, Pattaya, Chonburi, 20150 Thailand",
+   "site": "https://www.amari.com/pattaya",
+   "match": [
+    "amari pattaya"
+   ],
+   "imgs": [
+    "/img/hotels/amari-pattaya-1.jpg",
+    "/img/hotels/amari-pattaya-2.jpg",
+    "/img/hotels/amari-pattaya-3.jpg",
+    "/img/hotels/amari-pattaya-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Курорт на первой пляжной линии, рядом с Pattaya Beach Road",
+     "uz": "Pattaya Beach Road yaqinida, birinchi qirg‘oq chizig‘idagi kurort",
+     "en": "Beachfront resort, a stroll away from Pattaya Beach Road"
+    },
+    {
+     "i": "✈️",
+     "ru": "До международного аэропорта Суварнабхуми — 127 км (90 минут)",
+     "uz": "Suvarnabhumi xalqaro aeroportigacha — 127 km (90 daqiqa)",
+     "en": "Suvarnabhumi International Airport — 127 km (90 min.)"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рестораны и бары: all-day dining, Prego, Amaya Food Gallery, Aqua Eatery & Bar",
+     "uz": "Restoran va barlar: all-day dining, Prego, Amaya Food Gallery, Aqua Eatery & Bar",
+     "en": "Dining options: all-day dining, Prego, Amaya Food Gallery, Aqua Eatery & Bar"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб The Tree House (3–12 лет), аквапарк и анимация",
+     "uz": "The Tree House bolalar klubi (3-12 yosh), akvapark va o‘yinlar",
+     "en": "The Tree House Kids' Club (aged 3 to 12), water park and activities"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Amari Pattaya 5* отлично подходит для семейного отдыха и пар. К услугам гостей собственный пляж на первой линии, большой аквапарк и детский клуб. Обратите внимание: на всей территории строго запрещено курение, за нарушение предусмотрен штраф.",
+    "uz": "Amari Pattaya 5* mehmonxonasi oilaviy hordiq va juftliklar uchun ajoyib tanlov. Mehmonlarga birinchi liniyada xususiy plyaj, katta akvapark va bolalar klubi taklif etiladi. E'tibor bering: hududda chekish qat'iyan taqiqlangan, qoida buzilgani uchun jarima qo'llaniladi.",
+    "en": "Amari Pattaya 5* is ideal for families and couples. Guests can enjoy a beachfront location, a large water park, and a kids' club. Please note: smoking is strictly prohibited throughout the property with a fine for violations."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1965 (реновация в 2017)",
+     "uz": "Ochilgan yili: 1965 (2017 yilda ta'mirlangan)",
+     "en": "Opened: 1965 (renovated in 2017)"
+    },
+    {
+     "ru": "Всего номеров: 339",
+     "uz": "Jami xonalar soni: 339",
+     "en": "Total rooms: 339"
+    },
+    {
+     "ru": "Официальный рейтинг: 5 звезд",
+     "uz": "Rasmiy reyting: 5 yulduz",
+     "en": "Official rating: 5 stars"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "На всей территории отеля курение строго запрещено (штраф от 5000 THB). Есть специально отведенные места на улице.",
+     "uz": "Mehmonxona hududida chekish qat'iyan taqiqlangan (jarima 5000 THB dan). Maxsus ochiq joylar mavjud.",
+     "en": "Smoking of any kind is strictly prohibited throughout the property (min. charge THB 5,000)."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "При заселении требуется залог: 1000 THB за ночь для Amari Tower или 2000 THB за ночь для Amari Suites.",
+     "uz": "Joylashish vaqtida garov talab qilinadi: Amari Tower uchun bir kechaga 1000 THB yoki Amari Suites uchun 2000 THB.",
+     "en": "Security deposit required: THB 1,000 per night for Amari Tower or THB 2,000 per night for Amari Suites."
+    },
+    {
+     "i": "📊",
+     "w": true,
+     "ru": "Все тарифы и услуги облагаются государственным налогом 7% и сбором за обслуживание 10%.",
+     "uz": "Barcha xona narxlari va xizmatlarga 7% davlat solig'i va 10% xizmat haqi qo'shiladi.",
+     "en": "All room rates and services are subject to 7% government tax and a 10% service charge."
+    },
+    {
+     "i": "🍔",
+     "w": true,
+     "ru": "Приносить еду и напитки сторонних производителей в зону бассейна запрещено.",
+     "uz": "Basseyn hududiga tashqaridan oziq-ovqat va ichimliklar olib kelish taqiqlangan.",
+     "en": "Bringing outside food and beverages into the swimming pool area is not allowed."
+    },
+    {
+     "i": "🪪",
+     "w": false,
+     "ru": "Для регистрации заезда необходимо предъявить удостоверение личности государственного образца основного гостя и детали бронирования.",
+     "uz": "Ro'yxatdan o'tish uchun asosiy mehmonning shaxsini tasdiqlovchi hujjati va bron tafsilotlari talab qilinadi.",
+     "en": "Valid government-issued ID of the primary guest and booking details required for check-in."
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Трансфер из/в аэропорт доступен по запросу (не менее чем за 3 дня) за дополнительную плату.",
+     "uz": "Aeroport transferi so'rov bo'yicha (kamida 3 kun oldin buyurtma qilinadi) qo'shimcha haq evaziga mavjud.",
+     "en": "Airport transfer available on request, additional charges applied, reserve at least 3 days prior."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж",
+       "uz": "Xususiy plyaj",
+       "en": "Beachfront resort",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны all-day dining, Prego, Amaya Food Gallery, Aqua Eatery & Bar",
+       "uz": "All-day dining, Prego, Amaya Food Gallery, Aqua Eatery & Bar restoranlari",
+       "en": "All-day dining, Prego, Amaya Food Gallery, Aqua Eatery & Bar",
+       "paid": false
+      },
+      {
+       "ru": "Бар Aqua Bar",
+       "uz": "Aqua Bar bari",
+       "en": "Aqua Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб The Tree House (от 3 до 12 лет)",
+       "uz": "The Tree House bolalar klubi (3 yoshdan 12 yoshgacha)",
+       "en": "The Tree House Kids' Club for children aged 3 to 12 years old",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк и бассейн",
+       "uz": "Akvapark va basseyn",
+       "en": "Water park and pool",
+       "paid": false
+      },
+      {
+       "ru": "Маскоты-обезьянки Rose & Sky, игры и творческие мастер-классы",
+       "uz": "Maymun maskotlari Rose & Sky, o'yinlar va ijodiy mashg'ulotlar",
+       "en": "Monkey mascots Rose & Sky, poolside games, creative crafting",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Большой бассейн свободной формы и Aqua Park",
+       "uz": "Katta erkin shakldagi basseyn va Aqua Park",
+       "en": "Large free-form swimming pool and Aqua Park",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр maai spa",
+       "uz": "maai spa markazi",
+       "en": "Maai spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Мастер-класс по приготовлению коктейлей и моктейлей (DIY Cocktail and Mocktail Class)",
+       "uz": "Kokteyl va mokteyl tayyorlash bo'yicha mahorat darsi (DIY Cocktail and Mocktail Class)",
+       "en": "DIY Cocktail and Mocktail Class",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "24 soat ishlaydigan qabulxona",
+       "en": "24-hour front desk",
+       "paid": false
+      },
+      {
+       "ru": "Многоязычный консьерж",
+       "uz": "Ko'p tilli konsersh",
+       "en": "Multi-lingual concierge",
+       "paid": false
+      },
+      {
+       "ru": "Зарядные станции для электромобилей",
+       "uz": "Elektromobillar uchun quvvatlantirish stansiyalari",
+       "en": "EV charging stations",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт",
+       "uz": "Aeroportdan/aeroportga transfer",
+       "en": "Airport transfer",
+       "paid": true
+      },
+      {
+       "ru": "Онлайн-регистрация",
+       "uz": "Onlayn ro'yxatdan o'tish",
+       "en": "Online Check-in",
+       "paid": false
+      },
+      {
+       "ru": "Запросы во время проживания в один клик (In-Stay Requests in One Tap)",
+       "uz": "Bir bosishda yashash vaqtidagi so'rovlar",
+       "en": "In-Stay Requests in One Tap",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Pool View",
+     "m2": 49,
+     "max": "2 adults and 2 children or 3 adults",
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Basseyn manzarasi",
+      "en": "Pool view"
+     }
+    },
+    {
+     "n": "Deluxe Ocean View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на залив Паттайя",
+      "uz": "Pattaya qo'ltig'i manzarasi",
+      "en": "Overholding the curve of Pattaya Bay"
+     }
+    },
+    {
+     "n": "Deluxe Family",
+     "m2": 64,
+     "max": "2 adults and 2 children or 3 adults",
+     "x": {
+      "ru": "Вид на город, двуспальная или две односпальные кровати и двухъярусная кровать",
+      "uz": "Shahar manzarasi, 1 ta katta yoki 2 ta alohida va ikki qavatli karavot",
+      "en": "City view, king or twin beds and bunk bed"
+     }
+    },
+    {
+     "n": "Club Deluxe Family",
+     "m2": 64,
+     "max": "2 adults and 2 children or 3 adults",
+     "x": {
+      "ru": "Вид на город, доступ в Club Napha",
+      "uz": "Shahar manzarasi, Club Napha kirish huquqi",
+      "en": "City view, king bed and bunk bed, Club Napha access"
+     }
+    },
+    {
+     "n": "Grand Deluxe",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Современный стиль, частный балкон",
+      "uz": "Zamonaviy, shaxsiy balkon",
+      "en": "Contemporary, private balcony"
+     }
+    },
+    {
+     "n": "Grand Deluxe Ocean View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан, частный балкон",
+      "uz": "Okean manzarasi, shaxsiy balkon",
+      "en": "Ocean view, private balcony"
+     }
+    },
+    {
+     "n": "Executive Club",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан, доступ в Club Napha на 19 этаже",
+      "uz": "Okean manzarasi, 19-qavatdagi Club Napha kirish huquqi",
+      "en": "Ocean views, Club Napha access on 19th floor"
+     }
+    },
+    {
+     "n": "Club Duplex",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Два этажа, вид на океан, мини-кухня, доступ в Club Napha",
+      "uz": "Ikki qavatli, okean manzarasi, oshxona, Club Napha kirish huquqi",
+      "en": "Spanning two floors, ocean views, kitchenette, Club Napha access"
+     }
+    },
+    {
+     "n": "Club Executive Ocean",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Верхний этаж, панорамный вид на залив, мини-кухня, доступ в Club Napha",
+      "uz": "Yuqori qavat, qo'ltiqning panoramali manzarasi, oshxona, Club Napha kirish huquqi",
+      "en": "Top floor, panoramic views of Pattaya Bay, kitchenette, Club Napha access"
+     }
+    },
+    {
+     "n": "Club Executive Ocean Family",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Верхний этаж, вид на океан, двухъярусные кровати, мини-кухня",
+      "uz": "Yuqori qavat, okean manzarasi, ikki qavatli karavotlar, oshxona",
+      "en": "Top floor, ocean views, bunk beds, kitchenette, Club Napha access"
+     }
+    },
+    {
+     "n": "Club Amari Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две спальни, мини-кухня, доступ в Executive Club",
+      "uz": "Ikki xonali, oshxona, Executive Club kirish huquqi",
+      "en": "Two-bedroom, kitchenette, Executive Club access"
+     }
+    },
+    {
+     "n": "Club Amari Suite Poolside",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две спальни, прямой выход к бассейну с балкона",
+      "uz": "Ikki xonali, balkondan to'g'ridan-to'g'ri basseyn va kirish",
+      "en": "Two-bedroom, direct pool access from balcony"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.amari.com/pattaya",
+    "https://www.amari.com/pattaya/location",
+    "https://www.amari.com/pattaya/about-us",
+    "https://www.amari.com/pattaya/hotel-policies",
+    "https://www.amari.com/pattaya/stay/deluxe-pool-view",
+    "https://www.amari.com/pattaya/stay/deluxe-family",
+    "https://media.onyx-hospitality.com/-/media/project/amari/common/property/pattaya/index/main-full_xl.jpg?w=2560&rev=9e69e21252cc4e9db6836cd667a0cb5e&hash=17873E1AE9B858CB47E7FB9FCDCF2F05",
+    "https://media.onyx-hospitality.com/-/media/project/amari/common/property/pattaya/index/main-full_xl.jpg?w=1920&rev=9e69e21252cc4e9db6836cd667a0cb5e&hash=0D32C6386794B66A17E71E1388160CD9",
+    "https://media.onyx-hospitality.com/-/media/project/amari/common/property/pattaya/index/main-full_xl.jpg?w=1400&rev=9e69e21252cc4e9db6836cd667a0cb5e&hash=AA63AB5603F1BD3E68F083237DEE5909",
+    "https://media.onyx-hospitality.com/-/media/project/amari/common/promotion/2026/festive/offer-beach.jpg?w=1200&rev=fd6ec6acb6b2459dab8b06f61e8a22f9&hash=3C90569C64168948C366C6B9A64541E2"
+   ]
+  },
+  "siam-siam-design-hotel-pattaya": {
+   "name": "Siam@Siam Design Hotel Pattaya",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "390 Moo 9, Pattaya Sai 2 Road, Nongprue, Banglamung Chonburi 20150 Thailand",
+   "site": "https://www.siamatsiam.com/pattaya/",
+   "match": [
+    "siam@siam design hotel pattaya"
+   ],
+   "imgs": [
+    "/img/hotels/siam-siam-design-hotel-pattaya-1.jpg",
+    "/img/hotels/siam-siam-design-hotel-pattaya-2.jpg",
+    "/img/hotels/siam-siam-design-hotel-pattaya-3.jpg",
+    "/img/hotels/siam-siam-design-hotel-pattaya-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Паттайя в нескольких шагах от отеля, первая береговая линия",
+     "uz": "Pattaya plyaji oteldan bir necha qadam masofada, birinchi qirg'oq chizig'i",
+     "en": "Pattaya Beach is just steps away from the hotel, first coastline"
+    },
+    {
+     "i": "🍳",
+     "ru": "Доступны американские завтраки «шведский стол» и блюда по меню",
+     "uz": "Amerikacha shved stoli va menyu bo'yicha nonushtalar mavjud",
+     "en": "American buffet and à la carte breakfast available"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Предусмотрены условия и размещение для семей с детьми",
+     "uz": "Bolali oilalar uchun sharoitlar va joylashish ko'zda tutilgan",
+     "en": "Facilities and accommodation for families with children are provided"
+    },
+    {
+     "i": "✈️",
+     "ru": "Организуется трансфер из аэропортов Донмыанг и Суварнабхуми",
+     "uz": "Don Mueang va Suvarnabhumi aeroportlaridan transfer tashkil etiladi",
+     "en": "Transfers from Don Mueang and Suvarnabhumi airports are organized"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Действуют несколько бассейнов, включая уникальный двухъярусный бассейн и инфинити-бассейн",
+     "uz": "Bir nechta basseynlar, jumladan noyob ikki qavatli basseyn va infiniti basseyn ishlaydi",
+     "en": "Several pools operate, including the city's only double-decker pool and an infinity pool"
+    }
+   ],
+   "desc": {
+    "ru": "Siam@Siam Design Hotel Pattaya расположен в нескольких шагах от пляжа Паттайя. Отель отлично подходит для пар и семейного отдыха благодаря удобному расположению и продуманным условиям. К услугам гостей панорамные бассейны, рестораны с разнообразным меню и возможности для активного досуга. Обратите внимание, что на территории отеля действует полный запрет на курение.",
+    "uz": "Siam@Siam Design Hotel Pattaya Pattaya plyajidan bir necha qadam narida joylashgan. Mehmonxona qulay joylashuvi va o'ylangan sharoitlari tufayli juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlar ixtiyorida panoramali basseynlar, turli xil menyuga ega restoranlar va faol hordiq uchun imkoniyatlar mavjud. Shuni yodda tutingki, mehmonxona hududida chekish taqiqlanadi.",
+    "en": "Siam@Siam Design Hotel Pattaya is located just steps from Pattaya Beach. The hotel is great for couples and family recreation thanks to its convenient location and thoughtful conditions. Guests can enjoy panoramic pools, restaurants with a diverse menu, and leisure activities. Please note that the hotel is 100% smoke-free."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха с детьми",
+     "uz": "Mehmonxona bolali oilalar uchun mos keladi",
+     "en": "The hotel is family-friendly"
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда — 14:00",
+     "uz": "Kirish vaqti — 14:00",
+     "en": "Check-in time is 14:00"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории",
+     "uz": "Hududda bepul Wi-Fi mavjud",
+     "en": "Free Wi-Fi available"
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж общественный, первая береговая линия",
+     "uz": "Plyaj jamoat joyi, birinchi qirg'oq chizig'i",
+     "en": "Public beach, first coastline"
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Трансфер из аэропорта предоставляется за дополнительную плату, стоимость уточняйте у консьержа",
+     "uz": "Aeroportdan transfer qo'shimcha haq evaziga taqdim etiladi, narxini konsyerjdan aniqlashtiring",
+     "en": "Airport transfer is available for a fee, check with concierge for charges"
+    },
+    {
+     "i": "🚬",
+     "w": true,
+     "ru": "Отель полностью для некурящих, курение разрешено только в специально отведенных местах на улице",
+     "uz": "Mehmonxona to'liq chekmaydiganlar uchun, chekish faqat tashqarida maxsus ajratilgan joylarda ruxsat etiladi",
+     "en": "100% smoke-free hotel, designated smoking areas outside"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "В шаговой доступности от пляжа Паттайя на берегу Сиамского залива",
+       "uz": "Tailand qo'ltig'i qirg'og'idagi Pattaya plyajiga piyoda borish mumkin",
+       "en": "Within walking distance of Pattaya Beach on the shores of the Gulf of Thailand",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Американский завтрак «шведский стол» и блюда по заказу",
+       "uz": "Amerikacha shved stoli nonushtasi va buyurtma asosidagi taomlar",
+       "en": "American buffet and speciality à la carte breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны и бары с морепродуктами, стейками и коктейлями",
+       "uz": "Dengiz mahsulotlari, steyklar va kokteyllar taqdim etiladigan restoran va barlar",
+       "en": "Restaurants and bars featuring seafood, sizzling steaks, and craft cocktails",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Условия и размещение, адаптированные для семей",
+       "uz": "Oilalar uchun moslashtirilgan sharoitlar va joylashish",
+       "en": "Family-friendly facilities and accommodation",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны на крыше (24-й и 27-й этажи), единственный в городе двухъярусный бассейн и инфинити-бассейн",
+       "uz": "Tomdagi basseynlar (24 va 27-qavatlar), shahardagi yagona ikki qavatli basseyn va infiniti basseyn",
+       "en": "Rooftop pools on the 24th and 27th floors, city's only double-decker pool, and infinity pool",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр на 23-м этаже, мастер-классы, живая музыка, диджеи и кинопоказы под открытым небом",
+       "uz": "23-qavatdagi fitnes markazi, mahorat darslari, jonli musiqa, djjlar va ochiq osmon ostidagi kinoteatr",
+       "en": "Gym and fitness center on the 23rd floor, classes, live music, DJs, and outdoor movies",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной высокоскоростной интернет (Wi-Fi)",
+       "uz": "Yuqori tezlikdagi simsiz internet (Wi-Fi)",
+       "en": "Free High-Speed Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная парковка и камера хранения багажа",
+       "uz": "Bepul avtoturargoh va bagaj saqlash xonasi",
+       "en": "Complimentary parking and baggage storage",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточные услуги консьержа",
+       "uz": "Krujlosutka konsyerj xizmatlari",
+       "en": "24/7 concierge service",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропортов (Донмыанг и Суварнабхуми)",
+       "uz": "Aeroportlardan transferlar (Don Mueang va Suvarnabhumi)",
+       "en": "Airport transfers (Don Mueang and Suvarnabhumi)",
+       "paid": true
+      },
+      {
+       "ru": "Услуги прачечной (день в день)",
+       "uz": "Kir yuvish xizmati (o'sha kunning o'zida)",
+       "en": "Laundry service (same-day)",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Rooms",
+     "m2": 30,
+     "max": "3 persons",
+     "x": {
+      "ru": "Одна большая кровать, две раздельные или три спальных места",
+      "uz": "Bitta katta kotaj, ikkita alohida yoki uchta yotoq joyi",
+      "en": "King Bed, Twin Bed, or Triple Bed"
+     }
+    },
+    {
+     "n": "Deluxe Ocean View",
+     "m2": 30,
+     "max": "3 persons",
+     "x": {
+      "ru": "Большая кровать, вид на море и панораму Паттайи",
+      "uz": "Katta krovat, dengiz manzarasi va Pattaya panoramasi",
+      "en": "King Bed, views of the Pattaya sea and skyline"
+     }
+    },
+    {
+     "n": "Studio Ocean View",
+     "m2": 48,
+     "max": "2 persons",
+     "x": {
+      "ru": "Большая кровать, зоны гостиной и столовой, виды в две стороны",
+      "uz": "Katta krovat, yashash va ovqatlanish zonalari, ikki tomonlama manzara",
+      "en": "King Bed, living and dining spaces, dual-directional views"
+     }
+    },
+    {
+     "n": "Executive Suite",
+     "m2": 80,
+     "max": "3 persons",
+     "x": {
+      "ru": "Большая кровать, личный крытый джакузи, панорамный вид с трех сторон, мини-бар, мини-кухня",
+      "uz": "Katta krovat, shaxsiy yopiq jakuzi, uch tomondan panoramali manzara, shaxsiy bar, kichik oshxona",
+      "en": "King Bed, private indoor Jacuzzi, panoramic views from three sides, personal bar, kitchenette"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.siamatsiam.com/pattaya/",
+    "https://www.siamatsiam.com/pattaya/rooms/",
+    "https://www.siamatsiam.com/pattaya/restaurants-bars/",
+    "https://www.siamatsiam.com/pattaya/pool-fitness/",
+    "https://www.siamatsiam.com/restaurants/big-fish-restaurant/",
+    "https://www.skybarsummerclub.com/",
+    "https://siamatsiam.b-cdn.net/wp-content/uploads/2025/08/website-pop-up-02.jpg",
+    "https://siamatsiam.b-cdn.net/wp-content/uploads/2024/04/Room-Lifestyle-57-scaled.jpg",
+    "https://siamatsiam.b-cdn.net/wp-content/uploads/2026/08/1920x1080-OTR-SocialHour-PageOffer-2.jpg",
+    "https://siamatsiam.b-cdn.net/wp-content/uploads/2024/07/pattaya-fac-myclub.jpg"
+   ]
+  },
+  "woodland-hotel-and-resort": {
+   "name": "Woodland Hotel and Resort",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Северная Паттайя, Таиланд",
+    "uz": "Shimoliy Pattayya, Tailand",
+    "en": "North Pattaya, Thailand"
+   },
+   "addr": "North Pattaya",
+   "site": "https://woodland-resort.com/",
+   "match": [
+    "woodland hotel and resort"
+   ],
+   "imgs": [
+    "/img/hotels/woodland-hotel-and-resort-1.jpg",
+    "/img/hotels/woodland-hotel-and-resort-2.jpg",
+    "/img/hotels/woodland-hotel-and-resort-3.jpg",
+    "/img/hotels/woodland-hotel-and-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Рядом с пляжем Северная Паттайя",
+     "uz": "Shimoliy Pattayya plaji yaqinida",
+     "en": "Near North Pattaya Beach"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: шведский стол, a la carte, интернациональная, китайская и аутентичная тайская кухня",
+     "uz": "Ovqatlanish: shved stoli, a la carte, xalqaro, xitoy va asl taomlar",
+     "en": "Food: buffet, a la carte, international, Chinese, and authentic Thai food"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "На территории есть тропический бассейн",
+     "uz": "Hududda tropik basseyn mavjud",
+     "en": "There is a tropical pool on-site"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Отель подходит для отдыха всей семьей и пар",
+     "uz": "Mehmonxona oilaviy hordiq va juftliklar uchun mos keladi",
+     "en": "The hotel is suitable for families and couples"
+    }
+   ],
+   "desc": {
+    "ru": "Woodland Hotel and Resort расположен в районе Северная Паттайя и предлагает гостям разнообразное питание, включая международную и тайскую кухню, а также тропический бассейн. Отель отлично подходит для семей и пар, предпочитающих спокойный отдых у моря. В распоряжении гостей бесплатный Wi-Fi и большой выбор номеров с балконами или террасами.",
+    "uz": "Woodland Hotel and Resort Shimoliy Pattayya tumanida joylashgan bo‘lib, mehmonlarga xalqaro va tay taomlarini o‘z ichiga olgan xilma-xil ovqatlanish hamda tropik basseynni taklif etadi. Mehmonxona dengiz bo‘yida sokin hordiq chiqarishni afzal ko‘radigan oilalar va juftliklar uchun juda mos keladi. Mehmonlar uchun bepul Wi-Fi va balkon yoki terrasaga ega xonalarning katta tanlovi mavjud.",
+    "en": "Woodland Hotel and Resort is located in North Pattaya and offers guests a variety of dining options, including international and authentic Thai food, along with a tropical pool. The hotel is ideal for families and couples looking for a relaxing seaside holiday. Guests have access to free Wi-Fi and a wide selection of rooms with balconies or terraces."
+   },
+   "facts": [
+    {
+     "ru": "Официальное название: Woodland Hotel and Resort",
+     "uz": "Rasmiy nomi: Woodland Hotel and Resort",
+     "en": "Official name: Woodland Hotel and Resort"
+    }
+   ],
+   "notes": [
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на территории",
+     "uz": "Hududda bepul Wi-Fi",
+     "en": "Complimentary Wi-Fi"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель принимает семьи с детьми",
+     "uz": "Mehmonxona bolali oilalarni qabul qiladi",
+     "en": "Family-friendly hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "North Pattaya Beach",
+       "uz": "North Pattaya Beach",
+       "en": "North Pattaya Beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Международная кухня",
+       "uz": "Xalqaro oshxona",
+       "en": "International food",
+       "paid": false
+      },
+      {
+       "ru": "Китайская кухня",
+       "uz": "Xitoy oshxonasi",
+       "en": "Chinese food",
+       "paid": false
+      },
+      {
+       "ru": "Аутентичная тайская кухня",
+       "uz": "Asl tay oshxonasi",
+       "en": "Authentic Thai food",
+       "paid": false
+      },
+      {
+       "ru": "Бар Signature Bar Experience",
+       "uz": "Signature Bar Experience bari",
+       "en": "Signature Bar Experience Bar",
+       "paid": true
+      },
+      {
+       "ru": "Шведский стол и меню a la carte",
+       "uz": "Shved stoli va a la carte menyusi",
+       "en": "Buffet and a la carte",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Тропический бассейн",
+       "uz": "Tropik basseyn",
+       "en": "Tropical pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi интернет",
+       "uz": "Bepul Wi-Fi internet",
+       "en": "Free Wifi Internet",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Room",
+     "m2": 32,
+     "max": "2 adults",
+     "x": {
+      "ru": "Кровать King или Twin; частный балкон или терраса на первом или втором этаже с видом на сад или бассейн",
+      "uz": "King yoki Twin krovat; bog' yoki basseyn ko'rinishiga ega 1 yoki 2-qavatdagi xususiy balkon yoki terrasa",
+      "en": "King or Twin Beds; Private balcony or terrace on ground floor or 2nd floor overlooking garden or pool"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 34,
+     "max": "2 adults",
+     "x": {
+      "ru": "Кровать King или Twin; вид на тропический бассейн курорта, расположена на 2-м и 3-м этажах",
+      "uz": "King yoki Twin krovat; 2 va 3-qavatlarda joylashgan kurortning tropik basseyniga qaragan",
+      "en": "King or Twins Beds; overlooking the resort’s tropical pool located on 2nd and 3rd floor"
+     }
+    },
+    {
+     "n": "Deluxe Terrace Room",
+     "m2": 34,
+     "max": "2 adults",
+     "x": {
+      "ru": "Кровать King или Twin",
+      "uz": "King yoki Twin krovatlar",
+      "en": "King or Twin Beds"
+     }
+    },
+    {
+     "n": "Deluxe Pool Room",
+     "m2": 54,
+     "max": "2 adults",
+     "x": {
+      "ru": "Кровать King",
+      "uz": "King krovat",
+      "en": "King Beds"
+     }
+    },
+    {
+     "n": "Suite",
+     "m2": 54,
+     "max": "4 adults",
+     "x": {
+      "ru": "Кровати King",
+      "uz": "King krovatlar",
+      "en": "King beds"
+     }
+    },
+    {
+     "n": "Suite Pool Room",
+     "m2": 54,
+     "max": "2 adults",
+     "x": {
+      "ru": "Кровать King",
+      "uz": "King krovat",
+      "en": "King Beds"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": 58,
+     "max": "4 adults",
+     "x": {
+      "ru": "1 спальня с кроватью King и 1 спальня с кроватью Twin",
+      "uz": "1 ta King yotoq xonasi va 1 ta Twin yotoq xonasi",
+      "en": "1 King bedroom & 1 Twin bedroom"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://woodland-resort.com/",
+    "https://woodland-resort.com/accommodation/superior-room-pattaya/",
+    "https://woodland-resort.com/accommodation/deluxe-room-pattaya/",
+    "https://woodland-resort.com/wp-content/uploads/2022/10/Woodlands-Resort-Tropical-Swimming-Pool-1.jpg",
+    "https://woodland-resort.com/wp-content/uploads/2025/05/Hotel-3.jpg",
+    "https://woodland-resort.com/wp-content/uploads/2025/05/Hotel-3-768x512.jpg",
+    "https://woodland-resort.com/wp-content/uploads/2025/05/Hotel-4.jpg"
+   ]
+  },
+  "pattaya-discovery-beach-hotel": {
+   "name": "Pattaya Discovery Beach Hotel",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "489 Soi 6/1, North Pattaya, Pattaya Beach Road Pattaya City, Chonburi 20150, Thailand",
+   "site": "https://pattayadiscoverybeach.com/",
+   "match": [
+    "pattaya discovery beach hotel"
+   ],
+   "imgs": [
+    "/img/hotels/pattaya-discovery-beach-hotel-1.jpg",
+    "/img/hotels/pattaya-discovery-beach-hotel-2.jpg",
+    "/img/hotels/pattaya-discovery-beach-hotel-3.jpg",
+    "/img/hotels/pattaya-discovery-beach-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Паттайя находится прямо через дорогу от отеля",
+     "uz": "Pattaya plyaji mehmonxonaning ro'parasida, yo'lni kesib o'tganda joylashgan",
+     "en": "Pattaya Beach is right in front of the hotel across the road"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны международный завтрак «шведский стол» и блюда по меню",
+     "uz": "Xalqaro shved stoli nonushtasi va menyu bo'yicha taomlar mavjud",
+     "en": "International breakfast buffet and à la carte dishes are available"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей предусмотрены детская кроватка и игровая площадка",
+     "uz": "Bolalar uchun chaqaloq karavoti va o'yin maydonchasi mavjud",
+     "en": "A baby cot and playground are provided for children"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "На территории работают бассейн и бассейн у пляжа",
+     "uz": "Hududda suv havzasi va plyaj bo'yidagi basseyn ishlaydi",
+     "en": "A swimming pool and a beachfront pool are available on site"
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный отель Pattaya Discovery Beach Hotel отлично подходит для семейного отдыха и пар. Прекрасный пляж расположен всего в нескольких шагах через дорогу. Гостям предлагаются разнообразные рестораны, бассейны и удобства для детей. Обратите внимание, что пляж общественный.",
+    "uz": "Besh yulduzli Pattaya Discovery Beach Hotel oilaviy dam olish va juftliklar uchun juda mos keladi. Go'zal plyaj yo'lning narigi tomonida, atigi bir necha qadam narida joylashgan. Mehmonlarga turli xil restoranlar, basseynlar va bolalar uchun qulayliklar taklif etiladi. Plyaj jamoat joyi ekanligini unutmang.",
+    "en": "The 5-star Pattaya Discovery Beach Hotel is great for family holidays and couples. A beautiful beach is located just across the road. Guests are offered various restaurants, swimming pools, and children's facilities. Please note that the beach is public."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж общественный, расположен на 1-й линии через дорогу",
+     "uz": "Plyaj jamoat joyi, 1-liniyada yo'lning narigi tomonida joylashgan",
+     "en": "The beach is public, located on the 1st line across the road"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж Паттайя прямо перед отелем через дорогу",
+       "uz": "Pattaya plyaji mehmonxona ro'parasida yo'l narida",
+       "en": "Pattaya Beach right in front of the hotel across the road",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Международный завтрак «шведский стол»",
+       "uz": "Xalqaro shved stoli nonushtasi",
+       "en": "International breakfast buffet",
+       "paid": false
+      },
+      {
+       "ru": "Завтрак по меню",
+       "uz": "Menyu bo'yicha nonushta",
+       "en": "À la carte breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Тайские и западные блюда",
+       "uz": "Tay va g'arb taomlari",
+       "en": "Thai and Western dishes",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан D-Beach",
+       "uz": "D-Beach restorani",
+       "en": "D-Beach Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Кафе Chic Café и Café",
+       "uz": "Chic Café va Café kafelari",
+       "en": "Chic Café and Café",
+       "paid": false
+      },
+      {
+       "ru": "Бар и лобби-лаундж",
+       "uz": "Bar va lobbi-loundj",
+       "en": "Bar and Lobby Lounge",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детская кроватка",
+       "uz": "Chaqaloq karavoti",
+       "en": "Baby Cot",
+       "paid": false
+      },
+      {
+       "ru": "Игровая площадка",
+       "uz": "O'yin maydonchasi",
+       "en": "Playground",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн",
+       "uz": "Suv havzasi",
+       "en": "Swimming Pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн у пляжа",
+       "uz": "Plyaj bo'yidagi basseyn",
+       "en": "Beach Front Pool",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness Centre",
+       "paid": false
+      },
+      {
+       "ru": "Услуги экскурсий и билетов",
+       "uz": "Ekskursiya va chiptalar xizmati",
+       "en": "Tour / Ticketing Service",
+       "paid": false
+      },
+      {
+       "ru": "Конференц-залы и банкетные залы",
+       "uz": "Anjumanlar va ziyofat zallari",
+       "en": "Meeting Rooms and Banquet Facilities",
+       "paid": false
+      },
+      {
+       "ru": "Панорамный зал и зал DEE",
+       "uz": "Panorama zali va DEE zali",
+       "en": "Panorama Room and DEE Meeting & Conference Room",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Круглосуточная охрана",
+       "uz": "Kruglosutok qo'riqlash xizmati",
+       "en": "24 Hours Security",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "Kruglosutok qabul qilish bo'limi",
+       "en": "24-Hours Reception",
+       "paid": false
+      },
+      {
+       "ru": "Хранение багажа",
+       "uz": "Lug'at saqlash",
+       "en": "Baggage Storage",
+       "paid": false
+      },
+      {
+       "ru": "Химчистка / Услуги прачечной",
+       "uz": "Kimyoviy tozalash / Kir yuvish xizmati",
+       "en": "Dry Clean / Laundry Service",
+       "paid": true
+      },
+      {
+       "ru": "Парковка",
+       "uz": "Avtoturargoh",
+       "en": "Parking",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonalarga xizmat ko'rsatish",
+       "en": "Room Service",
+       "paid": false
+      },
+      {
+       "ru": "Подключение к Wi-Fi",
+       "uz": "Wi-Fi ulanishi",
+       "en": "Wi-Fi Connection",
+       "paid": false
+      },
+      {
+       "ru": "Услуга трансфера",
+       "uz": "Transfer xizmati",
+       "en": "Shuttle Service",
+       "paid": true
+      },
+      {
+       "ru": "Услуга побудки",
+       "uz": " Uyg'otish xizmati",
+       "en": "Wake-Up Calls",
+       "paid": false
+      },
+      {
+       "ru": "Экстренная служба",
+       "uz": "Favqulodda xizmat",
+       "en": "Emergency Service",
+       "paid": false
+      },
+      {
+       "ru": "Дополнительная кровать",
+       "uz": "Qo'shimcha to'shak",
+       "en": "Extra Bed",
+       "paid": true
+      },
+      {
+       "ru": "Международная прямая связь",
+       "uz": "Xalqaro to'g'ridan-to'g'ri aloqa",
+       "en": "International Direct Dial",
+       "paid": true
+      },
+      {
+       "ru": "Аптека поблизости",
+       "uz": "Yaqin atrofda dorixona",
+       "en": "Nearby Pharmacy",
+       "paid": false
+      },
+      {
+       "ru": "Номер для некурящих",
+       "uz": "Chekmaydiganlar uchun xona",
+       "en": "Non Smoking Room",
+       "paid": false
+      },
+      {
+       "ru": "Спутниковое телевидение",
+       "uz": "Sputnik televideniyesi",
+       "en": "Tv - Satellite",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://pattayadiscoverybeach.com/",
+    "https://pattayadiscoverybeach.com/restaurant/",
+    "https://pattayadiscoverybeach.com/facilities/",
+    "https://pattayadiscoverybeach.com/gallery-chic-tower/",
+    "https://pattayadiscoverybeach.com/gallery-dee-tower/",
+    "https://pattayadiscoverybeach.com/gallery-youtube-video/",
+    "https://allhandsmarketingdemowebsite.com/pattayadis/wp-content/uploads/2025/12/img1.jpg",
+    "https://allhandsmarketingdemowebsite.com/pattayadis/wp-content/uploads/2025/12/img1-768x560.jpg",
+    "https://allhandsmarketingdemowebsite.com/pattayadis/wp-content/uploads/2025/12/img2.jpg",
+    "https://pattayadiscoverybeach.com/wp-content/uploads/2025/12/img2-768x560.jpg"
+   ]
+  },
+  "citrus-grande-hotel-pattaya": {
+   "name": "Citrus Grande Hotel Pattaya",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "Citrus Grande Hotel Pattaya by Compass Hospitality, 579, Khao Phra Tam Nak Muang Pattaya Amphoe Bang Lamung, Chon Buri 20150, THAILAND",
+   "site": "https://www.citrusgrandepattaya.com/en/",
+   "match": [
+    "citrus grande hotel pattaya"
+   ],
+   "imgs": [
+    "/img/hotels/citrus-grande-hotel-pattaya-1.jpg",
+    "/img/hotels/citrus-grande-hotel-pattaya-2.jpg",
+    "/img/hotels/citrus-grande-hotel-pattaya-3.jpg",
+    "/img/hotels/citrus-grande-hotel-pattaya-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Паттайя в 15 минутах езды на машине",
+     "uz": "Pattaya plyaji mashinada 15 daqiqalik masofada",
+     "en": "Pattaya Beach is a 15-minute drive away"
+    },
+    {
+     "i": "🍳",
+     "ru": "Различные рестораны: тайская, индийская, ближневосточная и интернациональная кухня",
+     "uz": "Turli restoranlar: tay, hind, yaqin sharq va xalqaro oshxona",
+     "en": "Various restaurants: Thai, Indian, Middle Eastern and international cuisine"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб для детей от 3 до 12 лет и игровая зона",
+     "uz": "3 yoshdan 12 yoshgacha bo'lgan bolalar uchun klub va o'yin maydonchasi",
+     "en": "Kids club for children aged 3 to 12 years and play area"
+    },
+    {
+     "i": "🏊",
+     "ru": "Большой открытый бассейн с детской секцией",
+     "uz": "Bolalar bo'limi bo'lgan katta ochiq hovuz",
+     "en": "Large outdoor pool with a children's section"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего 510 номеров различной вместимости",
+     "uz": "Turli sig'imdagi jami 510 ta xona",
+     "en": "Total of 510 rooms of various capacities"
+    }
+   ],
+   "desc": {
+    "ru": "Citrus Grande Hotel Pattaya 5* отлично подходит для семейного отдыха и пар из Узбекистана. Отель предлагает 510 номеров, рестораны с разнообразным меню, большой открытый бассейн и детский клуб. В пешей доступности и короткой поездке находятся популярные достопримечательности, такие как Walking Street и храм Большого Будды. Пляж Паттайя расположен в 15 минутах езды.",
+    "uz": "Citrus Grande Hotel Pattaya 5* O‘zbekistondan kelgan oilalar va juftliklar uchun ajoyib tanlovdir. Mehmonxona 510 ta xona, turli xil menyuga ega restoranlar, katta ochiq hovuz va bolalar klubini taklif etadi. Piyoda yoki qisqa masofadagi mashinada yurish mumkin bo'lgan joyda Walking Street va Katta Budda ibodatxonasi kabi mashhur diqqatga sazovor joylar mavjud. Pattaya plyaji 15 daqiqalik masofada joylashgan.",
+    "en": "Citrus Grande Hotel Pattaya 5* is great for families and couples from Uzbekistan. The hotel offers 510 rooms, restaurants with a varied menu, a large outdoor pool, and a kids club. Popular attractions such as Walking Street and the Big Buddha Temple are within a short drive. Pattaya Beach is a 15-minute drive away."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж общественный, береговая линия городская. До пляжа Паттайя 15 минут езды.",
+     "uz": "Plyaj jamoatga tegishli, shahar chizig'ida joylashgan. Pattaya plyajigacha mashinada 15 daqiqa.",
+     "en": "Public beach, city line. Pattaya Beach is a 15-minute drive away."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный высокоскоростной Wi-Fi на территории.",
+     "uz": "Hududda bepul yuqori tezlikdagi Wi-Fi mavjud.",
+     "en": "Free high-speed Wi-Fi available."
+    },
+    {
+     "i": "🧸",
+     "w": false,
+     "ru": "Детский клуб предназначен для детей от 3 до 12 лет.",
+     "uz": "Bolalar klubi 3 yoshdan 12 yoshgacha bo'lgan bolalar uchun mo'ljallangan.",
+     "en": "Kids club is for children aged between 3 and 12 years."
+    },
+    {
+     "i": "🏳️‍🌈",
+     "w": false,
+     "ru": "Отель дружелюбен к LGBTQ+ сообществу.",
+     "uz": "Mehmonxona LGBTQ+ hamjamiyatiga do'stona munosabatda.",
+     "en": "LGBTQ+ Friendly Hotel."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Общественный пляж длиной 3 км",
+       "uz": "3 km uzunlikdagi jamoat plyaji",
+       "en": "3 km long public beach"
+      },
+      {
+       "ru": "Водные виды спорта: виндсерфинг, бананы, парасейлинг, кайтбординг и гидроциклы",
+       "uz": "Suv sporti turlari: vindsyorfing, banan, paraseyling, kaytbord va gidrosikllar",
+       "en": "Water sports: windsailing, banana boating, parasailing, kiteboarding and jet-skiing",
+       "paid": true
+      },
+      {
+       "ru": "Торговые точки с морепродуктами, напитками и закусками вдоль пляжа",
+       "uz": "Plyaj bo'ylab dengiz mahsulotlari, ichimliklar va gazaklar sotiladigan do'konlar",
+       "en": "Food stalls selling seafood, drinks, and snacks along the beach",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Hill Side: тайская, индийская и интернациональная кухня, американские блюда",
+       "uz": "Hill Side restorani: tay, hind va xalqaro oshxona, Amerika taomlari",
+       "en": "Hill Side Restaurant: Thai, International & Indian Cuisine, casual American dining",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Spice Asian Retreat: индийские, ближневосточные и тайские блюда, вегетарианское меню",
+       "uz": "Spice Asian Retreat restorani: hind, yaqin sharq va tay taomlari, vegetarian menyusi",
+       "en": "Spice Asian Retreat: Indian, Middle Eastern and Thai dishes, vegetarian menu",
+       "paid": true
+      },
+      {
+       "ru": "Лобби-бар Jawel",
+       "uz": "Jawel lobbi-bari",
+       "en": "Jawel Lobby Bar",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб для детей от 3 до 12 лет (игры, фильмы, творчество)",
+       "uz": "3 yoshdan 12 yoshgacha bo'lgan bolalar uchun klub (o'yinlar, kinolar, ijod)",
+       "en": "Kids club for children aged 3 to 12 years (games, movies, arts and crafts)",
+       "paid": false
+      },
+      {
+       "ru": "Детская секция в бассейне",
+       "uz": "Hovuzdagi bolalar bo'limi",
+       "en": "Children section in the swimming pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Большой открытый бассейн в центре",
+       "uz": "Markazda joylashgan katta ochiq hovuz",
+       "en": "Large outdoor pool right in the centre",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр / Тренажерный зал",
+       "uz": "Fitness markazi / Sport zali",
+       "en": "Fitness Center / Gym",
+       "paid": false
+      },
+      {
+       "ru": "Зона развлечений: бильярд, настольный футбол, аэрохоккей, мини-театр",
+       "uz": "Ko'ngilochar zona: bilyard, stol tennisi, aerohokkey, mini-teatr",
+       "en": "Entertainment Zone: pool table, table football, air hockey table, mini theater",
+       "paid": true
+      },
+      {
+       "ru": "Спа и салон",
+       "uz": "Spa va salon",
+       "en": "The Express Spa & Salon",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный высокоскоростной Wi-Fi",
+       "uz": "Bepul yuqori tezlikdagi Wi-Fi",
+       "en": "Free high-speed Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "Kruglosutochniy xizmat",
+       "en": "24-hour room service",
+       "paid": true
+      },
+      {
+       "ru": "Услуги прачечной и химчистки",
+       "uz": "Kir yuvish va kimyoviy tozalash xizmati",
+       "en": "Laundry and Dry Cleaning Service",
+       "paid": true
+      },
+      {
+       "ru": "Услуги лимузина и трансфера",
+       "uz": "Limuzin va transfer xizmati",
+       "en": "Limousine Service and Shuttle Service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe City View with Bath Tub",
+     "m2": 25,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на город, двуспальная или две односпальные кровати, ванна",
+      "uz": "Shahar manzarasi, ikki kishilik yoki ikkita bir kishilik yotoq, vanna",
+      "en": "City views, double or twin bed, bath tub"
+     }
+    },
+    {
+     "n": "Premier City View Balcony",
+     "m2": 28,
+     "max": "2+1",
+     "x": {
+      "ru": "Балкон, вид на город и море, доступ в лаунж",
+      "uz": "Balkon, shahar va dengiz manzarasi, lounge kirish",
+      "en": "Balcony, city and sea views, lounge access"
+     }
+    },
+    {
+     "n": "Premier Pool View Balcony",
+     "m2": 28,
+     "max": "2+1",
+     "x": {
+      "ru": "Балкон, вид на бассейн",
+      "uz": "Balkon, hovuz manzarasi",
+      "en": "Balcony, pool views"
+     }
+    },
+    {
+     "n": "Business Curve Room",
+     "m2": 28,
+     "max": "2+1",
+     "x": {
+      "ru": "Панорамный вид 180 градусов на холм Паттайи, доступ в лаунж",
+      "uz": "Pattaya tepaligiga 180 graduslik panorama manzarasi, lounge kirish",
+      "en": "180 degree view of the Pattaya Hill, lounge access"
+     }
+    },
+    {
+     "n": "Executive Suites (Living & Bed Room)",
+     "m2": 34,
+     "max": "2+1",
+     "x": {
+      "ru": "Гостиная и спальня, вид на море и холм",
+      "uz": "Mehmonxona va yotoqxona, dengiz va tepalik manzarasi",
+      "en": "Living & Bed Room, view of the Sea & Hill"
+     }
+    },
+    {
+     "n": "Family Connected Suite Room",
+     "m2": 52,
+     "max": "4+2",
+     "x": {
+      "ru": "До 6 человек (4 взрослых + 2 ребенка до 7 лет или 5 взрослых), вид на бассейн или город",
+      "uz": "6 kishigacha (4 kattalar + 7 yoshgacha bo'lgan 2 bola yoki 5 kattalar), hovuz yoki shahar manzarasi",
+      "en": "Accommodate up-to 6 people, Pool or City views"
+     }
+    },
+    {
+     "n": "Deluxe Room No Balcony",
+     "m2": 25,
+     "max": "2+0",
+     "x": {
+      "ru": "Без балкона, вид на город, душ",
+      "uz": "Balkonsiz, shahar manzarasi, dush",
+      "en": "No balcony, city views, walk-in shower"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.citrusgrandepattaya.com/en/",
+    "https://www.citrusgrandepattaya.com/en/location/",
+    "https://www.citrusgrandepattaya.com/en/bali-hai-wing-rooms/",
+    "https://www.citrusgrandepattaya.com/en/dining/",
+    "https://www.citrusgrandepattaya.com/en/facilities/",
+    "https://www.citrusgrandepattaya.com/en/premier-club-rooms/",
+    "https://www.citrusgrandepattaya.com/wp-content/uploads/2018/01/Citrus-Grande-Pattaya-A-Brand-New-5-Star-Hotel-In-Pattaya-By-Compass_Hospitality-Bali-Hi-Pier-Wing-1.jpg",
+    "https://www.citrusgrandepattaya.com/wp-content/uploads/2018/01/Citrus-Grande-Pattaya-A-Brand-New-5-Star-Hotel-In-Pattaya-By-Compass_Hospitality-Bali-Hi-Pier-Wing-2.jpg",
+    "https://www.citrusgrandepattaya.com/wp-content/uploads/2018/01/Citrus-Grande-Pattaya-A-Brand-New-5-Star-Hotel-In-Pattaya-By-Compass_Hospitality-Bali-Hi-Pier-Wing-3.jpg",
+    "https://www.citrusgrandepattaya.com/wp-content/uploads/2017/04/pic1-9.jpg"
+   ]
+  },
+  "santiburi-koh-samui": {
+   "name": "Santiburi Koh Samui",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Кох Самуи, Таиланд",
+    "uz": "Koh Samui, Tailand",
+    "en": "Koh Samui, Thailand"
+   },
+   "addr": "12/12 Moo 1, Maenam Beach, Koh Samui, Surat Thani 84330 Thailand",
+   "site": "https://santiburisamui.com/",
+   "match": [
+    "santiburi koh samui"
+   ],
+   "imgs": [
+    "/img/hotels/santiburi-koh-samui-1.jpg",
+    "/img/hotels/santiburi-koh-samui-2.jpg",
+    "/img/hotels/santiburi-koh-samui-3.jpg",
+    "/img/hotels/santiburi-koh-samui-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Расположен на пляже Менам с золотистым песком, пологий вход в море",
+     "uz": "Oltin qumli Menam sohilida joylashgan, dengizga qiyalik bilan kiriladi",
+     "en": "Located on Mae Nam beach with golden sands, shallow sloping sea entry"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта составляет 15 км",
+     "uz": "Aeroportgacha masofa 15 km",
+     "en": "Distance to the airport is 15 km"
+    },
+    {
+     "i": "🍽️",
+     "ru": "На территории работают 5 ресторанов и баров",
+     "uz": "Hududda 5 ta restoran va bar ishlaydi",
+     "en": "There are 5 on-site dining venues and bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Panya & Yim’s Junior Camp для детей от 4 лет",
+     "uz": "4 yoshdan oshgan bolalar uchun Panya & Yim’s Junior Camp bolalar klubi",
+     "en": "Panya & Yim’s Junior Camp for children aged 4 and above"
+    }
+   ],
+   "desc": {
+    "ru": "Этот отель отлично подходит для семейного отдыха и романтических поездок пар. Гостей ждет ухоженный песчаный пляж с удобным пологим входом в воду, просторная территория с бассейнами и разнообразные рестораны. Для детей предусмотрен мини-клуб и игровая зона.",
+    "uz": "Ushbu mehmonxona oilaviy dam olish va juftliklar uchun ajoyib tanlovdir. Mehmonlarni qulay va tekis suvga kirish joyi bo'lgan qumli plyaj, basseynlar va turli xil restoranlar kutmoqda. Bolalar uchun kichik klub va o'yin maydoni mavjud.",
+    "en": "This resort is great for family holidays and romantic couple getaways. Guests will enjoy a well-maintained sandy beach with an easy shallow entry, a spacious territory with pools, and various restaurants. A kids' club and play area are available for children."
+   },
+   "facts": [
+    {
+     "ru": "Всего 96 номеров и вилл",
+     "uz": "Jami 96 ta xona va villa",
+     "en": "Total of 96 rooms and villas"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия",
+     "uz": "Xususiy plyaj, birinchi qirg'oq liniyasi",
+     "en": "Private beach, 1st coastline"
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "Пологий вход в море, идеально для семей с детьми",
+     "uz": "Dengizga qiyalik bilan kirish, bolali oilalar uchun qulay",
+     "en": "Shallow sloping sea entry, ideal for families with children"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб Panya & Yim’s Junior Camp принимает детей от 4 лет",
+     "uz": "Panya & Yim’s Junior Camp bolalar klubi 4 yoshdan oshgan bolalarni qabul qiladi",
+     "en": "Panya & Yim’s Junior Camp accepts children aged 4 and above"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен Wi-Fi",
+     "uz": "Hududda Wi-Fi mavjud",
+     "en": "Wi-Fi is available"
+    },
+    {
+     "i": "🚗",
+     "w": true,
+     "ru": "Доступны платные услуги лимузина для трансфера из аэропорта",
+     "uz": "Aeroportdan transfer uchun pullik limuzin xizmatlari mavjud",
+     "en": "Paid private limousine services available from the airport"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж длиной 300 метров с пальмами",
+       "uz": "300 metrlik xususiy qumli plyaj va lalmali daraxtlar",
+       "en": "Private 300-meter sandy beach with palm trees",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "5 ресторанов и баров (Sala Thai, The Beach House, 1933 Bar, Pool House)",
+       "uz": "5 ta restoran va bar (Sala Thai, The Beach House, 1933 Bar, Pool House)",
+       "en": "5 dining venues and bars (Sala Thai, The Beach House, 1933 Bar, Pool House)",
+       "paid": true
+      },
+      {
+       "ru": "Организация приватных ужинов",
+       "uz": "Maxsus kechki ovqatlarni tashkil etish",
+       "en": "Private dinner arrangement",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Panya and Yim’s Junior Camp для детей от 4 лет",
+       "uz": "4 yoshdan oshgan bolalar uchun Panya and Yim’s Junior Camp bolalar klubi",
+       "en": "Panya and Yim’s Junior Camp for children aged 4 and above",
+       "paid": false
+      },
+      {
+       "ru": "Крытая и открытая игровые зоны",
+       "uz": "Yopiq va ochiq o'yin maydonchalari",
+       "en": "Indoor and outdoor play areas",
+       "paid": false
+      },
+      {
+       "ru": "Детский тенистый бассейн",
+       "uz": "Soyali bolalar basseyni",
+       "en": "Shaded kids' pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн длиной 50 метров",
+       "uz": "50 metrlik suzish basseyni",
+       "en": "50-metre swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Santiburi Spa / Lèn Spa",
+       "uz": "Santiburi Spa / Lèn Spa markazi",
+       "en": "Santiburi Spa / Lèn Spa",
+       "paid": true
+      },
+      {
+       "ru": "Спортивный центр, теннис, гольф, водные виды спорта",
+       "uz": "Sport markazi, tennis, golf, suv sporti turlari",
+       "en": "Sports Centre, tennis, golf, watersports",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi на территории",
+       "uz": "Hududda Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер на лимузине из аэропорта и с пирса",
+       "uz": "Aeroport va piyerdan limuzinda transfer",
+       "en": "Private limousine service from airport and pier",
+       "paid": true
+      },
+      {
+       "ru": "Ежедневная уборка номеров",
+       "uz": "Xonalarni kundalik tozalash",
+       "en": "Daily Housekeeping",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Garden Villa",
+     "m2": null,
+     "max": "2+2",
+     "x": {
+      "ru": "С террасой, отделка из натурального дерева",
+      "uz": "Terrasali, tabiiy yog'ochdan ishlangan",
+      "en": "With terrace, natural wood finishes"
+     }
+    },
+    {
+     "n": "Deluxe Garden Villa with Plunge Pool",
+     "m2": null,
+     "max": "2+2",
+     "x": {
+      "ru": "С собственным небольшим бассейном",
+      "uz": "Shaxsiy kichik basseyni bilan",
+      "en": "Includes a plunge pool"
+     }
+    },
+    {
+     "n": "Deluxe Pool Villa",
+     "m2": null,
+     "max": "2+2",
+     "x": {
+      "ru": "С видом на ручей, мини-бар, кофемашина",
+      "uz": "Oqimga qaraydigan manzarali, mini-bar, kofe mashinasi",
+      "en": "Overlooking stream, minibar, coffee machine"
+     }
+    },
+    {
+     "n": "Grand Deluxe Pool Villa",
+     "m2": null,
+     "max": "2+2",
+     "x": {
+      "ru": "С частным садом, бассейном и уличным душем",
+      "uz": "Xususiy bog', basseyn va tashqi dush bilan",
+      "en": "Private garden, swimming pool and garden shower"
+     }
+    },
+    {
+     "n": "Deluxe Beachfront Villa",
+     "m2": null,
+     "max": "2+2",
+     "x": {
+      "ru": "Рядом с пляжем, вид на рассвет",
+      "uz": "Plyaj yaqinida, tonggi manzara",
+      "en": "Near the beach, sunrise views"
+     }
+    },
+    {
+     "n": "Exclusive Beachfront Garden Villa with Plunge Pool",
+     "m2": null,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на океан и остров Панган, бассейн",
+      "uz": "Okean va Pangan oroliga manzara, basseyn",
+      "en": "Ocean views, private plunge pool"
+     }
+    },
+    {
+     "n": "Deluxe Beachfront Villa with Plunge Pool",
+     "m2": null,
+     "max": "2+2",
+     "x": {
+      "ru": "Пляжная вилла с бассейном и круглой ванной",
+      "uz": "Basseyn va dumaloq vannali plyaj villasi",
+      "en": "Beachfront villa with plunge pool and bathtub"
+     }
+    },
+    {
+     "n": "Two Bedroom Deluxe Beachfront Villa with Jacuzzi",
+     "m2": null,
+     "max": "4+2",
+     "x": {
+      "ru": "Две спальни, гостиная, джакузи",
+      "uz": "Ikki yotoq xonasi, yashash xonasi, jakuzi",
+      "en": "Two bedrooms, living room, private jacuzzi"
+     }
+    },
+    {
+     "n": "Two Bedroom Deluxe Beachfront Pool Villa",
+     "m2": null,
+     "max": "4+2",
+     "x": {
+      "ru": "Две спальни, гостиная, прямой выход к пляжу",
+      "uz": "Ikki yotoq xonasi, yashash xonasi, plyajga to'g'ridan-to'g'ri chiqish",
+      "en": "Two bedrooms, living room, direct beach access"
+     }
+    },
+    {
+     "n": "Duplex Suite",
+     "m2": 55,
+     "max": "2+1",
+     "x": {
+      "ru": "Двухуровневый номер с балконом",
+      "uz": "Balkonli ikki darajali xona",
+      "en": "Duplex suite with balcony"
+     }
+    },
+    {
+     "n": "Two Bedroom Duplex Suite",
+     "m2": 91,
+     "max": "4+2",
+     "x": {
+      "ru": "Двухуровневый номер с двумя спальнями и балконом",
+      "uz": "Ikki yotoq xonali va balkonli ikki darajali xona",
+      "en": "Two-bedroom duplex suite with balcony"
+     }
+    },
+    {
+     "n": "Grand Reserve Pool Villa",
+     "m2": null,
+     "max": "2+2",
+     "x": {
+      "ru": "Приватная вилла с персональным хостетом",
+      "uz": "Shaxsiy xostli xususiy villa",
+      "en": "Private villa with dedicated host"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "В номерах предусмотрены современные удобства",
+    "uz": "Xonalarda zamonaviy qulayliklar taqdim etilgan",
+    "en": "Modern amenities are provided in the rooms"
+   },
+   "auto": "2026-12-15",
+   "src": [
+    "https://santiburisamui.com/",
+    "https://santiburisamui.com/offers/stay-play-dine-family-special/",
+    "https://santiburisamui.com/accommodation/all/",
+    "https://santiburisamui.com/room/duplex-suite/",
+    "https://santiburisamui.com/room/two-bedroom-duplex-suite/",
+    "https://santiburisamui.com/room/deluxe-garden-villa/",
+    "https://santiburisamui.com/wp-content/uploads/2019/10/santiburi-koh-samui.jpg",
+    "https://santiburisamui.com/wp-content/uploads/2025/07/saii-discovery.webp",
+    "https://santiburisamui.com/wp-content/uploads/2026/05/1-santiburi-koh-samui-grand-deluxe-pool-villa-exterior.webp",
+    "https://santiburisamui.com/wp-content/uploads/2019/09/1br-deluxe-suite-main.jpg"
+   ]
+  },
+  "melati-beach-resort-spa": {
+   "name": "Melati Beach Resort & Spa",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Таиланд",
+    "uz": "Tailand",
+    "en": "Thailand"
+   },
+   "addr": "",
+   "site": "https://melatiresort.com/",
+   "match": [
+    "melati beach resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/melati-beach-resort-spa-1.jpg",
+    "/img/hotels/melati-beach-resort-spa-2.jpg",
+    "/img/hotels/melati-beach-resort-spa-3.jpg",
+    "/img/hotels/melati-beach-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: 1-я линия, собственный доступ к Тонгсон Бэй",
+     "uz": "Plyaj: 1-liniya, Tongson Beyga xususiy kirish",
+     "en": "Beach: 1st line, exclusive access to Thongson Bay"
+    },
+    {
+     "i": "✈️",
+     "ru": "До аэропорта: короткая поездка на машине",
+     "uz": "Aeroportgacha: mashinada qisqa masofa",
+     "en": "To the airport: a short drive"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего 77 номеров для комфортного отдыха",
+     "uz": "Qulay hordiq uchun jami 77 ta xona",
+     "en": "Total of 77 rooms for a comfortable stay"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны: многоуровневый бассейн и джакузи",
+     "uz": "Basseynlar: ko‘p qavatli basseyn va jakuzi",
+     "en": "Pools: stepped swimming pool and Jacuzzi"
+    }
+   ],
+   "desc": {
+    "ru": "Melati Beach Resort & Spa предлагает уединенный отдых на первой линии с великолепным видом на пляж. Отель отлично подходит для пар и семейного отдыха. К услугам гостей 77 номеров, бассейны и расслабляющие спа-процедуры. Удобное расположение позволяет быстро добраться до аэропорта.",
+    "uz": "Melati Beach Resort & Spa plyajga qaragan ajoyib manzarali birinchi liniyada sokin dam olishni taklif etadi. Mehmonxona juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlar ixtiyorida 77 ta xona, basseynlar va tinchlantiruvchi spa muolajalari mavjud. Qulay joylashuvi aeroportga tez yetib borish imkonini beradi.",
+    "en": "Melati Beach Resort & Spa offers a secluded beachfront stay with stunning views. The hotel is ideal for couples and families. Guests can enjoy 77 rooms, swimming pools, and relaxing spa treatments. Its convenient location allows for a short drive to the airport."
+   },
+   "facts": [
+    {
+     "i": "🚪",
+     "ru": "Количество номеров: 77",
+     "uz": "Xonalar soni: 77",
+     "en": "Number of rooms: 77"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Plyaj: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "📏",
+     "w": false,
+     "ru": "Береговая линия: 1",
+     "uz": "Qirg‘oq liniyasi: 1",
+     "en": "Beach line: 1"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy hordiq uchun mos keladi",
+     "en": "Family friendly hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Эксклюзивный ограниченный доступ к Тонгсон Бэй",
+       "uz": "Tongson Beyga eksklyuziv cheklangan kirish",
+       "en": "Exclusive limited access to Thongson Bay",
+       "paid": false
+      },
+      {
+       "ru": "Потрясающие виды на пляж",
+       "uz": "Plyajning ajoyib manzaralari",
+       "en": "Stunning beachfront views",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Многоуровневый бассейн",
+       "uz": "Pag‘ali basseyn",
+       "en": "Sunken, stepped swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн с джакузи",
+       "uz": "Jakuzili basseyn",
+       "en": "Jacuzzi swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-процедуры Melati",
+       "uz": "Melati spa muolajalari",
+       "en": "Melati Spa treatments",
+       "paid": true
+      },
+      {
+       "ru": "Утренняя йога у моря",
+       "uz": "Dengiz bo‘yida tonggi yoga",
+       "en": "Morning seaside yoga",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Широкополосный доступ в Интернет",
+       "uz": "Keng polosali internet",
+       "en": "Internet Broadband access",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров (Room Service)",
+       "uz": "Xonalarga xizmat ko‘rsatish",
+       "en": "Room Service",
+       "paid": true
+      },
+      {
+       "ru": "Ежедневная уборка номеров",
+       "uz": "Xonalarni har kuni tozalash",
+       "en": "Daily Maid Service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Grand Deluxe",
+     "m2": 77,
+     "max": null,
+     "x": {
+      "ru": "2 этаж, двуспальная или 2 односпальные кровати",
+      "uz": "2-qavat, 1 ta katta yotoq yoki 2 ta alohida yotoq",
+      "en": "2nd floor, 1 King Size Bed or 2 Twin Bed"
+     }
+    },
+    {
+     "n": "Grand Deluxe",
+     "m2": 95,
+     "max": null,
+     "x": {
+      "ru": "1 этаж, двуспальная или 2 односпальные кровати",
+      "uz": "1-qavat, 1 ta katta yotoq yoki 2 ta alohida yotoq",
+      "en": "1st floor, 1 King Size Bed or 2 Twin Bed"
+     }
+    },
+    {
+     "n": "Private Garden Pool",
+     "m2": 143,
+     "max": null,
+     "x": {
+      "ru": "Собственный мини-бассейн, 1 двуспальная кровать",
+      "uz": "Xususiy kichik basseyn, 1 ta katta yotoq",
+      "en": "Private plunge pool, 1 King Size Bed"
+     }
+    },
+    {
+     "n": "Pool Villa",
+     "m2": 143,
+     "max": null,
+     "x": {
+      "ru": "Собственный бассейн, 1 двуспальная кровать",
+      "uz": "Xususiy basseyn, 1 ta katta yotoq",
+      "en": "Private pool, 1 King-size bed"
+     }
+    },
+    {
+     "n": "Pool Villa Suite",
+     "m2": 196,
+     "max": null,
+     "x": {
+      "ru": "1 двуспальная кровать",
+      "uz": "1 ta katta yotoq",
+      "en": "1 King Size Bed"
+     }
+    },
+    {
+     "n": "Family Pool Villa",
+     "m2": 200,
+     "max": null,
+     "x": {
+      "ru": "2 двуспальные кровати",
+      "uz": "2 ta katta yotoq",
+      "en": "2 King Size Bed"
+     }
+    },
+    {
+     "n": "Presidential Suite",
+     "m2": 347,
+     "max": null,
+     "x": {
+      "ru": "Две отдельные виллы, полноразмерный бассейн с джакузи, 2 двуспальные кровати",
+      "uz": "Ikki alohida villa, to‘liq o‘lchamli jakuzili basseyn, 2 ta katta yotoq",
+      "en": "Two separate luxury villas, full size Jacuzzi swimming pool, 2 King Size Bed"
+     }
+    },
+    {
+     "n": "Two Connecting Pool Villas",
+     "m2": 286,
+     "max": null,
+     "x": {
+      "ru": "Два бассейна, две двуспальные кровати",
+      "uz": "Ikki ta basseyn, ikkita katta yotoq",
+      "en": "Two private pools, 2 King Size Beds"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://melatiresort.com/",
+    "https://melatiresort.com/accommodation/",
+    "https://melatiresort.com/grand-deluxe-room-samui/",
+    "https://melatiresort.com/private-garden-pool-villa/",
+    "https://melatiresort.com/private-pool-villa-koh-samui/",
+    "https://melatiresort.com/wp-content/uploads/2025/03/Home-Header.jpg",
+    "https://melatiresort.com/wp-content/uploads/2025/04/Right-Photo.jpg",
+    "https://melatiresort.com/wp-content/uploads/2025/03/Family-Pool-Villa.jpg",
+    "https://melatiresort.com/wp-content/uploads/2025/03/Presidential-Suite.jpg"
+   ]
+  },
+  "hansar-samui-resort": {
+   "name": "Hansar Samui Resort",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Самуи",
+    "uz": "Samui",
+    "en": "Samui"
+   },
+   "addr": "",
+   "site": "https://www.hansarsamui.com/",
+   "match": [
+    "hansar samui resort"
+   ],
+   "imgs": [
+    "/img/hotels/hansar-samui-resort-1.jpg",
+    "/img/hotels/hansar-samui-resort-2.jpg",
+    "/img/hotels/hansar-samui-resort-3.jpg",
+    "/img/hotels/hansar-samui-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж находится прямо у отеля, всего в нескольких шагах от песка и моря.",
+     "uz": "Plyaj to'g'ridan-to'g'ri mehmonxona yonida, qum va dengizdan bir necha qadam narida joylashgan.",
+     "en": "The beach is right by the hotel, just steps away from the sand and sea."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рестораны предлагают французскую средиземноморскую кухню, тайское меню и блюда в H Bistro.",
+     "uz": "Restoranlar fransuz o'rta yer dengizi oshxonasi, tay taomlari va H Bistro menyusini taklif etadi.",
+     "en": "Restaurants offer French Mediterranean cuisine, a Thai menu, and H Bistro dishes."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "На территории работает панорамный бассейн размером 15 на 30 метров.",
+     "uz": "Hududda 15 ga 30 metr o'lchamdagi panoramali basseyn ishlaydi.",
+     "en": "An infinity edge pool measuring 15 by 30 meters is available on-site."
+    }
+   ],
+   "desc": {
+    "ru": "5-звездочный курорт Hansar Samui Resort отлично подойдет для пар и семейного отдыха. Отель расположен на первой линии у самого пляжа. К услугам гостей бассейн, спа-центр и рестораны с разнообразной кухней. Обратите внимание, что в здании нет лифтов.",
+    "uz": "5 yulduzli Hansar Samui Resort dam olish maskani juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonxona birinchi liniyada, dengiz bo'yida joylashgan. Mehmonlar uchun basseyn, spa-markaz va turli xil oshxonaga ega restoranlar mavjud. E'tibor bering, binoda liftlar yo'q.",
+    "en": "The 5-star Hansar Samui Resort is great for couples and families. The hotel is located on the beachfront. Guests can enjoy a pool, spa, and restaurants with various cuisines. Please note that this property does not have lifts."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🚫",
+     "w": true,
+     "ru": "В здании отеля нет лифтов.",
+     "uz": "Mehmonxona binosida liftlar yo'q.",
+     "en": "This property does not have lifts."
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "На территории отеля запрещено курить (номера для некурящих).",
+     "uz": "Mehmonxona hududida chekish taqiqlangan (chekmaydigan xonalar).",
+     "en": "Non-smoking property."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Размещение на первой линии",
+       "uz": "Birinchi liniyadagi joylashuv",
+       "en": "Beachfront accommodation",
+       "paid": false
+      },
+      {
+       "ru": "В шаговой доступности от песка и моря",
+       "uz": "Qum va dengizdan bir necha qadam narida",
+       "en": "Just steps away from the sand and sea",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Французская средиземноморская кухня",
+       "uz": "Fransuz O'rta yer dengizi oshxonasi",
+       "en": "French Mediterranean Cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Тайское меню",
+       "uz": "Tay taomlari menyusi",
+       "en": "Thai menu",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан H Bistro",
+       "uz": "H Bistro restorani",
+       "en": "H Bistro Restaurant",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Панорамный бассейн 15 на 30 метров",
+       "uz": "15 x 30 metr o'lchamdagi panoramali basseyn",
+       "en": "15 x 30 meter infinity edge pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Hansar Thai Wellness Spa Samui",
+       "uz": "Hansar Thai Wellness Spa Samui spa-markazi",
+       "en": "Hansar Thai Wellness Spa Samui",
+       "paid": true
+      },
+      {
+       "ru": "Массажи с индивидуальными маслами и тайскими ароматами",
+       "uz": "Individual moylar va tay xushbo'y hidli massajlar",
+       "en": "Personalized Birth Month Massage Oils and aromatherapy",
+       "paid": true
+      },
+      {
+       "ru": "Йога, медитация и тай-чи",
+       "uz": "Yoga, meditatsiya va tay-chi",
+       "en": "Yoga, meditation and Tai chi",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Услуги носильщика багажа",
+       "uz": "Bagaj xizmati",
+       "en": "Luggage Service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": 50,
+     "max": "3",
+     "x": {
+      "ru": "вид на сад, большая кровать, тропический душ, балкон",
+      "uz": "bog' manzarasi, katta krovat, yomg'irli dush, balkon",
+      "en": "garden view, king-plus bed, rain shower, balcony"
+     }
+    },
+    {
+     "n": "Deluxe Twin",
+     "m2": 50,
+     "max": "3",
+     "x": {
+      "ru": "вид на сад, две односпальные кровати, тропический душ",
+      "uz": "bog' manzarasi, ikkita bir kishilik krovat, yomg'irli dush",
+      "en": "garden view, two single beds, rain showers"
+     }
+    },
+    {
+     "n": "Sea View",
+     "m2": 50,
+     "max": "3",
+     "x": {
+      "ru": "вид на море, большая кровать, тропический душ, балкон",
+      "uz": "dengiz manzarasi, katta krovat, yomg'irli dush, balkon",
+      "en": "sea view, king-plus bed, rain shower, balcony"
+     }
+    },
+    {
+     "n": "Sea View Twin",
+     "m2": 50,
+     "max": "3",
+     "x": {
+      "ru": "вид на море, первый этаж, две односпальные кровати",
+      "uz": "dengiz manzarasi, birinchi qavat, ikkita bir kishilik krovat",
+      "en": "sea view, ground floor, two single beds"
+     }
+    },
+    {
+     "n": "Sea View XL",
+     "m2": 75,
+     "max": "3",
+     "x": {
+      "ru": "вид на море, кровать с балдахином, отдельно стоящая ванна",
+      "uz": "dengiz manzarasi, baldaxinli krovat, alohida vanna",
+      "en": "sea view, four poster bed, freestanding bathtub"
+     }
+    },
+    {
+     "n": "Beach Front",
+     "m2": 67,
+     "max": "3",
+     "x": {
+      "ru": "пляжная зона, у самого песка и моря",
+      "uz": "plyaj bo'yi, qum va dengizga yaqin",
+      "en": "beachfront, steps away from the sand and sea"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.hansarsamui.com/",
+    "https://www.hansarsamui.com/room/deluxe-room/",
+    "https://www.hansarsamui.com/room/deluxe-twin/",
+    "https://www.hansarsamui.com/room/sea-view/",
+    "https://www.hansarsamui.com/room/sea-view-twin/",
+    "https://www.hansarsamui.com/room/sea-view-xl/",
+    "https://www.hansarsamui.com/wp-content/uploads/2025/07/deluxe-room-1.webp",
+    "https://www.hansarsamui.com/wp-content/uploads/2025/07/deluxe-room-1-1100x550.webp",
+    "https://www.hansarsamui.com/wp-content/uploads/2025/07/deluxe-twin-1.webp",
+    "https://www.hansarsamui.com/wp-content/uploads/2025/07/deluxe-twin-1-1100x550.webp"
+   ]
+  },
+  "sala-samui-chaweng-beach-resort": {
+   "name": "SALA Samui Chaweng Beach Resort",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Ко Самюи, Таиланд",
+    "uz": "Ko Samuy, Tailand",
+    "en": "Ko Samui, Thailand"
+   },
+   "addr": "99/10 Moo 2, Chaweng Beach Ko Samui District, Surat Thani 84320 Thailand",
+   "site": "https://www.salahospitality.com/samui-chaweng/",
+   "match": [
+    "sala samui chaweng beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/sala-samui-chaweng-beach-resort-1.jpg",
+    "/img/hotels/sala-samui-chaweng-beach-resort-2.jpg",
+    "/img/hotels/sala-samui-chaweng-beach-resort-3.jpg",
+    "/img/hotels/sala-samui-chaweng-beach-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж Чавенг: 120 метров белоснежного песка и чистая спокойная вода",
+     "uz": "Chaveng plyaji: 120 metr oq qum va tiniq sokin suv",
+     "en": "Chaweng Beach: 120 metres of sugar-soft sand and calm crystal waters"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание: рестораны международной и тайской кухни, бары, плавучие завтраки и ужины на пляже",
+     "uz": "Turli xil ovqatlanish: xalqaro va tay oshxonasi restoranlari, barlar, suzuvchi nonushta va plyajda kechki ovqat",
+     "en": "Diverse dining: international and Thai restaurants, bars, floating breakfast and beach dinners"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб и детские бассейны",
+     "uz": "Bolalar uchun: bolalar klubi va bolalar basseynlari",
+     "en": "For kids: kid’s club and children's pools"
+    },
+    {
+     "i": "✈️",
+     "ru": "Доступен трансфер из аэропорта",
+     "uz": "Aeroportdan transfer mavjud",
+     "en": "Airport transfer available"
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный курортный отель SALA Samui Chaweng Beach Resort отлично подходит для пар и семей с детьми. Гостей ждут прекрасный пляж с белым песком, бассейны, спа-центр и рестораны с тайской и международной кухней. Обратите внимание: курение в номерах запрещено (только на открытых террасах), а также запрещено употребление каннабиса на территории отеля.",
+    "uz": "Besh yulduzli SALA Samui Chaweng Beach Resort kurort mehmonxonasi juftliklar va bolali oilalar uchun juda mos keladi. Mehmonlarni oq qumli ajoyib plyaj, basseynlar, spa-markaz va tay hamda xalqaro oshxona restoranlari kutmoqda. E'tibor bering: xonalarda chekish taqiqlangan (faqat ochiq teraslarda), shuningdek hududda nasha iste'mol qilish taqiqlangan.",
+    "en": "The 5-star SALA Samui Chaweng Beach Resort is ideal for couples and families with children. Guests will enjoy a wonderful white-sand beach, swimming pools, a spa centre, and restaurants serving Thai and international cuisine. Please note that smoking is prohibited in guest rooms (allowed only on outdoor terraces), and cannabis consumption is not allowed on the property."
+   },
+   "facts": [
+    {
+     "ru": "Категория отеля: 5 звезд",
+     "uz": "Mehmonxona toifasi: 5 yulduz",
+     "en": "Hotel category: 5 stars"
+    },
+    {
+     "ru": "Адрес: 99/10 Moo 2, Chaweng Beach Ko Samui District, Surat Thani 84320 Thailand",
+     "uz": "Manzil: 99/10 Moo 2, Chaweng Beach Ko Samui District, Surat Thani 84320 Thailand",
+     "en": "Address: 99/10 Moo 2, Chaweng Beach Ko Samui District, Surat Thani 84320 Thailand"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "💵",
+     "w": true,
+     "ru": "Обязательные сборы: налог на добавленную стоимость 7% за ночь, плата за обслуживание 10% за ночь, провинциальный налог 1%",
+     "uz": "Majburiy yig'imlar: bir kecha uchun 7% qo'shilgan qiymat solig'i, 10% xizmat haqi, 1% viloyat solig'i",
+     "en": "Mandatory fees: Value Added Tax of 7% per night, Service Charge of 10% per night, Provincial Tax 1%"
+    },
+    {
+     "i": "🆔",
+     "w": true,
+     "ru": "При регистрации заезда требуется документ, удостоверяющий личность с фотографией (паспорт для нерезидентов Таиланда)",
+     "uz": "Ro'yxatdan o'tish vaqtida fotosuratli shaxsni tasdiqlovchi hujjat (Tailand rezidenti bo'lmaganlar uchun pasport) talab qilinadi",
+     "en": "A government-issued photo ID (passport for non-Thai residents) will be required at the time of check-in"
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "Курение в номерах запрещено (разрешено только на открытых террасах и у частных бассейнов)",
+     "uz": "Xonalarda chekish taqiqlangan (faqat ochiq teraslar va shaxsiy basseynlar yonida ruxsat etiladi)",
+     "en": "Smoking is prohibited in guest rooms, except on outdoor terraces/private pools"
+    },
+    {
+     "i": "🌿",
+     "w": true,
+     "ru": "На территории отеля строго запрещено употребление каннабиса",
+     "uz": "Mehmonxona hududida nasha iste'mol qilish qat'iyan taqiqlangan",
+     "en": "Please refrain from smoking cannabis while on our PRIVATE property"
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Размещение с домашними животными не допускается",
+     "uz": "Uy hayvonlari bilan joylashishga ruxsat etilmaydi",
+     "en": "Our hotel does not accommodate pets"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж с кристально чистой водой и мягким песком",
+       "uz": "Tiniq suvi va yumshoq qumi bor xususiy plyaj",
+       "en": "Private beach with crystal clear water and soft sand",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны и бары: International & Thai Favourites, The Tent, Sexy Fish, The Beach Bar",
+       "uz": "Restoranlar va barlar: International & Thai Favourites, The Tent, Sexy Fish, The Beach Bar",
+       "en": "Restaurants and bars: International & Thai Favourites, The Tent, Sexy Fish, The Beach Bar",
+       "paid": false
+      },
+      {
+       "ru": "Особые предложения: частное барбекю на пляже, плавучий завтрак, послеобеденный чай, пикник",
+       "uz": "Maxsus takliflar: plyajda xususiy barbekyu, suzuvchi nonushta, tushdan keyin choy, piknik",
+       "en": "Special dining: private beach BBQ, floating breakfast, afternoon tea, picnic",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб с развлекательными мероприятиями",
+       "uz": "Ko'ngilochar tadbirlar o'tkaziladigan bolalar klubi",
+       "en": "Kid’s club with activities",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны",
+       "uz": "Bolalar basseynlari",
+       "en": "Children's pools",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны: Moon Pool у пляжа и Garden Lap Pool в саду",
+       "uz": "Basseynlar: plyaj yaqinidagi Moon Pool va bog'dagi Garden Lap Pool",
+       "en": "Pools: beachfront Moon Pool and Garden Lap Pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр SALA Spa: массаж, традиционные тайские терапевтические процедуры, парные",
+       "uz": "SALA Spa markazi: massaj, an'anaviy tay muolajalari, bug' xonalari",
+       "en": "SALA Spa: massages, traditional Thai therapies, steam rooms",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр и занятия йогой SALA ACTIVE",
+       "uz": "Fitness markazi va SALA ACTIVE yoga mashg'ulotlari",
+       "en": "Fitness centre and SALA ACTIVE yoga",
+       "paid": false
+      },
+      {
+       "ru": "Водные виды спорта (каякинг, падлбординг), кулинарные мастер-классы и киноночи",
+       "uz": "Suv sporti turlari (kayak, padlbord), kulinariya darslari va kino kechalari",
+       "en": "Watersports (kayaking, paddleboarding), cooking classes and movie nights",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет Wi-Fi",
+       "uz": "Simsiz internet Wi-Fi",
+       "en": "Wi-Fi internet",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта",
+       "uz": "Aeroportdan transfer",
+       "en": "Airport transfer",
+       "paid": true
+      },
+      {
+       "ru": "Парковка для автомобилей",
+       "uz": "Avtomobillar uchun turargoh",
+       "en": "Car parking",
+       "paid": false
+      },
+      {
+       "ru": "ИТ-услуги и кабели HDMI",
+       "uz": "IT xizmatlari va HDMI kabellari",
+       "en": "IT services and HDMI cables",
+       "paid": true
+      },
+      {
+       "ru": "Услуги печати и сканирования",
+       "uz": "Chop etish va skanerlash xizmatlari",
+       "en": "Printing and scanning services",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Garden Deluxe Balcony",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "GARDEN WING",
+      "uz": "GARDEN WING",
+      "en": "GARDEN WING"
+     }
+    },
+    {
+     "n": "Garden Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "GARDEN WING",
+      "uz": "GARDEN WING",
+      "en": "GARDEN WING"
+     }
+    },
+    {
+     "n": "Garden Two Bedroom Family & Friends Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "GARDEN WING",
+      "uz": "GARDEN WING",
+      "en": "GARDEN WING"
+     }
+    },
+    {
+     "n": "Garden Two Bedroom Family & Friends Grand Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "GARDEN WING",
+      "uz": "GARDEN WING",
+      "en": "GARDEN WING"
+     }
+    },
+    {
+     "n": "Oceanfront Garden Pool Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "OCEANFRONT WING",
+      "uz": "OCEANFRONT WING",
+      "en": "OCEANFRONT WING"
+     }
+    },
+    {
+     "n": "Oceanfront Balcony Pool Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "OCEANFRONT WING",
+      "uz": "OCEANFRONT WING",
+      "en": "OCEANFRONT WING"
+     }
+    },
+    {
+     "n": "Oceanfront SALA Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "OCEANFRONT WING",
+      "uz": "OCEANFRONT WING",
+      "en": "OCEANFRONT WING"
+     }
+    },
+    {
+     "n": "Oceanfront One Bedroom Pool Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "OCEANFRONT WING",
+      "uz": "OCEANFRONT WING",
+      "en": "OCEANFRONT WING"
+     }
+    },
+    {
+     "n": "SALA Signature Villa One",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "OCEANFRONT WING",
+      "uz": "OCEANFRONT WING",
+      "en": "OCEANFRONT WING"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.salahospitality.com/samui-chaweng/",
+    "https://www.salahospitality.com/samui-chaweng/eat-drink/the-tent-beachfront-restaurant-and-bar/",
+    "https://www.salahospitality.com/samui-chaweng/eat-drink/beach-bar/",
+    "https://www.salahospitality.com/samui-chaweng/eat-drink/signature-dining-experiences/",
+    "https://www.salahospitality.com/samui-chaweng/faq/",
+    "https://www.salahospitality.com/samui-chaweng/rooms/",
+    "https://www.salahospitality.com/samui-chaweng/wp-content/uploads/sites/12/2025/02/SALA-Samui-Chaweng.jpg",
+    "https://www.salahospitality.com/samui-chaweng/wp-content/uploads/sites/12/2024/09/Explore-a-Tropical-Oceanfront-Oasis-SALA-Samui-Chaweng-Beach-Resort.jpg",
+    "https://www.salahospitality.com/samui-chaweng/wp-content/uploads/sites/12/2024/09/Luxury-Beachfront-Pool-Villas-Suites-SALA-Samui-Chaweng-Beach-Resort.jpg",
+    "https://www.salahospitality.com/samui-chaweng/wp-content/uploads/sites/12/2024/09/Book-your-5-star-beach-holiday-in-Samui-SALA-Chaweng-Beach-Resort.jpg"
+   ]
+  },
+  "sala-samui-choengmon-beach-resort": {
+   "name": "SALA Samui Choengmon Beach Resort",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Таиланд, Ко-Самуи",
+    "uz": "Tailand, Ko Samui",
+    "en": "Thailand, Koh Samui"
+   },
+   "addr": "SALA Samui Choengmon Beach Resort 10/9 Moo 5, Baan Plai Laem, Koh Samui, Suratthani 84320 Thailand",
+   "site": "https://www.salahospitality.com/samui-choengmon/",
+   "match": [
+    "sala samui choengmon beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/sala-samui-choengmon-beach-resort-1.jpg",
+    "/img/hotels/sala-samui-choengmon-beach-resort-2.jpg",
+    "/img/hotels/sala-samui-choengmon-beach-resort-3.jpg",
+    "/img/hotels/sala-samui-choengmon-beach-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Расположен на первой линии у пляжа Чонгмон с мягким песком.",
+     "uz": "Yمش soft qumli Choengmon plyajida 1-liniyada joylashgan.",
+     "en": "Located on the beachfront of Choengmon Beach with soft sand."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны тайские и международные блюда, ресторан и пляжный бар.",
+     "uz": "Tailand va xalqaro taomlar, restoran hamda plyaj bari mavjud.",
+     "en": "Available Thai and international dishes, restaurant and beach bar."
+    },
+    {
+     "i": "👨‍👩‍👦",
+     "ru": "Подходит для семейного отдыха и пар, есть детское меню и вечер фильмов.",
+     "uz": "Oila va juftliklar uchun mos, bolalar menyusi va kino kechasi bor.",
+     "en": "Suitable for families and couples, features kids menu and movie night."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "На территории работают главный бассейн и бассейн только для взрослых.",
+     "uz": "Hududda asosiy basseyn va faqat kattalar uchun basseyn ishlaydi.",
+     "en": "Main pool and adults-only pool are available on site."
+    }
+   ],
+   "desc": {
+    "ru": "Этот курортный отель идеально подходит для пар и семейного отдыха. Гостей ждет живописный пляж с мягким песком в тихой бухте Ко-Самуи, уютные рестораны, спа-центр и разнообразные виллы. Отличное место для спокойного и комфортного отдыха на первой линии.",
+    "uz": "Ushbu kurort mehmonxonasi juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlarni Ko Samui tinch qo‘ltig‘idagi yumshoq qumli manzarali plyaj, qulay restoranlar, spa markazi va xilma-xil villalar kutmoqda. 1-liniyada sokin va qulay dam olish uchun ajoyib joy.",
+    "en": "This resort is ideal for couples and family getaways. Guests will enjoy a scenic beach with soft sand in a quiet bay of Koh Samui, cozy restaurants, a spa, and various villas. A great place for a peaceful and comfortable stay on the beachfront."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Взимаются обязательные сборы: НДС 7% за ночь, сервисный сбор 10% за ночь и провинциальный налог 1%.",
+     "uz": "Majburiy to‘lovlar olinadi: bir kecha uchun 7% QQS, 10% xizmat haqi va 1% viloyat solig‘i.",
+     "en": "Mandatory fees apply: Value Added Tax of 7.00% per night, Service Charge of 10.00% per night, Provincial Tax 1.00%."
+    },
+    {
+     "i": "🐶",
+     "w": true,
+     "ru": "В отеле запрещено размещение с домашними животными.",
+     "uz": "Mehmonxonada uy hayvonlari bilan joylashish taqiqlangan.",
+     "en": "Hotel does not accommodate pets."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда — с 14:00, время выезда — до 12:00 (полдень).",
+     "uz": "Kirish vaqti — 14:00 dan, chiqish vaqti — 12:00 gacha (peshin).",
+     "en": "Check-in time is 2:00pm, check-out time is 12:00pm (noon)."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия с мягким песком.",
+     "uz": "Plyaj xususiy, yumshoq qumli birinchi qirg‘oq chizig‘i.",
+     "en": "Private beach, 1st line with soft sand."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха и пар.",
+     "uz": "Mehmonxona oilaviy dam olish va juftliklar uchun mos keladi.",
+     "en": "The hotel is suitable for families and couples."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж Чонгмон с мягким песком в романтичной бухте",
+       "uz": "Romantik qo‘ltiqdagi soft qumli xususiy Choengmon plyaji",
+       "en": "Private Choengmon Beach with soft sand in a romantic bay",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан SALA Samui и пляжный бар",
+       "uz": "SALA Samui restorani va plyaj bari",
+       "en": "SALA Samui Restaurant and Beach Bar",
+       "paid": true
+      },
+      {
+       "ru": "Международные и тайские блюда, особые ужины",
+       "uz": "Xalqaro va tailandcha taomlar, maxsus keki ovqatlari",
+       "en": "International & Thai Favourites, signature dining experiences",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детское меню SALA",
+       "uz": "SALA bolalar menyusi",
+       "en": "SALA Kids menu",
+       "paid": true
+      },
+      {
+       "ru": "Детский вечер кино",
+       "uz": "Bolalar kino kechasi",
+       "en": "SALA Kids Movie Night",
+       "paid": true
+      },
+      {
+       "ru": "Детские кроватки (бесплатно)",
+       "uz": "Bolalar krovatchalari (bepul)",
+       "en": "Complimentary cribs",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Главный бассейн и бассейн для взрослых",
+       "uz": "Asosiy basseyn va kattalar uchun basseyn",
+       "en": "Main Pool and Adults-only pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр, фитнес и йога SALA Active",
+       "uz": "Spa markazi, fitnes va SALA Active yoga mashg‘ulotlari",
+       "en": "SALA Spa, Fitness Centre and SALA Active yoga classes",
+       "paid": true
+      },
+      {
+       "ru": "Занятия муай-тай, водный спорт и кулинарные мастер-классы",
+       "uz": "Muay Tay darslari, suv sporti va pazandachilik darslari",
+       "en": "Muay Thai classes, watersports and cooking class",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi интернет",
+       "uz": "Wi-Fi internet",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная парковка отеля и у дороги",
+       "uz": "Mehmonxona va yo‘l bo‘yidagi bepul avtoturargoh",
+       "en": "Free hotel parking and roadside parking",
+       "paid": false
+      },
+      {
+       "ru": "IT-услуги, кабели HDMI, печать и сканирование",
+       "uz": "IT xizmatlari, HDMI kabellar, chop etish va skanerlash",
+       "en": "IT services and HDMI cables, printing and scanning services",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Balcony",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Garden Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "SALA Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "One Bedroom Pool Villa Suite",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "One Bedroom Duplex Pool Villa Suite",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Two Bedroom Pool Villa Suite",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Two SALA Pool Villa Interconnecting",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "Two Bedroom Duplex Interconnecting Pool Villa Suite",
+     "m2": null,
+     "max": null,
+     "x": null
+    },
+    {
+     "n": "SALA Signature Villa One",
+     "m2": null,
+     "max": null,
+     "x": null
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.salahospitality.com/samui-choengmon/",
+    "https://www.salahospitality.com/samui-choengmon/eat-drink/sala-samui-restaurant/",
+    "https://www.salahospitality.com/samui-choengmon/eat-drink/beach-bar/",
+    "https://www.salahospitality.com/samui-choengmon/eat-drink/signature-dining-experiences-choengmon/",
+    "https://www.salahospitality.com/samui-choengmon/faq/",
+    "https://www.salahospitality.com/samui-choengmon/rooms/",
+    "https://www.salahospitality.com/samui-choengmon/wp-content/uploads/sites/11/2025/02/SALA-Samui-Choengmon.jpg",
+    "https://www.salahospitality.com/samui-choengmon/wp-content/uploads/sites/11/2024/09/SALA-Choengmon-Resort-best-beachfront-resort-in-Koh-Samui.jpg",
+    "https://www.salahospitality.com/samui-choengmon/wp-content/uploads/sites/11/2024/09/SALA-Choengmon-Resort-Pool-Villas-and-Family-Suites-in-Koh-Samui.jpg",
+    "https://www.salahospitality.com/samui-choengmon/wp-content/uploads/sites/11/2024/09/SALA-Choengmon-Resort-Luxury-Oceanfront-Villas-Koh-Samui.jpg"
+   ]
   }
  },
  "skip": {
@@ -40361,6 +43973,22 @@
   "centara grand mirage beach resort pattaya": "2026-12-15",
   "hard rock hotel pattaya": "2026-12-15",
   "grand jomtien palace hotel": "2026-12-15",
-  "cholchan pattaya beach resort": "2026-12-15"
+  "cholchan pattaya beach resort": "2026-12-15",
+  "a-one the royal cruise hotel": "2026-12-15",
+  "mercure pattaya ocean resort": "2026-12-15",
+  "grande centre point space pattaya": "2026-12-15",
+  "d varee jomtien beach, pattaya": "2026-12-15",
+  "nova gold hotel": "2026-12-15",
+  "lk the empress": "2026-12-15",
+  "the zign hotel": "2026-12-15",
+  "centara pattaya hotel": "2026-12-15",
+  "sea two pool villa resort pattaya": "2026-12-15",
+  "centara grand beach resort samui": "2026-12-15",
+  "banyan tree samui": "2026-12-15",
+  "w koh samui": "2026-12-15",
+  "intercontinental koh samui resort": "2026-12-15",
+  "explorar koh samui": "2026-12-15",
+  "conrad koh samui": "2026-12-15",
+  "kimpton kitalay samui": "2026-12-15"
  }
 }

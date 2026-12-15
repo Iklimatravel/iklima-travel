@@ -1891,17 +1891,7 @@
    "resort": "Паттайя"
   },
   {
-   "raw": "Garden Sea View Resort",
-   "c": "thai",
-   "resort": "Паттайя"
-  },
-  {
    "raw": "A-One The Royal Cruise Hotel",
-   "c": "thai",
-   "resort": "Паттайя"
-  },
-  {
-   "raw": "Pattaya Discovery Beach Hotel",
    "c": "thai",
    "resort": "Паттайя"
   },
@@ -1911,22 +1901,7 @@
    "resort": "Паттайя"
   },
   {
-   "raw": "Amari Pattaya",
-   "c": "thai",
-   "resort": "Паттайя"
-  },
-  {
-   "raw": "Grande Centre Point Hotel Pattaya",
-   "c": "thai",
-   "resort": "Паттайя"
-  },
-  {
    "raw": "Grande Centre Point Space Pattaya",
-   "c": "thai",
-   "resort": "Паттайя"
-  },
-  {
-   "raw": "Siam@Siam Design Hotel Pattaya",
    "c": "thai",
    "resort": "Паттайя"
   },
@@ -1936,17 +1911,7 @@
    "resort": "Паттайя"
   },
   {
-   "raw": "Citrus Grande Hotel Pattaya",
-   "c": "thai",
-   "resort": "Паттайя"
-  },
-  {
    "raw": "Nova Gold Hotel",
-   "c": "thai",
-   "resort": "Паттайя"
-  },
-  {
-   "raw": "Woodland Hotel and Resort",
    "c": "thai",
    "resort": "Паттайя"
   },
@@ -1969,6 +1934,106 @@
    "raw": "Sea Two Pool Villa Resort Pattaya",
    "c": "thai",
    "resort": "Паттайя"
+  },
+  {
+   "raw": "Centara Grand Beach Resort Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Banyan Tree Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "W Koh Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Conrad Koh Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "InterContinental Koh Samui Resort",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Explorar Koh Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Kimpton Kitalay Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "The Ritz-Carlton Koh Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Sheraton Samui Resort",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Le Meridien Koh Samui Resort & Spa",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Renaissance Koh Samui Resort & Spa",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Amari Koh Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Centara Villas Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Napasai A Belmond Hotel Koh Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Bo Phut Resort & Spa",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Bandara Resort & Spa",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Cinnamon Beach Resort",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Lub d Koh Samui Chaweng Beach",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "Ozo Chaweng Samui",
+   "c": "thai",
+   "resort": "Самуи"
+  },
+  {
+   "raw": "First House Hotel Samui",
+   "c": "thai",
+   "resort": "Самуи"
   }
  ],
  "resorts_done": [
@@ -1992,6 +2057,7 @@
   "uae|Шарджа",
   "maldives|Мальдивы",
   "thai|Пхукет",
-  "thai|Паттайя"
+  "thai|Паттайя",
+  "thai|Самуи"
  ]
 }
