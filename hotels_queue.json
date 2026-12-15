@@ -2034,6 +2034,111 @@
    "raw": "First House Hotel Samui",
    "c": "thai",
    "resort": "Самуи"
+  },
+  {
+   "raw": "Amiana Resort Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Vinpearl Resort Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Vinpearl Luxury Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Vinpearl Beachfront Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Sheraton Nha Trang Hotel & Spa",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "InterContinental Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Panorama Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "MerPerle Hon Tam Resort",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Evason Ana Mandara",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "The Anam Cam Ranh",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Radisson Blu Resort Cam Ranh",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Duni Hotel Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Regalia Gold Hotel",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Green World Hotel Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Starcode Hotel Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Majestic Star Hotel",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Galliot Hotel",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Ibex Hotel Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Vdb Nha Trang Hotel",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Panorama Hotel & Apartment Nha Trang",
+   "c": "vietnam",
+   "resort": "Нячанг"
+  },
+  {
+   "raw": "Senia Nha Trang Hotel",
+   "c": "vietnam",
+   "resort": "Нячанг"
   }
  ],
  "resorts_done": [
@@ -2058,6 +2163,7 @@
   "maldives|Мальдивы",
   "thai|Пхукет",
   "thai|Паттайя",
-  "thai|Самуи"
+  "thai|Самуи",
+  "vietnam|Нячанг"
  ]
 }

@@ -43555,6 +43555,1102 @@
     "https://www.salahospitality.com/samui-choengmon/wp-content/uploads/sites/11/2024/09/SALA-Choengmon-Resort-Pool-Villas-and-Family-Suites-in-Koh-Samui.jpg",
     "https://www.salahospitality.com/samui-choengmon/wp-content/uploads/sites/11/2024/09/SALA-Choengmon-Resort-Luxury-Oceanfront-Villas-Koh-Samui.jpg"
    ]
+  },
+  "novotel-nha-trang": {
+   "name": "Novotel Nha Trang",
+   "stars": 3,
+   "c": "vietnam",
+   "city": {
+    "ru": "Сау-Жозе-дус-Кампус, Бразилия",
+    "uz": "San-Xose-dus-Kampus, Braziliya",
+    "en": "Sao Jose dos Campos, Brazil"
+   },
+   "addr": "Av Dr Jorge Zarur, 81 Torre I, Jardim Apolo, 12243081 SAO JOSE DOS CAMPOS, Brazil",
+   "site": "https://all.accor.com/hotel/6035/index.en.shtml",
+   "match": [
+    "novotel nha trang"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Аэропорт Гуарульюс находится в 76 км от отеля.",
+     "uz": "Guarulhos xalqaro aeroporti mehmonxonadan 76 km uzoqlikda joylashgan.",
+     "en": "Guarulhos International Airport is 76km away."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны разнообразные завтраки, обеды и ужины, а также бар и ресторан с пиццей.",
+     "uz": "Turli xil nonushtalar, tushliklar va kechki ovqatlar, shuningdek bar va pitsa restorani mavjud.",
+     "en": "Varied breakfasts, lunches, dinners, a bar, and a pizza restaurant are available."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Подходит для семейного отдыха и пар.",
+     "uz": "Oila va juftliklar uchun mos keladi.",
+     "en": "Suitable for families and couples."
+    },
+    {
+     "i": "🐾",
+     "ru": "Разрешено проживание с домашними животными за дополнительную плату.",
+     "uz": "Uy hayvonlari bilan qo'shimcha haq evaziga qolishga ruxsat etiladi.",
+     "en": "Pets are welcome for a fee."
+    }
+   ],
+   "desc": {
+    "ru": "Отель 3 звезды расположен по адресу Av Dr Jorge Zarur, 81 в Бразилии. Подходит для пар, семей и одиноких путешественников. Гостям предлагается разнообразное питание, конференц-залы и удобное расположение относительно аэропорта. Обратите внимание, что отель полностью для некурящих.",
+    "uz": "3 yulduzli mehmonxona Braziliyaning Av Dr Jorge Zarur, 81 manzilida joylashgan. Juftliklar, oilalar va yolg'iz sayohatchilar uchun mos keladi. Mehmonlarga xilma-xil ovqatlanish, majlislar zallari va aeroportga qulay masofa taklif etiladi. Mehmonxona to'liq chekmaydiganlar uchun ekanligiga e'tibor bering.",
+    "en": "This 3-star hotel is located at Av Dr Jorge Zarur, 81 in Brazil. Suitable for couples, families, and solo travelers. Guests are offered varied meals, meeting rooms, and a convenient location to the airport. Please note that the property is 100% non-smoking."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "Отель 100% для некурящих.",
+     "uz": "Mehmonxona 100% chekmaydiganlar uchun.",
+     "en": "100% Non Smoking Property."
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Разрешено 1 животное на номер (до 15 кг, платно R$ 52.50, требуется справка о вакцинации).",
+     "uz": "Har bir xonaga 1 ta uy hayvoni (15 kg gacha, to'lovi R$ 52.50, emlash guvohnomasi kerak).",
+     "en": "1 pet per apartment (R$ 52.50 | up to 15kg). Vaccination license needed."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд с 15:00, выезд до 12:00.",
+     "uz": "Kirish soat 15:00 dan, chiqish soat 12:00 gacha.",
+     "en": "Check-in from 03:00 PM - Check out up to 12:00 PM."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi.",
+     "uz": "Bepul Wi-Fi.",
+     "en": "Free Wi-Fi."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтраки, обеды и ужины с блюдами международной кухни",
+       "uz": "Xalqaro oshxona taomlari bilan nonushta, tushlik va kechki ovqatlar",
+       "en": "Breakfasts, lunches and dinners with international cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан с выбором блюд и пиццей",
+       "uz": "Taomlar tanlovi va pitsaga ega restoran",
+       "en": "Restaurant with choice of dishes and handmade pizzas",
+       "paid": false
+      },
+      {
+       "ru": "Бар",
+       "uz": "Bar",
+       "en": "Bar",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Парковка и автостоянка",
+       "uz": "Avtoturargoh",
+       "en": "Parking and car park",
+       "paid": false
+      },
+      {
+       "ru": "Размещение с домашними животными",
+       "uz": "Uy hayvonlari bilan joylashish",
+       "en": "Pets welcome",
+       "paid": true
+      },
+      {
+       "ru": "Доступ для инвалидных кресел",
+       "uz": "Nogironlar aravachalari uchun qulayliklar",
+       "en": "Wheelchair accessible",
+       "paid": false
+      },
+      {
+       "ru": "Кондиционер",
+       "uz": "Konditsioner",
+       "en": "Air conditioning",
+       "paid": false
+      },
+      {
+       "ru": "Конференц-залы",
+       "uz": "Majlislar zallari",
+       "en": "Meeting rooms",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard room with 1 double bed",
+     "m2": 19,
+     "max": "2 pers. max",
+     "x": {
+      "ru": "Вид на город",
+      "uz": "Shahar manzarasi",
+      "en": "City View"
+     }
+    },
+    {
+     "n": "Standard room with 2 single beds",
+     "m2": 19,
+     "max": "2 pers. max",
+     "x": {
+      "ru": "Вид на город",
+      "uz": "Shahar manzarasi",
+      "en": "City View"
+     }
+    },
+    {
+     "n": "Standard room with double bed and auxiliary bed for children up to 12",
+     "m2": 19,
+     "max": "3 pers. max",
+     "x": {
+      "ru": "Вид на город, дополнительная кровать для детей до 12 лет",
+      "uz": "Shahar manzarasi, 12 yoshgacha bo'lgan bolalar uchun qo'shimcha to'shak",
+      "en": "City View, auxiliary bed for children up to 12"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://all.accor.com/hotel/6035/index.en.shtml"
+   ]
+  },
+  "liberty-central-nha-trang-hotel": {
+   "name": "Liberty Central Nha Trang Hotel",
+   "stars": 4,
+   "c": "vietnam",
+   "city": {
+    "ru": "Нячанг, Вьетнам",
+    "uz": "Nyachang, Vetnam",
+    "en": "Nha Trang, Vietnam"
+   },
+   "addr": "Tran Phu Street, Nha Trang",
+   "site": "https://www.libertycentralnhatrang.com/en/",
+   "match": [
+    "liberty central nha trang",
+    "liberty central nha trang hotel"
+   ],
+   "imgs": [
+    "/img/hotels/liberty-central-nha-trang-hotel-1.jpg",
+    "/img/hotels/liberty-central-nha-trang-hotel-2.jpg",
+    "/img/hotels/liberty-central-nha-trang-hotel-3.jpg",
+    "/img/hotels/liberty-central-nha-trang-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: общественный песчаный пляж на улице Чан Фу всего в нескольких шагах от отеля (1-я линия).",
+     "uz": "Plyaj: Tran Phu ko‘chasidagi jamoat qumli plyaji mehmonxonadan atigi bir necha qadam narida (1-chi liniya).",
+     "en": "Beach: Public sand beach on Tran Phu Street only a few steps away from the hotel (1st line)."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны с вьетнамской, западной кухней и бары с напитками.",
+     "uz": "Ovqatlanish: Vetnam va G‘arb taomlari restoranlari hamda ichimliklar barlari.",
+     "en": "Food: Restaurants with Vietnamese and Western dishes and bars with drinks."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Для детей: детский бассейн на 4-м этаже.",
+     "uz": "Bolalar uchun: 4-qavatda bolalar havzasi.",
+     "en": "For kids: kids' pool on the 4th floor."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны: открытый бассейн на 4-м этаже работает с 6:00 до 22:00.",
+     "uz": "Hovuzlar: 4-qavatdagi ochiq hovuz 6:00 dan 22:00 gacha ishlaydi.",
+     "en": "Pools: Outdoor swimming pool on the 4th floor is open from 6:00 to 22:00."
+    }
+   ],
+   "desc": {
+    "ru": "Liberty Central Nha Trang Hotel — современный 4-звездочный отель на 227 номеров на первой линии улицы Чан Фу. Отлично подходит для семейного отдыха и пар благодаря развитой инфраструктуре, открытому бассейну и близости к морю. К услугам гостей рестораны, бары, спа-центр и фитнес-зал. Обратите внимание, что пляж общественный.",
+    "uz": "Liberty Central Nha Trang Hotel — Tran Phu ko‘chasining 1-liniyasida joylashgan 227 ta xonali zamonaviy 4 yulduzli mehmonxona. Rivojlangan infratuzilmasi, ochiq havzasi va dengizga yaqinligi tufayli oilaviy dam olish va juftliklar uchun juda mos keladi. Mehmonlar uchun restoranlar, barlar, spa markazi va fitnes zali mavjud. Plyaj jamoatga tegishli ekanligini unutmang.",
+    "en": "Liberty Central Nha Trang Hotel is a modern 4-star hotel with 227 rooms on the first line of Tran Phu Street. It is great for family vacations and couples due to its developed infrastructure, outdoor pool, and proximity to the sea. Guests can enjoy restaurants, bars, a spa center, and a fitness room. Please note that the beach is public."
+   },
+   "facts": [
+    {
+     "ru": "Всего 227 номеров",
+     "uz": "Jami 227 ta xona",
+     "en": "Total 227 rooms"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж общественный, расположен через дорогу (на улице Чан Фу) в нескольких шагах.",
+     "uz": "Plyaj jamoatga tegishli bo‘lib, yo‘lning narigi tomonida (Tran Phu ko‘chasida) bir necha qadam narida joylashgan.",
+     "en": "The beach is public, located across the street on Tran Phu Street just a few steps away."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в номерах и во всех общественных зонах отеля.",
+     "uz": "Bepul Wi-Fi xonalarda va mehmonxonaning barcha jamoat joylarida mavjud.",
+     "en": "Free Wi-Fi access is available in the room and all public areas."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi.",
+     "en": "The hotel is suitable for family stays."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Общественный пляж на улице Чан Фу в нескольких шагах",
+       "uz": "Tran Phu ko‘chasidagi jamoat plyaji bir necha qadam narida",
+       "en": "Public beach on Tran Phu Street a few steps away",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Central Restaurant (вьетнамские и западные блюда)",
+       "uz": "Central Restaurant (Vetnam va G‘arb taomlari)",
+       "en": "Central Restaurant (Vietnamese and Western dishes)",
+       "paid": true
+      },
+      {
+       "ru": "The Bistro (сет-меню, фирменные блюда, напитки, завтраки)",
+       "uz": "The Bistro (set-menyu, maxsus taomlar, ichimliklar, nonushta)",
+       "en": "The Bistro (set menus, signature dishes, drinks, breakfast combo)",
+       "paid": true
+      },
+      {
+       "ru": "Above Sky Bar (коктейли, вино, крепкий алкоголь, пиво)",
+       "uz": "Above Sky Bar (kokteyllar, vino, kuchli spirtli ichimliklar, pivo)",
+       "en": "Above Sky Bar (signature cocktails, wine, high-end spirits, cold beers)",
+       "paid": true
+      },
+      {
+       "ru": "Executive Lounge (завтрак, послеобеденный чай, вечерние коктейли)",
+       "uz": "Executive Lounge (nonushta, tushdan keyin choy, kechki kokteyllar)",
+       "en": "Executive Lounge (breakfast, afternoon tea, evening cocktail and canapé)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский бассейн на 4-м этаже",
+       "uz": "4-qavatda bolalar havzasi",
+       "en": "Kids' pool on 4th floor",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый бассейн на 4-м этаже (6:00 – 22:00)",
+       "uz": "4-qavatdagi ochiq hovuz (6:00 – 22:00)",
+       "en": "Outdoor swimming pool on 4th floor (6:00 – 22:00)",
+       "paid": false
+      },
+      {
+       "ru": "Fit Center с современным фитнес-оборудованием",
+       "uz": "Zamonaviy fitnes jihozlariga ega Fit Center",
+       "en": "Fit Center with modern fitness equipment",
+       "paid": false
+      },
+      {
+       "ru": "Central Spa / The Spa с процедурными кабинетами и массажем",
+       "uz": "Muolaja xonalari va massajga ega Central Spa / The Spa",
+       "en": "Central Spa / The Spa with function rooms and body treatments",
+       "paid": true
+      },
+      {
+       "ru": "Живая музыка и развлечения в The Bistro по вечерам",
+       "uz": "Kechqurun The Bistro'da jonli musiqa va ko‘ngilochar dasturlar",
+       "en": "Live music and entertainment at The Bistro in the evening times",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi в номерах и общественных зонах",
+       "uz": "Xonalarda va jamoat joylarida bepul Wi-Fi",
+       "en": "Free Wi-Fi access in room and all public areas",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта (со скидкой в пакетах)",
+       "uz": "Aeroportdan transfer (paketlarda chegirma bilan)",
+       "en": "Airport transfers (with discount in packages)",
+       "paid": true
+      },
+      {
+       "ru": "Услуги прачечной (со скидкой в пакетах)",
+       "uz": "Kir yuvish xizmatlari (paketlarda chegirma bilan)",
+       "en": "Laundry services (with discount in packages)",
+       "paid": true
+      },
+      {
+       "ru": "Привилегии Executive Lounge (бизнес-компьютер, подготовка номера ко сну, переговорная)",
+       "uz": "Executive Lounge imtiyozlari (biznes kompyuter, xonani uyquga tayyorlash, muzokara xonasi)",
+       "en": "Executive Lounge benefits (business computer usage, deluxe turndown service, private boardroom)",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe",
+     "m2": 27,
+     "max": null,
+     "x": {
+      "ru": "5 этаж и выше, King или twin кровати, вид на город, душ",
+      "uz": "5-qavat va undan yuqori, King yoki twin kottejlar, shahar manzarasi, dush",
+      "en": "5th floor and above, King or twin beds, City View, shower"
+     }
+    },
+    {
+     "n": "Premier Ocean View",
+     "m2": 27,
+     "max": null,
+     "x": {
+      "ru": "Вид на город или океан, одна Queen или две односпальные кровати, душ",
+      "uz": "Shahar yoki okean manzarasi, bitta Queen yoki ikkita bir kishilik krovat, dush",
+      "en": "City View Or Ocean View, One Queen Or Two Single Beds, shower"
+     }
+    },
+    {
+     "n": "Executive",
+     "m2": 30,
+     "max": null,
+     "x": {
+      "ru": "Вид на город или океан, одна Queen или две односпальные кровати, душ и ванна",
+      "uz": "Shahar yoki okean manzarasi, bitta Queen yoki ikkita bir kishilik krovat, dush va vanna",
+      "en": "City View Or Ocean View, One Queen Or Two Single Beds, Shower & Bathtub"
+     }
+    },
+    {
+     "n": "Signature Ocean View",
+     "m2": 35,
+     "max": null,
+     "x": {
+      "ru": "Вид на город или океан, одна Queen кровать, душ и ванна",
+      "uz": "Shahar yoki okean manzarasi, bitta Queen krovat, dush va vanna",
+      "en": "City View Or Ocean View, One Queen Bed, Shower & Bathtub"
+     }
+    },
+    {
+     "n": "Liberty Central Suite",
+     "m2": 45,
+     "max": null,
+     "x": {
+      "ru": "Вид на город или океан, одна Queen кровать, душ и ванна, отдельная гостиная и спальня",
+      "uz": "Shahar yoki okean manzarasi, bitta Queen krovat, dush va vanna, alohida mehmonxona va yotoqxona",
+      "en": "City View Or Ocean View, One Queen Bed, Shower & Bathtub, separate living room and spacious bedroom"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://www.libertycentralnhatrang.com/en/",
+    "https://www.libertycentralnhatrang.com/en/dining/",
+    "https://www.libertycentralnhatrang.com/en/facilities/",
+    "https://www.libertycentralnhatrang.com/en/gallery/",
+    "https://www.libertycentralnhatrang.com/en/accommodation/",
+    "https://www.libertycentralnhatrang.com/media/filer_public/6e/00/6e003b7c-1281-4858-9ef3-f19a0431cfdf/_n5_9976-hdr.jpg",
+    "https://www.libertycentralnhatrang.com/media/filer_public/05/d0/05d04ef5-0736-4e8d-9bb8-bde990e46642/_nd_1942.jpg",
+    "https://www.libertycentralnhatrang.com/media/filer_public/4d/73/4d73c3bd-c860-4b16-ab00-49e38275b5a0/2_9.jpg",
+    "https://www.libertycentralnhatrang.com/media/filer_public/ab/5c/ab5cffe0-3b1e-4882-945f-39885fd8cbc2/3_6.jpg"
+   ]
+  },
+  "movenpick-resort-cam-ranh": {
+   "name": "Mövenpick Resort Cam Ranh",
+   "stars": 5,
+   "c": "vietnam",
+   "city": {
+    "ru": "Камрань, Вьетнам",
+    "uz": "Cam Ranh, Vyetnam",
+    "en": "Cam Ranh, Vietnam"
+   },
+   "addr": "",
+   "site": "https://movenpickresortcamranh.com/",
+   "match": [
+    "mövenpick resort cam ranh"
+   ],
+   "imgs": [
+    "/img/hotels/movenpick-resort-cam-ranh-1.jpg",
+    "/img/hotels/movenpick-resort-cam-ranh-2.jpg",
+    "/img/hotels/movenpick-resort-cam-ranh-3.jpg",
+    "/img/hotels/movenpick-resort-cam-ranh-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: расположен на 1-й линии у белого песчаного пляжа Бай Дай.",
+     "uz": "Plyaj: oq qumli Bay Dai plyajida 1-liniyada joylashgan.",
+     "en": "Beach: located on the 1st line by the white sandy Bai Dai beach."
+    },
+    {
+     "i": "✈️",
+     "ru": "До аэропорта: 10 минут езды от международного аэропорта Камрань.",
+     "uz": "Aeroportgacha: Cam Ranh xalqaro aeroportidan 10 daqiqalik masofa.",
+     "en": "To the airport: 10 minutes drive from Cam Ranh International Airport."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: доступно предложение Half Board и 4 ресторана.",
+     "uz": "Ovqatlanish: Half Board taklifi va 4 ta restoran mavjud.",
+     "en": "Food: Half Board offer and 4 dining outlets available."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: клуб Little Birds, бассейны, водные горки и пенная вечеринка.",
+     "uz": "Bolalar uchun: Little Birds klubi, basseynlar, suv slaydlari va ko'pikli kecha.",
+     "en": "For kids: Little Birds club, swimming pools, water slides, and Foam Party."
+    }
+   ],
+   "desc": {
+    "ru": "Отличный пятизвездочный отель для семейного отдыха и пар на побережье Вьетнама. К услугам гостей просторные номера и виллы, аквапарк, рестораны и детский клуб. Обратите внимание, что курение в номерах запрещено и облагается штрафом.",
+    "uz": "Vyetnam qirg'og'ida oilaviy hordiq va juftliklar uchun ajoyib besh yulduzli mehmonxona. Mehmonlarga keng xonalar va villalar, akvapark, restoranlar va bolalar klubi taqdim etiladi. E'tibor bering, xonalarda chekish taqiqlangan va jarima belgilanadi.",
+    "en": "An excellent five-star resort for families and couples on the coast of Vietnam. Guests can enjoy spacious rooms and villas, a water park, restaurants, and a kids club. Please note that smoking in the rooms is prohibited and subject to a fine."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Количество номеров: 500",
+     "uz": "Xonalar soni: 500",
+     "en": "Number of rooms: 500"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я береговая линия, шаги от пляжа Бай Дай.",
+     "uz": "Plyaj: xususiy, 1-qirg'oq chizig'i, Bay Dai plyajidan bir necha qadam.",
+     "en": "Beach: private, 1st coastline, steps from Bai Dai Beach."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi.",
+     "en": "Family-friendly resort."
+    },
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Дети в возрасте 16 лет и старше на курорте считаются взрослыми.",
+     "uz": "Resortda 16 yosh va undan katta bolalar kattalar deb hisoblanadi.",
+     "en": "Children 16 years old and above are considered adults at the resort."
+    },
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "Все спальни на курорте являются номерами для некурящих. Штраф за курение в номере составляет 2 000 000 VND.",
+     "uz": "Resortdagi barcha yotoqxonalar chekmaydigan xonalar hisoblanadi. Xonada chekkanlik uchun jarima 2 000 000 VND.",
+     "en": "All bedrooms at the resort are non-smoking. VND 2,000,000 net cleaning fee if found smoking in the room."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда: после 15:00.",
+     "uz": "Kirish vaqti: 15:00 dan keyin.",
+     "en": "Check-in: after 15:00."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Прямой вид на море и расположение прямо на пляже",
+       "uz": "To'g'ridan-to'g'ri dengiz manzarasi va plyajda joylashgan",
+       "en": "Direct sea views and located directly on the beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "4 ресторана и предложения по питанию",
+       "uz": "4 ta restoran va ovqatlanish takliflari",
+       "en": "4 dining outlets and food offers",
+       "paid": false
+      },
+      {
+       "ru": "Час шоколада и вечернее печенье с молоком",
+       "uz": "Shokolad soati va kechki pechene hamda sut",
+       "en": "Chocolate Hour and evening cookies with milk",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Little Birds Club",
+       "uz": "Little Birds Club bolalar klubi",
+       "en": "Little Birds Club",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная пенная вечеринка",
+       "uz": "Har kundalik ko'pikli kecha",
+       "en": "Daily Foam Party",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны и аквапарк с водными горками",
+       "uz": "Basseynlar va suv slaydlari bo'lgan akvapark",
+       "en": "Swimming pools and water parks with water slides",
+       "paid": false
+      },
+      {
+       "ru": "Веревочный парк Cam Ranh (дневной пропуск)",
+       "uz": "Cam Ranh arqonlar parki (kunlik ruxsatnoma)",
+       "en": "Cam Ranh Rope Park (Rope Park Day Pass)",
+       "paid": true
+      },
+      {
+       "ru": "Спа-центр Serenity Spa",
+       "uz": "Serenity Spa markazi",
+       "en": "Serenity Spa",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный высокоскоростной Wi-Fi",
+       "uz": "Bepul yuqori tezlikdagi Wi-Fi",
+       "en": "Free high-speed Internet access / free WiFi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "24 soatlik xona xizmati",
+       "en": "24-hour room service",
+       "paid": false
+      },
+      {
+       "ru": "Услуги прачечной",
+       "uz": "Kir yuvish xizmati",
+       "en": "Laundry service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Seaview Deluxe King",
+     "m2": 48,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на океан, отдельный балкон",
+      "uz": "Okean manzarasi, shaxsiy balkon",
+      "en": "Ocean View, private balcony"
+     }
+    },
+    {
+     "n": "Seaview Deluxe Twin",
+     "m2": 48,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на океан, отдельный балкон, две односпальные кровати",
+      "uz": "Okean manzarasi, shaxsiy balkon, ikkita bir kishilik yotoq",
+      "en": "Ocean View, private balcony, two single beds"
+     }
+    },
+    {
+     "n": "Seaview Junior Suite",
+     "m2": 65,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на океан, балкон, раздельные зоны",
+      "uz": "Okean manzarasi, balkon, alohida zonalar",
+      "en": "Ocean View, private balcony, separate living/sleeping areas"
+     }
+    },
+    {
+     "n": "Seaview Deluxe Suite",
+     "m2": 95,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на океан, двойной балкон, гостиная",
+      "uz": "Okean manzarasi, qo'shaloq balkon, yashash xonasi",
+      "en": "Ocean View, double balcony, separate living room"
+     }
+    },
+    {
+     "n": "Seaview Presidential Suite",
+     "m2": 200,
+     "max": "2+2",
+     "x": {
+      "ru": "Верхний этаж, вид на океан, просторная гостиная",
+      "uz": "Yuqori qavat, okean manzarasi, keng yashash xonalari",
+      "en": "Top floor, Ocean View, spacious living areas"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://movenpickresortcamranh.com/",
+    "https://movenpickresortcamranh.com/rooms-villas/",
+    "https://movenpickresortcamranh.com/rooms-villas/seaview-deluxe-twin/",
+    "https://movenpickresortcamranh.com/rooms-villas/seaview-deluxe-king/",
+    "https://movenpickresortcamranh.com/rooms-villas/seaview-deluxe-suite/",
+    "https://movenpickresortcamranh.com/rooms-villas/seaview-junior-suite/",
+    "https://movenpickresortcamranh.com/wp-content/uploads/2026/04/Sea-View-1-Bedroom-Pool-Villa.jpg",
+    "https://movenpickresortcamranh.com/wp-content/uploads/2026/05/MVPCR_Facade_Day-time-1.jpg",
+    "https://movenpickresortcamranh.com/wp-content/uploads/2026/04/Seaview-Deluxe-Room-King-1-Movenpick-Cam-Ranh.jpg",
+    "https://movenpickresortcamranh.com/wp-content/uploads/2026/04/Seaview-Deluxe-Room-King-1-Movenpick-Cam-Ranh-1024x683.jpg"
+   ]
+  },
+  "mia-resort-nha-trang": {
+   "name": "Mia Resort Nha Trang",
+   "stars": 5,
+   "c": "vietnam",
+   "city": {
+    "ru": "Нячанг, Вьетнам",
+    "uz": "Nyatrang, Vyetnam",
+    "en": "Nha Trang, Vietnam"
+   },
+   "addr": "Nha Trang, Vietnam",
+   "site": "https://mianhatrang.com/",
+   "match": [
+    "mia resort nha trang"
+   ],
+   "imgs": [
+    "/img/hotels/mia-resort-nha-trang-1.jpg",
+    "/img/hotels/mia-resort-nha-trang-2.jpg",
+    "/img/hotels/mia-resort-nha-trang-3.jpg",
+    "/img/hotels/mia-resort-nha-trang-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "20 минут от аэропорта Камрань",
+     "uz": "Kamran aeroportidan 20 daqiqa masofada",
+     "en": "20 minutes from Cam Ranh Airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Рестораны вьетнамской, международной и итальянской кухни",
+     "uz": "Vetnam, xalqaro va italyan oshxonasi restoranlari",
+     "en": "Vietnamese, international, and Italian cuisine restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб и отдельный детский бассейн",
+     "uz": "Bolalar klubi va alohida bolalar havzasi",
+     "en": "Kids Club and separate kiddies pool"
+    }
+   ],
+   "desc": {
+    "ru": "Отель 5 звезд Mia Resort Nha Trang прекрасно подходит для пар и семей с детьми. Гостей ждут собственный песчаный пляж с коралловым рифом для сноркелинга, бассейны, спа-центр и разнообразие ресторанов. Удобное расположение позволяет быстро добраться до аэропорта.",
+    "uz": "Mia Resort Nha Trang 5 yulduzli mehmonxonasi juftliklar va bolali oilalar uchun juda mos keladi. Mehmonlarni marjon rifiga ega xususiy qumli plyaj, basseynlar, spa markazi va turli xil restoranlar kutmoqda. Aeroportga tez yetib olish qulay.",
+    "en": "The 5-star Mia Resort Nha Trang is perfect for couples and families with children. Guests will enjoy a private sandy beach with a coral reef for snorkeling, pools, a spa center, and a variety of restaurants. Convenient location allows quick access to the airport."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный",
+     "uz": "Plyaj xususiy",
+     "en": "Private beach"
+    },
+    {
+     "i": "📍",
+     "w": false,
+     "ru": "1-я береговая линия",
+     "uz": "1-chi qirg'oq liniyasi",
+     "en": "1st beachfront line"
+    },
+    {
+     "i": "🚌",
+     "w": false,
+     "ru": "Бесплатный шаттл-бас до Нячанга и обратно",
+     "uz": "Nyatrangga va qaytishga bepul shattl-avtobus",
+     "en": "Free shuttle bus to and from Nha Trang"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель семейный",
+     "uz": "Oila uchun mo'ljallangan mehmonxona",
+     "en": "Family hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж в тихой бухте",
+       "uz": "Tinch qo'ltiqdagi xususiy qumli plyaj",
+       "en": "Private sandy beach in a quiet bay",
+       "paid": false
+      },
+      {
+       "ru": "Коралловый риф рядом с рестораном La Baia для сноркелинга",
+       "uz": "La Baia restorani yaqinida snorkeling uchun marjon rifi",
+       "en": "Coral reef near La Baia Restaurant for snorkeling",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Kitchen By The Sea",
+       "uz": "Kitchen By The Sea restorani",
+       "en": "Kitchen By The Sea Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Итальянский ресторан La Baia",
+       "uz": "La Baia italyan restorani",
+       "en": "La Baia Italian Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Бар и лаунж Mojito’s",
+       "uz": "Mojito’s bar va launji",
+       "en": "Mojito’s Lounge & Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб",
+       "uz": "Bolalar klubi",
+       "en": "Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн",
+       "uz": "Bolalar havzasi",
+       "en": "Kiddies pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "2 открытых инфинити-бассейна",
+       "uz": "2 ta ochiq infiniti basseyn",
+       "en": "2 Outdoor infinity pools",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Ô Spa",
+       "uz": "Ô Spa markazi",
+       "en": "Ô Spa",
+       "paid": true
+      },
+      {
+       "ru": "Теннисный корт",
+       "uz": "Tennis korti",
+       "en": "Tennis Court",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness Center",
+       "paid": false
+      },
+      {
+       "ru": "Занятия йогой",
+       "uz": "Yoga mashg'ulotlari",
+       "en": "Yoga classes",
+       "paid": false
+      },
+      {
+       "ru": "Баскетбольная площадка",
+       "uz": "Basketbol maydonchasi",
+       "en": "Basketball court",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневные мероприятия",
+       "uz": "Kundalik tadbirlar",
+       "en": "Daily activities",
+       "paid": false
+      },
+      {
+       "ru": "Экскурсионное бюро",
+       "uz": "Ekskursiya byurosi",
+       "en": "Tour Desk",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный автобус до Нячанга и обратно",
+       "uz": "Nyatrangga va qaytishga bepul avtobus",
+       "en": "Free shuttle bus to and from Nha Trang",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes markazi",
+       "en": "Business Centre",
+       "paid": true
+      },
+      {
+       "ru": "Бутик-магазин",
+       "uz": "Butik do'koni",
+       "en": "Boutique Shop",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Garden View One-Bedroom",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden view"
+     }
+    },
+    {
+     "n": "Ocean View One-Bedroom",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан",
+      "uz": "Okean manzarasi",
+      "en": "Ocean view"
+     }
+    },
+    {
+     "n": "Ocean View Two-Bedroom",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан, две спальни",
+      "uz": "Okean manzarasi, ikkita yotoq xonasi",
+      "en": "Ocean view, two bedrooms"
+     }
+    },
+    {
+     "n": "Garden Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла с видом на сад",
+      "uz": "Bog' manzarali villa",
+      "en": "Garden villa"
+     }
+    },
+    {
+     "n": "Beachfront Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла на берегу",
+      "uz": "Soxta bo'yidagi villa",
+      "en": "Beachfront villa"
+     }
+    },
+    {
+     "n": "Cliff Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла на скале",
+      "uz": "Qoyadagi villa",
+      "en": "Cliff villa"
+     }
+    },
+    {
+     "n": "Ocean View Two-Bedroom Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла с видом на океан, две спальни",
+      "uz": "Okean manzarali ikki yotoq xonali villa",
+      "en": "Ocean view two-bedroom villa"
+     }
+    },
+    {
+     "n": "Mia Luxury Five-Bedroom Residence",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Резиденция с 5 спальнями и гостиной",
+      "uz": "5 ta yotoq xonasi va yashash joyiga ega qarorgoh",
+      "en": "5 separate bedrooms and ample living space"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://mianhatrang.com/",
+    "https://mianhatrang.com/about-us/",
+    "https://mianhatrang.com/wp-content/uploads/2025/11/483106176_9301225733298201_871888701569275844_n.jpg.webp",
+    "https://mianhatrang.com/wp-content/uploads/2023/03/MNT-Homepage-02.jpg",
+    "https://mianhatrang.com/wp-content/uploads/2025/11/z7209593025903_80e4c35567fc75ec441ee2c74bc8ca91.jpg",
+    "https://mianhatrang.com/wp-content/uploads/2025/11/483106176_9301225733298201_871888701569275844_n.jpg"
+   ]
   }
  },
  "skip": {
@@ -43989,6 +45085,30 @@
   "intercontinental koh samui resort": "2026-12-15",
   "explorar koh samui": "2026-12-15",
   "conrad koh samui": "2026-12-15",
-  "kimpton kitalay samui": "2026-12-15"
+  "kimpton kitalay samui": "2026-12-15",
+  "the ritz-carlton koh samui": "2026-12-15",
+  "sheraton samui resort": "2026-12-15",
+  "le meridien koh samui resort & spa": "2026-12-15",
+  "renaissance koh samui resort & spa": "2026-12-15",
+  "centara villas samui": "2026-12-15",
+  "napasai a belmond hotel koh samui": "2026-12-15",
+  "bandara resort & spa": "2026-12-15",
+  "bo phut resort & spa": "2026-12-15",
+  "lub d koh samui chaweng beach": "2026-12-15",
+  "ozo chaweng samui": "2026-12-15",
+  "first house hotel samui": "2026-12-15",
+  "amiana resort nha trang": "2026-12-15",
+  "vinpearl resort nha trang": "2026-12-15",
+  "cinnamon beach resort": "2026-12-15",
+  "vinpearl luxury nha trang": "2026-12-15",
+  "sheraton nha trang hotel & spa": "2026-12-15",
+  "intercontinental nha trang": "2026-12-15",
+  "vinpearl beachfront nha trang": "2026-12-15",
+  "panorama nha trang": "2026-12-15",
+  "merperle hon tam resort": "2026-12-15",
+  "evason ana mandara": "2026-12-15",
+  "amari koh samui": "2026-12-15",
+  "the anam cam ranh": "2026-12-15",
+  "radisson blu resort cam ranh": "2026-12-15"
  }
 }
