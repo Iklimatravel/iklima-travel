@@ -2096,11 +2096,6 @@
    "resort": "Нячанг"
   },
   {
-   "raw": "Regalia Gold Hotel",
-   "c": "vietnam",
-   "resort": "Нячанг"
-  },
-  {
    "raw": "Green World Hotel Nha Trang",
    "c": "vietnam",
    "resort": "Нячанг"
@@ -2139,6 +2134,121 @@
    "raw": "Senia Nha Trang Hotel",
    "c": "vietnam",
    "resort": "Нячанг"
+  },
+  {
+   "raw": "Vinpearl Resort & Spa Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Vinpearl Wonderworld Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Vinpearl Resort Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Novotel Phu Quoc Resort",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Pullman Phu Quoc Beach Resort",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "InterContinental Phu Quoc Long Beach Resort",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "JW Marriott Phu Quoc Emerald Bay Resort & Spa",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Mövenpick Resort Waverly Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Sol by Melia Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Radisson Blu Resort Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Best Western Premier Sonasea Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Novotel Villas",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Wyndham Grand Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Sheraton Phu Quoc Long Beach Resort",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Cassia Cottage",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Dusit Princess Moonrise Beach Resort",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Lahana Resort Phu Quoc & Spa",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Amour Resort Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Sunset Sanato Resort & Villas",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Regent Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "New World Phu Quoc Resort",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "Crowne Plaza Phu Quoc Starbay",
+   "c": "vietnam",
+   "resort": "Фукуок"
+  },
+  {
+   "raw": "The Shells Resort & Spa Phu Quoc",
+   "c": "vietnam",
+   "resort": "Фукуок"
   }
  ],
  "resorts_done": [
@@ -2164,6 +2274,7 @@
   "thai|Пхукет",
   "thai|Паттайя",
   "thai|Самуи",
-  "vietnam|Нячанг"
+  "vietnam|Нячанг",
+  "vietnam|Фукуок"
  ]
 }

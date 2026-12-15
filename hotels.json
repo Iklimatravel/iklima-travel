@@ -44651,6 +44651,1039 @@
     "https://mianhatrang.com/wp-content/uploads/2025/11/z7209593025903_80e4c35567fc75ec441ee2c74bc8ca91.jpg",
     "https://mianhatrang.com/wp-content/uploads/2025/11/483106176_9301225733298201_871888701569275844_n.jpg"
    ]
+  },
+  "regalia-gold-hotel-nha-trang": {
+   "name": "Regalia Gold Hotel Nha Trang",
+   "stars": 5,
+   "c": "vietnam",
+   "city": {
+    "ru": "Нячанг, Вьетнам",
+    "uz": "Nyatrang, Vyetnam",
+    "en": "Nha Trang, Vietnam"
+   },
+   "addr": "39 - 41 Nguyễn Thị Minh Khai, thành phố Nha Trang",
+   "site": "https://regaliagoldhotel.com/",
+   "match": [
+    "regalia gold hotel",
+    "regalia gold hotel nha trang"
+   ],
+   "imgs": [
+    "/img/hotels/regalia-gold-hotel-nha-trang-1.jpg",
+    "/img/hotels/regalia-gold-hotel-nha-trang-2.jpg",
+    "/img/hotels/regalia-gold-hotel-nha-trang-3.jpg",
+    "/img/hotels/regalia-gold-hotel-nha-trang-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: отель находится недалеко от пляжа.",
+     "uz": "Plyaj: mehmonxona plyaj yaqinida joylashgan.",
+     "en": "Beach: the hotel is located near the beach."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: блюда азиатской, европейской и вьетнамской кухни в ресторанах The Sun и The Moon.",
+     "uz": "Ovqatlanish: The Sun va The Moon restoranlarida osiyo, evropa va vetnam taomlari.",
+     "en": "Meals: Asian, European, and Vietnamese cuisine at The Sun and The Moon restaurants."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: работает детский клуб (kids club).",
+     "uz": "Bolalar uchun: bolalar klubi (kids club) mavjud.",
+     "en": "For children: kids club is available."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейн: панорамный инфинити-бассейн на 40 этаже здания.",
+     "uz": "Basseyn: 40-qavatda panorama cheksiz basseyn (infiniti-basseyn).",
+     "en": "Pool: rooftop infinity pool on the 40th floor."
+    }
+   ],
+   "desc": {
+    "ru": "Regalia Gold Hotel Nha Trang отлично подходит для семей и пар, желающих провести отпуск во Вьетнаме. К услугам гостей 661 номер, панорамный инфинити-бассейн на крыше, рестораны с разнообразной кухней и фитнес-центр. Отель расположен недалеко от пляжа. Это отличный выбор для комфортного отдыха у моря.",
+    "uz": "Regalia Gold Hotel Nha Trang Vyetnamda dam olishni istagan oilalar va juftliklar uchun juda mos keladi. Mehmonxonalarda 661 ta xona, tom qismida panorama cheksiz basseyn, turli xil oshxonaga ega restoranlar va fitnes-markaz mavjud. Mehmonxona plyaj yaqinida joylashgan. Dengiz bo'lib qulay hordiq chiqarish uchun ajoyib tanlov.",
+    "en": "Regalia Gold Hotel Nha Trang is well-suited for families and couples wanting to spend a vacation in Vietnam. The hotel offers 661 rooms, a rooftop infinity pool, restaurants with diverse cuisine, and a fitness center. Located near the beach, it is a great choice for a comfortable seaside holiday."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Количество номеров: 661",
+     "uz": "Xonalar soni: 661",
+     "en": "Total rooms: 661"
+    },
+    {
+     "i": "⭐",
+     "ru": "Категория: 5 звезд",
+     "uz": "Kategoriya: 5 yulduzli",
+     "en": "Category: 5 stars"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi.",
+     "en": "The hotel is suitable for family holidays."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "В отеле есть детский клуб.",
+     "uz": "Mehmonxonada bolalar klubi mavjud.",
+     "en": "There is a kids club in the hotel."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Высокоскоростной Wi-Fi предоставляется бесплатно.",
+     "uz": "Yuqori tezlikdagi Wi-Fi bepul taqdim etiladi.",
+     "en": "High-speed Wi-Fi is provided free of charge."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Находится недалеко от пляжа",
+       "uz": "Plyaj yaqinida joylashgan",
+       "en": "Located near the beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Блюда азиатской, европейской и вьетнамской кухни",
+       "uz": "Osiyo, evropa va vetnam taomlari",
+       "en": "Asian, European, and Vietnamese cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны The Sun (этаж 3) и The Moon (этаж 4)",
+       "uz": "The Sun (3-qavat) va The Moon (4-qavat) restoranlari",
+       "en": "The Sun (3rd floor) and The Moon (4th floor) restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Бары The Star Night Bar (этаж 40) и Regalia Gold Coffee (лобби)",
+       "uz": "The Star Night Bar (40-qavat) va Regalia Gold Coffee (foye) barlari",
+       "en": "The Star Night Bar (40th floor) and Regalia Gold Coffee (lobby) bars",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб (kids club)",
+       "uz": "Bolalar klubi (kids club)",
+       "en": "Kids club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Инфинити-бассейн на 40 этаже здания",
+       "uz": "Binoning 40-qavatidagi cheksiz basseyn",
+       "en": "Infinity pool on the 40th floor of the building",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitnes-markaz",
+       "en": "Fitness center",
+       "paid": false
+      },
+      {
+       "ru": "Venus Spa",
+       "uz": "Venus Spa",
+       "en": "Venus Spa",
+       "paid": true
+      },
+      {
+       "ru": "Конференц-залы",
+       "uz": "Anjumanlar zallari",
+       "en": "Conference halls",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный высокоскоростной Wi-Fi",
+       "uz": "Bepul yuqori tezlikdagi Wi-Fi",
+       "en": "Free high-speed Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточный ресепшн",
+       "uz": "Krujlosutkali qabulxona",
+       "en": "24-hour reception",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard With Window",
+     "m2": 19.5,
+     "max": null,
+     "x": {
+      "ru": "2 односпальные или 1 двуспальная кровать, с окном",
+      "uz": "2 ta bir kishilik yoki 1 ta ikki kishilik yotoq, derazali",
+      "en": "2 single beds or 1 double bed, with window"
+     }
+    },
+    {
+     "n": "Superior With Window",
+     "m2": 25.0,
+     "max": null,
+     "x": {
+      "ru": "2 односпальные или 1 двуспальная кровать, с окном",
+      "uz": "2 ta bir kishilik yoki 1 ta ikki kishilik yotoq, derazali",
+      "en": "2 single beds or 1 double bed, with window"
+     }
+    },
+    {
+     "n": "Deluxe Balcony City View",
+     "m2": 28.0,
+     "max": null,
+     "x": {
+      "ru": "2 односпальные кровати, вид на город, с балконом",
+      "uz": "2 ta bir kishilik yotoq, shahar manzarasi, balkondan",
+      "en": "2 single beds, city view, with balcony"
+     }
+    },
+    {
+     "n": "Deluxe Partial Sea View",
+     "m2": 27.5,
+     "max": null,
+     "x": {
+      "ru": "2 или 3 односпальные кровати, частичный вид на море и вид на город",
+      "uz": "2 yoki 3 ta bir kishilik yotoq, qisman dengiz va shahar manzarasi",
+      "en": "2 or 3 single beds, partial sea view and city view"
+     }
+    },
+    {
+     "n": "Grand Deluxe Partial Sea View",
+     "m2": 26.5,
+     "max": null,
+     "x": {
+      "ru": "2 односпальные кровати, частичный вид на море и вид на город",
+      "uz": "2 ta bir kishilik yotoq, qisman dengiz va shahar manzarasi",
+      "en": "2 single beds, partial sea view and city view"
+     }
+    },
+    {
+     "n": "Grand Deluxe Balcony Partial Sea View",
+     "m2": 29.0,
+     "max": null,
+     "x": {
+      "ru": "2 односпальные или 1 двуспальная кровать, частичный вид на море и вид на город, с балконом",
+      "uz": "2 ta bir kishilik yoki 1 ta ikki kishilik yotoq, qisman dengiz va shahar manzarasi, balkondan",
+      "en": "2 single beds or 1 double bed, partial sea view and city view, with balcony"
+     }
+    },
+    {
+     "n": "Family",
+     "m2": 33.0,
+     "max": null,
+     "x": {
+      "ru": "2 двуспальные кровати, вид на город",
+      "uz": "2 ta ikki kishilik yotoq, shahar manzarasi",
+      "en": "2 double beds, city view"
+     }
+    },
+    {
+     "n": "Family Partial Sea View",
+     "m2": 30.0,
+     "max": null,
+     "x": {
+      "ru": "2 двуспальные кровати, частичный вид на море и вид на город",
+      "uz": "2 ta ikki kishilik yotoq, qisman dengiz va shahar manzarasi",
+      "en": "2 double beds, partial sea view and city view"
+     }
+    },
+    {
+     "n": "Suite Room",
+     "m2": 38.0,
+     "max": null,
+     "x": {
+      "ru": "1 двуспальная кровать, частичный вид на море и вид на город, с балконом",
+      "uz": "1 ta ikki kishilik yotoq, qisman dengiz va shahar manzarasi, balkondan",
+      "en": "1 double bed, partial sea view and city view, with balcony"
+     }
+    },
+    {
+     "n": "Eternal Suite Room",
+     "m2": 52.0,
+     "max": null,
+     "x": {
+      "ru": "1 большая кровать, 1 спальня и 1 гостиная, частичный вид на море и вид на город",
+      "uz": "1 ta katta yotoq, 1 ta yotoqxona va 1 ta yashash xonasi, qisman dengiz va shahar manzarasi",
+      "en": "1 large bed, 1 bedroom and 1 living room, partial sea view and city view"
+     }
+    },
+    {
+     "n": "Royal Room",
+     "m2": 64.0,
+     "max": null,
+     "x": {
+      "ru": "1 двуспальная кровать, частичный вид на море и вид на город",
+      "uz": "1 ta ikki kishilik yotoq, qisman dengiz va shahar manzarasi",
+      "en": "1 double bed, partial sea view and city view"
+     }
+    },
+    {
+     "n": "President Room",
+     "m2": 170.0,
+     "max": null,
+     "x": {
+      "ru": "1 двуспальная и 2 односпальные кровати, частичный вид на море и вид на город",
+      "uz": "1 ta ikki kishilik va 2 ta bir kishilik yotoq, qisman dengiz va shahar manzarasi",
+      "en": "1 double bed and 2 single beds, partial sea view and city view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://regaliagoldhotel.com/",
+    "https://regaliagoldhotel.com/nha-hang-bar/",
+    "https://regaliagoldhotel.com/phong-nghi/family-city-view/",
+    "https://regaliagoldhotel.com/phong-nghi/family-partial-sea-view/",
+    "https://regaliagoldhotel.com/phong-nghi/suite-room/",
+    "https://regaliagoldhotel.com/phong-nghi/eternal-suite-room/",
+    "https://regaliagoldhotel.com/wp-content/uploads/2021/04/Slider_05.jpg",
+    "https://regaliagoldhotel.com/wp-content/uploads/2021/04/Slider_03.jpg",
+    "https://regaliagoldhotel.com/wp-content/uploads/2021/04/Slider_04.jpg",
+    "https://regaliagoldhotel.com/wp-content/uploads/2021/04/Slider_02.jpg"
+   ]
+  },
+  "premier-residences-phu-quoc-emerald-bay-managed-by-accor": {
+   "name": "Premier Residences Phu Quoc Emerald Bay Managed by Accor",
+   "stars": 5,
+   "c": "vietnam",
+   "city": {
+    "ru": "Фукуок, Вьетнам",
+    "uz": "Phu Quoc, Vetnam",
+    "en": "Phu Quoc, Vietnam"
+   },
+   "addr": "Khem Beach, Phu Quoc Special Zone, An Giang, 920000 Phu Quoc Special Zone, Vietnam",
+   "site": "https://all.accor.com/hotel/B2Q9/index.en.shtml",
+   "match": [
+    "premier residences phu quoc emerald bay",
+    "premier residences phu quoc emerald bay managed by accor"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "До международного аэропорта Фукуок — 25 минут.",
+     "uz": "Phu Quoc xalqaro aeroportigacha — 25 daqiqa.",
+     "en": "25 minutes away from Phu Quoc International Airport."
+    },
+    {
+     "i": "🍽️",
+     "ru": "В ресторанах и барах отеля подают ежедневный завтрак «шведский стол», блюда вьетнамской и международной кухни.",
+     "uz": "Mehmonxona restoranlari va barlarida har kuni shved stoli nonushtasi, vetnam va xalqaro taomlar taqdim etiladi.",
+     "en": "Daily breakfast buffet, Vietnamese specialties, and international dishes at the restaurants and bars."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей предусмотрены семейный бассейн с водными горками и различные мероприятия.",
+     "uz": "Bolalar uchun suv slaydlari bo'lgan oilaviy basseyn va turli tadbirlar mavjud.",
+     "en": "Family-friendly pool with water slides and activities for children."
+    }
+   ],
+   "desc": {
+    "ru": "Отель Premier Residences Phu Quoc Emerald Bay отлично подходит для спокойного семейного отдыха и романтических поездок пар. К услугам гостей собственный пляж, бассейны, рестораны и бесплатный трансфер для исследования окрестностей. Обратите внимание, что на территории отеля курение запрещено.",
+    "uz": "Premier Residences Phu Quoc Emerald Bay mehmonxonasi oilaviy hordiq chiqarish va juftliklar uchun ajoyib tanlovdir. Mehmonlar uchun xususiy plyaj, basseynlar, restoranlar va atrofni o'rganish uchun bepul transport mavjud. Shuni yodda tutingki, mehmonxona hududida chekish qat'iyan taqiqlangan.",
+    "en": "Premier Residences Phu Quoc Emerald Bay is well-suited for family vacations and couples' trips. Guests can enjoy a private beach, pools, restaurants, and a complimentary shuttle to explore the area. Please note that the property is 100% non-smoking."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🚭",
+     "w": true,
+     "ru": "Отель полностью для некурящих (100% Non Smoking Property).",
+     "uz": "Mehmonxona to'liq chekmaydiganlar uchun (100% Non Smoking Property).",
+     "en": "100% Non Smoking Property."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда: с 15:00, время выезда: до 12:00.",
+     "uz": "Kirish vaqti: 15:00 dan, chiqish vaqti: 12:00 gacha.",
+     "en": "Check-in from 03:00 PM, check-out up to 12:00 PM."
+    },
+    {
+     "i": "🚌",
+     "w": false,
+     "ru": "Доступен бесплатный автобус-шаттл каждые 30 минут до Sunset Town, VuiFest Bazaar и других локаций.",
+     "uz": "Sunset Town, VuiFest Bazaar va boshqa joylarga har 30 daqiqada bepul avtobus qatnaydi.",
+     "en": "Complimentary shuttle bus available every 30 minutes to Sunset Town, VuiFest Bazaar, etc."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен Wi-Fi.",
+     "uz": "Hududda Wi-Fi mavjud.",
+     "en": "Wi-Fi is available."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель располагает собственным пляжем на первой береговой линии.",
+     "uz": "Mehmonxona birinchi qirg'oq chizig'ida o'zining xususiy plyajiga ega.",
+     "en": "The hotel features a private beach on the 1st line."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчаный пляж Кем с видом на океан",
+       "uz": "Okean manzarali xususiy Kem qumli plyaji",
+       "en": "Private Kem Beach with ocean views",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ежедневный завтрак «шведский стол» в ресторане Mercato",
+       "uz": "Mercato restoranida har kungi shved stoli nonushtasi",
+       "en": "Daily breakfast buffet at Mercato Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Вьетнамские и международные блюда в ресторане Mercato",
+       "uz": "Mercato restoranida vetnamcha va xalqaro taomlar",
+       "en": "Vietnamese specialties and international dishes at Mercato Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Бар Herring Bar у пляжа Кем с блюдами вьетнамской кухни и тропическими коктейлями",
+       "uz": "Kem plyaji yaqinidagi Herring Bar'da vetnamcha taomlar va tropik kokteyllar",
+       "en": "Herring Bar by Kem Beach offering Vietnamese-inspired dishes and tropical cocktails",
+       "paid": true
+      },
+      {
+       "ru": "Гастропаб Sun Bavaria",
+       "uz": "Sun Bavaria gastropabi",
+       "en": "Sun Bavaria Gastropub",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Семейный бассейн и водные горки для детей",
+       "uz": "Bolalar uchun oilaviy basseyn va suv slaydlari",
+       "en": "Family-friendly pool and water slides for kids",
+       "paid": false
+      },
+      {
+       "ru": "Мероприятия для детей",
+       "uz": "Bolalar uchun tadbirlar",
+       "en": "Activities for children",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны, включая семейный с горками и частные бассейны в некоторых виллах и апартаментах",
+       "uz": "Basseynlar, jumladan slaydlari bor oilaviy basseyn va ayrim villa hamda uylardagi shaxsiy basseynlar",
+       "en": "Swimming pools, including a family pool with slides and private pools in selected villas and apartments",
+       "paid": false
+      },
+      {
+       "ru": "Каякинг",
+       "uz": " Kayaking",
+       "en": "Kayaking",
+       "paid": false
+      },
+      {
+       "ru": "Развлечения для взрослых",
+       "uz": "Kattalar uchun ko'ngilochar tadbirlar",
+       "en": "Activities for adults",
+       "paid": false
+      },
+      {
+       "ru": "Спа и фитнес-центр с саунами, парными и процедурами",
+       "uz": "Sauna, bug' xonalari va muolajali spa hamda fitnes markazi",
+       "en": "Spa and fitness facilities including saunas, steam baths, and professional treatments",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатный трансфер для поездок в Sunset Town, VuiFest Bazaar, к мосту поцелуев и другим объектам",
+       "uz": "Sunset Town, VuiFest Bazaar va boshqa joylarga borish uchun bepul transfer",
+       "en": "Complimentary shuttle bus for exploring Sunset Town, VuiFest Bazaar, and other locations",
+       "paid": false
+      },
+      {
+       "ru": "Парковка",
+       "uz": "Avtoturargoh",
+       "en": "Car park",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonalarga xizmat ko'rsatish",
+       "en": "Room service",
+       "paid": true
+      },
+      {
+       "ru": "Конференц-залы",
+       "uz": "Anjumanlar zallari",
+       "en": "Meeting rooms",
+       "paid": true
+      },
+      {
+       "ru": "Условия для гостей на инвалидных колясках",
+       "uz": "Nogironlar aravachasidagi mehmonlar uchun sharoitlar",
+       "en": "Wheelchair accessible",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard Room King Bed with Balcony",
+     "m2": 45,
+     "max": "4 pers. max",
+     "x": {
+      "ru": "Вид на город, лес или частичный вид на океан, балкон",
+      "uz": "Shahar, o'rmon yoki qisman okean manzarasi, balkon",
+      "en": "City, forest or partial ocean view, balcony"
+     }
+    },
+    {
+     "n": "Standard Room, 2 Single beds with balcony",
+     "m2": 45,
+     "max": "4 pers. max",
+     "x": {
+      "ru": "Вид на город, сад или море, балкон",
+      "uz": "Shahar, bog' yoki dengiz manzarasi, balkon",
+      "en": "City, garden or ocean view, balcony"
+     }
+    },
+    {
+     "n": "Standard Room, 1 King Bed",
+     "m2": 39,
+     "max": "2 pers. max",
+     "x": {
+      "ru": "Вид на город",
+      "uz": "Shahar manzarasi",
+      "en": "City view"
+     }
+    },
+    {
+     "n": "Superior Suite, 1 King Bed, with Balcony",
+     "m2": 57,
+     "max": "4 pers. max",
+     "x": {
+      "ru": "Вид на город, сад или океан, балкон",
+      "uz": "Shahar, bog' yoki okean manzarasi, balkon",
+      "en": "City, garden or ocean view, balcony"
+     }
+    },
+    {
+     "n": "Superior Suite, 2 King Beds, with Balcony",
+     "m2": 80,
+     "max": "8 pers. max",
+     "x": {
+      "ru": "Вид на сад, балкон",
+      "uz": "Bog' manzarasi, balkon",
+      "en": "Garden view, balcony"
+     }
+    },
+    {
+     "n": "Junior Suite, 1 King Bed",
+     "m2": 55,
+     "max": "2 pers. max",
+     "x": {
+      "ru": "Вид на город",
+      "uz": "Shahar manzarasi",
+      "en": "City view"
+     }
+    },
+    {
+     "n": "Family Room 2 Bedrooms",
+     "m2": 107,
+     "max": "8 pers. max",
+     "x": {
+      "ru": "Вид на сад или частичный вид на океан",
+      "uz": "Bog' yoki qisman okean manzarasi",
+      "en": "Garden or partial ocean view"
+     }
+    },
+    {
+     "n": "Apartment 2 Bedroom",
+     "m2": 80,
+     "max": "8 pers. max",
+     "x": {
+      "ru": "Вид на лес, сад или океан",
+      "uz": "O'rmon, bog' yoki okean manzarasi",
+      "en": "Forest, garden or ocean view"
+     }
+    },
+    {
+     "n": "Apartment 3 Bedrooms",
+     "m2": 170,
+     "max": "12 pers. max",
+     "x": {
+      "ru": "Вид на город",
+      "uz": "Shahar manzarasi",
+      "en": "City view"
+     }
+    },
+    {
+     "n": "Penthouse 2 Bedrooms with Private Pool",
+     "m2": 135,
+     "max": "8 pers. max",
+     "x": {
+      "ru": "Вид на двор или океан, частный бассейн",
+      "uz": "Hovli yoki okean manzarasi, shaxsiy basseyn",
+      "en": "Courtyard or ocean view, private pool"
+     }
+    },
+    {
+     "n": "Apartment 3 Bedrooms with Private Pool",
+     "m2": 148,
+     "max": "12 pers. max",
+     "x": {
+      "ru": "Вид на сад или частичный вид на океан, частный бассейн",
+      "uz": "Bog' yoki qisman okean manzarasi, shaxsiy basseyn",
+      "en": "Garden or partial ocean view, private pool"
+     }
+    },
+    {
+     "n": "Garden Villa 3 Bedrooms with Private Pool",
+     "m2": 350,
+     "max": "12 pers. max",
+     "x": {
+      "ru": "Вид на сад, частный бассейн",
+      "uz": "Bog' manzarasi, shaxsiy basseyn",
+      "en": "Garden view, private pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://all.accor.com/hotel/B2Q9/index.en.shtml"
+   ]
+  },
+  "salinda-resort-phu-quoc-island": {
+   "name": "Salinda Resort Phu Quoc Island",
+   "stars": 5,
+   "c": "vietnam",
+   "city": {
+    "ru": "Фукуок, Вьетнам",
+    "uz": "Phu Quoc, Vyetnam",
+    "en": "Phu Quoc, Vietnam"
+   },
+   "addr": "",
+   "site": "https://salindaresort.com/",
+   "match": [
+    "salinda resort phu quoc island"
+   ],
+   "imgs": [
+    "/img/hotels/salinda-resort-phu-quoc-island-1.jpg",
+    "/img/hotels/salinda-resort-phu-quoc-island-2.jpg",
+    "/img/hotels/salinda-resort-phu-quoc-island-3.jpg",
+    "/img/hotels/salinda-resort-phu-quoc-island-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "5 звезд",
+     "uz": "5 yulduzli",
+     "en": "5 stars"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    },
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi qator",
+     "en": "1st line"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж находится в нескольких шагах от отеля, первая береговая линия",
+     "uz": "Plyaj mehmonxonadan bir necha qadam masofada, birinchi qirg'oq chizig'i",
+     "en": "The beach is steps away, beachfront location"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Работают итальянский и индийский рестораны, бары с комфортной едой и напитками",
+     "uz": "Italyan va hind restoranlari, qulay taomlar va ichimliklar barqaror ishlaydi",
+     "en": "Italian and Indian restaurants, bars with comfort food and drinks"
+    },
+    {
+     "i": "✈️",
+     "ru": "Включен трансфер от и до аэропорта",
+     "uz": "Aeroportga borish va kelish transferi kiritilgan",
+     "en": "Roundtrip airport transfer included"
+    },
+    {
+     "i": "🛌",
+     "ru": "Всего в отеле 121 номер, включая виллы и люксы",
+     "uz": "Mehmonxonada jami 121 ta xona, jumladan villa va lyuslar mavjud",
+     "en": "Total of 121 rooms, including villas and suites"
+    }
+   ],
+   "desc": {
+    "ru": "Salinda Resort Phu Quoc Island 5* — роскошный отель на первой линии, отлично подходящий для пар. К услугам гостей собственный пляж, спа-комплекс и рестораны с разнообразной кухней. Трансфер от аэропорта входит в стоимость. Обратите внимание, что некоторые услуги и дополнительные кровати предоставляются за плату.",
+    "uz": "Salinda Resort Phu Quoc Island 5* — juftliklar uchun juda mos keladigan, birinchi qirg'oqdagi hashamatli mehmonxona. Mehmonlar uchun xususiy plyaj, spa majmuasi va turli xil oshxonaga ega restoranlar mavjud. Aeroport transferi narxga kiritilgan. Ba'zi xizmatlar va qo'shimcha to'shaklar haq evaziga taqdim etilishini unutmang.",
+    "en": "Salinda Resort Phu Quoc Island 5* is a luxury beachfront hotel ideal for couples. Guests can enjoy a private beach, spa complex, and restaurants with diverse cuisine. Airport transfer is included. Please note that some services and extra beds are subject to an additional charge."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 121",
+     "uz": "Xonalar soni: 121",
+     "en": "Number of rooms: 121"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный",
+     "uz": "Plyaj xususiy",
+     "en": "Private beach"
+    },
+    {
+     "i": "📍",
+     "w": false,
+     "ru": "Отель расположен на 1-й береговой линии",
+     "uz": "Mehmonxona 1-chi qirg'oq chizig'ida joylashgan",
+     "en": "Hotel is located on the 1st coastline"
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Предоставляется бесплатный трансфер из аэропорта и обратно",
+     "uz": "Aeroportdan va orqaga bepul transfer taqdim etiladi",
+     "en": "Complimentary roundtrip airport transfer provided"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Доступен бесплатный интернет на территории",
+     "uz": "Hududda bepul internet mavjud",
+     "en": "Complimentary internet access available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж рядом с отелем",
+       "uz": "Mehmonxona yaqinida xususiy plyaj",
+       "en": "Private beach steps away from the hotel",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "CYAN BAR & SUNSET DINING (комфортная еда, островные блюда, тропические коктейли)",
+       "uz": "CYAN BAR & SUNSET DINING (qulay taomlar, orol taomlari, tropik kokteyllar)",
+       "en": "CYAN BAR & SUNSET DINING (comfort food, island specialties, tropical cocktails)",
+       "paid": true
+      },
+      {
+       "ru": "IL MURO - ITALIANO (домашние итальянские рецепты)",
+       "uz": "IL MURO - ITALIANO (uyushtirilgan italyancha retseptlar)",
+       "en": "IL MURO - ITALIANO (Italian homemade recipes)",
+       "paid": true
+      },
+      {
+       "ru": "PAKKA - INDIAN (индийская уличная еда)",
+       "uz": "PAKKA - INDIAN (hind ko'cha taomlari)",
+       "en": "PAKKA - INDIAN (North Indian street food favorites)",
+       "paid": true
+      },
+      {
+       "ru": "HIGH NOTE BAR LOUNGE (музыкальные коктейли)",
+       "uz": "HIGH NOTE BAR LOUNGE (musiqiy kokteyllar)",
+       "en": "HIGH NOTE BAR LOUNGE (music-inspired cocktails)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "QI'SENSE SPA",
+       "uz": "QI'SENSE SPA",
+       "en": "QI'SENSE SPA",
+       "paid": true
+      },
+      {
+       "ru": "Парная и сауна (требуется предварительная договоренность)",
+       "uz": "Bug'xona va sauna (oldindan kelishish talab etiladi)",
+       "en": "Steam & Sauna (contact in advance)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный интернет",
+       "uz": "Bepul internet",
+       "en": "Complimentary internet access",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров круглосуточно",
+       "uz": "Xonalarga xizmat ko'rsatish 24 soat",
+       "en": "24-hour room service",
+       "paid": true
+      },
+      {
+       "ru": "Встреча и проводы в аэропорту",
+       "uz": "Aeroportga borish va kelish transferi",
+       "en": "Roundtrip airport transfer",
+       "paid": false
+      },
+      {
+       "ru": "Уборка номера дважды в день",
+       "uz": "Xonani kuniga ikki marta tozalash",
+       "en": "Twice-daily housekeeping service",
+       "paid": false
+      },
+      {
+       "ru": "Вечерняя подготовка номера ко сну “Sleep Well”",
+       "uz": "Kechkiuxun “Sleep Well” xonani tayyorlash xizmati",
+       "en": "“Sleep Well” turndown service",
+       "paid": false
+      },
+      {
+       "ru": "Соединяемые номера (по запросу)",
+       "uz": "Bog'lanadigan xonalar (so'rov bo'yicha)",
+       "en": "Connecting rooms (upon request)",
+       "paid": false
+      },
+      {
+       "ru": "Дополнительная кровать (по запросу)",
+       "uz": "Qo'shimcha to'shak (so'rov bo'yicha)",
+       "en": "Extra bed (upon request)",
+       "paid": true
+      },
+      {
+       "ru": "Утюг и гладильная доска (по запросу)",
+       "uz": "Dazmol va dazmol taxtasi (so'rov bo'yicha)",
+       "en": "Iron and ironing board (upon request)",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Pearl Suite Villa",
+     "m2": 100,
+     "max": "2",
+     "x": {
+      "ru": "Вилла на возвышении, гостиная, частная веранда, мраморная ванная",
+      "uz": "Balandlikdagi villa, mehmonxona, shaxsiy veranda, marmar hammom",
+      "en": "Elevated villa, living room, private veranda, marbled bathroom"
+     }
+    },
+    {
+     "n": "Suite Sea View Hotel",
+     "m2": 87,
+     "max": "2",
+     "x": {
+      "ru": "Вид на закат и океан, гостиная, мини-кухня, балкон",
+      "uz": "Quyosh botishi va okeanga ko'rinish, mehmonxona, oshxona, balkon",
+      "en": "Sunset and ocean views, living room, kitchenette, balcony"
+     }
+    },
+    {
+     "n": "Garden Villa",
+     "m2": 65,
+     "max": "2",
+     "x": {
+      "ru": "Многоуровневые сады, лаунж-зона, ванна с видом на террасу",
+      "uz": "Ko'p darajali bog'lar, dam olish zonasi, terrassaga qaragan vanna",
+      "en": "Multi-level gardens, lounge area, bathtub overlooking terrace"
+     }
+    },
+    {
+     "n": "Premium Deluxe Sea",
+     "m2": 43,
+     "max": "3",
+     "x": {
+      "ru": "Верхний этаж, частный балкон, вид на океан",
+      "uz": "Yuqori qavat, shaxsiy balkon, okeanga ko'rinish",
+      "en": "Top floor, private balcony, ocean view"
+     }
+    },
+    {
+     "n": "Deluxe Sea View",
+     "m2": 43,
+     "max": "3",
+     "x": {
+      "ru": "Второй этаж, вид на океан, частный балкон, шезлонг",
+      "uz": "Ikkinchi qavat, okeanga ko'rinish, shaxsiy balkon, shezlong",
+      "en": "Second floor, ocean views, private balcony, chaise longue"
+     }
+    },
+    {
+     "n": "Deluxe Garden View",
+     "m2": 43,
+     "max": "3",
+     "x": {
+      "ru": "Террасные сады, частный балкон",
+      "uz": "Terrasali bog'lar, shaxsiy balkon",
+      "en": "Terraced gardens, private balcony"
+     }
+    },
+    {
+     "n": "Deluxe Hill View",
+     "m2": 43,
+     "max": "3",
+     "x": {
+      "ru": "Верхние этажи, вид на холмы и утреннее солнце, сад",
+      "uz": "Yuqori qavatlar, tepaliklarga va tonggi quyoshga ko'rinish, bog'",
+      "en": "Upper floors, sunrise views of hills, garden"
+     }
+    },
+    {
+     "n": "Deluxe Room",
+     "m2": 43,
+     "max": "3",
+     "x": {
+      "ru": "Первый этаж, вид на сад и город, балкон",
+      "uz": "Birinchi qavat, bog' va shaharga ko'rinish, balkon",
+      "en": "First floor, balcony view over garden and town"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-15",
+   "src": [
+    "https://salindaresort.com/",
+    "https://salindaresort.com/accommodation",
+    "https://salindaresort.com/accommodation/pearl-suite-villa",
+    "https://salindaresort.com/accommodation/suite-sea-view-hotel",
+    "https://salindaresort.com/accommodation/garden-villa",
+    "https://salindaresort.com/accommodation/premium-deluxe-sea-view",
+    "https://salindaresort.com/uploads/banners/1/salinda-resort-phu-quoc-island-vietnam-5-star-luxury-boutique-resort-hotel-spa.jpg",
+    "https://salindaresort.com/uploads/banners/3/banner-1-optimized.webp",
+    "https://salindaresort.com/uploads/banners/3/banner-1.jpg",
+    "https://salindaresort.com/uploads/banners/4/banner-2.jpg"
+   ]
   }
  },
  "skip": {
@@ -45109,6 +46142,31 @@
   "evason ana mandara": "2026-12-15",
   "amari koh samui": "2026-12-15",
   "the anam cam ranh": "2026-12-15",
-  "radisson blu resort cam ranh": "2026-12-15"
+  "radisson blu resort cam ranh": "2026-12-15",
+  "fourteen roses beach hotel": "2026-12-15",
+  "oasia suites kuala lumpur": "2026-12-15",
+  "duni hotel nha trang": "2026-12-15",
+  "starcode hotel nha trang": "2026-12-15",
+  "majestic star hotel": "2026-12-15",
+  "galliot hotel": "2026-12-15",
+  "green world hotel nha trang": "2026-12-15",
+  "vdb nha trang hotel": "2026-12-15",
+  "ibex hotel nha trang": "2026-12-15",
+  "panorama hotel & apartment nha trang": "2026-12-15",
+  "vinpearl resort & spa phu quoc": "2026-12-15",
+  "senia nha trang hotel": "2026-12-15",
+  "vinpearl wonderworld phu quoc": "2026-12-15",
+  "vinpearl resort phu quoc": "2026-12-15",
+  "novotel phu quoc resort": "2026-12-15",
+  "intercontinental phu quoc long beach resort": "2026-12-15",
+  "jw marriott phu quoc emerald bay resort & spa": "2026-12-15",
+  "mövenpick resort waverly phu quoc": "2026-12-15",
+  "sol by melia phu quoc": "2026-12-15",
+  "radisson blu resort phu quoc": "2026-12-15",
+  "best western premier sonasea phu quoc": "2026-12-15",
+  "novotel villas": "2026-12-15",
+  "wyndham grand phu quoc": "2026-12-15",
+  "sheraton phu quoc long beach resort": "2026-12-15",
+  "pullman phu quoc beach resort": "2026-12-15"
  }
 }
