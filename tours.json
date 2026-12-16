@@ -1500,6 +1500,89 @@
    "p": "1 300 $",
    "pp": "pp",
    "dep": "2026-12-23"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Luxor Boutique Hotel Phu Quoc 4★",
+   "d": {
+    "ru": "22 декабря 2026 · 7 ночей, прямой перелёт из Ташкента, трансфер; цена при 2-местном размещении (за двоих — от 1 618 $)",
+    "uz": "2026-yil 22-dekabr · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 618 $ dan)",
+    "en": "22 Dec 2026 · 7 nights, direct flight from Tashkent, transfer; price per person in a double room (for two — from 1 618 $)"
+   },
+   "m": {
+    "ru": "питание — уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals — ask our manager"
+   },
+   "p": {
+    "ru": "от 809 $",
+    "uz": "809 $ dan",
+    "en": "from 809 $"
+   },
+   "pp": "pp",
+   "dep": "2026-12-22"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Аджман",
+    "uz": "Ajmon",
+    "en": "Ajman"
+   },
+   "h": "Ajman Beach Hotel 3★",
+   "d": {
+    "ru": "25 декабря 2026 · 6 ночей, перелёт, трансфер; цена при 2-местном размещении (за двоих — 1 342 $)",
+    "uz": "2026-yil 25-dekabr · 6 kecha, parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 342 $)",
+    "en": "25 Dec 2026 · 6 nights, flight, transfer; price per person in a double room (for two — 1 342 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "671 $",
+   "pp": "pp",
+   "dep": "2026-12-25"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул + Анталья",
+    "uz": "Istanbul + Antalya",
+    "en": "Istanbul + Antalya"
+   },
+   "h": "Pullman Istanbul + Porto Bello Hotel Resort 5★",
+   "d": {
+    "ru": "27 декабря 2026 · 7 ночей: Стамбул 2 + Анталья 5, экскурсии, перелёт (за двоих — от 2 070 $)",
+    "uz": "2026-yil 27-dekabr · 7 kecha: Istanbul 2 + Antalya 5, ekskursiyalar, parvoz (ikki kishi uchun — 2 070 $ dan)",
+    "en": "27 Dec 2026 · 7 nights: Istanbul 2 + Antalya 5, excursions, flight (for two — from 2 070 $)"
+   },
+   "m": {
+    "ru": "Стамбул — завтраки, Анталья — всё включено",
+    "uz": "Istanbul — nonushta, Antalya — hammasi ichida",
+    "en": "Istanbul — breakfast, Antalya — all inclusive"
+   },
+   "p": {
+    "ru": "от 1 035 $",
+    "uz": "1 035 $ dan",
+    "en": "from 1 035 $"
+   },
+   "pp": "pp",
+   "dep": "2026-12-27"
   }
  ]
 }
