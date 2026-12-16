@@ -1425,6 +1425,81 @@
    "p": "1 600 $",
    "pp": "pp",
    "dep": "2027-01-17"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Edge by Rotana Sea Beach 4★",
+   "d": {
+    "ru": "22 декабря 2026 · 7 ночей, перелёт из Ташкента",
+    "uz": "2026-yil 22-dekabr · 7 kecha, Toshkentdan parvoz",
+    "en": "22 Dec 2026 · 7 nights, flight from Tashkent"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "2 400 $",
+   "pp": "fam",
+   "dep": "2026-12-22"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Pickalbatros Royal Moderna 5★",
+   "d": {
+    "ru": "22 декабря 2026 · 7 ночей, перелёт из Ташкента",
+    "uz": "2026-yil 22-dekabr · 7 kecha, Toshkentdan parvoz",
+    "en": "22 Dec 2026 · 7 nights, flight from Tashkent"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "2 800 $",
+   "pp": "fam",
+   "dep": "2026-12-22"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Санья, 2 отеля",
+    "uz": "Sanya, 2 ta mehmonxona",
+    "en": "Sanya, 2 hotels"
+   },
+   "h": "Crowne Plaza Resort Sanya Bay 5★ + Atlantis Sanya 5★",
+   "d": {
+    "ru": "23–31 декабря 2026 · 8 ночей, перелёт из Ташкента",
+    "uz": "2026-yil 23–31-dekabr · 8 kecha, Toshkentdan parvoz",
+    "en": "23–31 Dec 2026 · 8 nights, flight from Tashkent"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 300 $",
+   "pp": "pp",
+   "dep": "2026-12-23"
   }
  ]
 }
