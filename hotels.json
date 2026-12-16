@@ -51534,6 +51534,826 @@
     "https://www.luxresorts.com/media/mkjhqulw/llm_rooms_banner1.jpeg?width=1920&amp;height=1080&amp;v=1dbcb4344a06010",
     "https://www.luxresorts.com/media/vvsbbhht/llm_rooms_banner2.jpeg?width=1920&amp;height=1080&amp;v=1dbcb444d5eba70"
    ]
+  },
+  "maradiva-villas-resort-spa": {
+   "name": "Maradiva Villas Resort & Spa",
+   "stars": 5,
+   "c": "mauritius",
+   "city": {
+    "ru": "Маврикий, Флик-ан-Флак",
+    "uz": "Mavrikiy, Flik-an-Flak",
+    "en": "Mauritius, Flic en Flac"
+   },
+   "addr": "West Coast of Mauritius, Flic en Flac",
+   "site": "https://maradiva.com/",
+   "match": [
+    "maradiva villas resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/maradiva-villas-resort-spa-1.jpg",
+    "/img/hotels/maradiva-villas-resort-spa-2.jpg",
+    "/img/hotels/maradiva-villas-resort-spa-3.jpg",
+    "/img/hotels/maradiva-villas-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж длиной 750 метров с белым песком и чистой водой, коралловые рифы рядом",
+     "uz": "750 metr uzunlikdagi oq qumli va tiniq suvli plyaj, yaqinida marjon riflari",
+     "en": "750m pristine beach with white sand and clear water, coral reefs nearby"
+    },
+    {
+     "i": "🚗",
+     "ru": "Деревня Флик-ан-Флак всего в 5 минутах езды на машине",
+     "uz": "Flik-an-Flak qishlog‘igacha mashinada atigi 5 daqiqalik yo‘l",
+     "en": "Flic en Flac Village is just a 5-minute drive away"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Несколько ресторанов и баров с местной, средиземноморской, японской кухней и баром у моря",
+     "uz": "Mahalliy, o‘rta yer dengizi, yapon oshxonasi va plyaj bo‘yidagi bar va restoranlar",
+     "en": "Several restaurants and bars with Mauritian, Mediterranean, Japanese cuisines and beach grill"
+    },
+    {
+     "i": "👶",
+     "ru": "Работает детский клуб Peter Pan для детей",
+     "uz": "Bolalar uchun Peter Pan nomli bolalar klubi mavjud",
+     "en": "Peter Pan Kids Club is available for children"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Частные подогреваемые бассейны во всех виллах",
+     "uz": "Barcha villalarda xususiy isitiladigan basseynlar mavjud",
+     "en": "Private heated pools in all villas"
+    }
+   ],
+   "desc": {
+    "ru": "Курорт подходит для пар и семейного отдыха на западном побережье Маврикия. К услугам гостей просторные виллы с собственными бассейнами, рестораны с разнообразной кухней и спа-центр с аюрведическими программами. Пляж находится в шаговой доступности, а до центра деревни можно доехать за пять минут.",
+    "uz": "Kurort Mavrikiyning g‘arbiy qirg‘og‘ida juftliklar va oilaviy dam olish uchun mos keladi. Mehmonlarga shaxsiy basseynli keng villalar, turli oshxonalarga ega restoranlar va ayurveda dasturlariga ega spa-markaz taqdim etiladi. Plyaj yaqin masofada joylashgan bo‘lib, qishloq markaziga besh daqiqada borish mumkin.",
+    "en": "The resort is suitable for couples and family holidays on the west coast of Mauritius. Guests can enjoy spacious villas with private pools, restaurants offering various cuisines, and a spa with Ayurvedic programs. The beach is within walking distance, and the village center is a five-minute drive away."
+   },
+   "facts": [
+    {
+     "i": "📐",
+     "ru": "Площадь территории: 97 124 кв.м",
+     "uz": "Hudud maydoni: 97 124 kv.m",
+     "en": "Area size: 97,124 sqm"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия",
+     "uz": "Xususiy plyaj, birinchi qirg‘oq chizig‘i",
+     "en": "Private beach, 1st coastline"
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": false,
+     "ru": "На виллах есть частные подогреваемые бассейны",
+     "uz": "Villalarda xususiy isitiladigan basseynlar mavjud",
+     "en": "Private heated pools in villas"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Работает детский клуб Maradiva's Peter Pan",
+     "uz": "Maradiva's Peter Pan bolalar klubi ishlaydi",
+     "en": "Maradiva's Peter Pan Kids Club is available"
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Доступен трансфер из аэропорта на автомобилях Rolls Royce или BMW i7",
+     "uz": "Rolls Royce yoki BMW i7 avtomobillarida aeroport transferi mavjud",
+     "en": "Airport transfer by Rolls Royce or BMW i7 is available"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный высокоскоростной Wi-Fi на территории",
+     "uz": "Hududda bepul yuqori tezlikdagi Wi-Fi mavjud",
+     "en": "Free high-speed Internet on-site"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха и пар",
+     "uz": "Mehmonxona oilaviy dam olish va juftliklar uchun mos keladi",
+     "en": "The hotel is suitable for family holidays and couples"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж длиной 750 метров с белым песком",
+       "uz": "Oq qumli 750 metr uzunlikdagi xususiy plyaj",
+       "en": "750m of pristine private beach with white sand",
+       "paid": false
+      },
+      {
+       "ru": "Кристально чистая вода и коралловые рифы у берега",
+       "uz": "Kristaldek tiniq suv va qirg‘oq yaqinida marjon riflari",
+       "en": "Crystal-clear turquoise waters and coral reefs just off the coast",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Le Karo du Chef (маврикійская и средиземноморская кухня)",
+       "uz": "Le Karo du Chef restorani (mavrikiylik va o‘rta yer dengizi taomlari)",
+       "en": "Le Karo du Chef restaurant (Mauritian and Mediterranean cuisines)",
+       "paid": true
+      },
+      {
+       "ru": "Пляжный гриль-ресторан с морепродуктами",
+       "uz": "Dengiz mahsulotlari bilan plyaj gril restorani",
+       "en": "Coastal beach grill restaurant with seafood",
+       "paid": true
+      },
+      {
+       "ru": "Японский ресторан с суши, сашими и теппаньяки",
+       "uz": "Sushi, sashimi va teppanyaki taqdim etuvchi yapon restorani",
+       "en": "Japanese restaurant with sushi, sashimi and teppanyaki grill bar",
+       "paid": true
+      },
+      {
+       "ru": "Бар с коктейлями и сигарами",
+       "uz": "Kokteyllar va sigaralar bar",
+       "en": "Bar with cocktails and cigars",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Peter Pan",
+       "uz": "Peter Pan bolalar klubi",
+       "en": "Peter Pan Kids Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Частные подогреваемые бассейны на виллах",
+       "uz": "Villalarda xususiy isitiladigan basseynlar",
+       "en": "Private heated pools in villas",
+       "paid": false
+      },
+      {
+       "ru": "Аюрведический спа-центр (массажи, йога, медитация)",
+       "uz": "Ayurveda spa-markazi (massaj, yoga, meditatsiya)",
+       "en": "Ayurvedic Spa (healing massages, yoga, meditation)",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта с инструкторами",
+       "uz": "Instruktorlar bilan suv sporti turlari",
+       "en": "Water sport activities with professional instructors",
+       "paid": true
+      },
+      {
+       "ru": "Игровая комната (PlayStation 5, бильярд, настольные игры)",
+       "uz": "O‘yin xonasi (PlayStation 5, bilyard, stol o‘yinlari)",
+       "en": "Games Room (pool table, board games, PlayStation 5)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высокоскоростной Wi-Fi",
+       "uz": "Yuqori tezlikdagi Wi-Fi",
+       "en": "High-speed Internet",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта на Rolls Royce или BMW i7",
+       "uz": "Rolls Royce yoki BMW i7 mashinalarida aeroport transferi",
+       "en": "Airport transfers by Rolls Royce or BMW i7",
+       "paid": true
+      },
+      {
+       "ru": "Услуги батлера и консьержа",
+       "uz": "Batler va konsyerj xizmatlari",
+       "en": "Butler and concierge service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Luxury Pool Villa",
+     "m2": 163,
+     "max": "3 adults or 2 adults + 1 child",
+     "x": {
+      "ru": "1 спальня, подогреваемый бассейн 15 кв.м, вид на сад",
+      "uz": "1 yotoqxona, 15 kv.m isitiladigan basseyn, bog‘ manzarasi",
+      "en": "1 bedroom, 15 sqm heated pool, garden view"
+     }
+    },
+    {
+     "n": "Family Pool Villa – 2 Bedroom",
+     "m2": 163,
+     "max": "4 adults + 1 child",
+     "x": {
+      "ru": "2 спальни, подогреваемый бассейн 15 кв.м, вид на сад",
+      "uz": "2 yotoqxona, 15 kv.m isitiladigan basseyn, bog‘ manzarasi",
+      "en": "2 bedrooms, 15 sqm heated pool, garden view"
+     }
+    },
+    {
+     "n": "Beachfront Pool Villa",
+     "m2": 163,
+     "max": "3 adults or 2 adults + 1 child",
+     "x": {
+      "ru": "1 спальня, подогреваемый бассейн 15 кв.м, терраса",
+      "uz": "1 yotoqxona, 15 kv.m isitiladigan basseyn, terrasa",
+      "en": "1 bedroom, 15 sqm heated pool, terrace"
+     }
+    },
+    {
+     "n": "Family Beachfront Pool Villa – 2 Bedroom",
+     "m2": 163,
+     "max": "4 adults + 1 child",
+     "x": {
+      "ru": "2 спальни, подогреваемый бассейн 15 кв.м",
+      "uz": "2 yotoqxona, 15 kv.m isitiladigan basseyn",
+      "en": "2 bedrooms, 15 sqm heated pool"
+     }
+    },
+    {
+     "n": "Exclusive Beachfront Pool Villa",
+     "m2": 220,
+     "max": "3 adults or 2 adults + 2 children",
+     "x": {
+      "ru": "Частный подогреваемый инфинити-бассейн 25 кв.м, терраса",
+      "uz": "25 kv.m xususiy isitiladigan infiniti basseyn, terrasa",
+      "en": "25 sqm private heated infinity pool, terrace"
+     }
+    },
+    {
+     "n": "Presidential Beachfront Pool Villa – 2 Bedroom",
+     "m2": 345,
+     "max": "5 adults or 4 adults + 2 children",
+     "x": {
+      "ru": "2 спальни, бассейн 56 кв.м, домашний кинотеатр, кухню, батлер 24/7",
+      "uz": "2 yotoqxona, 56 kv.m basseyn, uy kinoteatri, oshxona, 24 soatlik batler",
+      "en": "2 bedrooms, 56 sqm pool, home cinema, kitchenette, 24-hour butler"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-16",
+   "src": [
+    "https://maradiva.com/",
+    "https://maradiva.com/villas/",
+    "https://maradiva.com/villas/luxury-pool-villa/",
+    "https://i0.wp.com/maradiva.com/wp-content/uploads/2025/01/Bedroom-1-view.jpg",
+    "https://i0.wp.com/maradiva.com/wp-content/uploads/2023/11/services-1.jpg?fit=1170%2C1175&#038;ssl=1",
+    "https://i0.wp.com/maradiva.com/wp-content/uploads/2024/02/240886978_10158147011862761_8408863795771202208_n.jpg?fit=960%2C728&#038;ssl=1",
+    "https://i0.wp.com/maradiva.com/wp-content/uploads/2024/01/Dolphin.jpg?fit=1000%2C750&#038;ssl=1"
+   ]
+  },
+  "lux-grand-gaube": {
+   "name": "LUX* Grand Gaube",
+   "stars": 5,
+   "c": "mauritius",
+   "city": {
+    "ru": "Гран-Гауб, северное побережье Маврикия",
+    "uz": "Grand Gaube, Mavrikiyning shimoliy qirg‘og‘i",
+    "en": "Grand Gaube, north coast of Mauritius"
+   },
+   "addr": "Grand Gaube, north coast of Mauritius",
+   "site": "https://www.luxresorts.com/en/mauritius/hotel/luxgrandgaube",
+   "match": [
+    "lux* grand gaube"
+   ],
+   "imgs": [
+    "/img/hotels/lux-grand-gaube-1.jpg",
+    "/img/hotels/lux-grand-gaube-2.jpg",
+    "/img/hotels/lux-grand-gaube-3.jpg",
+    "/img/hotels/lux-grand-gaube-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi qator",
+     "en": "1st coastline"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: прямой выход к морю и лагуне, частный пляж на виллах",
+     "uz": "Plyaj: dengiz va lagunaga to‘g‘ridan-to‘g‘ri kirish, villalarda xususiy plyaj",
+     "en": "Beach: direct access to the sea and lagoon, private beach in villas"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны с веганским/вегетарианским меню, перuvianской, турецкой, креольской и другими кухнями",
+     "uz": "Ovqatlanish: vegan/vegetarian, peru, turk, kreol va boshqa oshxona restoranlari",
+     "en": "Food: restaurants with vegan/vegetarian, Peruvian, Turkish, Creole and other cuisines"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Для детей: детское меню Little Travellers во всех ресторанах, детские кроватки по запросу",
+     "uz": "Bolalar uchun: barcha restoranlarda Little Travellers bolalar menyusi, so‘rov bo‘yicha bolalar krovati",
+     "en": "Kids: LittleTravellers menu in all restaurants, baby cots upon request"
+    },
+    {
+     "i": "🚗",
+     "ru": "Трансфер: организация трансфера из аэропорта на лимузине силами консьерж-сервиса",
+     "uz": "Transfer: konsyerj xizmati orqali limuzinda aeroport transferini tashkil etish",
+     "en": "Transfer: airport transfer arranged by concierge team with limousine service"
+    }
+   ],
+   "desc": {
+    "ru": "Отель LUX* Grand Gaube расположен на северном побережье Маврикия и отлично подходит для семей и пар из Узбекистана. Гостей ждет широкий выбор ресторанов с разнообразной кухней, спа-центр, бассейны и прямой выход к живописным лагунам. Доступны различные типы номеров и роскошные виллы для комфортного отдыха. Обратите внимание, что заселение начинается с 14:00, а выезд — до 11:00.",
+    "uz": "LUX* Grand Gaube mehmonxonasi Mavrikiyning shimoliy qirg‘og‘ida joylashgan bo‘lib, O‘zbekistondan kelgan oilalar va juftliklar uchun juda mos keladi. Mehmonlarni turli xil oshxonaga ega restoranlar, spa markazi, basseynlar va manzarali lagunalarga to‘g‘ridan-to‘g‘ri kirish kutmoqda. Qulay dam olish uchun turli xil xonalar va hashamatli villalar mavjud. Shuni yodda tutingki, ro‘yxatdan o‘tish 14:00 dan boshlanadi, chiqish esa 11:00 gacha amalga oshiriladi.",
+    "en": "LUX* Grand Gaube hotel is located on the north coast of Mauritius and is great for families and couples from Uzbekistan. Guests will find a wide choice of restaurants with diverse cuisine, a spa center, swimming pools, and direct access to scenic lagoons. Various room types and luxury villas are available for a comfortable stay. Please note that check-in starts from 2:00 PM and check-out is until 11:00 AM."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "ℹ️",
+     "w": false,
+     "ru": "Заезд с 14:00, выезд до 11:00 (ранний заезд и поздний выезд по запросу и при наличии возможности).",
+     "uz": "Kirish 14:00 dan, chiqish 11:00 gacha (erta kirish va kech chiqish so‘rov bo‘yicha va imkoniyatga qarab).",
+     "en": "Check-in from 2:00 PM, checkout is at 11:00 AM (early check-in and late check-out upon request and subject to availability)."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный.",
+     "uz": "Plyaj: xususiy.",
+     "en": "Beach: private."
+    },
+    {
+     "i": "📍",
+     "w": false,
+     "ru": "Береговая линия: 1-я линия.",
+     "uz": "Qirg‘oq chizig‘i: 1-chi qator.",
+     "en": "Coastline: 1st line."
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Команда консьержей может организовать трансфер из аэропорта.",
+     "uz": "Konsyerj jamoasi aeroportdan transferni tashkil qilishi mumkin.",
+     "en": "Concierge team can arrange airport transfers."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi.",
+     "en": "Family-friendly hotel."
+    },
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "Зона The Banyan предназначена только для взрослых (со своим бассейном, ресторанами и бухтой).",
+     "uz": "The Banyan zonasi faqat kattalar uchun mo‘ljallangan (o‘z basseyni, restoranlari va qo‘ltig‘i bilan).",
+     "en": "The Banyan is a designated grown-ups area with its own pool, restaurants, and cove for adults only."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Границы с двумя бухтами",
+       "uz": "Ikki qo‘ltiq bilan chegaradosh",
+       "en": "Bordering two coves",
+       "paid": false
+      },
+      {
+       "ru": "Бирюзовая лагуна Гран-Гауб",
+       "uz": "Firuza rangdagi Grand Gaube lagunasi",
+       "en": "Turquoise Grand Gaube lagoon",
+       "paid": false
+      },
+      {
+       "ru": "Вид на северные островки",
+       "uz": "Shimoliy orolchalar manzarasi",
+       "en": "Northern islets view",
+       "paid": false
+      },
+      {
+       "ru": "Прямой доступ к пляжу (в номерах Junior Suite)",
+       "uz": "Plyajga to‘g‘ridan-to‘g‘ri kirish (Junior Suite xonalarida)",
+       "en": "Direct beach access (in Junior Suite)",
+       "paid": false
+      },
+      {
+       "ru": "Частный пляж (на виллах)",
+       "uz": "Xususiy plyaj (villalarda)",
+       "en": "Private beach (in Villas)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепция Keen on Green (веганские, вегетарианские и растительные блюда во всех ресторанах)",
+       "uz": "Keen on Green konsepsiyasi (barcha restoranlarda vegan, vegetarian va o‘simlik asosidagi taomlar)",
+       "en": "Keen on Green concept (vegan/vegetarian/plant-based dishes in all restaurants)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан перуанской кухни INTI",
+       "uz": "INTI peru oshxonasi restorani",
+       "en": "INTI (Peruvian cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан турецкой кухни Bodrum Blue",
+       "uz": "Bodrum Blue turk oshxonasi restorani",
+       "en": "Bodrum Blue (Turkish cuisine, mezze, pide, grilled octopus, raki, nutty baklava)",
+       "paid": false
+      },
+      {
+       "ru": "Средиземноморский пляжный клуб и ресторан Beach Rouge в стиле Ибицы",
+       "uz": "Ibiza uslubidagi Beach Rouge O‘rta er dengizi plyaj klubi va restorani",
+       "en": "Beach Rouge (Ibiza-style Mediterranean beach club & restaurant)",
+       "paid": false
+      },
+      {
+       "ru": "Закусочная для гурманов BB's",
+       "uz": "BB's gurman burgerlar maskani",
+       "en": "BB's (Gourmet burger shack)",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан креольской кухни Creole Smokehouse",
+       "uz": "Creole Smokehouse kreol oshxonasi restorani",
+       "en": "Creole Smokehouse (Creole cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Кафе Café LUX* (кофе)",
+       "uz": "Café LUX* kafe (qahva)",
+       "en": "Café LUX* (coffee)",
+       "paid": false
+      },
+      {
+       "ru": "Тележка с ремесленным мороженым ICI",
+       "uz": "ICI hunarmandchilik muzqaymoq aravachasi",
+       "en": "ICI (artisanal ice cream cart)",
+       "paid": false
+      },
+      {
+       "ru": "Бар G & T 100 Club с джином и тоником",
+       "uz": "G & T 100 Club gin va tonik bari",
+       "en": "G & T 100 Club (bar with gin and tonic)",
+       "paid": false
+      },
+      {
+       "ru": "Дом на дереве Rum treehouse",
+       "uz": "Rum treehouse daraxtdagi uy",
+       "en": "Rum treehouse",
+       "paid": false
+      },
+      {
+       "ru": "Частный обеденный зал Le Tastevin",
+       "uz": "Le Tastevin xususiy ovqatlanish zali",
+       "en": "Le Tastevin (private dining room)",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан The Palm Court в стиле уличного рынка",
+       "uz": "The Palm Court asosiy ko‘cha bozori uslubidagi restorani",
+       "en": "The Palm Court (main restaurant, street market-style space)",
+       "paid": false
+      },
+      {
+       "ru": "Бар Bee Honest",
+       "uz": "Bee Honest bari",
+       "en": "Bee Honest bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детское меню Little Travellers во всех ресторанах",
+       "uz": "Barcha restoranlarda Little Travellers bolalar menyusi",
+       "en": "Little Travellers menu in all restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Детские кроватки по запросу",
+       "uz": "So‘rov bo‘yicha bolalar krovati",
+       "en": "Baby cots upon request",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн The Banyan (только для взрослых)",
+       "uz": "The Banyan basseyni (faqat kattalar uchun)",
+       "en": "The Banyan pool (adults only)",
+       "paid": false
+      },
+      {
+       "ru": "Частный бассейн (на виллах)",
+       "uz": "Xususiy basseyn (villalarda)",
+       "en": "Private pool (in Villas)",
+       "paid": false
+      },
+      {
+       "ru": "Спа-процедуры в LUX* ME Spa",
+       "uz": "LUX* ME Spa muolajalari",
+       "en": "LUX* ME Spa (spa treatments)",
+       "paid": false
+      },
+      {
+       "ru": "Вечерний спа-опыт в LUX* ME Spa",
+       "uz": "LUX* ME Spa kechki spa tajribasi",
+       "en": "Spa after-hours experience",
+       "paid": true
+      },
+      {
+       "ru": "Парикмахерская OWAY Hair Salon, маникюрный бар и барбершоп LUX* ME",
+       "uz": "OWAY Hair Salon sartaroshxonasi, manikyur bar va LUX* ME barber-shopi",
+       "en": "OWAY Hair Salon, Nail Bar and LUX* ME Barber",
+       "paid": false
+      },
+      {
+       "ru": "Медитативный лабиринт",
+       "uz": "Meditativ labirint",
+       "en": "Meditative maze",
+       "paid": false
+      },
+      {
+       "ru": "Утренняя йога",
+       "uz": "Tonggi yoga",
+       "en": "Sunrise yoga",
+       "paid": false
+      },
+      {
+       "ru": "Студия Mind & Body",
+       "uz": "Mind & Body studiyasi",
+       "en": "Mind & Body studio",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр LUX* Fitness Centre",
+       "uz": "LUX* Fitness Centre markazi",
+       "en": "LUX* Fitness Centre",
+       "paid": false
+      },
+      {
+       "ru": "Трасса для тренировок на открытом воздухе Vitality Parcours",
+       "uz": "Vitality Parcours ochiq havoda mashq qilish yo‘lagi",
+       "en": "Vitality Parcours (outdoor training)",
+       "paid": false
+      },
+      {
+       "ru": "Терапия звуковыми ваннами",
+       "uz": "Ovozli vanna terapiyasi",
+       "en": "Sound bath therapy",
+       "paid": false
+      },
+      {
+       "ru": "Горные велосипеды (бесплатно в Wellness Junior Suite)",
+       "uz": "Tog‘ velosipedlari (Wellness Junior Suite xonasida bepul)",
+       "en": "Mountain bikes (free use in Wellness Junior Suite)",
+       "paid": false
+      },
+      {
+       "ru": "Ужин в темноте (Dinner in the dark)",
+       "uz": "Qorong‘ida kechki ovqat",
+       "en": "Dinner in the dark",
+       "paid": true
+      },
+      {
+       "ru": "Вертолетная экскурсия над Маврикием",
+       "uz": "Mavrikiy bo‘ylab vertolyot ekskursiyasi",
+       "en": "Helicopter tour of Mauritius",
+       "paid": true
+      },
+      {
+       "ru": "Опыт Hug Me Honey",
+       "uz": "Hug Me Honey tajribasi",
+       "en": "Hug Me Honey experience",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатная отмена бронирования (зависит от тарифа)",
+       "uz": "Bepul bekor qilish (tarifga qarab)",
+       "en": "Free Cancellation (terms depend on rate/package)",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта на лимузине и услуги консьержа",
+       "uz": "Limuzinda aeroport transferi va konsyerj xizmatlari",
+       "en": "Limousine service / Concierge team for airport transfers",
+       "paid": false
+      },
+      {
+       "ru": "Услуги дворецкого (круглосуточно на виллах и в ocean villa)",
+       "uz": "Dasturxonchi/butler xizmati (villalarda va ocean villa da kechayu kunduz)",
+       "en": "Butler service (round-the-clock in villas, and ocean villa)",
+       "paid": false
+      },
+      {
+       "ru": "Дополнительные кровати и детские кроватки по запросу",
+       "uz": "So‘rov bo‘yicha qo‘shimcha krovat va bolalar krovati",
+       "en": "Rollaway beds and baby cots upon request",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Room",
+     "m2": 51,
+     "max": "3 adults",
+     "x": {
+      "ru": "Ретро-ванные комнаты, лофт-стиль, меблированный балкон или терраса с видом на лагуну",
+      "uz": "Retro vanna xonalari, loft uslubi, lagunaga qaragan jihozlangan balkon yoki terras",
+      "en": "Retro bathrooms, loft feel, furnished outdoor balcony or terrace facing the lagoon"
+     }
+    },
+    {
+     "n": "Wellness Junior Suite",
+     "m2": 51,
+     "max": "2 adults",
+     "x": {
+      "ru": "На берегу уединенной бухты, для пар и соло-путешественников, вид на море",
+      "uz": "Jim qo‘ltiq sohilida, juftliklar va yolg‘iz sayohatchilar uchun, dengiz manzarasi",
+      "en": "Set on the shores of a secluded cove, for couples and solo travelers, sea-facing"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 56,
+     "max": "3 adults",
+     "x": {
+      "ru": "Прямой выход к пляжу, меблированная терраса, отдельно стоящая ванна",
+      "uz": "Plyajga to‘g‘ridan-to‘g‘ri kirish, jihozlangan terras, alohida turgan vanna",
+      "en": "Direct beach access, furnished outdoor terrace, standalone bathtub"
+     }
+    },
+    {
+     "n": "Ocean Junior Suite",
+     "m2": 70,
+     "max": "2 adults & 1 teen",
+     "x": {
+      "ru": "Терраса с гидромассажной ванной / ванной на открытом воздухе, вид на северные островки",
+      "uz": "Gidromassajli vanna/ochiq havoda joylashgan vanna bilan jihozlangan terras, shimoliy orolchalar manzarasi",
+      "en": "Outdoor sun-drenched terrace with bubble bath/outdoor standalone bathtub, northern islets view"
+     }
+    },
+    {
+     "n": "Family Suite",
+     "m2": 85,
+     "max": "4 adults",
+     "x": {
+      "ru": "Две спальни, соединенные номера, две просторные ванные комнаты",
+      "uz": "Ikki yotoq xona, birlashtirilgan xonalar, ikkita keng vanna xonasi",
+      "en": "Two bedrooms, connecting rooms, two equally-spacious bathrooms"
+     }
+    },
+    {
+     "n": "LUX* Suite",
+     "m2": 85,
+     "max": "3 adults",
+     "x": {
+      "ru": "Две спальни, светлый интерьер, звуки океана, балкон или терраса",
+      "uz": "Ikki yotoq xona, yorug‘ interyer, okean tovushi, balkon yoki terras",
+      "en": "Two bedrooms, light-filled, sound of the ocean, furnished outdoor balcony or terrace"
+     }
+    },
+    {
+     "n": "Prestige Junior Suite",
+     "m2": 75,
+     "max": "2 adults & 1 teen (16 years +)",
+     "x": {
+      "ru": "У защищенной бухты, ванна и гидромассаж на открытом воздухе, частный шезлонг",
+      "uz": "Himoyalangan qo‘ltiq yonida, ochiq havoda vanna va gidromassaj, xususiy shelon",
+      "en": "Bordering a sheltered bay, outdoor bathtub & whirlpool, private sunbed"
+     }
+    },
+    {
+     "n": "LUX* Villa",
+     "m2": 300,
+     "max": "6 adults",
+     "x": {
+      "ru": "Дизайн Kelly Hoppen на собственном полуострове, две спальни, частный пляж и бассейн",
+      "uz": "O‘z yarim orolida Kelly Hoppen dizayni, ikki yotoq xona, xususiy plyaj va basseyn",
+      "en": "Kelly Hoppen-designed villa on its own peninsula, two bedrooms, private beach, private pool"
+     }
+    },
+    {
+     "n": "Ocean Villa",
+     "m2": 100,
+     "max": "4 adults",
+     "x": {
+      "ru": "Две спальни, услуги дворецкого, частный бассейн и шезлонги",
+      "uz": "Ikki yotoq xona, butler xizmati, xususiy basseyn va shelonlar",
+      "en": "Two bedrooms, butler service, private pool, private sunbeds"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-16",
+   "src": [
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandgaube",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandgaube/rooms-suites",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandgaube/lux-villas",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandgaube/restaurants-bars",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandgaube/wellness-fitness",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxgrandgaube/family",
+    "https://www.luxresorts.com/media/em5f5s04/lux_newsletter.jpg?cc=0.3653523664333725,0,0.03464763356662741,0&amp;width=704&amp;height=880&amp;format=webp&amp;quality=80&amp;v=1dc224b3f602770",
+    "https://www.luxresorts.com/media/umtlkziy/lgg_rooms_banner1.jpg",
+    "https://www.luxresorts.com/media/umtlkziy/lgg_rooms_banner1.jpg?width=1920&amp;height=1080&amp;v=1dbcb4322400570",
+    "https://www.luxresorts.com/media/rlslxdmx/lgg_rooms_banner2.jpg?width=1920&amp;height=1080&amp;v=1dbcb443cc32c00"
+   ]
   }
  },
  "skip": {
@@ -52064,6 +52884,32 @@
   "marxal resort & spa gabala": "2026-12-16",
   "chenot palace health wellness hotel gabala": "2026-12-16",
   "lacin hotel gabala": "2026-12-16",
-  "ganja hotel gabala": "2026-12-16"
+  "ganja hotel gabala": "2026-12-16",
+  "duyqu hotel gabala": "2026-12-16",
+  "gabala garden hotel": "2026-12-16",
+  "gabala city hotel": "2026-12-16",
+  "yeddi gozel hotel gabala": "2026-12-16",
+  "emerald hotel gabala": "2026-12-16",
+  "baku palace hotel gabala": "2026-12-16",
+  "karvan palace gabala": "2026-12-16",
+  "shahdag hotel gabala": "2026-12-16",
+  "tufandag mountain resort gabala": "2026-12-16",
+  "cennet bagi hotel gabala": "2026-12-16",
+  "korona hotel gabala": "2026-12-16",
+  "el resort gabala": "2026-12-16",
+  "bтаni hotel gabala": "2026-12-16",
+  "gabala resort hotel": "2026-12-16",
+  "macara village resort gabala": "2026-12-16",
+  "akkard hotel gabala": "2026-12-16",
+  "lux* belle mare": "2026-12-16",
+  "shangri-la le touessrok, mauritius": "2026-12-16",
+  "four seasons resort mauritius at anahita": "2026-12-16",
+  "constance belle mare plage": "2026-12-16",
+  "park chalet gabala": "2026-12-16",
+  "constance prince maurice": "2026-12-16",
+  "jw marriott mauritius resort": "2026-12-16",
+  "the st. regis mauritius resort": "2026-12-16",
+  "paradis beachcomber golf resort & spa": "2026-12-16",
+  "mauricia beachcomber resort & spa": "2026-12-16"
  }
 }

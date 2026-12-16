@@ -2529,6 +2529,106 @@
    "raw": "Akkard Hotel Gabala",
    "c": "azer",
    "resort": "Габала"
+  },
+  {
+   "raw": "LUX* Belle Mare",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Shangri-La Le Touessrok, Mauritius",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Four Seasons Resort Mauritius at Anahita",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Constance Belle Mare Plage",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Constance Prince Maurice",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "JW Marriott Mauritius Resort",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "The St. Regis Mauritius Resort",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Paradis Beachcomber Golf Resort & Spa",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Dinarobin Beachcomber Golf Resort & Spa",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Trou aux Biches Beachcomber Golf Resort & Spa",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Victoria Beachcomber Resort & Spa",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Canonnier Beachcomber Golf Resort & Spa",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Mauricia Beachcomber Resort & Spa",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Radisson Blu Azuri Resort & Spa",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Radisson Blu Poste Lafayette Resort & Spa",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "InterContinental Mauritius Resort Balaclava Fort",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "The Westin Turtle Bay Resort & Spa, Mauritius",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Oberoi Beach Resort, Mauritius",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Heritage Le Telfair Golf & Wellness Resort",
+   "c": "mauritius",
+   "resort": "Маврикий"
+  },
+  {
+   "raw": "Heritage Awali Golf & Spa Resort",
+   "c": "mauritius",
+   "resort": "Маврикий"
   }
  ],
  "resorts_done": [
@@ -2558,6 +2658,7 @@
   "vietnam|Фукуок",
   "bali|Бали",
   "azer|Баку",
-  "azer|Габала"
+  "azer|Габала",
+  "mauritius|Маврикий"
  ]
 }
