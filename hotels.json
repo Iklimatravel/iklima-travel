@@ -51201,6 +51201,339 @@
     "https://amberhotel.az/assets/images/roomType/6427f599c60d11680340377.jpeg",
     "https://amberhotel.az/assets/images/roomType/6427f7a28cdd51680340898.jpg"
    ]
+  },
+  "lux-le-morne": {
+   "name": "LUX* Le Morne",
+   "stars": 5,
+   "c": "mauritius",
+   "city": {
+    "ru": "Ле-Морн, Маврикий",
+    "uz": "Le Morne, Mavrikiy",
+    "en": "Le Morne, Mauritius"
+   },
+   "addr": "Le Morne, Mauritius",
+   "site": "https://www.luxresorts.com/en/mauritius/hotel/luxlemorne",
+   "match": [
+    "lux* le morne"
+   ],
+   "imgs": [
+    "/img/hotels/lux-le-morne-1.jpg",
+    "/img/hotels/lux-le-morne-2.jpg",
+    "/img/hotels/lux-le-morne-3.jpg",
+    "/img/hotels/lux-le-morne-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Расположен на первой береговой линии с потрясающим пляжем и лучшими закатами на острове.",
+     "uz": "Eng yaxshi plyaj va eng go‘zal quyosh botishi manzarasi bo‘lgan 1-chi qirg‘oq chizig‘ida joylashgan.",
+     "en": "Located on the beachfront with a stunning beach and the best sunsets on the island."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание All-Inclusive, а также рестораны и бары на территории.",
+     "uz": "All-Inclusive ovqatlanish tizimi, shuningdek hududda restoran va barlar mavjud.",
+     "en": "All-Inclusive meal plan available, along with on-site restaurants and bars."
+    },
+    {
+     "i": "👶",
+     "ru": "Работает детский клуб PLAY, а также спа-услуги для детей и подростков.",
+     "uz": "PLAY bolalar klubi hamda bolalar va o‘smirlar uchun spa xizmatlari faoliyat yuritadi.",
+     "en": "PLAY kids club is available, along with spa services for kids and teens."
+    },
+    {
+     "i": "🚗",
+     "ru": "Доступны услуги трансфера из аэропорта, прокат автомобилей и такси.",
+     "uz": "Aeroportdan transfer xizmatlari, avtomobil ijarasi va taksi xizmatlari mavjud.",
+     "en": "Airport transfer services, car rental, and taxi services are available."
+    }
+   ],
+   "desc": {
+    "ru": "Отель LUX* Le Morne категории 5 звезд отлично подходит для пар и семейного отдыха. Гостей ждет великолепный пляж, рестораны с разнообразным меню, спа-комплекс и детский клуб. Обратите внимание, что два фирменных ресторана не входят в пакет All-Inclusive и оплачиваются частично отдельно.",
+    "uz": "5 yulduzli LUX* Le Morne mehmonxonasi juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlarni ajoyib plyaj, turfa xil menyuga ega restoranlar, spa majmuasi va bolalar klubi kutmoqda. E'tibor bering, ikkita maxsus restoran All-Inclusive paketiga kirmaydi va alohida to'lanadi.",
+    "en": "The 5-star LUX* Le Morne hotel is ideal for couples and family getaways. Guests will enjoy a magnificent beach, restaurants with a diverse menu, a spa complex, and a kids club. Please note that two signature restaurants are not included in the All-Inclusive package."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая береговая линия.",
+     "uz": "Xususiy plyaj, birinchi qirg'oq chizig'i.",
+     "en": "Private beach, first coastline."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Отель семейный, работает детский клуб PLAY.",
+     "uz": "Oila uchun mo'ljallangan mehmonxona, PLAY bolalar klubi ishlaydi.",
+     "en": "Family hotel with PLAY kids club available."
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Доступен трансфер из аэропорта.",
+     "uz": "Aeroportdan transfer xizmati mavjud.",
+     "en": "Airport transfer is available."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда — 14:00, время выезда — 11:00.",
+     "uz": "Kirish vaqti — 14:00, chiqish vaqti — 11:00.",
+     "en": "Check-in time is 14:00, check-out time is 11:00."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Пляж с великолепными закатами и живописными видами",
+       "uz": "Ajoyib quyosh botishi va manzarali ko'rinishlarga ega plyaj",
+       "en": "Beach with stunning sunsets and scenic views",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Пакет All-Inclusive (завтрак, обед, ужин и напитки)",
+       "uz": "All-Inclusive paketi (nonushta, tushlik, kechki ovqat va ichimliklar)",
+       "en": "All-Inclusive package (breakfast, lunch, dinner, and beverages)",
+       "paid": false
+      },
+      {
+       "ru": "Главный ресторан THE KITCHEN",
+       "uz": "THE KITCHEN asosiy restorani",
+       "en": "THE KITCHEN Main Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный ресторан THE BEACH",
+       "uz": "THE BEACH plyaj restorani",
+       "en": "THE BEACH Beach Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Кафе и бар MAISON LUX*",
+       "uz": "MAISON LUX* kafe va bari",
+       "en": "MAISON LUX * Café & Bar",
+       "paid": false
+      },
+      {
+       "ru": "Бар THE BAR",
+       "uz": "THE BAR bari",
+       "en": "THE BAR Bar",
+       "paid": false
+      },
+      {
+       "ru": "Магазин мороженого ICI Ice Cream Parlor",
+       "uz": "ICI Ice Cream Parlor muzqaymoq do'koni",
+       "en": "ICI Ice Cream Parlor Ice Cream Parlor",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан японской кухни KAWAII Japanese Omakase",
+       "uz": "KAWAII Japanese Omakase yapon oshxonasi restorani",
+       "en": "KAWAII Japanese Omakase Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Тайский ресторан EAST Gastronomic Thai-inspired",
+       "uz": "EAST Gastronomic Thai-inspired tay restorani",
+       "en": "EAST Gastronomic Thai-inspired Restaurant",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб PLAY",
+       "uz": "PLAY bolalar klubi",
+       "en": "PLAY kids club",
+       "paid": false
+      },
+      {
+       "ru": "Детские спа-услуги (маникюр и педикюр)",
+       "uz": "Bolalar uchun spa xizmatlari (manikyur va pedikyur)",
+       "en": "Kids spa services (manicures and pedicures)",
+       "paid": true
+      },
+      {
+       "ru": "Кинопоказы Cinema Paradiso и занятия зумбой",
+       "uz": "Cinema Paradiso kino namoyishlari va zumba mashg'ulotlari",
+       "en": "Cinema Paradiso outdoor cinema and Zumba classes",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynalar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Фитнес-центр, йога и медитация",
+       "uz": "Fitness markazi, yoga va meditatsiya",
+       "en": "Fitness centre, yoga and meditation",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр LUX* Me Spa (массажи, уход за лицом)",
+       "uz": "LUX* Me Spa markazi (massajlar, yuz parvarishi)",
+       "en": "LUX* Me Spa centre (massages, facials)",
+       "paid": true
+      },
+      {
+       "ru": "Серфинг и утренние пробежки по пляжу",
+       "uz": "Serfing va plyaj bo'ylab tonggi yugurish",
+       "en": "Surfing and morning jogs on the beach",
+       "paid": false
+      },
+      {
+       "ru": "Плавание с дельфинами на частной лодке",
+       "uz": "Shusiy qayiqda delfinlar bilan suzish",
+       "en": "Swim with dolphins on a private boat",
+       "paid": true
+      },
+      {
+       "ru": "Завтрак в доме на дереве и ужин при свечах",
+       "uz": "Daraxt uyidagi nonushta va sham yorug'idagi kechki ovqat",
+       "en": "Breakfast in a tree house and candlelight dinner",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Трансфер из аэропорта (люкс-авто, такси или частный трансфер)",
+       "uz": "Aeroportdan transfer (lyuks avto, taksi yoki shaxsiy transfer)",
+       "en": "Airport transfers (luxury car, taxi, or private transfer)",
+       "paid": true
+      },
+      {
+       "ru": "Услуги такси и проката автомобилей",
+       "uz": "Taksi va avtomobil ijarasi xizmatlari",
+       "en": "Taxi and luxury car services",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "DELUXE ROOM",
+     "m2": 42,
+     "max": "3 adults",
+     "x": {
+      "ru": "Балкон или терраса, ванна и душ",
+      "uz": "Balkon yoki terrasa, vanna va dush",
+      "en": "Balcony or terrace, bathtub and shower"
+     }
+    },
+    {
+     "n": "PRESTIGE JUNIOR SUITE",
+     "m2": 63,
+     "max": "2 adults & 1 infant",
+     "x": {
+      "ru": "Терраса, шезлонги, ванна и душ",
+      "uz": "Terrasa, shezlonglar, vanna va dush",
+      "en": "Terrace, sunbeds, bathtub and shower"
+     }
+    },
+    {
+     "n": "JUNIOR SUITE",
+     "m2": 52,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на море, балкон или терраса",
+      "uz": "Dengiz manzarasi, balkon yoki terrasa",
+      "en": "Sea view, balcony or terrace"
+     }
+    },
+    {
+     "n": "SUNSET JUNIOR SUITE",
+     "m2": 46,
+     "max": "2 adults",
+     "x": {
+      "ru": "Стиль пляжной хижины, балкон, двойная ванна",
+      "uz": "Plyaj xujrasi uslubi, balkon, qo'shaloq vanna",
+      "en": "Beach hut style, balcony, double bathtub"
+     }
+    },
+    {
+     "n": "OCEAN JUNIOR SUITE",
+     "m2": 57,
+     "max": "2 adults & 1 teen",
+     "x": {
+      "ru": "Шаговая доступность до пляжа, частные шезлонги",
+      "uz": "Plyajga yaqin masofa, shaxsiy shezlonglar",
+      "en": "Steps away from the beach, private sunbeds"
+     }
+    },
+    {
+     "n": "FAMILY SUITE",
+     "m2": 120,
+     "max": "4 adults",
+     "x": {
+      "ru": "Соседние номера с видом на море, терраса",
+      "uz": "Dengiz manzarali qo'shni xonalar, terrasa",
+      "en": "Sea-facing adjoining rooms, terrace"
+     }
+    },
+    {
+     "n": "LE MORNE JUNIOR SUITES",
+     "m2": 63,
+     "max": "2 adults & 1 baby",
+     "x": {
+      "ru": "Одна спальня, терраса, шезлонги",
+      "uz": "Bitta yotoq xonasi, terrasa, shezlonglar",
+      "en": "One bedroom, terrace, sunbeds"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-16",
+   "src": [
+    "https://www.luxresorts.com/en/mauritius/hotel/luxlemorne",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxlemorne/rooms-suites",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxlemorne/restaurants-bars",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxlemorne/wellness-fitness",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxlemorne/family",
+    "https://www.luxresorts.com/en/mauritius/hotel/luxlemorne/gallery",
+    "https://www.luxresorts.com/media/em5f5s04/lux_newsletter.jpg?cc=0.3653523664333725,0,0.03464763356662741,0&amp;width=704&amp;height=880&amp;format=webp&amp;quality=80&amp;v=1dc224b3f602770",
+    "https://www.luxresorts.com/media/mkjhqulw/llm_rooms_banner1.jpeg",
+    "https://www.luxresorts.com/media/mkjhqulw/llm_rooms_banner1.jpeg?width=1920&amp;height=1080&amp;v=1dbcb4344a06010",
+    "https://www.luxresorts.com/media/vvsbbhht/llm_rooms_banner2.jpeg?width=1920&amp;height=1080&amp;v=1dbcb444d5eba70"
+   ]
   }
  },
  "skip": {
@@ -51211,26 +51544,25 @@
   "holiday inn resort nusa dua": "2026-12-08",
   "gashalti health hotel": "2026-12-08",
   "cinnamon velifushi maldives": "2026-12-08",
-  "baron resort sharm el sheikh": "2026-12-09",
+  "baron resort sharm el sheikh": "2026-12-16",
   "rixos radamis": "2026-12-09",
-  "sunrise remal resort": "2026-12-09",
-  "sunrise remal beach resort": "2026-12-09",
-  "fujairah rotana resort & spa": "2026-12-09",
-  "crowne plaza dubai deira": "2026-12-09",
-  "avani ibn battuta dubai": "2026-12-09",
-  "sharm grand plaza": "2026-12-09",
-  "doubletree by hilton resort & spa marjan island": "2026-12-09",
-  "mövenpick myth hotel patong": "2026-12-09",
-  "canonnier beachcomber golf resort & spa": "2026-12-09",
-  "victoria beachcomber resort & spa": "2026-12-09",
+  "sunrise remal resort": "2026-12-16",
+  "sunrise remal beach resort": "2026-12-16",
+  "fujairah rotana resort & spa": "2026-12-16",
+  "crowne plaza dubai deira": "2026-12-16",
+  "avani ibn battuta dubai": "2026-12-16",
+  "sharm grand plaza": "2026-12-16",
+  "doubletree by hilton resort & spa marjan island": "2026-12-16",
+  "mövenpick myth hotel patong": "2026-12-16",
+  "canonnier beachcomber golf resort & spa": "2026-12-16",
+  "victoria beachcomber resort & spa": "2026-12-16",
   "rehana royal beach resort": "2026-12-09",
-  "lapita, dubai parks and resorts, autograph collection": "2026-12-09",
-  "lux* le morne": "2026-12-09",
+  "lapita, dubai parks and resorts, autograph collection": "2026-12-16",
   "sheraton sharjah beach resort & spa": "2026-12-09",
-  "trou aux biches beachcomber golf resort & spa": "2026-12-09",
-  "dinarobin beachcomber golf resort & spa": "2026-12-09",
-  "экскурсионный тур «великолепный век», отели 4–": "2026-12-09",
-  "экскурсионный тур, отели 4–": "2026-12-09",
+  "trou aux biches beachcomber golf resort & spa": "2026-12-16",
+  "dinarobin beachcomber golf resort & spa": "2026-12-16",
+  "экскурсионный тур «великолепный век», отели 4–": "2026-12-16",
+  "экскурсионный тур, отели 4–": "2026-12-16",
   "karon village": "2026-12-10",
   "jiraporn hill resort": "2026-12-10",
   "swandor hotels & resorts cam ranh": "2026-12-10",
@@ -51721,6 +52053,17 @@
   "baku palace hotel": "2026-12-15",
   "meridia hotel baku": "2026-12-15",
   "ganjlik hotel baku": "2026-12-15",
-  "central park hotel baku": "2026-12-15"
+  "central park hotel baku": "2026-12-15",
+  "winter park hotel baku": "2026-12-16",
+  "rich hotel baku": "2026-12-16",
+  "austin hotel baku": "2026-12-16",
+  "qafqaz resort hotel gabala": "2026-12-16",
+  "qafqaz sport hotel gabala": "2026-12-16",
+  "qafqaz riverside hotel gabala": "2026-12-16",
+  "qafqaz karvansaray hotel": "2026-12-16",
+  "marxal resort & spa gabala": "2026-12-16",
+  "chenot palace health wellness hotel gabala": "2026-12-16",
+  "lacin hotel gabala": "2026-12-16",
+  "ganja hotel gabala": "2026-12-16"
  }
 }

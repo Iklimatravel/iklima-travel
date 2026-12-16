@@ -2404,6 +2404,131 @@
    "raw": "Rich Hotel Baku",
    "c": "azer",
    "resort": "Баку"
+  },
+  {
+   "raw": "Qafqaz Resort Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Qafqaz Riverside Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Qafqaz Sport Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Qafqaz Karvansaray Hotel",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Marxal Resort & Spa Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Chenot Palace Health Wellness Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Lacin Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Ganja Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Duyqu Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Gabala Garden Hotel",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Gabala City Hotel",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Yeddi Gozel Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Emerald Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Baku Palace Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Karvan Palace Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Shahdag Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Tufandag Mountain Resort Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Cennet Bagi Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "KORONA Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "El Resort Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Bтаni Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Gabala Resort Hotel",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Macara Village Resort Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Park Chalet Gabala",
+   "c": "azer",
+   "resort": "Габала"
+  },
+  {
+   "raw": "Akkard Hotel Gabala",
+   "c": "azer",
+   "resort": "Габала"
   }
  ],
  "resorts_done": [
@@ -2432,6 +2557,7 @@
   "vietnam|Нячанг",
   "vietnam|Фукуок",
   "bali|Бали",
-  "azer|Баку"
+  "azer|Баку",
+  "azer|Габала"
  ]
 }
