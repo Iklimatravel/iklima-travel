@@ -1,35 +1,8 @@
 {
- "time": "2026-12-16 14:09 UTC",
- "model": "gemini-3.5-flash-lite",
- "todo": [
-  "Edge by Rotana Sea Beach 4★",
-  "Pickalbatros Royal Moderna 5★",
-  "Luxor Boutique Hotel Phu Quoc 4★",
-  "Ajman Beach Hotel 3★",
-  "Porto Bello Hotel Resort 5★",
-  "Radisson Blu Azuri Resort & Spa",
-  "Radisson Blu Poste Lafayette Resort & Spa",
-  "InterContinental Mauritius Resort Balaclava Fort",
-  "The Westin Turtle Bay Resort & Spa, Mauritius",
-  "Oberoi Beach Resort, Mauritius",
-  "Heritage Le Telfair Golf & Wellness Resort",
-  "Heritage Awali Golf & Spa Resort"
- ],
+ "time": "2026-12-16 17:44 UTC",
+ "model": null,
+ "todo": [],
  "added": 0,
- "report": [
-  "⚠️ Luxor Boutique Hotel Phu Quoc: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Ajman Beach Hotel: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Pickalbatros Royal Moderna: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Edge by Rotana Sea Beach: оценка Booking не найдена — будет проверена позже",
-  "⚠️ Radisson Blu Azuri Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Radisson Blu Poste Lafayette Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ InterContinental Mauritius Resort Balaclava Fort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ The Westin Turtle Bay Resort & Spa, Mauritius: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Edge by Rotana Sea Beach: проверка не пройдена: sections",
-  "⚠️ Oberoi Beach Resort, Mauritius: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Heritage Le Telfair Golf & Wellness Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Heritage Awali Golf & Spa Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Porto Bello Hotel Resort: Gemini: нет ответа"
- ],
+ "report": [],
  "errors": []
 }
