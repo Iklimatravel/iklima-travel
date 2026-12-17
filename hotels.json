@@ -52354,6 +52354,482 @@
     "https://www.luxresorts.com/media/umtlkziy/lgg_rooms_banner1.jpg?width=1920&amp;height=1080&amp;v=1dbcb4322400570",
     "https://www.luxresorts.com/media/rlslxdmx/lgg_rooms_banner2.jpg?width=1920&amp;height=1080&amp;v=1dbcb443cc32c00"
    ]
+  },
+  "albatros-palace-sharm-resort": {
+   "name": "Albatros Palace Sharm - Resort",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Рас-Насрани, Шарм-эль-Шейх, Египет",
+    "uz": "Ras Nasrani, Sharm al-Shayx, Misr",
+    "en": "Ras Nasrani, Sharm El Sheikh, Egypt"
+   },
+   "addr": "Montazah Area, Ras Nasrani Bay P.O. 421، South Sinai Governorate 46627, Egypt",
+   "site": "https://www.pickalbatros.com/palace-resort-sharm-el-sheikh",
+   "match": [
+    "albatros palace sharm",
+    "albatros palace sharm - resort"
+   ],
+   "imgs": [
+    "/img/hotels/albatros-palace-sharm-resort-1.jpg",
+    "/img/hotels/albatros-palace-sharm-resort-2.jpg",
+    "/img/hotels/albatros-palace-sharm-resort-3.jpg",
+    "/img/hotels/albatros-palace-sharm-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчано-коралловый пляж длиной 650 метров с красивыми видами.",
+     "uz": "Chiroyli manzarali 650 metrlik xususiy qumli-marjon plyaji.",
+     "en": "Private 650-meter sandy coral beach with stunning views."
+    },
+    {
+     "i": "✈️",
+     "ru": "Всего 10 минут езды от международного аэропорта Шарм-эль-Шейха.",
+     "uz": "Sharm al-Shayx xalqaro aeroportidan atigi 10 daqiqalik masofada.",
+     "en": "Just 10 minutes from Sharm El Sheikh International Airport."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание: 7 ресторанов и 8 баров.",
+     "uz": "Turfa xil ovqatlanish: 7 ta restoran va 8 ta bar.",
+     "en": "Diverse dining with 7 unique restaurants and 8 trendy bars."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: клуб Alba Kids Club, игровая площадка, аквапарк и мини-диско.",
+     "uz": "Bolalar uchun: Alba Kids Club klubi, o'yin maydonchasi, akvapark va mini-disko.",
+     "en": "For kids: Alba Kids Club, outdoor play area, aqua park, and mini disco."
+    }
+   ],
+   "desc": {
+    "ru": "Отель Albatros Palace Sharm — Resort 5* идеально подходит для семейного отдыха и пар. К услугам гостей собственный пляж, аквапарки для взрослых и детей, а также богатый выбор ресторанов и баров.",
+    "uz": "Albatros Palace Sharm — Resort 5* mehmonxonasi oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonlar xususiy plyaj, kattalar va bolalar uchun akvaparklar, shuningdek, restoran hamda barlarning keng tanlovidan foydalanishlari mumkin.",
+    "en": "Albatros Palace Sharm - Resort 5* is ideal for families and couples. Guests can enjoy a private beach, aqua parks for adults and kids, and a wide selection of restaurants and bars."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия.",
+     "uz": "Plyaj: xususiy, 1-chi liniya.",
+     "en": "Beach: private, 1st line."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi.",
+     "en": "Family friendly hotel."
+    },
+    {
+     "i": "🛝",
+     "w": false,
+     "ru": "На территории есть аквапарки для взрослых и детей.",
+     "uz": "Hududda kattalar va bolalar uchun akvaparklar mavjud.",
+     "en": "Adults and kids aqua parks are available."
+    },
+    {
+     "i": "🧸",
+     "w": false,
+     "ru": "Детский клуб Alba Kids Club принимает детей в возрасте от 4 до 11 лет.",
+     "uz": "Alba Kids Club bolalar klubi 4 dan 11 yoshgacha bo'lgan bolalarni qabul qiladi.",
+     "en": "Alba Kids Club accepts children aged 4 to 11 years."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории предоставляется бесплатный высокоскоростной Wi-Fi.",
+     "uz": "Hududda bepul yuqori tezlikdagi Wi-Fi taqdim etiladi.",
+     "en": "Complimentary high-speed Wi-Fi is provided."
+    },
+    {
+     "i": "♿",
+     "w": false,
+     "ru": "Доступны условия для гостей с ограниченными возможностями (пандусы, лифты, специальные номера и туалеты).",
+     "uz": "Imkoniyati cheklangan mehmonlar uchun sharoitlar mavjud (panduslar, liftlar, maxsus xonalar va hojatxonalar).",
+     "en": "Wheelchair access available (ramps, elevators, special needs rooms and toilets)."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчано-коралловый пляж",
+       "uz": "Xususiy qumli-marjon plyaji",
+       "en": "Private sandy coral beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Restro Restaurant Buffet",
+       "uz": "Restro Restaurant Buffet",
+       "en": "Restro Restaurant Buffet",
+       "paid": false
+      },
+      {
+       "ru": "Mediterranean Restaurant Buffet International",
+       "uz": "Mediterranean Restaurant Buffet International",
+       "en": "Mediterranean Restaurant Buffet International",
+       "paid": false
+      },
+      {
+       "ru": "Soprano Buffet (итальянская кухня)",
+       "uz": "Soprano Buffet (italyan oshxonasi)",
+       "en": "Soprano Buffet (Italian cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "East&West Buffet (азиатские, восточные и турецкие блюда)",
+       "uz": "East&West Buffet (osiyo, sharqona va turk taomlari)",
+       "en": "East&West Buffet (Asian, Oriental, and Turkish dishes)",
+       "paid": false
+      },
+      {
+       "ru": "Culina Buffet (азиатская кухня)",
+       "uz": "Culina Buffet (osiyo oshxonasi)",
+       "en": "Culina Buffet (Asian cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Cilantro",
+       "uz": "Cilantro",
+       "en": "Cilantro",
+       "paid": false
+      },
+      {
+       "ru": "Food Court Snack Bar",
+       "uz": "Food Court Snack Bar",
+       "en": "Food Court Snack Bar",
+       "paid": false
+      },
+      {
+       "ru": "Лобби-бар",
+       "uz": "Lobbi-bar",
+       "en": "Lobby Bar",
+       "paid": false
+      },
+      {
+       "ru": "Concerto Bar",
+       "uz": "Concerto Bar",
+       "en": "Concerto Bar",
+       "paid": false
+      },
+      {
+       "ru": "Millenium Pool Bar",
+       "uz": "Millenium Pool Bar",
+       "en": "Millenium Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Beach Bar",
+       "uz": "Beach Bar",
+       "en": "Beach Bar",
+       "paid": false
+      },
+      {
+       "ru": "Sky Bar",
+       "uz": "Sky Bar",
+       "en": "Sky Bar",
+       "paid": false
+      },
+      {
+       "ru": "Amphitheater Bar",
+       "uz": "Amphitheater Bar",
+       "en": "Amphitheater Bar",
+       "paid": false
+      },
+      {
+       "ru": "Aqua Park Bar",
+       "uz": "Aqua Park Bar",
+       "en": "Aqua Park Bar",
+       "paid": false
+      },
+      {
+       "ru": "Pub Bar",
+       "uz": "Pub Bar",
+       "en": "Pub Bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Alba Kids Club для детей 4–11 лет с игровой площадкой",
+       "uz": "4–11 yoshli bolalar uchun o'yin maydonchasi bo'lgan Alba Kids Club bolalar klubi",
+       "en": "Alba Kids Club for children aged four to eleven with expansive outdoor play area",
+       "paid": false
+      },
+      {
+       "ru": "Ежевечернее мини-диско в 20:00",
+       "uz": "Har kuni soat 20:00 da mini-disko kechasi",
+       "en": "Mini disco party every evening at 8 o'clock",
+       "paid": false
+      },
+      {
+       "ru": "Детский аквапарк",
+       "uz": "Bolalar akvaparki",
+       "en": "Kids Aqua Park",
+       "paid": false
+      },
+      {
+       "ru": "Услуги няни",
+       "uz": "Nanya xizmatlari",
+       "en": "Babysitting",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Главный бассейн и лагунный бассейн",
+       "uz": "Asosiy hovuz va laguna hovuzi",
+       "en": "Sparkling main pool and lagoon pool",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарки для взрослых и детей",
+       "uz": "Kattalar va bolalar uchun akvaparklar",
+       "en": "Adults Aqua Park and Kids Aqua Park",
+       "paid": false
+      },
+      {
+       "ru": "Падел-корт и теннисный корт",
+       "uz": "Padel korti va tennis korti",
+       "en": "Paddle court and Tennis Court",
+       "paid": false
+      },
+      {
+       "ru": "Пляжный волейбол и мини-гольф",
+       "uz": "Plyaj voleyboli va mini-golf",
+       "en": "Beach Volleyball and Mini Golf",
+       "paid": false
+      },
+      {
+       "ru": "Бильярд",
+       "uz": "Bilyard",
+       "en": "Billiard",
+       "paid": true
+      },
+      {
+       "ru": "СПА (массаж, процедуры для тела)",
+       "uz": "SPA (massaj, tana muolajalari)",
+       "en": "SPA (massages, body treatments)",
+       "paid": true
+      },
+      {
+       "ru": "Тренажерный зал",
+       "uz": "Trenajyor zali",
+       "en": "Gym",
+       "paid": false
+      },
+      {
+       "ru": "Сноркелинг и подводное плавание с аквалангом",
+       "uz": "Snorkeling va dayving",
+       "en": "Snorkeling and scuba diving",
+       "paid": true
+      },
+      {
+       "ru": "Вечерние шоу, живая музыка и культурные программы",
+       "uz": "Kechki shoular, jonli musiqa va madaniy dasturlar",
+       "en": "Evening performances, live music, and cultural shows",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wifi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации и обслуживание гостей",
+       "uz": "Krujlosutochka qabul qilish stoli va mehmonlarga xizmat ko'rsatish",
+       "en": "24-hour Front Desk Service and round-the-clock guest services",
+       "paid": false
+      },
+      {
+       "ru": "Парковка",
+       "uz": "Avtoturargoh",
+       "en": "Parking",
+       "paid": false
+      },
+      {
+       "ru": "Услуги трансфера",
+       "uz": "Transfer xizmati",
+       "en": "Shuttle service",
+       "paid": true
+      },
+      {
+       "ru": "Прокат автомобилей",
+       "uz": "Avtomobil ijarasi",
+       "en": "Car rental desk",
+       "paid": true
+      },
+      {
+       "ru": "Услуги прачечной",
+       "uz": "Kir yuvish xizmati",
+       "en": "Laundry service",
+       "paid": true
+      },
+      {
+       "ru": "Врач по вызову",
+       "uz": "Chaqiruv bo'yicha shifokor",
+       "en": "Doctor on call",
+       "paid": true
+      },
+      {
+       "ru": "Обслуживание номеров (рум-сервис)",
+       "uz": "Xonalarga xizmat ko'rsatish (room service)",
+       "en": "Room service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room Garden View",
+     "m2": 34,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden views"
+     }
+    },
+    {
+     "n": "Deluxe room pool view",
+     "m2": 34,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Hovuz manzarasi",
+      "en": "Pool view"
+     }
+    },
+    {
+     "n": "Deluxe Room Sea Side View",
+     "m2": 34,
+     "max": null,
+     "x": {
+      "ru": "Боковой вид на море",
+      "uz": "Dengizga yonlama mankaza",
+      "en": "Side sea view"
+     }
+    },
+    {
+     "n": "Deluxe Room Sea View",
+     "m2": 34,
+     "max": null,
+     "x": {
+      "ru": "Панорамный вид на море",
+      "uz": "Dengizga panoramali manzara",
+      "en": "Panoramic sea views"
+     }
+    },
+    {
+     "n": "Deluxe room Beach Front",
+     "m2": 34,
+     "max": null,
+     "x": {
+      "ru": "Вид на пляж",
+      "uz": "Plyaj manzarasi",
+      "en": "Beach views"
+     }
+    },
+    {
+     "n": "Deluxe Family Room Garden View",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад, раздельные спальная и гостиная зоны",
+      "uz": "Bog' manzarasi, alohida yotoq va yashash xonalari",
+      "en": "Garden view, separate sleeping and living areas"
+     }
+    },
+    {
+     "n": "Deluxe Family Room Sea View",
+     "m2": 50,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, раздельные спальная и гостиная зоны",
+      "uz": "Dengiz manzarasi, alohida yotoq va yashash xonalari",
+      "en": "Sea views, separate sleeping and living areas"
+     }
+    },
+    {
+     "n": "Junior Suite with Sea View",
+     "m2": 52,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, собственный балкон",
+      "uz": "Dengiz manzarasi, xususiy balkon",
+      "en": "Sea views, private balcony"
+     }
+    },
+    {
+     "n": "Beach Front Villa",
+     "m2": 90,
+     "max": null,
+     "x": {
+      "ru": "Прямой выход к пляжу",
+      "uz": "Plyajga to'g'ridan-to'g'ri chiqish",
+      "en": "Direct beach access"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-17",
+   "src": [
+    "https://www.pickalbatros.com/palace-resort-sharm-el-sheikh",
+    "https://www.pickalbatros.com/palace-resort-sharm-el-sheikh/green-star-hotel-policy",
+    "https://www.pickalbatros.com/palace-resort-sharm-el-sheikh/rooms-suites",
+    "https://www.pickalbatros.com/palace-resort-sharm-el-sheikh/restaurants-bars",
+    "https://www.pickalbatros.com/palace-resort-sharm-el-sheikh/official-faq",
+    "https://www.pickalbatros.com/palace-resort-sharm-el-sheikh/gallery",
+    "https://image-tc.galaxy.tf/wijpeg-8tvtppk1rlcglni8lsgxnubu0/over-view-9.jpg?width=1920",
+    "https://image-tc.galaxy.tf/wijpeg-8tvtppk1rlcglni8lsgxnubu0/over-view-9.jpg?width=1200",
+    "https://image-tc.galaxy.tf/wijpeg-8tvtppk1rlcglni8lsgxnubu0/over-view-9.jpg?rotate=0&crop=0%2C0%2C1920%2C1280&width=768",
+    "https://image-tc.galaxy.tf/wijpeg-7787mc4lc258j19u5pvkr837h/img-8187.jpg?width=1920"
+   ]
   }
  },
  "skip": {
@@ -52383,36 +52859,35 @@
   "dinarobin beachcomber golf resort & spa": "2026-12-16",
   "экскурсионный тур «великолепный век», отели 4–": "2026-12-16",
   "экскурсионный тур, отели 4–": "2026-12-16",
-  "karon village": "2026-12-10",
-  "jiraporn hill resort": "2026-12-10",
-  "swandor hotels & resorts cam ranh": "2026-12-10",
-  "crystal waterworld aqua": "2026-12-10",
-  "crystal tat beach pearl": "2026-12-10",
-  "armas gul beach": "2026-12-10",
-  "md hotel by gewan": "2026-12-10",
-  "amara comfort resort": "2026-12-10",
-  "rixos sharm el sheikh": "2026-12-10",
-  "sunrise montemare resort": "2026-12-10",
-  "sunrise arabian beach resort": "2026-12-10",
-  "four seasons resort sharm el sheikh": "2026-12-10",
-  "albatros palace sharm": "2026-12-10",
-  "pickalbatros moderna aqua park": "2026-12-10",
-  "steigenberger alcazar": "2026-12-10",
-  "rixos premium seagate": "2026-12-10",
-  "nubian island": "2026-12-10",
-  "coral sea sensatori": "2026-12-10",
-  "coral sea water world": "2026-12-10",
-  "jaz fanara resort": "2026-12-10",
-  "nubian village": "2026-12-10",
-  "savoy sharm el sheikh": "2026-12-10",
-  "sierra sharm el sheikh": "2026-12-10",
-  "sentido reef oasis senses resort": "2026-12-10",
-  "xperience kiroseiz park land": "2026-12-10",
-  "novotel sharm el sheikh": "2026-12-10",
-  "sharm el sheikh marriott resort": "2026-12-10",
+  "karon village": "2026-12-17",
+  "jiraporn hill resort": "2026-12-17",
+  "swandor hotels & resorts cam ranh": "2026-12-17",
+  "crystal waterworld aqua": "2026-12-17",
+  "crystal tat beach pearl": "2026-12-17",
+  "armas gul beach": "2026-12-17",
+  "md hotel by gewan": "2026-12-17",
+  "amara comfort resort": "2026-12-17",
+  "rixos sharm el sheikh": "2026-12-17",
+  "sunrise montemare resort": "2026-12-17",
+  "sunrise arabian beach resort": "2026-12-17",
+  "four seasons resort sharm el sheikh": "2026-12-17",
+  "pickalbatros moderna aqua park": "2026-12-17",
+  "steigenberger alcazar": "2026-12-17",
+  "rixos premium seagate": "2026-12-17",
+  "nubian island": "2026-12-17",
+  "coral sea sensatori": "2026-12-17",
+  "coral sea water world": "2026-12-17",
+  "jaz fanara resort": "2026-12-17",
+  "nubian village": "2026-12-17",
+  "savoy sharm el sheikh": "2026-12-17",
+  "sierra sharm el sheikh": "2026-12-17",
+  "sentido reef oasis senses resort": "2026-12-17",
+  "xperience kiroseiz park land": "2026-12-17",
+  "novotel sharm el sheikh": "2026-12-17",
+  "sharm el sheikh marriott resort": "2026-12-17",
   "sunrise crystal bay resort -grand select": "2026-12-10",
   "sunrise mamlouk palace resort": "2026-12-10",
-  "steigenberger al dau beach hotel": "2026-12-10",
+  "steigenberger al dau beach hotel": "2026-12-17",
   "sunrise holidays resort": "2026-12-10",
   "sunrise royal makadi resort": "2026-12-10",
   "pickalbatros white beach resort - hurghada": "2026-12-10",
