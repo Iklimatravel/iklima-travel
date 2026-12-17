@@ -1,14 +1,8 @@
 {
- "time": "2026-12-17 09:55 UTC",
- "model": "gemini-3.5-flash-lite",
- "todo": [
-  "Seti Sharm Resort 4★",
-  "Orchid Hotel Al Barsha 4★"
- ],
+ "time": "2026-12-17 14:03 UTC",
+ "model": null,
+ "todo": [],
  "added": 0,
- "report": [
-  "⚠️ Orchid Hotel Al Barsha: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Seti Sharm Resort: ни официального сайта, ни страницы туроператора не найдено"
- ],
+ "report": [],
  "errors": []
 }
