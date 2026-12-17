@@ -1,28 +1,7 @@
 {
- "updated": "16.12.2026",
+ "updated": "17.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Фуджейра",
-    "uz": "Fujayra",
-    "en": "Fujairah"
-   },
-   "h": "Fujairah Rotana Resort & Spa 5★",
-   "d": {
-    "ru": "18–23 декабря 2026 · 5 ночей, прямой рейс flydubai из Ташкента",
-    "uz": "2026-yil 18–23-dekabr · 5 kecha, Toshkentdan flydubai to‘g‘ridan-to‘g‘ri reysi",
-    "en": "18–23 Dec 2026 · 5 nights, direct flydubai flight from Tashkent"
-   },
-   "m": "All Inclusive Soft",
-   "p": "975 $",
-   "pp": "pp",
-   "dep": "2026-12-18"
-  },
   {
    "c": "uae",
    "ph": "uae",
