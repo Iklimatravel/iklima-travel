@@ -1562,6 +1562,85 @@
    },
    "pp": "pp",
    "dep": "2026-12-27"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-ash-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Seti Sharm Resort 4★",
+   "d": {
+    "ru": "Вылет 7 января 2027 · 9 ночей, вылет из Ташкента (за двоих — 2 590 $)",
+    "uz": "2027-yil 7-yanvar · 9 kecha, Toshkentdan uchish (ikki kishi uchun — 2 590 $)",
+    "en": "7 Jan 2027 · 9 nights, departure from Tashkent (for two — 2 590 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi kiritilgan",
+    "en": "all inclusive"
+   },
+   "p": "1 295 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Аль-Барша",
+    "uz": "Dubay, Al-Barsha",
+    "en": "Dubai, Al Barsha"
+   },
+   "h": "Orchid Hotel Al Barsha 4★",
+   "d": {
+    "ru": "Вылет 24 декабря 2026 · 5 ночей, 2 экскурсии (Dinner Cruise + Desert Safari), перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — 1 190 $)",
+    "uz": "2026-yil 24-dekabr · 5 kecha, 2 ta ekskursiya (Dinner Cruise + Desert Safari), parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 190 $)",
+    "en": "24 Dec 2026 · 5 nights, 2 excursions (Dinner Cruise + Desert Safari), flight, transfer, insurance; price per person in a double room (for two — 1 190 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "595 $",
+   "pp": "pp",
+   "dep": "2026-12-24"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул · Анкара · Каппадокия · Памуккале · Анталья",
+    "uz": "Istanbul · Anqara · Kappadokiya · Pamukkale · Antalya",
+    "en": "Istanbul · Ankara · Cappadocia · Pamukkale · Antalya"
+   },
+   "h": "Экскурсионный тур «5 городов»",
+   "d": {
+    "ru": "25 декабря 2026 – 1 января 2027 · 7 ночей, перелёт, отели, экскурсии, трансфер, страховка (за двоих — 1 100 $ + гид)",
+    "uz": "2026-yil 25-dekabr – 2027-yil 1-yanvar · 7 kecha, parvoz, mehmonxonalar, ekskursiyalar, transfer, sug‘urta (ikki kishi uchun — 1 100 $ + gid)",
+    "en": "25 Dec 2026 – 1 Jan 2027 · 7 nights, flight, hotels, excursions, transfer, insurance (for two — 1 100 $ + guide)"
+   },
+   "m": {
+    "ru": "питание включено",
+    "uz": "ovqatlanish kiritilgan",
+    "en": "meals included"
+   },
+   "p": {
+    "ru": "550 $ + 300 $ гиду",
+    "uz": "550 $ + 300 $ gid xizmati",
+    "en": "550 $ + 300 $ guide fee"
+   },
+   "pp": "pp",
+   "dep": "2026-12-25"
   }
  ]
 }
