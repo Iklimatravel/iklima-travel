@@ -1,36 +1,14 @@
 {
- "time": "2026-12-17 05:51 UTC",
+ "time": "2026-12-17 09:55 UTC",
  "model": "gemini-3.5-flash-lite",
  "todo": [
-  "Sunrise Crystal Bay Resort -Grand Select",
-  "Sunrise Mamlouk Palace Resort",
-  "Sunrise Royal Makadi Resort",
-  "Sunrise Holidays Resort",
-  "Pickalbatros White Beach Resort - Hurghada",
-  "Pickalbatros Palace Hurghada",
-  "Pickalbatros Jungle Aqua Park - Neverland",
-  "Pickalbatros Aqua Park Resort - Hurghada",
-  "Pickalbatros Dana Beach Resort",
-  "Jaz Aquamarine Resort",
-  "Titanic Palace",
-  "Titanic Beach Spa & Aqua Park",
-  "Albatros Blu Resort"
+  "Seti Sharm Resort 4★",
+  "Orchid Hotel Al Barsha 4★"
  ],
  "added": 0,
  "report": [
-  "⚠️ Sunrise Crystal Bay Resort -Grand Select: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Sunrise Royal Makadi Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Sunrise Mamlouk Palace Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Sunrise Holidays Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Pickalbatros White Beach Resort - Hurghada: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Pickalbatros Palace Hurghada: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Pickalbatros Jungle Aqua Park - Neverland: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Pickalbatros Aqua Park Resort - Hurghada: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Pickalbatros Dana Beach Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Jaz Aquamarine Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Titanic Palace: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Titanic Beach Spa & Aqua Park: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Albatros Blu Resort: ни официального сайта, ни страницы туроператора не найдено"
+  "⚠️ Orchid Hotel Al Barsha: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Seti Sharm Resort: ни официального сайта, ни страницы туроператора не найдено"
  ],
  "errors": []
 }
