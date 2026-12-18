@@ -11339,110 +11339,64 @@
    "site": "https://threecorners.com",
    "match": [
     "the three corners fayrouz plaza beach resort",
-    "three corners fayrouz plaza beach resort"
+    "three corners fayrouz plaza"
    ],
    "imgs": [
     "/img/hotels/the-three-corners-fayrouz-plaza-beach-resort-1.jpg",
     "/img/hotels/the-three-corners-fayrouz-plaza-beach-resort-2.jpg",
-    "/img/hotels/the-three-corners-fayrouz-plaza-beach-resort-3.jpg"
+    "/img/hotels/the-three-corners-fayrouz-plaza-beach-resort-3.jpg",
+    "/img/hotels/the-three-corners-fayrouz-plaza-beach-resort-4.jpg"
    ],
    "rating": null,
    "ota": "",
    "tags": [],
    "key": [
     {
-     "i": "🏖️",
-     "ru": "Собственный пляж длиной 800 метров с бесплатными лежаками, зонтиками и полотенцами.",
-     "uz": "800 metr uzunlikdagi xususiy plyaj, bepul shezlonglar, soyabonlar va sochiqlar mavjud.",
-     "en": "800-meter long private beach with free sunbeds, sun shades and towels."
-    },
-    {
-     "i": "🌊",
-     "ru": "Прямой доступ к морю и коралловому рифу, а также пирс длиной до 368 метров.",
-     "uz": "Dengizga va marjon rifiga to'g'ridan-to'g'ri kirish, shuningdek, uzunligi 368 metrgacha bo'lgan pirs.",
-     "en": "Direct access to the sea and coral reef, as well as a pier up to 368 meters long."
-    },
-    {
      "i": "✈️",
-     "ru": "Отель расположен всего в 5 км от аэропорта Марса-Алам.",
-     "uz": "Mehmonxona Marsa Alam aeroportidan atigi 5 km uzoqlikda joylashgan.",
-     "en": "The hotel is located just 5 km from Marsa Alam Airport."
+     "ru": "Расстояние до аэропорта составляет 5 км.",
+     "uz": "Aeroportgacha bo'lgan masofa 5 km.",
+     "en": "The distance to the airport is 5 km."
     },
     {
      "i": "🍽️",
-     "ru": "Питание по системе «все включено» в нескольких ресторанах и барах.",
-     "uz": "Bir nechta restoran va barlarda «barchasi kiritilgan» tizimi asosida ovqatlanish.",
-     "en": "All-inclusive dining in several restaurants and bars."
+     "ru": "Питание по системе «все включено», а также рестораны и бары на территории.",
+     "uz": "Barchasi kiritilgan (all-inclusive) tizimi, shuningdek hududda restoran va barlar mavjud.",
+     "en": "All-inclusive meal plan, along with various restaurants and bars on-site."
     },
     {
      "i": "👶",
-     "ru": "Работает детский клуб Trixie с профессиональной командой аниматоров.",
-     "uz": "Professional animatorlar jamoasiga ega Trixie bolalar klubi ishlaydi.",
-     "en": "Trixie Kids Club with a professional team of animators is available."
+     "ru": "Работает детский клуб Trixie Kids Club и игровая зона для детей.",
+     "uz": "Trixie bolalar klubi va bolalar uchun maxsus o'yin maydoni faoliyat yuritadi.",
+     "en": "Trixie Kids Club and a special play zone for children are available."
     }
    ],
    "desc": {
-    "ru": "The Three Corners Fayrouz Plaza Beach Resort 4* отлично подходит для семейного отдыха, пар, а также любителей дайвинга и снорклинга. К услугам гостей собственный пляж, коралловый риф и длинный пирс для выхода в море. На территории работают бассейны, рестораны, бары и детский клуб. Обратите внимание, что вход в море осуществляется с пирса к коралловому рифу.",
-    "uz": "The Three Corners Fayrouz Plaza Beach Resort 4* oilaviy dam olish, juftliklar, shuningdek dayving va snorkling ishqibozlari uchun juda mos keladi. Mehmonlar ixtiyorida xususiy plyaj, marjon rifi va dengizga chiqish uchun uzun pirs mavjud. Hududda basseynlar, restoranlar, barlar va bolalar klubi ishlaydi. Shuni esda tutingki, dengizga kirish pirs orqali marjon rifiga amalga oshiriladi.",
-    "en": "The Three Corners Fayrouz Plaza Beach Resort 4* is great for family vacations, couples, as well as diving and snorkeling enthusiasts. Guests have access to a private beach, a coral reef, and a long pier for entering the sea. Swimming pools, restaurants, bars, and a kids' club are available on-site. Please note that entry into the sea is from the pier to the coral reef."
+    "ru": "Отель The Three Corners Fayrouz Plaza Beach Resort отлично подойдет для семейного отдыха, пар и любителей снорклинга. К услугам гостей собственный пляж, бассейны, рестораны и детский клуб. Обратите внимание, что вход в море и к коралловому рифу осуществляется с длинного понтона.",
+    "uz": "The Three Corners Fayrouz Plaza Beach Resort oilaviy dam olish, juftliklar va snorkeling ixlosmandlari uchun juda mos keladi. Mehmonlar xususiy plyaj, basseynlar, restoranlar va bolalar klubidan foydalanishlari mumkin. Shuni yodda tutingki, dengizga va marjon rifiga kirish uzun pirsgiz orqali amalga oshiriladi.",
+    "en": "The Three Corners Fayrouz Plaza Beach Resort is great for family vacations, couples, and snorkeling enthusiasts. Guests can enjoy a private beach, pools, restaurants, and a kids' club. Please note that access to the sea and coral reef is from a long jetty."
    },
    "facts": [],
    "notes": [
     {
-     "i": "🏖️",
-     "w": false,
-     "ru": "Пляж собственный.",
-     "uz": "Xususiy plyaj.",
-     "en": "Private beach."
-    },
-    {
-     "i": "📍",
-     "w": false,
-     "ru": "Отель находится на 1-й береговой линии.",
-     "uz": "Mehmonxona 1-chi qirg'oq chizig'ida joylashgan.",
-     "en": "Located on the 1st beach line."
-    },
-    {
      "i": "🌊",
      "w": true,
-     "ru": "Вход в море и к коралловому рифу осуществляется с пирса длиной до 368 метров.",
-     "uz": "Dengizga va marjon rifiga kirish uzunligi 368 metr bo'lgan pirs orqali amalga oshiriladi.",
-     "en": "Entry into the sea and to the coral reef is via a pier up to 368 meters long."
+     "ru": "Вход в море и к коралловому рифу осуществляется с понтона длиной до 368 метров.",
+     "uz": "Dengizga va marjon rifiga kirish 368 metrlik pirs orqali amalga oshiriladi.",
+     "en": "Access to the sea and coral reef is via a jetty up to 368 meters long."
     },
     {
-     "i": "🏊‍♂️",
+     "i": "🏊",
      "w": false,
      "ru": "Главный бассейн с подогревом в зимний период.",
      "uz": "Asosiy basseyn qish mavsumida isitiladi.",
      "en": "Main pool is heated in winter."
     },
     {
-     "i": "👶",
-     "w": false,
-     "ru": "Для детей работает клуб Trixie.",
-     "uz": "Bolalar uchun Trixie klubi ishlaydi.",
-     "en": "Trixie Kids Club is available for children."
-    },
-    {
-     "i": "✈️",
-     "w": false,
-     "ru": "Доступен трансфер из аэропорта (требуется бронирование).",
-     "uz": "Aeroportdan transfer mavjud (bron qilish kerak).",
-     "en": "Airport transfer is available to book."
-    },
-    {
-     "i": "👨‍👩‍👧‍👦",
-     "w": false,
-     "ru": "Отель подходит для семейного отдыха.",
-     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi.",
-     "en": "Family friendly hotel."
-    },
-    {
      "i": "📶",
      "w": false,
      "ru": "Бесплатный Wi-Fi доступен в общественных зонах курорта.",
-     "uz": "Resortning jamoat joylarida bepul Wi-Fi mavjud.",
-     "en": "Free Wi-Fi is available in public areas of the resort."
+     "uz": "Kurortning jamoat joylarida bepul Wi-Fi mavjud.",
+     "en": "Free wifi available inazon the public areas of the resort."
     }
    ],
    "sections": [
@@ -11466,15 +11420,15 @@
        "paid": false
       },
       {
-       "ru": "Пирс длиной до 368 метров",
-       "uz": "Uzunligi 368 metrgacha bo'lgan pirs",
-       "en": "Pier up to 368 meters long",
+       "ru": "Понтон длиной до 368 метров",
+       "uz": "368 metrgacha bo'lgan pirs",
+       "en": "The Jetty goes up to 368 meters into the sea",
        "paid": false
       },
       {
-       "ru": "Шезлонги, солнцезащитные зонты и полотенца",
-       "uz": "Shezlonglar, soyabonlar va sochiqlar",
-       "en": "Sunbeds, sun shades and towels",
+       "ru": "Шезлонги, зонты и полотенца на пляже и у пирса",
+       "uz": "Plyajda va pirsda shezlonglar, soyabonlar va sochiqlar",
+       "en": "Sunbeds, parasols and towels are available at the Red Sea beach as well as a jetty",
        "paid": false
       }
      ]
@@ -11493,33 +11447,15 @@
        "paid": false
       },
       {
-       "ru": "Golden Lounge",
-       "uz": "Golden Lounge",
-       "en": "Golden Lounge",
+       "ru": "Рестораны Marhaba, Chez Pascal, Dolce Vita",
+       "uz": "Marhaba, Chez Pascal, Dolce Vita restoranlari",
+       "en": "Marhaba, Chez Pascal, Dolce Vita Restaurants",
        "paid": false
       },
       {
-       "ru": "Dolce Vita",
-       "uz": "Dolce Vita",
-       "en": "Dolce Vita",
-       "paid": false
-      },
-      {
-       "ru": "Peanuts Bar",
-       "uz": "Peanuts Bar",
-       "en": "Peanuts Bar",
-       "paid": false
-      },
-      {
-       "ru": "Chez Pascal Restaurant",
-       "uz": "Chez Pascal Restaurant",
-       "en": "Chez Pascal Restaurant",
-       "paid": false
-      },
-      {
-       "ru": "Marhaba Restaurant",
-       "uz": "Marhaba Restaurant",
-       "en": "Marhaba Restaurant",
+       "ru": "Бары Golden Lounge и Peanuts Bar",
+       "uz": "Golden Lounge va Peanuts Bar",
+       "en": "Golden Lounge and Peanuts Bar",
        "paid": false
       }
      ]
@@ -11528,18 +11464,18 @@
      "t": {
       "ru": "Для детей",
       "uz": "Bolalar uchun",
-      "en": "For kids"
+      "en": "Kids"
      },
      "items": [
       {
-       "ru": "Детский клуб Trixie с многоязычной анимацией (аквагрим, рукоделие, спорт, игры)",
-       "uz": "Ko'p tilli animatsiya jamoasiga ega Trixie bolalar klubi (yuzni bo'yash, qo'l mehnati, sport, o'yinlar)",
-       "en": "Trixie Kids Club with professional multi-language animation team (face painting, handy craft, sport, costume making, balloon games and much more)",
+       "ru": "Детский клуб Trixie Kids Club с анимацией",
+       "uz": "Animatsiyali Trixie Kids Club bolalar klubi",
+       "en": "Trixie Kids Club with professional multi-language animation team",
        "paid": false
       },
       {
-       "ru": "Специальная игровая зона для детей",
-       "uz": "Bolalar uchun maxsus o'yin zonasi",
+       "ru": "Специальная детская игровая зона",
+       "uz": "Maxsus bolalar o'yin maydoni",
        "en": "Special play zone designed especially for children",
        "paid": false
       }
@@ -11553,45 +11489,21 @@
      },
      "items": [
       {
-       "ru": "Главный бассейн с подогревом зимой и переливом во второй бассейн",
-       "uz": "Qishda isitiladigan va ikkinchi basseynga o'tadigan asosiy basseyn",
-       "en": "Main pool (heated in winter) that overflows into a second pool area",
+       "ru": "Главный бассейн с подогревом зимой и второй переливной бассейн",
+       "uz": "Qishda isitiladigan asosiy basseyn va ikkinchi basseyn",
+       "en": "Main pool heated in winter and second pool area",
        "paid": false
       },
       {
-       "ru": "Примыкающее джакузи",
-       "uz": "Yonidagi jakuzi",
+       "ru": "Джакузи рядом с бассейном",
+       "uz": "Basseyn yonidagi Jakuzi",
        "en": "Adjoining Jacuzzi",
        "paid": false
       },
       {
-       "ru": "Бар у бассейна",
-       "uz": "Basseyn bar",
-       "en": "Pool bar",
-       "paid": false
-      },
-      {
-       "ru": "Дартс, волейбол, водное поло, аквааэробика, аэробика, бочча",
-       "uz": "Darts, voleybol, suv polosi, suv aerobikasi, aerobika, bochcha",
-       "en": "Darts, Volleyball, Water polo, Water aerobic, Aerobic, Boccia",
-       "paid": false
-      },
-      {
-       "ru": "Анимационная команда (шоу, игры, викторины, пешие прогулки)",
-       "uz": "Animatsiya jamoasi (shoular, o'yinlar, viktorinalar, piyoda sayr qilish)",
-       "en": "Animation team (comedy or night show, board games, bingo, quiz nights, walking tours)",
-       "paid": false
-      },
-      {
-       "ru": "Oriental Corner (традиционный кальян, восточный чай или кофе)",
-       "uz": "Oriental Corner (an'anaviy kalyan, sharqona choy yoki qahva)",
-       "en": "Oriental Corner (traditional shisha, oriental tea or coffee)",
-       "paid": false
-      },
-      {
-       "ru": "Ремесленные магазины",
-       "uz": "Hunarmandchilik do'konlari",
-       "en": "Artisan Shops",
+       "ru": "Анимация, дартс, волейбол, водное поло, аэробика",
+       "uz": "Animatsiya, darts, voleybol, suv polosi, aerobika",
+       "en": "Animation, Darts, Volleyball, Water polo, Aerobic",
        "paid": false
       },
       {
@@ -11601,14 +11513,8 @@
        "paid": false
       },
       {
-       "ru": "Лодочная прогулка",
-       "uz": "Qayiqda sayr qilish",
-       "en": "Boat Trip",
-       "paid": false
-      },
-      {
-       "ru": "Фототур по Красному морю / Дайвинг",
-       "uz": "Qizil dengiz bo'ylab foto tur / Dayving",
+       "ru": "Фототур по Красному морю и дайвинг",
+       "uz": "Qizil dengiz bo'ylab foto tur va dayving",
        "en": "Red Sea Photo Trip / Diving",
        "paid": true
       },
@@ -11619,21 +11525,15 @@
        "paid": true
       },
       {
-       "ru": "Wellness / SPA (процедуры, массаж, джакузи, паровая баня, сауна)",
-       "uz": "Wellness / SPA (muolajalar, massaj, jakuzi, bug' xonasi, sauna)",
-       "en": "Wellness / SPA (special body treatments from facial treatments to full body massage, Jacuzzi, steam bath, sauna, rest & massage areas)",
+       "ru": "СПА-услуги, массаж, сауна, паровая баня",
+       "uz": "SPA xizmatlari, massaj, sauna, bug' hammomi",
+       "en": "Wellness / SPA, massage, sauna, steam bath",
        "paid": true
       },
       {
        "ru": "Фиш-спа",
-       "uz": "Baliq SPA",
+       "uz": "Fish-spa",
        "en": "Fish spa",
-       "paid": true
-      },
-      {
-       "ru": "Сафари по пустыне на джипах или квадроциклах",
-       "uz": "Jip yoki kvadrotsikllarda cho'l safari",
-       "en": "Desert safari tour (4x4 or quad runner)",
        "paid": true
       }
      ]
@@ -11646,14 +11546,14 @@
      },
      "items": [
       {
-       "ru": "Беспроводной интернет в общественных зонах курорта",
-       "uz": "Resortning jamoat joylarida bepul Wi-Fi",
+       "ru": "Беспроводной интернет в общественных зонах",
+       "uz": "Jamoat joylarida bepul Wi-Fi",
        "en": "Free wifi available in the public areas of the resort",
        "paid": false
       },
       {
-       "ru": "Трансфер из/в аэропорт",
-       "uz": "Aeroportga transfer",
+       "ru": "Трансфер из аэропорта",
+       "uz": "Aeroport transferi",
        "en": "Airport transfer",
        "paid": false
       }
@@ -11705,7 +11605,7 @@
     }
    ],
    "inroom": null,
-   "auto": "2026-12-12",
+   "auto": "2026-12-18",
    "src": [
     "https://threecorners.com",
     "https://threecorners.com/faq",
@@ -11713,9 +11613,10 @@
     "https://threecorners.com/red-sea/fayrouz-plaza-beach-resort/",
     "https://threecorners.com/red-sea/sea-beach-resort/",
     "https://threecorners.com/red-sea/equinox-beach-resort/",
-    "https://threecorners.com/wp-content/uploads/2023/01/TTCOV-for-web_-Terraces-4-1.jpg",
-    "https://threecorners.com/wp-content/uploads/2023/05/Premium-Room-16-scaled.jpg",
-    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_redsea_holiday_allinclusive_resort_hotel_main-5.jpg"
+    "https://threecorners.com/wp-content/uploads/2023/01/Ocean-View-Prestige-Jetty-2-scaled.jpg",
+    "https://threecorners.com/wp-content/uploads/2026/05/ttcmagazin_2023-24_press-1_oldal_04_kep_0002.jpg",
+    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_redsea_holiday_allinclusive_resort_hotel_main-6.jpg",
+    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_budapest_hungary_hotels_destination_page1.jpg"
    ]
   },
   "royal-brayka-beach-resort": {
@@ -52830,6 +52731,547 @@
     "https://image-tc.galaxy.tf/wijpeg-8tvtppk1rlcglni8lsgxnubu0/over-view-9.jpg?rotate=0&crop=0%2C0%2C1920%2C1280&width=768",
     "https://image-tc.galaxy.tf/wijpeg-7787mc4lc258j19u5pvkr837h/img-8187.jpg?width=1920"
    ]
+  },
+  "movenpick-resort-soma-bay": {
+   "name": "Movenpick Resort Soma Bay",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Хургада, Египет",
+    "uz": "Hurgada, Misr",
+    "en": "Hurghada, Egypt"
+   },
+   "addr": "Km 49 Hurghada Safaga Hw, Soma Bay, Red Sea, 847115, Hurghada, Egypt",
+   "site": "https://movenpick.accor.com/en/hotels/soma-bay/B4M8.html",
+   "match": [
+    "movenpick resort soma bay"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: белый песчаный пляж",
+     "uz": "Baxsh: oq qumli plaj",
+     "en": "Beach: white sandy beaches"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта: 45 км",
+     "uz": "Aeroportgacha masofa: 45 km",
+     "en": "Distance to airport: 45 km"
+    },
+    {
+     "i": "🍳",
+     "ru": "Питание: завтрак",
+     "uz": "Ovqatlanish: nonushta",
+     "en": "Food: breakfast"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Подходит для семей и пар",
+     "uz": "Oila va juftliklar uchun mos keladi",
+     "en": "Suitable for families and couples"
+    }
+   ],
+   "desc": {
+    "ru": "Movenpick Resort Soma Bay — это пятизвездочный курортный отель, расположенный в Египте, в районе Сома-Бей. Территория отеля составляет 150 000 кв.м. Гостям предлагаются прекрасные белые песчаные пляжи и комфортное проживание. Отель отлично подходит для семейного отдыха, пар и одиночных путешественников. Обратите внимание, что некоторые типы номеров предназначены только для взрослых (от 18 лет).",
+    "uz": "Movenpick Resort Soma Bay — Misrning Soma-Bey tumanida joylashgan besh yulduzli kurort mehmonxonasi. Mehmonxona hududi 150 000 kv.m ni tashkil qiladi. Mehmonlarga ajoyib oq qumli plajlar va qulay yashash sharoitlari taklif etiladi. Mehmonxona oilaviy dam olish, juftliklar va yolg'iz sayohatchilar uchun juda mos keladi. E'tibor bering, ba'zi xona turlariga faqat kattalar (18 yoshdan) kiritiladi.",
+    "en": "Movenpick Resort Soma Bay is a 5-star resort hotel located in Soma Bay, Egypt, featuring an area of 150,000 sqm. Guests can enjoy beautiful white sandy beaches and comfortable stays. The hotel is ideal for families, couples, and single travellers. Please note that certain room types are strictly for adults aged 18 and above."
+   },
+   "facts": [
+    {
+     "ru": "Площадь территории: 150 000 кв.м",
+     "uz": "Hudud maydoni: 150 000 kv.m",
+     "en": "Area: 150,000 sqm"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель принимает семьи с детьми.",
+     "uz": "Mehmonxona bolali oilalarni qabul qiladi.",
+     "en": "The hotel welcomes families with children."
+    },
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "В отеле есть зоны и номера только для взрослых (от 18 лет).",
+     "uz": "Mehmonxonada faqat kattalar (18 yoshdan) uchun zonalar va xonalar mavjud.",
+     "en": "The hotel features adults-only zones and rooms (18+)."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен высокоскоростной Wi-Fi.",
+     "uz": "Hududda yuqori tezlikdagi Wi-Fi mavjud.",
+     "en": "High-speed Wi-Fi is available on-site."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Белые песчаные пляжи",
+       "uz": "Oq qumli plajlar",
+       "en": "White sandy beaches",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак",
+       "uz": "Nonushta",
+       "en": "Breakfast",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн",
+       "uz": "Basseyn",
+       "en": "Swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Спорт и отдых",
+       "uz": "Sport va dam olish",
+       "en": "Sports & Leisure",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes markaz",
+       "en": "Business center",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Classic Room Queen Bed Mountain View",
+     "m2": 30,
+     "max": null,
+     "x": {
+      "ru": "Вид на горы, высокий этаж, кровать Queen",
+      "uz": "Tog' manzarasi, yuqori qavat, Queen karavoti",
+      "en": "Mountain View, high floor, Queen bed"
+     }
+    },
+    {
+     "n": "Classic Room Twin Bed Mountain View",
+     "m2": 30,
+     "max": null,
+     "x": {
+      "ru": "Вид на горы, высокий этаж, две односпальные кровати",
+      "uz": "Tog' manzarasi, yuqori qavat, ikkita bir kishilik karavot",
+      "en": "Mountain View, high floor, Twin beds"
+     }
+    },
+    {
+     "n": "Deluxe Room Queen Bed Pool View",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн, удобная кровать",
+      "uz": "Basseyn manzarasi, qulay karavot",
+      "en": "Pool View, comfortable bed"
+     }
+    },
+    {
+     "n": "Deluxe room Twin bed with pool view",
+     "m2": 35,
+     "max": null,
+     "x": {
+      "ru": "Вид на бассейн, терраса/полубалкон, две односпальные кровати",
+      "uz": "Basseyn manzarasi, terasta, ikkita bir kishilik karavot",
+      "en": "Pool View, terrace, semi-balcony or window, Twin bed"
+     }
+    },
+    {
+     "n": "Swim up Rooms Twin bed Adults only",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Только для взрослых 18+, прямой доступ к бассейну, две односпальные кровати",
+      "uz": "Faqat kattalar uchun 18+, basseyn uchun shaxsiy chiqish, ikkita bir kishilik karavot",
+      "en": "direct private access to the pool, adults 18+, Twin bed"
+     }
+    },
+    {
+     "n": "Swim up Rooms Queen Bed Adults only",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Только для взрослых 18+, прямой доступ к бассейну, кровать Queen",
+      "uz": "Faqat kattalar uchun 18+, basseyn uchun shaxsiy chiqish, Queen karavoti",
+      "en": "direct private access to the pool, adults 18+, Queen-size bed"
+     }
+    },
+    {
+     "n": "Deluxe Room Queen Bed Mountain View",
+     "m2": 35,
+     "max": null,
+     "x": {
+      "ru": "Вид на горы, терраса/полубалкон, кровать Queen",
+      "uz": "Tog' manzarasi, terasta, Queen karavoti",
+      "en": "Mountain View, terrace/semi-balcony or window, Queen bed"
+     }
+    },
+    {
+     "n": "Deluxe Room Twin Bed Mountain View",
+     "m2": 40,
+     "max": null,
+     "x": {
+      "ru": "Вид на горы, две односпальные кровати",
+      "uz": "Tog' manzarasi, ikkita bir kishilik karavot",
+      "en": "Mountain View, Twin beds"
+     }
+    },
+    {
+     "n": "Deluxe Room With 1 Queen Bed Side Sea",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Боковой вид на море, кровать Queen",
+      "uz": "Yon dengiz manzarasi, Queen karavoti",
+      "en": "Side Sea view, Queen-size bed"
+     }
+    },
+    {
+     "n": "Deluxe Room With 2 Twin Bed Side Sea",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Боковой вид на море, две односпальные кровати",
+      "uz": "Yon dengiz manzarasi, ikkita bir kishilik karavot",
+      "en": "Side Sea view, Two twin beds"
+     }
+    },
+    {
+     "n": "Deluxe room queen bed with Sea view",
+     "m2": 58,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, кровать Queen",
+      "uz": "Dengiz manzarasi, Queen karavoti",
+      "en": "Sea view, Queen bed"
+     }
+    },
+    {
+     "n": "Deluxe room Twin bed with Sea view",
+     "m2": 58,
+     "max": null,
+     "x": {
+      "ru": "Вид на море, балкон, две односпальные кровати",
+      "uz": "Dengiz manzarasi, balkon, ikkita bir kishilik karavot",
+      "en": "Sea view, balcony, Twin bed"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-18",
+   "src": [
+    "https://movenpick.accor.com/en/hotels/soma-bay/B4M8.html"
+   ]
+  },
+  "the-breakers-diving-surfing-lodge-soma-bay": {
+   "name": "The Breakers Diving & Surfing Lodge Soma Bay",
+   "stars": null,
+   "c": "egypt",
+   "city": {
+    "ru": "Сома-Бей, Египет",
+    "uz": "Soma-Bey, Misr",
+    "en": "Soma Bay, Egypt"
+   },
+   "addr": "Km 48 Hurghada – Safaga Road Somabay, Red Sea, Egypt",
+   "site": "https://www.thebreakers-somabay.com/",
+   "match": [
+    "breakers diving & surfing lodge soma bay",
+    "the breakers diving & surfing lodge soma bay"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж оборудован шезлонгами, зонтиками и полотенцами",
+     "uz": "Plyaj shezlonglar, soyabonlar va sochiqlar bilan jihozlangan",
+     "en": "Beach is equipped with sunbeds, parasols, and towels"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание по системе полупансион",
+     "uz": "Yarim pansion ovqatlanish tizimi mavjud",
+     "en": "Half board meal plan is available"
+    },
+    {
+     "i": "👶",
+     "ru": "Один ребенок до 5.99 лет проживает бесплатно с родителями",
+     "uz": "5.99 yoshgacha bo'lgan bitta bola ota-onasi bilan bepul yashaydi",
+     "en": "One child up to 5.99 years stays free of charge with parents"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего в отеле 173 номера, реновация прошла в 2023 году",
+     "uz": "Mehmonxonada jami 173 ta xona mavjud, 2023 yilda yangilangan",
+     "en": "Total of 173 rooms, renovated in 2023"
+    }
+   ],
+   "desc": {
+    "ru": "The Breakers Diving & Surfing Lodge Soma Bay прекрасно подойдет для пар и семейного отдыха. Отель предлагает 173 номера, обновленных в 2023 году, бесплатный Wi-Fi на всей территории и питьевую воду. Гостям доступны разнообразные виды активного отдыха, включая дайвинг, серфинг и йогу.",
+    "uz": "The Breakers Diving & Surfing Lodge Soma Bay juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonxona 2023 yilda yangilangan 173 ta xona, barcha hududda bepul Wi-Fi va ichimlik suvi bilan ta'minlaydi. Mehmonlar uchun dayving, siorfing va yoga kabi faol hordiq turlari mavjud.",
+    "en": "The Breakers Diving & Surfing Lodge Soma Bay is great for couples and family getaways. The hotel features 173 rooms renovated in 2023, free Wi-Fi throughout, and drinking water. Guests can enjoy various active leisure options including diving, surfing, and yoga."
+   },
+   "facts": [
+    {
+     "ru": "Год реновации: 2023",
+     "uz": "Yangilangan yili: 2023",
+     "en": "Renovation year: 2023"
+    },
+    {
+     "ru": "Количество номеров: 173",
+     "uz": "Xonalar soni: 173",
+     "en": "Number of rooms: 173"
+    }
+   ],
+   "notes": [
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на всей территории отеля",
+     "uz": "Mehmonxona bo'ylab bepul Wi-Fi",
+     "en": "Free Wi-Fi throughout the hotel"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Family friendly hotel"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Обязательный сбор за Рождество (24.12.2026): 96.00 € с человека",
+     "uz": "Rojdestvo uchun majburiy to'lov (24.12.2026): har bir kishi uchun 96.00 €",
+     "en": "Compulsory fee for Christmas (24.12.2026): 96.00 € per person"
+    },
+    {
+     "i": "🎆",
+     "w": true,
+     "ru": "Обязательный сбор за Новый год (31.12.2026): 154.00 € с человека",
+     "uz": "Yangi yil uchun majburiy to'lov (31.12.2026): har bir kishi uchun 154.00 €",
+     "en": "Compulsory fee for New Year’s Eve (31.12.2026): 154.00 € per person"
+    },
+    {
+     "i": "🏦",
+     "w": true,
+     "ru": "Банковские расходы оплачиваются гостем",
+     "uz": "Bank xarajatlari mehmon tomonidan qoplanadi",
+     "en": "Bank charges to be covered by the guest"
+    },
+    {
+     "i": "💳",
+     "w": true,
+     "ru": "Требуется предоплата 200,00 евро за номер для гарантии бронирования",
+     "uz": "Bronni kafolatlash uchun har bir xona uchun 200,00 evro oldindan to'lov talab qilinadi",
+     "en": "Prepayment of Euro 200,00 per room to guarantee reservation"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Шезлонги, матрасы, зонтики и пляжные полотенца включены",
+       "uz": "Shezlonglar, matraslar, soyabonlar va plyaj sochiqlari kiritilgan",
+       "en": "Sunbeds, pads, parasols, and beach towels included",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Полупансион",
+       "uz": "Yarim pansion",
+       "en": "Half board basis",
+       "paid": false
+      },
+      {
+       "ru": "Завтрак в номер один раз в неделю (для номеров XL Lifestyle)",
+       "uz": "Haftasiga bir marta xonaga nonushta (XL Lifestyle xonalari uchun)",
+       "en": "Breakfast to the room once per week (for XL Lifestyle Rooms)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Один ребенок от 0 до 5.99 лет проживает бесплатно на существующих кроватях",
+       "uz": "0 dan 5.99 yoshgacha bo'lgan bitta bola mavjud o'rinlarda bepul yashaydi",
+       "en": "Maximum 01 child from ages 0 to 5.99 free of charge on existing bedding",
+       "paid": false
+      },
+      {
+       "ru": "Одна детская кроватка для детей до 1.99 лет",
+       "uz": "1.99 yoshgacha bo'lgan bolalar uchun bitta bolalar karavoti",
+       "en": "One baby bed for kids up to 1.99 years",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Шезлонги, матрасы, зонтики и полотенца у бассейна включены",
+       "uz": "Basseyn yonida shezlonglar, matraslar, soyabonlar va sochiqlar kiritilgan",
+       "en": "Sunbeds & pads, parasols, beach towel included at the pool",
+       "paid": false
+      },
+      {
+       "ru": "Кайтсерфинг, дайвинг, йога, пляжный волейбол, вейksерфинг, тренажерный зал, кроссфит, снорклинг, гольф, клуб Orca Dive, станция 7 Bft KiteHouse",
+       "uz": "Kaytsiorfing, dayving, yoga, plyaj voleyboli, veyksiorfing, trenajyor zali, krossfit, snorkeling, golf, Orca Dive klubi, 7 Bft KiteHouse",
+       "en": "Kitesurfing, diving, yoga, beach volleyball, wakesurfing, gym, Crossfit, snorkeling, golfing, Orca Dive Club, 7 Bft KiteHouse",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi на всей территории отеля",
+       "uz": "Mehmonxona bo'ylab bepul Wi-Fi",
+       "en": "Free Wi-Fi throughout the hotel",
+       "paid": false
+      },
+      {
+       "ru": "Безлимитная питьевая вода включена в стоимость номера",
+       "uz": "Xona narxiga cheksiz ichimlik suvi kiritilgan",
+       "en": "Unlimited drinking water included in the room rate",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "LifeStyle Rooms / Lifestyle Rooms",
+     "m2": 28,
+     "max": null,
+     "x": {
+      "ru": "Эспрессо-машина, халат, гамак, прямой вид на море",
+      "uz": "Espresso mashinasi, xalat, gamak, to'g'ridan-to'g'ri dengiz manzarasi",
+      "en": "Espresso machine, bathrobe, hammock, direct sea view"
+     }
+    },
+    {
+     "n": "XL Lifestyle Rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Отдельно стоящая ванна с видом на рассвет или закат, много пространства, завтрак в номер раз в неделю, бутылка вина",
+      "uz": "Tong yoki kun botishi manzarali alohida vanna, keng joy, haftasiga bir marta xonaga nonushta, bir shisha vino",
+      "en": "Freestanding bathtub with sunrise or sunset views, lots of space, breakfast to the room once per week, bottle of wine"
+     }
+    },
+    {
+     "n": "Standard Rooms",
+     "m2": 28,
+     "max": null,
+     "x": {
+      "ru": "Стиль бохо, кондиционер, балкон, спутниковое ТВ, сейф, мини-бар, ванная комната с тропическим душем и зеркалом с подсветкой",
+      "uz": "Boho uslubi, konditsioner, balkon, sun'iy yo'ldosh TV, seyf, mini-bar, tropik dushli vanna va yoritilgan oyna",
+      "en": "Boho style, air-conditioned, private balcony, satellite TV, safe, minibar, bathroom with rain shower head and lighted makeup mirror"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-18",
+   "src": [
+    "https://www.thebreakers-somabay.com/",
+    "https://www.thebreakers-somabay.com/rooms/",
+    "https://www.thebreakers-somabay.com/gallery/",
+    "https://www.thebreakers-somabay.com/privacy-policy/"
+   ]
   }
  },
  "skip": {
@@ -52927,35 +53369,32 @@
   "pickalbatros white beach resort": "2026-12-18",
   "sahl hasheesh pyramisa beach resort": "2026-12-18",
   "sunrise romance resort sahl hasheesh": "2026-12-18",
-  "tropitel sahl hasheesh": "2026-12-11",
-  "amarina abu soma resort & aquapark": "2026-12-11",
-  "sheraton soma bay resort": "2026-12-11",
-  "the cascades golf resort, spa & thalasso": "2026-12-11",
-  "movenpick resort soma bay": "2026-12-11",
-  "premier le reve hotel & spa": "2026-12-11",
-  "palm royale resort soma bay": "2026-12-11",
-  "premier romance boutique hotel": "2026-12-11",
-  "sunrise crystal bay resort": "2026-12-11",
-  "titanic beach spa & aquapark": "2026-12-11",
-  "sheraton miramar resort el gouna": "2026-12-11",
-  "breakers diving & surfing lodge soma bay": "2026-12-11",
-  "cook's club el gouna": "2026-12-11",
-  "steigenberger golf resort el gouna": "2026-12-11",
-  "three corners rihana inn": "2026-12-11",
-  "labranda club paradisio": "2026-12-11",
-  "dawlina hotel": "2026-12-11",
-  "panorama bungalows resort el gouna": "2026-12-11",
-  "three corners fayrouz plaza": "2026-12-11",
-  "turtle's inn": "2026-12-11",
-  "arena inn": "2026-12-11",
-  "downton inn": "2026-12-11",
-  "mosaique hotel el gouna": "2026-12-11",
-  "marina star hotel": "2026-12-11",
-  "sultana resort": "2026-12-11",
-  "villa rihana": "2026-12-11",
+  "tropitel sahl hasheesh": "2026-12-18",
+  "amarina abu soma resort & aquapark": "2026-12-18",
+  "sheraton soma bay resort": "2026-12-18",
+  "the cascades golf resort, spa & thalasso": "2026-12-18",
+  "premier le reve hotel & spa": "2026-12-18",
+  "palm royale resort soma bay": "2026-12-18",
+  "premier romance boutique hotel": "2026-12-18",
+  "sunrise crystal bay resort": "2026-12-18",
+  "titanic beach spa & aquapark": "2026-12-18",
+  "sheraton miramar resort el gouna": "2026-12-18",
+  "cook's club el gouna": "2026-12-18",
+  "steigenberger golf resort el gouna": "2026-12-18",
+  "three corners rihana inn": "2026-12-18",
+  "labranda club paradisio": "2026-12-18",
+  "dawlina hotel": "2026-12-18",
+  "panorama bungalows resort el gouna": "2026-12-18",
+  "turtle's inn": "2026-12-18",
+  "arena inn": "2026-12-18",
+  "downton inn": "2026-12-18",
+  "mosaique hotel el gouna": "2026-12-18",
+  "marina star hotel": "2026-12-18",
+  "sultana resort": "2026-12-18",
+  "villa rihana": "2026-12-18",
   "pickalbatros oasis port ghalib": "2026-12-11",
-  "rihana resort el gouna": "2026-12-11",
-  "el gouna nubian villas": "2026-12-11",
+  "rihana resort el gouna": "2026-12-18",
+  "el gouna nubian villas": "2026-12-18",
   "pickalbatros sands port ghalib": "2026-12-12",
   "jaz grand marsa alam": "2026-12-12",
   "pickalbatros palace port ghalib": "2026-12-12",
