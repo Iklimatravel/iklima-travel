@@ -53272,6 +53272,799 @@
     "https://www.thebreakers-somabay.com/gallery/",
     "https://www.thebreakers-somabay.com/privacy-policy/"
    ]
+  },
+  "the-three-corners-equinox-beach-resort": {
+   "name": "The Three Corners Equinox Beach Resort",
+   "stars": 4,
+   "c": "egypt",
+   "city": {
+    "ru": "Марса-Алам, Египет",
+    "uz": "Marsa Alam, Misr",
+    "en": "Marsa Alam, Egypt"
+   },
+   "addr": "Marsa Alam, Red Sea, Egypt",
+   "site": "https://threecorners.com",
+   "match": [
+    "the three corners equinox beach resort",
+    "three corners equinox beach resort"
+   ],
+   "imgs": [
+    "/img/hotels/the-three-corners-equinox-beach-resort-1.jpg",
+    "/img/hotels/the-three-corners-equinox-beach-resort-2.jpg",
+    "/img/hotels/the-three-corners-equinox-beach-resort-3.jpg",
+    "/img/hotels/the-three-corners-equinox-beach-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: длинный песчаный пляж с шезлонгами, зонтами и полотенцами",
+     "uz": "Plyaj: shezlonglar, soyabonlar va sochiqlar mavjud uzun qumli plyaj",
+     "en": "Beach: long soft beach with sunbeds, parasols and towels"
+    },
+    {
+     "i": "🌊",
+     "ru": "Вход в море: через понтон для удобного плавания и снорклинга",
+     "uz": "Dengizga kirish: suzish va snorkling uchun qulay ponton orqali",
+     "en": "Sea entry: jetty that facilitates the access to swimming and snorkeling"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: всё включено (All inclusive), рестораны и бары",
+     "uz": "Ovqatlanish: All inclusive, restoranlar va barlar",
+     "en": "Food: All inclusive, restaurants and bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: детский клуб Trixie и бассейн",
+     "uz": "Bolalar uchun: Trixie bolalar klubi va basseyn",
+     "en": "For kids: Trixie Kids Club and children's pool"
+    },
+    {
+     "i": "✈️",
+     "ru": "Трансфер: доступен по предварительному бронированию",
+     "uz": "Transfer: oldindan buyurtma qilish asosida mavjud",
+     "en": "Transfer: available upon booking"
+    }
+   ],
+   "desc": {
+    "ru": "The Three Corners Equinox Beach Resort 4* находится в бухте Эль-Набаа в Марса-Аламе и отлично подходит для семей и любителей дайвинга и снорклинга. К услугам гостей собственный длинный пляж, просторная территория с 326 номерами, бассейны и разнообразная анимация. Обратите внимание, что вход в воду осуществляется с понтона.",
+    "uz": "The Three Corners Equinox Beach Resort 4* Marsa Alamdagi El Nabaa qo'ltig'ida joylashgan bo'lib, oilalar, dayverlar va snorkling ishqibozlari uchun juda mos keladi. Mehmonlar ixtiyorida xususiy uzun plyaj, 326 ta xonaga ega hudud, basseynlar va qiziqarli animatsiya mavjud. E'tibor bering, suvga kirish ponton orqali amalga oshiriladi.",
+    "en": "The Three Corners Equinox Beach Resort 4* is located in Marsa Alam and is ideal for families, divers, and snorkelers. Guests can enjoy a long private beach, 326 rooms, swimming pools, and animation. Please note that sea entry is via a jetty."
+   },
+   "facts": [
+    {
+     "ru": "Всего 326 номеров",
+     "uz": "Jami 326 ta xona",
+     "en": "Total of 326 rooms"
+    },
+    {
+     "ru": "Отель категории 4 звезды",
+     "uz": "4 yulduzli mehmonxona",
+     "en": "4-star hotel"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "🌊",
+     "w": true,
+     "ru": "Вход в море: через понтон",
+     "uz": "Dengizga kirish: ponton orqali",
+     "en": "Sea entry: via jetty"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi",
+     "en": "Hotel is great for families"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб: Trixie Kids Club",
+     "uz": "Bolalar klubi: Trixie Kids Club",
+     "en": "Kids club: Trixie Kids Club"
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Трансфер из аэропорта доступен по предварительному заказу",
+     "uz": "Aeroport transferi oldindan buyurtma asosida mavjud",
+     "en": "Airport transfer is available upon booking"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi доступен в номерах и на общественных зонах",
+     "uz": "Xonalarda va umumiy hududlarda bepul Wi-Fi mavjud",
+     "en": "Complimentary Wi-Fi is available in rooms and public areas"
+    },
+    {
+     "i": "🌱",
+     "w": false,
+     "ru": "Отель имеет сертификат Green Key",
+     "uz": "Mehmonxona Green Key sertifikatiga ega",
+     "en": "Hotel is Green Key certified"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Длинный мягкий пляж с бесплатными шезлонгами, зонтами и полотенцами",
+       "uz": "Bepul shezlonglar, soyabonlar va sochiqlar mavjud uzun yumshoq plyaj",
+       "en": "Long soft beach with sunbeds, parasols and towels",
+       "paid": false
+      },
+      {
+       "ru": "Понтон для удобного доступа к зонам плавания и снорклинга",
+       "uz": "Suzish va snorkling hududlariga qulay kirish uchun ponton",
+       "en": "Jetty that facilitates the access to the swimming and snorkeling area",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепция «Все включено»",
+       "uz": "«Barchasi kiritilgan» konsepsiyasi",
+       "en": "All inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны Marhaba, Burger Buzz и Dolce Vita",
+       "uz": "Marhaba, Burger Buzz va Dolce Vita restoranlari",
+       "en": "Marhaba Restaurant, Burger Buzz, Dolce Vita",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "Kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Trixie с профессиональной анимацией",
+       "uz": "Professional animatsiyali Trixie bolalar klubi",
+       "en": "Trixie Kids Club with professional animation",
+       "paid": false
+      },
+      {
+       "ru": "Детская зона для плавания",
+       "uz": "Bolalar uchun suzish maydoni",
+       "en": "Children’s swimming area",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Большие пресноводные бассейны",
+       "uz": "Katta chuchuk suvli basseynlar",
+       "en": "Large freshwater pools",
+       "paid": false
+      },
+      {
+       "ru": "Тихая зона Relax Beach без шума",
+       "uz": "Shovqinsiz sokin Relax Beach hududi",
+       "en": "Relax Beach (tranquil, noise-free oasis)",
+       "paid": false
+      },
+      {
+       "ru": "Дневная и вечерняя анимация, шоу и игры",
+       "uz": "Kunduzgi va kechki animatsiya, shoular hamda o'yinlar",
+       "en": "Animation, shows and games",
+       "paid": false
+      },
+      {
+       "ru": "Спортивные активности (дартс, волейбол, водное поло и др.)",
+       "uz": "Sport mashg'ulotlari (darts, voleybol, suv polosi va boshqalar)",
+       "en": "Sports (Darts, Volleyball, Water polo, etc.)",
+       "paid": false
+      },
+      {
+       "ru": "Дайвинг-центр и поездки с фото",
+       "uz": "Dayving markazi va foto sayohatlar",
+       "en": "Diving center and photo trip",
+       "paid": true
+      },
+      {
+       "ru": "Кайтсерфинг",
+       "uz": "Kaytserfing",
+       "en": "Kite surfing",
+       "paid": true
+      },
+      {
+       "ru": "Катание на верблюдах",
+       "uz": "Tuya minish",
+       "en": "Camel Riding",
+       "paid": true
+      },
+      {
+       "ru": "Сафари-тур по пустыне и морские прогулки",
+       "uz": "Cho'l bo'ylab safari-tur va qayiqda sayohat",
+       "en": "Desert safari tour and Boat Trip",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi в номерах и на всей территории",
+       "uz": "Xonalarda va umumiy hududlarda bepul Wi-Fi",
+       "en": "Complimentary Wi-Fi in rooms and public areas",
+       "paid": false
+      },
+      {
+       "ru": "Магазины на территории",
+       "uz": "Hududdagi do'konlar",
+       "en": "Shops",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт по предварительному заказу",
+       "uz": "Oldindan buyurtma asosida aeroport transferi",
+       "en": "Airport transfer (bookable)",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Room with Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea View"
+     }
+    },
+    {
+     "n": "Superior Honeymoon Room with Sea view",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Для молодоженов, вид на море",
+      "uz": "Yosh oilalar uchun, dengiz manzarasi",
+      "en": "Honeymoon, Sea View"
+     }
+    },
+    {
+     "n": "Premium Room with Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea View"
+     }
+    },
+    {
+     "n": "Premium Room with Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "Premium Plus Room with Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea View"
+     }
+    },
+    {
+     "n": "Comfort Plus Room with Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "Comfort Family Room with Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный, вид на сад",
+      "uz": "Oila uchun, bog' manzarasi",
+      "en": "Family, Garden View"
+     }
+    },
+    {
+     "n": "Comfort Room with Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea View"
+     }
+    },
+    {
+     "n": "Comfort Room with Garden View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden View"
+     }
+    },
+    {
+     "n": "Comfort Plus Room with Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea View"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-19",
+   "src": [
+    "https://threecorners.com",
+    "https://threecorners.com/faq",
+    "https://threecorners.com/red-sea/sunny-beach-resort/",
+    "https://threecorners.com/red-sea/fayrouz-plaza-beach-resort/",
+    "https://threecorners.com/red-sea/sea-beach-resort/",
+    "https://threecorners.com/red-sea/equinox-beach-resort/",
+    "https://threecorners.com/wp-content/uploads/2023/01/Ocean-View-Prestige-Jetty-2-scaled.jpg",
+    "https://threecorners.com/wp-content/uploads/2026/05/ttcmagazin_2023-24_press-1_oldal_04_kep_0002.jpg",
+    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_redsea_holiday_allinclusive_resort_hotel_main-6.jpg",
+    "https://threecorners.com/wp-content/uploads/2021/07/thethreecorners_budapest_hungary_hotels_destination_page1.jpg"
+   ]
+  },
+  "titanic-beach-lara": {
+   "name": "Titanic Beach Lara",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Турция",
+    "uz": "Antaliya, Turkiya",
+    "en": "Antalya, Turkey"
+   },
+   "addr": "Güzeloba Mah. Yaşar Sobutay Bul. No:36, Muratpaşa, 07230, Antalya, Turkey",
+   "site": "https://www.titanic.com.tr/titanic-deluxe-lara",
+   "match": [
+    "titanic beach lara"
+   ],
+   "imgs": [
+    "/img/hotels/titanic-beach-lara-1.jpg",
+    "/img/hotels/titanic-beach-lara-2.jpg",
+    "/img/hotels/titanic-beach-lara-3.jpg",
+    "/img/hotels/titanic-beach-lara-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж Лара в шаговой доступности",
+     "uz": "Lara qumli xususiy plyaji piyoda masofada",
+     "en": "Private sandy beach of Lara within walking distance"
+    },
+    {
+     "i": "✈️",
+     "ru": "Всего 10–12 минут (12 км) от аэропорта",
+     "uz": "Aeroportdan bor-yo'g'i 10-12 daqiqa (12 km)",
+     "en": "Just 10-12 minutes (12 km) from the airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание «все включено» с халяльными блюдами",
+     "uz": "Halol taomlar bilan «barchasi kiritilgan» ovqatlanish",
+     "en": "All-inclusive dining with halal food served"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Tini (4–12 лет) и бассейны",
+     "uz": "Tini bolalar klubi (4–12 yosh) va hovuzlar",
+     "en": "Tini Kids Club (4-12 years) and swimming pools"
+    }
+   ],
+   "desc": {
+    "ru": "Отель Titanic Beach Lara отлично подходит для семей и пар из Узбекистана. Вас ждет собственный песчаный пляж на первой линии, разнообразные бассейны, аквапарк и концепция «все включено» с халяльным питанием. Обратите внимание, что в номерах нет утюга, а услуги няни не предоставляются.",
+    "uz": "Titanic Beach Lara mehmonxonasi O'zbekistondan kelgan oilalar va juftliklar uchun juda mos keladi. Sizni birinchi liniyadagi xususiy qumli plyaj, turli xil hovuzlar, akvapark va halol taomlar taqdim etiladigan «barchasi kiritilgan» konsepsiyasi kutmoqda. E'tibor bering, xonalarda dazmol yo'q va enaga xizmatlari taqdim etilmaydi.",
+    "en": "Titanic Beach Lara is a great choice for families and couples from Uzbekistan. You will enjoy a private sandy beach on the first line, various pools, an aquapark, and an all-inclusive concept with halal food. Please note that there are no irons in the rooms and babysitting is not available."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный песчаный пляж на 1-й береговой линии, транспорт не нужен",
+     "uz": "1-chi qirg'oq chizig'ida xususiy qumli plyaj, transport talab qilinmaydi",
+     "en": "Private sandy beach on the 1st line, transportation is not needed"
+    },
+    {
+     "i": "🍽️",
+     "w": false,
+     "ru": "Во всех точках питания подается халяльная еда",
+     "uz": "Barcha ovqatlanish joylarida halol taomlar beriladi",
+     "en": "Halal food is served at all food and beverage facilities"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Зимой подогреваются крытые бассейны для взрослых и детей, а также открытый полуолимпийский бассейн",
+     "uz": "Qish mavsumida kattalar va bolalar uchun yopiq isitiladigan hovuzlar hamda ochiq yarim olimpiya hovuzi ishlaydi",
+     "en": "Indoor heated pools for adults and kids and outdoor semi-olympic heated pool are available during winter"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб Tini работает для детей от 4 до 12 лет (дети до 4 лет должны быть с родителями)",
+     "uz": "Tini bolalar klubi 4-12 yoshli bolalar uchun mo'ljallangan (4 yoshgacha bo'lgan bolalar ota-onalari bilan bo'lishi shart)",
+     "en": "Tini Kids Club for children of 04-12 ages (children under 4 must be accompanied by parents)"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Wi-Fi бесплатный и доступен во всех номерах",
+     "uz": "Wi-Fi bepul va barcha xonalarda mavjud",
+     "en": "Complimentary / included in all rooms"
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Платные услуги: рестораны A la Carte, кабаны, кальян, химчистка/прачечная/глажка",
+     "uz": "Pullik xizmatlar: A la Carte restoranlari, kabanlar, kalyan, kimyoviy tozalash/kir yuvish/dazmollash",
+     "en": "Paid services: À la Carte restaurants, Cabanas, Hookah, dry cleaning/laundry/ironing"
+    },
+    {
+     "i": "👶",
+     "w": true,
+     "ru": "В отеле нет услуг няни",
+     "uz": "Mehmonxonada enaga xizmati yo'q",
+     "en": "No babysitter at the hotel"
+    },
+    {
+     "i": "iron",
+     "w": true,
+     "ru": "В номерах нет утюга (доступна платная услуга глажки)",
+     "uz": "Xonalarda dazmol yo'q (pullik dazmollash xizmati mavjud)",
+     "en": "No iron in the rooms (ironing service is available at extra cost)"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Песчаные пляжи Лара",
+       "uz": "Lara qumli plyajlari",
+       "en": "Sandy beaches of Lara",
+       "paid": false
+      },
+      {
+       "ru": "Собственный пляж в шаговой доступности на территории",
+       "uz": "Hudud ichida piyoda masofadagi xususiy plyaj",
+       "en": "Private beach by walking distance within the property",
+       "paid": false
+      },
+      {
+       "ru": "Пляжные павильоны (кабаны)",
+       "uz": "Plyajdagi kabanlar",
+       "en": "Cabanas at the Beach",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Все включено",
+       "uz": "Barchasi kiritilgan",
+       "en": "All-inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая и международная кухня",
+       "uz": "Turk va xalqaro oshxona",
+       "en": "Turkish and international cuisines",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны Parkfora Main и Stella Beach Snack включены",
+       "uz": "Parkfora Main va Stella Beach Snack restoranlari kiritilgan",
+       "en": "Parkfora Main Restaurant and Stella Beach Snack Restaurant is included",
+       "paid": false
+      },
+      {
+       "ru": "A la Carte рестораны",
+       "uz": "A la Carte restoranlari",
+       "en": "À la Carte restaurants",
+       "paid": true
+      },
+      {
+       "ru": "Халяльная еда во всех заведениях общественного питания",
+       "uz": "Barcha umumiy ovqatlanish joylarida halol taomlar beriladi",
+       "en": "Halal food is served at all food and beverage facilities",
+       "paid": false
+      },
+      {
+       "ru": "Выбранные импортные и местные алкогольные и безалкогольные напитки",
+       "uz": "Tanlangan import va mahalliy alkogolli va alkogolsiz ichimliklar kiritilgan",
+       "en": "Selected import and export alcoholic and non-alcoholic beverages are included",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Tini для детей 04-12 лет",
+       "uz": "04-12 yoshli bolalar uchun Tini bolalar klubi",
+       "en": "Tini Kids Club for children of 04-12 ages",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн",
+       "uz": "Bolalar hovuzi",
+       "en": "Children's pool",
+       "paid": false
+      },
+      {
+       "ru": "Отдельный крытый с подогревом бассейн для детей",
+       "uz": "Bolalar uchun alohida yopiq isitiladigan hovuz",
+       "en": "Indoor heated swimming pool for kids separately",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны и аквапарк",
+       "uz": "Hovuzlar va akvapark",
+       "en": "Swimming Pools & Aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Океанский бассейн и общий бассейн",
+       "uz": "Okean hovuzi va umumiy hovuz",
+       "en": "Ocean pool and common pool",
+       "paid": false
+      },
+      {
+       "ru": "Открытый полуолимпийский бассейн с подогревом",
+       "uz": "Ochiq yarim olimpiya isitiladigan hovuz mavjud",
+       "en": "Outdoor semi-olympic heated pool is available",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр BeFine Spa (бассейны, баня, сауны, парная, грот)",
+       "uz": "BeFine Spa markazi (hovuzlar, hammom, saunalar, bug' xonasi, grot)",
+       "en": "BeFine Spa (indoor pools, Turkish bath, sauna, steam room, Ice Grotto)",
+       "paid": false
+      },
+      {
+       "ru": "Кабаны у бассейнов",
+       "uz": "Hovuz bo'yidagi kabanlar",
+       "en": "Cabanas at the Swimming-Pools",
+       "paid": true
+      },
+      {
+       "ru": "Услуга кальяна",
+       "uz": "Qahva va kalyan xizmati",
+       "en": "Hookah service",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi включен",
+       "uz": "Wi-Fi kiritilgan",
+       "en": "Wi-Fi included",
+       "paid": false
+      },
+      {
+       "ru": "Конгресс-центр",
+       "uz": "Kongress markazi",
+       "en": "Convention Center",
+       "paid": false
+      },
+      {
+       "ru": "Химчистка, прачечная и глажка",
+       "uz": "Kimyoviy tozalash, kir yuvish va dazmollash xizmati",
+       "en": "Dry cleaning, laundry and ironing service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard Land View Room",
+     "m2": 26,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на территорию, French или Twin кровати",
+      "uz": "Hudud manzarasi, French yoki Twin karavotlar",
+      "en": "Land view, French or Twin beds"
+     }
+    },
+    {
+     "n": "Standard Side Sea View Room",
+     "m2": 26,
+     "max": "3 adults",
+     "x": {
+      "ru": "Боковой вид на море, есть номера для гостей с ограниченными возможностями",
+      "uz": "Dengizga yon tomondan ko'rinish, imkoniyati cheklangan mehmonlar uchun xonalar mavjud",
+      "en": "Side sea view, rooms for guests with disabilities available"
+     }
+    },
+    {
+     "n": "Annex Standard Garden Room",
+     "m2": 26,
+     "max": "2 adults",
+     "x": {
+      "ru": "Двухэтажный корпус Annex, вид/доступ в сад",
+      "uz": "Ikki qavatli Annex binosi, bog' manzarasi/kirish",
+      "en": "Annex two storey building, garden view/access"
+     }
+    },
+    {
+     "n": "Annex Standard Pool Room",
+     "m2": 26,
+     "max": "2 adults",
+     "x": {
+      "ru": "Корпус Annex, вид на бассейн",
+      "uz": "Annex binosi, hovuz manzarasi",
+      "en": "Annex building, pool view"
+     }
+    },
+    {
+     "n": "Annex Standard Swim-up Room",
+     "m2": 26,
+     "max": "2 adults",
+     "x": {
+      "ru": "Корпус Annex, прямой доступ к общему бассейну",
+      "uz": "Annex binosi, umumiy hovuzga to'g'ridan-to'g'ri kirish",
+      "en": "Annex building, direct access to the common pool"
+     }
+    },
+    {
+     "n": "Annex Family Room",
+     "m2": 39,
+     "max": "3 adults",
+     "x": {
+      "ru": "Двухэтажный корпус, 2 соединенные комнаты, ванна, вид на бассейн",
+      "uz": "Ikki qavatli bino, 2 ta ulangan xona, vanna, hovuz manzarasi",
+      "en": "Double-storey outhouse, 2 connected rooms, bathtub, pool view"
+     }
+    },
+    {
+     "n": "Duplex Suite",
+     "m2": 65,
+     "max": "3 adults",
+     "x": {
+      "ru": "Частная терраса с гидромассажной ванной, джакузи",
+      "uz": "Gidromassajli vanna va jakuziga ega shaxsiy terrasa",
+      "en": "Private terrace with a hot tub, jacuzzi"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 65,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на море, гостиная, обеденный стол, кофемашина",
+      "uz": "Dengiz manzarasi, yashash xonasi, ovqatlanish stoli, kofe mashinasi",
+      "en": "Sea view, living room, dining table, coffee machine"
+     }
+    },
+    {
+     "n": "Colonel Suite",
+     "m2": 120,
+     "max": "5 adults",
+     "x": {
+      "ru": "Вид на море, две спальни, гостиная, ванна, кровати King & Twin",
+      "uz": "Dengiz manzarasi, ikkita yotoq xonasi, yashash xonasi, vanna, King va Twin karavotlar",
+      "en": "Sea view, two bedrooms, living room, bathtub, King & Twin beds"
+     }
+    },
+    {
+     "n": "Admiral Suite",
+     "m2": 80,
+     "max": "5 adults",
+     "x": {
+      "ru": "Кровати King & Twin, джакузи, терраса, ванна, гостиная зона",
+      "uz": "King va Twin karavotlar, jakuzi, terrasa, vanna, yashash zonasi",
+      "en": "King & Twin beds, jacuzzi, terrace, bathtub, living area"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-19",
+   "src": [
+    "https://www.titanic.com.tr/titanic-deluxe-lara",
+    "https://www.titanic.com.tr/titanic-deluxe-lara/contact-location",
+    "https://www.titanic.com.tr/titanic-deluxe-lara/accommodation",
+    "https://www.titanic.com.tr/titanic-deluxe-lara/dining",
+    "https://www.titanic.com.tr/titanic-deluxe-lara/befine-spa",
+    "https://www.titanic.com.tr/titanic-deluxe-lara/gallery",
+    "https://image-tc.galaxy.tf/wijpeg-4uksug88csk7i14vjd9msbtn9/home_og-image.jpg",
+    "https://image-tc.galaxy.tf/wijpeg-b93jkr72sadiahnhwbu9j0po2/accommodation_og-image.jpg",
+    "https://image-tc.galaxy.tf/wijpeg-6fll4hsx9oc0ib7n39avn9hs2/titanic-deluxe-lara-standart-sea-2.jpg",
+    "https://image-tc.galaxy.tf/wijpeg-9wtw21ijzsm64ft2j3ffs1p0x/titanic-deluxe-lara-standart-sea-3_standard.jpg?crop=107%2C0%2C1707%2C1280"
+   ]
   }
  },
  "skip": {
@@ -53395,34 +54188,32 @@
   "pickalbatros oasis port ghalib": "2026-12-18",
   "rihana resort el gouna": "2026-12-18",
   "el gouna nubian villas": "2026-12-18",
-  "pickalbatros sands port ghalib": "2026-12-12",
-  "jaz grand marsa alam": "2026-12-12",
-  "pickalbatros palace port ghalib": "2026-12-12",
-  "jaz maraya resort": "2026-12-12",
-  "jaz solaya resort": "2026-12-12",
-  "jaz lamaya resort": "2026-12-12",
-  "jaz dar el madina": "2026-12-12",
-  "resta grand resort": "2026-12-12",
-  "sunrise marina resort port ghalib": "2026-12-12",
-  "three corners equinox beach resort": "2026-12-12",
-  "hilton marsa alam nubian resort": "2026-12-12",
-  "concorde moreen beach resort": "2026-12-12",
-  "novotel marsa alam beach resort": "2026-12-12",
-  "royal tulip beach resort": "2026-12-12",
-  "brayka bay resort": "2026-12-12",
-  "sentido reef oasis suakin resort": "2026-12-12",
-  "steigenberger coraya beach": "2026-12-12",
-  "marina lodge at port ghalib": "2026-12-12",
-  "casa blue resort": "2026-12-12",
-  "aurora bay resort marsa alam": "2026-12-12",
-  "sunrise white hills resort": "2026-12-12",
-  "sunrise arabian beach resort grand select": "2026-12-12",
-  "rixos bab al bahr": "2026-12-12",
-  "rixos al mairid ras al khaimah": "2026-12-12",
-  "sunrise remal beach resort (posh club, jacuzzi suite sea front)": "2026-12-12",
-  "delphin imperial lara": "2026-12-12",
-  "royal wings hotel": "2026-12-12",
-  "titanic beach lara": "2026-12-12",
+  "pickalbatros sands port ghalib": "2026-12-19",
+  "jaz grand marsa alam": "2026-12-19",
+  "pickalbatros palace port ghalib": "2026-12-19",
+  "jaz maraya resort": "2026-12-19",
+  "jaz solaya resort": "2026-12-19",
+  "jaz lamaya resort": "2026-12-19",
+  "jaz dar el madina": "2026-12-19",
+  "resta grand resort": "2026-12-19",
+  "sunrise marina resort port ghalib": "2026-12-19",
+  "hilton marsa alam nubian resort": "2026-12-19",
+  "concorde moreen beach resort": "2026-12-19",
+  "novotel marsa alam beach resort": "2026-12-19",
+  "royal tulip beach resort": "2026-12-19",
+  "brayka bay resort": "2026-12-19",
+  "sentido reef oasis suakin resort": "2026-12-19",
+  "steigenberger coraya beach": "2026-12-19",
+  "marina lodge at port ghalib": "2026-12-19",
+  "casa blue resort": "2026-12-19",
+  "aurora bay resort marsa alam": "2026-12-19",
+  "sunrise white hills resort": "2026-12-19",
+  "sunrise arabian beach resort grand select": "2026-12-19",
+  "rixos bab al bahr": "2026-12-19",
+  "rixos al mairid ras al khaimah": "2026-12-19",
+  "sunrise remal beach resort (posh club, jacuzzi suite sea front)": "2026-12-19",
+  "delphin imperial lara": "2026-12-19",
+  "royal wings hotel": "2026-12-19",
   "royal holiday palace": "2026-12-12",
   "royal seginus": "2026-12-12",
   "barut lara": "2026-12-12",
