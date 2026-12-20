@@ -56037,6 +56037,464 @@
     "https://www.maxxroyal.com/media/joeddrhd/maxx-royal-belek-laguna-hero.jpg?rxy=0.6278195488721805%2C0.5451104052013785&amp;width=448&amp;height=224",
     "https://www.maxxroyal.com/media/4idc23rn/mrb_albatross_villa_20.jpg?rxy=0.5112781954887218%2C0.7858968635822272&amp;width=448&amp;height=224"
    ]
+  },
+  "sueno-hotels-golf-belek": {
+   "name": "Sueno Hotels Golf Belek",
+   "stars": null,
+   "c": "turkey",
+   "city": {
+    "ru": "Белек, Турция",
+    "uz": "Belek, Turkiya",
+    "en": "Belek, Turkey"
+   },
+   "addr": "",
+   "site": "https://sueno.com.tr/",
+   "match": [
+    "sueno hotels golf belek"
+   ],
+   "imgs": [
+    "/img/hotels/sueno-hotels-golf-belek-1.jpg",
+    "/img/hotels/sueno-hotels-golf-belek-2.jpg",
+    "/img/hotels/sueno-hotels-golf-belek-3.jpg",
+    "/img/hotels/sueno-hotels-golf-belek-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Рестораны с изысканными блюдами и меню мировой кухни",
+     "uz": "Gurme taomlar va jahon oshxonasi tanloviga ega restoranlar",
+     "en": "Restaurants with gourmet dishes and world cuisine menus"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб 24/7, лунапарк, аквапарк и игровая зона Gameland",
+     "uz": "24/7 ishlaydigan bolalar klubi, lunapark, akvapark va Gameland zonasi",
+     "en": "24/7 kids club, lunapark, aquapark and Gameland"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Наличие аквапарка и зоны Splash Park",
+     "uz": "Akvapark va Splash Park mavjud",
+     "en": "Aquapark and Splash Park available"
+    },
+    {
+     "i": "⛳",
+     "ru": "Чемпионские поля для гольфа и SPA-центр",
+     "uz": "Chempionat golf maydonlari va SPA markazi",
+     "en": "Championship golf courses and SPA center"
+    }
+   ],
+   "desc": {
+    "ru": "Sueno Hotels Golf Belek идеально подходит для пар и семейного отдыха. К услугам гостей рестораны с разнообразным меню, аквапарк и лунапарк, а также круглосуточный детский клуб. Любители активного отдыха оценят чемпионские поля для гольфа и SPA-процедуры.",
+    "uz": "Sueno Hotels Golf Belek juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlar uchun turli taomlar restoranlari, akvapark va lunapark, shuningdek tunu-kun ishlaydigan bolalar klubi mavjud. Faol dam olishni sevuvchilar golf maydonlari va SPA muolajalarini qadrlashadi.",
+    "en": "Sueno Hotels Golf Belek is ideal for couples and family vacations. Guests can enjoy restaurants with diverse menus, an aquapark and lunapark, and a 24/7 kids club. Active recreation lovers will appreciate the championship golf courses and SPA treatments."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy hordiq uchun mos keladi",
+     "en": "Family friendly hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны с изысканными блюдами и меню мировой кухни",
+       "uz": "Gurme taomlar va jahon oshxonalari menyulariga ega restoranlar",
+       "en": "Restaurants with gourmet dishes and world cuisine menus",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Lolipop (работает 24/7)",
+       "uz": "Lolipop bolalar klubi (24/7 xizmat ko'rsatadi)",
+       "en": "Lolipop Kids Club (24/7 service)",
+       "paid": false
+      },
+      {
+       "ru": "Gameland",
+       "uz": "Gameland",
+       "en": "Gameland",
+       "paid": false
+      },
+      {
+       "ru": "Лунапарк",
+       "uz": "Lunapark",
+       "en": "Lunapark",
+       "paid": false
+      },
+      {
+       "ru": "Lollitown",
+       "uz": "Lollitown",
+       "en": "Lollitown",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк и Splash Park",
+       "uz": "Akvapark va Splash Park",
+       "en": "Aquapark and Splash Park",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Аквапарк",
+       "uz": "Akvapark",
+       "en": "Aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Splash Park",
+       "uz": "Splash Park",
+       "en": "Splash Park",
+       "paid": false
+      },
+      {
+       "ru": "Возможность поиграть в гольф на чемпионских полях",
+       "uz": "Chempionat maydonlarida golf tajribasi",
+       "en": "Golf experience on championship courses",
+       "paid": true
+      },
+      {
+       "ru": "SPA-процедуры, восстанавливающие уходы и терапия",
+       "uz": "SPA variantlari, yangilovchi parvarishlar va davolovchi terapiyalar",
+       "en": "SPA options, rejuvenating treatments and therapeutic therapies",
+       "paid": true
+      },
+      {
+       "ru": "Традиционные летние концерты (Сыбель Джан, Фунда Арар, Алтай)",
+       "uz": "An'anaviy yozgi konsertlar (Sibel Can, Funda Arar, Altay)",
+       "en": "Traditional Summer Concerts (Sibel Can, Funda Arar, Altay)",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Jakuzi Suitler",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Sueno Hotels Golf Belek",
+      "uz": "Sueno Hotels Golf Belek",
+      "en": "Sueno Hotels Golf Belek"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-20",
+   "src": [
+    "https://sueno.com.tr/",
+    "https://sueno.com.tr/wp-content/uploads/2024/04/hover-section-side-gameland.webp",
+    "https://sueno.com.tr/wp-content/uploads/2024/04/hover-section-belek-lolipop.webp",
+    "https://sueno.com.tr/wp-content/uploads/2024/04/hover-section-belek-gameland.webp",
+    "https://sueno.com.tr/wp-content/uploads/2024/04/hover-section-side-lunapark.webp"
+   ]
+  },
+  "kamelya-selin-hotel": {
+   "name": "Kamelya Selin Hotel",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Турция",
+    "uz": "Antaliya, Turkiya",
+    "en": "Antalya, Turkey"
+   },
+   "addr": "Çolaklı, Manavgat, Antalya / Turkey",
+   "site": "https://www.kamelyacollection.com/en",
+   "match": [
+    "kamelya selin hotel"
+   ],
+   "imgs": [
+    "/img/hotels/kamelya-selin-hotel-1.jpg",
+    "/img/hotels/kamelya-selin-hotel-2.jpg",
+    "/img/hotels/kamelya-selin-hotel-3.jpg",
+    "/img/hotels/kamelya-selin-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: крупнейший пляж Сиде, 1-я линия",
+     "uz": "Plyaj: Sidening eng katta plyaji, 1-liniya",
+     "en": "Beach: Side's largest beach, 1st line"
+    },
+    {
+     "i": "✈️",
+     "ru": "Аэропорт: 50 минут от аэропорта Антальи",
+     "uz": "Aeroport: Antaliya aeroportidan 50 daqiqa",
+     "en": "Airport: 50 min from Antalya Airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: ультра все включено",
+     "uz": "Ovqatlanish: ultra barchasi kiritilgan",
+     "en": "Food: ultra all-inclusive"
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: клуб Chameleon, 6 детских бассейнов, аквапарк",
+     "uz": "Bolalar uchun: Chameleon klubi, 6 ta bolalar havzasi, akvapark",
+     "en": "For kids: Chameleon Club, 6 children's pools, aquapark"
+    }
+   ],
+   "desc": {
+    "ru": "Kamelya Selin Hotel 5* расположен в районе Чолаклы на первой линии у крупнейшего пляжа Сиде. Отель отлично подходит для семей и пар благодаря развитой инфраструктуре, включая детский клуб Chameleon, аквапарк, рестораны и спа-центр. Территория составляет 240 000 кв.м, гости могут наслаждаться турецкой и мировой кухней по системе ультра все включено.",
+    "uz": "Kamelya Selin Hotel 5* Cholakli tumanida, Sidening eng katta plyajida 1-liniyada joylashgan. Mehmonxona bolalar klubi, akvapark, restoranlar va spa markazi tufayli oilalar va juftliklar uchun juda mos keladi. Hududi 240 000 kv.m bo'lib, mehmonlar ultra barchasi kiritilgan tizim bo'yicha turk va jahon oshxonasidan bahramand bo'lishlari mumkin.",
+    "en": "Kamelya Selin Hotel 5* is located in Cholakli on the first line of Side's largest beach. The hotel is ideal for families and couples thanks to its developed infrastructure, including the Chameleon kids club, aquapark, restaurants, and spa center. The area is 240,000 sq.m, and guests can enjoy Turkish and world cuisines on an ultra all-inclusive basis."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1992",
+     "uz": "Ochilgan yili: 1992",
+     "en": "Opened: 1992"
+    },
+    {
+     "ru": "Реновация: 2007-2008",
+     "uz": "Renovatsiya: 2007-2008",
+     "en": "Renovated: 2007-2008"
+    },
+    {
+     "ru": "Площадь территории: 240 000 кв.м",
+     "uz": "Hududi: 240 000 kv.m",
+     "en": "Area: 240,000 sq.m"
+    },
+    {
+     "ru": "Звезды: 5",
+     "uz": "Yulduzlar: 5",
+     "en": "Stars: 5"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Plyaj: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "📍",
+     "w": false,
+     "ru": "Береговая линия: 1",
+     "uz": "Qirg'oq liniyasi: 1",
+     "en": "Beach line: 1"
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Трансфер из аэропорта: есть (VIP transfer)",
+     "uz": "Aeroport transferi: mavjud (VIP transfer)",
+     "en": "Airport transfer: available (VIP transfer)"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель",
+     "uz": "Oila uchun mo'ljallangan mehmonxona",
+     "en": "Family hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Крупнейший пляж Сиде",
+       "uz": "Sidening eng katta plyaji",
+       "en": "Side's largest beach",
+       "paid": false
+      },
+      {
+       "ru": "Кабана на пляже",
+       "uz": "Plyajdagi kabana",
+       "en": "Cabana on the beach",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ультра все включено",
+       "uz": "Ultra barchasi kiritilgan",
+       "en": "Ultra all-inclusive",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая и мировая кухни",
+       "uz": "Turk va jahon oshxonalari",
+       "en": "Turkish and world cuisines",
+       "paid": false
+      },
+      {
+       "ru": "Стильные рестораны и бары",
+       "uz": "Zamonaviy restoranlar va barlar",
+       "en": "Stylish restaurants and pleasant bars",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Chameleon",
+       "uz": "Chameleon bolalar klubi",
+       "en": "Chameleon Kids Club",
+       "paid": false
+      },
+      {
+       "ru": "6 детских бассейнов",
+       "uz": "6 ta bolalar havzasi",
+       "en": "6 children's pools",
+       "paid": false
+      },
+      {
+       "ru": "Водные горки",
+       "uz": "Suv slaydlari",
+       "en": "Water slides",
+       "paid": false
+      },
+      {
+       "ru": "Красочные фестивали",
+       "uz": "Rang-barang festivallar",
+       "en": "Colourful festivals",
+       "paid": false
+      },
+      {
+       "ru": "Настольные игры",
+       "uz": "Stol o'yinlari",
+       "en": "Parlour games",
+       "paid": false
+      },
+      {
+       "ru": "Вечерние шоу и специальные представления",
+       "uz": "Kechki shoular va maxsus tomoshalar",
+       "en": "Night shows and special shows",
+       "paid": false
+      },
+      {
+       "ru": "Мини-зоопарк",
+       "uz": "Mini-zoopark",
+       "en": "Mini zoo",
+       "paid": false
+      },
+      {
+       "ru": "Кинотеатр",
+       "uz": "Kinoteatr",
+       "en": "Movie theatre",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Havzalar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Новый аквапарк",
+       "uz": "Yangi akvapark",
+       "en": "New aquapark",
+       "paid": false
+      },
+      {
+       "ru": "Спа-процедуры (турецкая баня, сауна, джакузи) на площади 2.350 кв.м",
+       "uz": "Spa muolajalari (turk hamomi, sauna va jakuzi) 2.350 kv.m maydonda",
+       "en": "Spa treatments (Turkish Bath, sauna and jacuzzi) on a total area of 2,350 m²",
+       "paid": true
+      },
+      {
+       "ru": "Спортивные возможности и спортивные поля",
+       "uz": "Sport imkoniyatlari va sport maydonchalari",
+       "en": "Sports opportunities and sports fields",
+       "paid": false
+      },
+      {
+       "ru": "Команда аниматоров, шоу и танцоры",
+       "uz": "Animatsiya jamoasi, shoular va raqqoslar",
+       "en": "Entertainment team, breathtaking shows, extraordinary events, colourful dancers",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "VIP трансфер (Cabana A’la Carte Vip Transfer)",
+       "uz": "VIP transfer xizmati (Cabana A’la Carte Vip Transfer)",
+       "en": "VIP transfer service (Cabana A’la Carte Vip Transfer)",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-20",
+   "src": [
+    "https://www.kamelyacollection.com/en",
+    "https://www.kamelyacollection.com/en/gallery/live-stream",
+    "https://www.kamelyacollection.com/en/extra-services/vip-transfer",
+    "https://www.kamelyacollection.com/en/kids",
+    "https://www.kamelyacollection.com/en/location",
+    "https://www.kamelyacollection.com/en/gallery",
+    "https://www.kamelyacollection.com/images/uploads/12-2021/02_1640267012.jpg",
+    "https://www.kamelyacollection.com/images/uploads/12-2021/01_1640267012.jpg",
+    "https://www.kamelyacollection.com/images/uploads/07-2022/cabana-8-1658316219-2_1658736179.jpeg",
+    "https://www.kamelyacollection.com/images/uploads/01-2022/04_1643620710.jpeg"
+   ]
   }
  },
  "skip": {
@@ -56205,38 +56663,36 @@
   "land of legends kingdom hotel": "2026-12-19",
   "gloria serenity resort": "2026-12-19",
   "xanadu resort hotel": "2026-12-19",
-  "voyage belek golf & spa": "2026-12-13",
-  "selectum luxury resort belek": "2026-12-13",
-  "ic hotels santai family resort": "2026-12-13",
-  "ela excellence resort belek": "2026-12-13",
-  "sueno hotels golf belek": "2026-12-13",
-  "sunrise resort hotel": "2026-12-13",
-  "starlight resort hotel": "2026-12-13",
-  "kamelya selin hotel": "2026-12-13",
-  "kamelya world fulya hotel": "2026-12-13",
-  "nashira resort hotel & aqua": "2026-12-13",
-  "caneva resort side": "2026-12-13",
-  "tui magic life jacaranda": "2026-12-13",
-  "silence beach resort": "2026-12-13",
-  "asteria family resort side": "2026-12-13",
-  "crystal sunrise queen luxury resort & spa": "2026-12-13",
-  "crystal palace luxury resort & spa": "2026-12-13",
-  "crystal admiral resort suites & spa": "2026-12-13",
-  "side star elegance hotel": "2026-12-13",
-  "side star beach hotel": "2026-12-13",
-  "side star resort hotel": "2026-12-13",
-  "lory queen hotel": "2026-12-13",
-  "granada luxury beach": "2026-12-13",
-  "granada luxury okurcalar": "2026-12-13",
-  "senza the inn resort & spa": "2026-12-13",
+  "voyage belek golf & spa": "2026-12-20",
+  "selectum luxury resort belek": "2026-12-20",
+  "ic hotels santai family resort": "2026-12-20",
+  "ela excellence resort belek": "2026-12-20",
+  "sunrise resort hotel": "2026-12-20",
+  "starlight resort hotel": "2026-12-20",
+  "kamelya world fulya hotel": "2026-12-20",
+  "nashira resort hotel & aqua": "2026-12-20",
+  "caneva resort side": "2026-12-20",
+  "tui magic life jacaranda": "2026-12-20",
+  "silence beach resort": "2026-12-20",
+  "asteria family resort side": "2026-12-20",
+  "crystal sunrise queen luxury resort & spa": "2026-12-20",
+  "crystal palace luxury resort & spa": "2026-12-20",
+  "crystal admiral resort suites & spa": "2026-12-20",
+  "side star elegance hotel": "2026-12-20",
+  "side star beach hotel": "2026-12-20",
+  "side star resort hotel": "2026-12-20",
+  "lory queen hotel": "2026-12-20",
+  "granada luxury beach": "2026-12-20",
+  "granada luxury okurcalar": "2026-12-20",
+  "senza the inn resort & spa": "2026-12-20",
   "millennium place dubai marina": "2026-12-13",
   "crowne plaza dubai marina": "2026-12-13",
-  "mukarnas spa resort": "2026-12-13",
-  "long beach resort & spa deluxe": "2026-12-13",
+  "mukarnas spa resort": "2026-12-20",
+  "long beach resort & spa deluxe": "2026-12-20",
   "white city resort": "2026-12-13",
-  "lonicera world": "2026-12-13",
+  "lonicera world": "2026-12-20",
   "kirman sidera luxury resort": "2026-12-13",
-  "lonicera resort & spa": "2026-12-13",
+  "lonicera resort & spa": "2026-12-20",
   "kirman leodikya resort": "2026-12-13",
   "kirman arycanda de luxe": "2026-12-13",
   "justiniano club alanya": "2026-12-13",
