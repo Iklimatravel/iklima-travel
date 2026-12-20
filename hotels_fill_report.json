@@ -1,14 +1,8 @@
 {
- "time": "2026-12-20 13:58 UTC",
- "model": "gemini-3.5-flash-lite",
- "todo": [
-  "The Marmara Taksim 5*",
-  "Divan Istanbul 5*"
- ],
+ "time": "2026-12-20 17:55 UTC",
+ "model": null,
+ "todo": [],
  "added": 0,
- "report": [
-  "⚠️ The Marmara Taksim 5*: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Divan Istanbul 5*: ни официального сайта, ни страницы туроператора не найдено"
- ],
+ "report": [],
  "errors": []
 }
