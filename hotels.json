@@ -56495,6 +56495,759 @@
     "https://www.kamelyacollection.com/images/uploads/07-2022/cabana-8-1658316219-2_1658736179.jpeg",
     "https://www.kamelyacollection.com/images/uploads/01-2022/04_1643620710.jpeg"
    ]
+  },
+  "jumeirah-beach-hotel": {
+   "name": "Jumeirah Beach Hotel",
+   "stars": 5,
+   "c": "uae",
+   "city": {
+    "ru": "Дубай, ОАЭ",
+    "uz": "Dubay, BAO",
+    "en": "Dubai, UAE"
+   },
+   "addr": "Jumeirah Beach Hotel, Jumeirah Road, Umm Suqeim 3, PO Box 11416, Dubai, UAE",
+   "site": "https://www.jumeirah.com/en/stay/dubai/jumeirah-beach-hotel",
+   "match": [
+    "jumeirah beach hotel"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта Дубая (DXB) — 27.4 км.",
+     "uz": "Dubay aeroportigacha (DXB) masofa — 27.4 km.",
+     "en": "Distance to Dubai Airport (DXB) is 27.4 km."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны концепции питания: завтрак, обед и ужин.",
+     "uz": "Ovqatlanish konsepsiyalari mavjud: nonushta, tushlik va kechki ovqat.",
+     "en": "Meal concepts available: breakfast, lunch, and dinner."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей работают клуб Jumeirah Circle и мастерская The Gingerbread House Workshop.",
+     "uz": "Bolalar uchun Jumeirah Circle klubi va The Gingerbread House Workshop ustaxonasi ishlaydi.",
+     "en": "For kids: Jumeirah Circle club and The Gingerbread House Workshop."
+    }
+   ],
+   "desc": {
+    "ru": "Jumeirah Beach Hotel 5* отлично подходит для семейного отдыха и пар. Гостей ждет собственный пляж с белым песком, аквапарк Wild Wadi Waterpark, рестораны разных кухонь мира и бассейн с дорожками. Обратите внимание, что с домашними животными заселение запрещено.",
+    "uz": "Jumeirah Beach Hotel 5* oilaviy dam olish va juftliklar uchun ajoyib tanlov. Mehmonlarni oq qumli xususiy plyaj, Wild Wadi Waterpark akvaparki, dunyo oshxonalari restoranlari va basseyn kutmoqda. Uy hayvonlari bilan kelish taqiqlanganini unutmang.",
+    "en": "Jumeirah Beach Hotel 5* is great for families and couples. Guests can enjoy a private white sand beach, Wild Wadi Waterpark, international restaurants, and a lap pool. Please note that pets are not permitted."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1997",
+     "uz": "Ochilgan yili: 1997",
+     "en": "Opened in: 1997"
+    },
+    {
+     "ru": "Всего номеров: 599",
+     "uz": "Jami xonalar: 599",
+     "en": "Total rooms: 599"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, 1-я линия, расстояние до моря 500 метров.",
+     "uz": "Xususiy plyaj, 1-liniya, dengizgacha masofa 500 metr.",
+     "en": "Private beach, 1st line, 500 meters to the sea."
+    },
+    {
+     "i": "🎢",
+     "w": false,
+     "ru": "Бесплатный ежедневный доступ в аквапарк Wild Wadi Waterpark.",
+     "uz": "Wild Wadi Waterpark akvaparkiga bepul kunlik kirish.",
+     "en": "Complimentary daily access to Wild Wadi Waterpark."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Работает детский клуб Jumeirah Circle.",
+     "uz": "Jumeirah Circle bolalar klubi ishlaydi.",
+     "en": "Jumeirah Circle kids club is available."
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Размещение с домашними животными запрещено.",
+     "uz": "Uy hayvonlari bilan joylashish taqiqlangan.",
+     "en": "Pets are not permitted."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Заезд с 15:00, выезд до 12:00.",
+     "uz": "Ro'yxatdan o'tish 15:00 dan, chiqish 12:00 gacha.",
+     "en": "Check-in from 15:00, check-out until 12:00."
+    },
+    {
+     "i": "🆔",
+     "w": true,
+     "ru": "При заезде требуется предъявить оригинал документа, удостоверяющего личность (паспорт).",
+     "uz": "Kelganda shaxsni tasdiqlovchi hujjatning asli (pasport) talab qilinadi.",
+     "en": "Original valid identification upon check-in (Passport)."
+    },
+    {
+     "i": "🚬",
+     "w": false,
+     "ru": "Курение разрешено в некоторых номерах.",
+     "uz": "Ba'zi xonalarda chekishga ruxsat etiladi.",
+     "en": "Smoking in some rooms is permitted."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Лимит наличных платежей: до 100 000 AED для индивидуальных гостей, до 200 000 AED для пар, семей и групп за весь период проживания.",
+     "uz": "Naqd pul to'lovlari limiti: yakka tartibdagi mehmonlar uchun 100 000 AED gacha, juftliklar va oilalar uchun 200 000 AED gacha.",
+     "en": "Cash payments limit: AED 100,000 for individual guests; AED 200,000 for couples and families per stay."
+    },
+    {
+     "i": "🚁",
+     "w": true,
+     "ru": "Запуск дронов на территории отеля запрещен законом.",
+     "uz": "Mehmonxona hududida dronlarni uchirish qonun bilan taqiqlangan.",
+     "en": "Drones are prohibited by law around the premises."
+    },
+    {
+     "i": "📄",
+     "w": true,
+     "ru": "При проживании от 30 ночей до заезда требуется подписать соглашение о проживании.",
+     "uz": "30 kecha va undan ortiq qolish uchun kelishdan oldin imzolangan shartnoma talab qilinadi.",
+     "en": "For stays of 30 nights or more, a signed agreement will be required before arrival."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж",
+       "uz": "Xususiy plyaj",
+       "en": "Private beach",
+       "paid": false
+      },
+      {
+       "ru": "Белый песок",
+       "uz": "Oq qum",
+       "en": "White sands",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Концепции питания: завтрак, обед, ужин",
+       "uz": "Ovqatlanish konsepsiyalari: nonushta, tushlik, kechki ovqat",
+       "en": "Meal concepts: breakfast, lunch, dinner",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны и бары",
+       "uz": "Restoran va barlar",
+       "en": "Restaurants and bars",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Jumeirah Circle",
+       "uz": "Jumeirah Circle bolalar klubi",
+       "en": "Jumeirah Circle kids club",
+       "paid": false
+      },
+      {
+       "ru": "Мастерская The Gingerbread House Workshop",
+       "uz": "The Gingerbread House Workshop ustaxonasi",
+       "en": "The Gingerbread House Workshop",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Пять бассейнов и бассейн с дорожками",
+       "uz": "Besh ta basseyn va suzish yo'lakchali basseyn",
+       "en": "Five pools and a lap pool",
+       "paid": false
+      },
+      {
+       "ru": "Аквапарк Wild Wadi Waterpark",
+       "uz": "Wild Wadi Waterpark akvaparki",
+       "en": "Wild Wadi Waterpark",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Talise Spa и тренажерный зал J Club",
+       "uz": "Talise Spa markazi va J Club sport zali",
+       "en": "Talise Spa and J Club gym",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi",
+       "uz": "Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Онлайн-регистрация",
+       "uz": "Onlayn ro'yxatdan o'tish",
+       "en": "Online Check-in Service",
+       "paid": false
+      },
+      {
+       "ru": "Услуги дворецкого в виллах",
+       "uz": "Villalarda shaxsiy xizmatkor xizmati",
+       "en": "Personal butler service in villas",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Ocean Deluxe",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на океан",
+      "uz": "Okeanga manzara",
+      "en": "Ocean views"
+     }
+    },
+    {
+     "n": "Ocean Family Deluxe",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Семейный комфорт",
+      "uz": "Oila uchun qulaylik",
+      "en": "Family comfort"
+     }
+    },
+    {
+     "n": "Ocean Deluxe Balcony",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Балкон с видом",
+      "uz": "Manzarali balkon",
+      "en": "Balcony views"
+     }
+    },
+    {
+     "n": "Two Bedroom Ocean Family Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Два соединенных номера",
+      "uz": "Ikkita birlashtirilgan xona",
+      "en": "Two Interconnecting Rooms"
+     }
+    },
+    {
+     "n": "Ocean Club",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Привилегии клуба",
+      "uz": "Klub imtiyozlari",
+      "en": "Club benefits"
+     }
+    },
+    {
+     "n": "Ocean Balcony Club",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Балкон и привилегии клуба",
+      "uz": "Balkon va klub imtiyozlari",
+      "en": "Balcony, Club benefits"
+     }
+    },
+    {
+     "n": "Ocean Family Club",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Для семьи, клубные привилегии",
+      "uz": "Oila uchun, klub imtiyozlari",
+      "en": "Family, Club benefits"
+     }
+    },
+    {
+     "n": "Two Bedroom Ocean Club",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Два семейных пространства",
+      "uz": "Ikkita oilaviy makon",
+      "en": "Two family spaces, Club benefits"
+     }
+    },
+    {
+     "n": "One Bedroom Ocean Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на залив",
+      "uz": " Qo'ltiq manzarasi",
+      "en": "Gulf vistas"
+     }
+    },
+    {
+     "n": "Two Bedroom Ocean Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Для семейного отдыха",
+      "uz": "Oila bilan dam olish uchun",
+      "en": "Family holiday"
+     }
+    },
+    {
+     "n": "Three Bedroom Ocean Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на горизонт, привилегии люкса",
+      "uz": "Ufq manzarasi, lyuks imtiyozlari",
+      "en": "Suite privileges, skyline views"
+     }
+    },
+    {
+     "n": "Family Garden Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Частная терраса, рядом с садом и бассейном",
+      "uz": "Shaxsiy terras, bog' va basseyn yaqinida",
+      "en": "Private terrace, near pool and gardens"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-21",
+   "src": [
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-beach-hotel",
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-beach-hotel/exclusive-offers",
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-beach-hotel/gallery",
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-beach-hotel/accommodation",
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-beach-hotel/dining",
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-beach-hotel/wellbeing"
+   ]
+  },
+  "five-palm-jumeirah-dubai": {
+   "name": "Five Palm Jumeirah Dubai",
+   "stars": 5,
+   "c": "uae",
+   "city": {
+    "ru": "Палм-Джумейра, Дубай, ОАЭ",
+    "uz": "Palm-Jumeyra, Dubay, BAO",
+    "en": "Palm Jumeirah, Dubai, UAE"
+   },
+   "addr": "Palm Jumeirah, Dubai, UAE",
+   "site": "https://palmjumeirah.fivehotelsandresorts.com/",
+   "match": [
+    "five palm jumeirah dubai"
+   ],
+   "imgs": [
+    "/img/hotels/five-palm-jumeirah-dubai-1.jpg",
+    "/img/hotels/five-palm-jumeirah-dubai-2.jpg",
+    "/img/hotels/five-palm-jumeirah-dubai-3.jpg",
+    "/img/hotels/five-palm-jumeirah-dubai-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный частный пляж длиной 150 метров с комфортными шезлонгами",
+     "uz": "Qulay shezlonglarga ega 150 metrli xususiy plyaj",
+     "en": "150-metre private beach with ultra-luxe sun loungers"
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта Dubai International — 35 км, до Abu Dhabi International — 120 км",
+     "uz": "Dubay xalqaro aeroportigacha 35 km, Abu-Dabi aeroportigacha 120 km",
+     "en": "35 km to Dubai International Airport, 120 km to Abu Dhabi International Airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Разнообразные рестораны японской, китайской и итальянской кухни, а также бары",
+     "uz": "Japan, Xitoy va Italiya oshxonasi restoranlari hamda barlar",
+     "en": "Various restaurants featuring Japanese, Chinese, and Italian cuisines, plus bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб для детей от 2 до 12 лет",
+     "uz": "2 yoshdan 12 yoshgacha bo'lgan bolalar uchun bolalar klubi",
+     "en": "Kids Club for children aged 2 to 12 years old"
+    }
+   ],
+   "desc": {
+    "ru": "Роскошный 5-звездочный отель на Палм-Джумейра отлично подходит для пар и семейного отдыха. К услугам гостей собственный пляж, великолепные рестораны, бассейны и условия для отдыха. Обратите внимание, что спа-центр принимает гостей только старше 16 лет, а некоторые бассейны имеют возрастные ограничения.",
+    "uz": "Palm-Jumeyradagi hashamatli 5 yulduzli mehmonxona juftliklar va oilaviy hordiq uchun juda mos keladi. Mehmonlar ixtiyorida xususiy plyaj, ajoyib restoranlar, hovuzlar mavjud. E'tibor bering, spa markazi faqat 16 yoshdan oshgan mehmonlarni qabul qiladi, ayrim hovuzlarda esa yosh cheklovlari bor.",
+    "en": "A luxury 5-star hotel on Palm Jumeirah, perfect for couples and family getaways. Guests can enjoy a private beach, fine dining restaurants, pools, and leisure facilities. Please note that the spa is for guests 16 and older, and certain pools have age restrictions."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "💳",
+     "w": true,
+     "ru": "При заезде требуется предоавторизация по кредитной карте или депозит наличными. Для резиденций: от AED 2000 до AED 5000 (в зависимости от ночей) или сумма проживания с налогами плюс AED 500 за номер за ночь.",
+     "uz": "Kelganda kredit karta orqali avtorizatsiya yoki naqd pul depoziti talab qilinadi. Rezidensiyalar uchun: kechalar soniga qarab 2000 AED dan 5000 AED gacha yoki soliqlar bilan yashash narxi ustiga har bir xona uchun kuniga 500 AED.",
+     "en": "Credit card pre-authorisation or cash deposit required upon check-in. For residences: AED 2000 to AED 5000 depending on nights, or total stay with taxes plus AED 500 per room per night."
+    },
+    {
+     "i": "🪪",
+     "w": true,
+     "ru": "Обязательно предоставление физического документа, удостоверяющего личность (паспорт, Emirates ID) для каждого гостя. Кредитная карта при заезде должна быть оформлена на имя гостя, совершившего бронирование.",
+     "uz": "Har bir mehmon uchun shaxsni tasdiqlovchi jismoniy hujjat (pasport yoki Emirates ID) taqdim etish shart. Kelganda taqdim etiladigan kredit karta bron qilgan mehmon nomiga bo'lishi kerak.",
+     "en": "Physical ID document (passport or Emirates ID) required for every guest. Credit card at check-in must be under the name of the guest who made the booking."
+    },
+    {
+     "i": "🔞",
+     "w": true,
+     "ru": "Спа-центр доступен только для гостей старше 16 лет. Бассейны Social Pool и Beach Pool By FIVE предназначены для детей старше 6 лет.",
+     "uz": "Spa markazi faqat 16 yoshdan oshgan mehmonlar uchun. Social Pool va Beach Pool By FIVE hovuzlari 6 yoshdan katta bolalar uchungina mo'ljallangan.",
+     "en": "Spa is strictly for guests 16 and older. Social Pool and Beach Pool By FIVE are for children over 6 years old."
+    },
+    {
+     "i": "🕒",
+     "w": false,
+     "ru": "Время заезда — с 15:00, выезд — до 12:00.",
+     "uz": "Kelish vaqti — 15:00 dan, chiqish — 12:00 gacha.",
+     "en": "Check-in time is from 15:00, check-out is until 12:00."
+    },
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия.",
+     "uz": "Plyaj: xususiy, 1-chi qator.",
+     "en": "Beach: private, 1st line."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб работает для детей от 2 до 12 лет (бесплатно 2 часа ежедневно с 9:00 до 20:00).",
+     "uz": "Bolalar klubi 2 yoshdan 12 yoshgacha bo'lgan bolalar uchun ishlaydi (soat 9:00 dan 20:00 gacha har kuni 2 soat bepul).",
+     "en": "Kids club operates for children aged 2 to 12 years (free for two hours daily from 9:00 to 20:00)."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен высокоскоростной Wi-Fi.",
+     "uz": "Hududda yuqori tezlikdagi Wi-Fi mavjud.",
+     "en": "High-speed Wi-Fi is available across the property."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "150-метровый частный пляж",
+       "uz": "150 metrlik xususiy plyaj",
+       "en": "150-metre private beach",
+       "paid": false
+      },
+      {
+       "ru": "Ультра-люкс шезлонги",
+       "uz": "O'ta qulay shezlonglar",
+       "en": "Ultra-luxe sun loungers",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Рестораны японской, китайской и итальянской кухни (Maiden Shanghai, Cinque, Beach by FIVE, Praia)",
+       "uz": "Japan, Xitoy va Italiya oshxonasi restoranlari (Maiden Shanghai, Cinque, Beach by FIVE, Praia)",
+       "en": "Japanese, Chinese and Italian restaurants (Maiden Shanghai, Cinque, Beach by FIVE, Praia)",
+       "paid": true
+      },
+      {
+       "ru": "Бары и лаунжи (The Penthouse, Bohemia Beach Club, The Social Pool)",
+       "uz": "Barlar va loujnlar (The Penthouse, Bohemia Beach Club, The Social Pool)",
+       "en": "Bars and lounges (The Penthouse, Bohemia Beach Club, The Social Pool)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Kids Club and Pool (для детей 2-12 лет, бесплатно 2 часа ежедневно с 9:00 до 20:00)",
+       "uz": "Kids Club and Pool bolalar klubi (2-12 yoshli bolalar uchun, har kuni soat 9:00 dan 20:00 gacha 2 soat bepul)",
+       "en": "Kids Club and Pool kids club (for children 2-12 years old, free for 2 hours daily from 9:00 to 20:00)",
+       "paid": false
+      },
+      {
+       "ru": "Детские бассейны (Kids pool только для детей до 6 лет)",
+       "uz": "Bolalar hovuzlari (Kids pool faqat 6 yoshgacha bo'lgan bolalar uchun)",
+       "en": "Kids pools (Kids pool only for children under 6 years old)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны с прямым доступом к Аравийскому заливу, инфинити-бассейны и джакузи",
+       "uz": "Arab qo'ltig'iga to'g'ridan-to'g'ri chiqish joyi bor hovuzlar, cheksiz hovuzlar va jakuzi",
+       "en": "Pools with direct access to the Arabian Gulf, infinity pools and jacuzzis",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр ReFIVE Spa и фитнес-студия Move at FIVE",
+       "uz": "ReFIVE Spa markazi va Move at FIVE fitnes studiyasi",
+       "en": "ReFIVE Spa and Move at FIVE fitness studio",
+       "paid": true
+      },
+      {
+       "ru": "Ночной клуб The Penthouse и пляжные вечеринки Bohemia Beach Club",
+       "uz": "The Penthouse tungi klubi va Bohemia Beach Club plyaj kechalari",
+       "en": "The Penthouse night club and Bohemia Beach Club beach parties",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высокоскоростной Wi-Fi",
+       "uz": "Yuqori tezlikdagi Wi-Fi",
+       "en": "High-speed internet / Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер на автомобиле Tesla (в одну сторону)",
+       "uz": "Tesla avtomobilida transfer (bir tomonga)",
+       "en": "Tesla hotel shuttle transfer (one way)",
+       "paid": true
+      },
+      {
+       "ru": "Парковка (комплимент для гостей отеля при использовании услуг, либо при чеке от 100 AED)",
+       "uz": "Avtoturargoh (mehmonxona xizmatlaridan foydalanganda yoki 100 AED chek bo'lganda bepul)",
+       "en": "Parking (complimentary for hotel guests using services, or with min check of AED 100)",
+       "paid": true
+      },
+      {
+       "ru": "Консьерж-сервис First-in-Class",
+       "uz": "First-in-Class konsyerj xizmati",
+       "en": "First-in-Class Concierge Service",
+       "paid": false
+      },
+      {
+       "ru": "Групповой йога-класс при бронировании номера",
+       "uz": "Xona bron qilinganda guruhli yoga darsi",
+       "en": "Complimentary group yoga class when booking a room",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior",
+     "m2": 38,
+     "max": "3",
+     "x": {
+      "ru": "1 King Bed, вид на город, балкон",
+      "uz": "1 ta King yotoq, shahar manzarasi, balkon",
+      "en": "1 King Bed, city view, balcony"
+     }
+    },
+    {
+     "n": "Superior | Double Queen",
+     "m2": 38,
+     "max": "4",
+     "x": {
+      "ru": "2 Queen Beds, вид на город, балкон",
+      "uz": "2 ta Queen yotoq, shahar manzarasi, balkon",
+      "en": "2 Queen Beds, city view, balcony"
+     }
+    },
+    {
+     "n": "Superior | Sea View",
+     "m2": 38,
+     "max": "3",
+     "x": {
+      "ru": "1 King Bed, частичный вид на море и Burj Al Arab, балкон",
+      "uz": "1 ta King yotoq, qisman dengiz va Burj Al Arab manzarasi, balkon",
+      "en": "1 King Bed, partial sea view and Burj Al Arab, balcony"
+     }
+    },
+    {
+     "n": "Luxe Sea View",
+     "m2": 38,
+     "max": "3",
+     "x": {
+      "ru": "1 King Bed, вид на Dubai Marina, балкон",
+      "uz": "1 ta King yotoq, Dubai Marina manzarasi, balkon",
+      "en": "1 King Bed, Dubai Marina views, balcony"
+     }
+    },
+    {
+     "n": "Luxe Sea View | Double Queen",
+     "m2": 38,
+     "max": "4",
+     "x": {
+      "ru": "2 Queen Beds, вид на Dubai Marina, балкон",
+      "uz": "2 ta Queen yotoq, Dubai Marina manzarasi, balkon",
+      "en": "2 Queen Beds, Dubai Marina views, balcony"
+     }
+    },
+    {
+     "n": "Junior Suite | Sea View",
+     "m2": 55,
+     "max": "3",
+     "x": {
+      "ru": "1 King Bed, вид на море, гардеробная",
+      "uz": "1 ta King yotoq, dengiz manzarasi, kiyinish xonasi",
+      "en": "1 King Sea view, walk-in wardrobe"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 55,
+     "max": "3",
+     "x": {
+      "ru": "1 King Bed",
+      "uz": "1 ta King yotoq",
+      "en": "1 King Bed"
+     }
+    },
+    {
+     "n": "Luxe One Bedroom Suite | Sea View",
+     "m2": 80,
+     "max": "4",
+     "x": {
+      "ru": "1 King Bed, гостиная зона, кухня",
+      "uz": "1 ta King yotoq, yashash xonasi, oshxona",
+      "en": "1 King Bed, living space, kitchen"
+     }
+    },
+    {
+     "n": "Luxe Two Bedroom Suite | Sea View",
+     "m2": 125,
+     "max": "5",
+     "x": {
+      "ru": "1 King и 2 Queen Beds, кухня, балкон",
+      "uz": "1 ta King va 2 ta Queen yotoq, oshxona, balkon",
+      "en": "1 King, 2 Queen Beds, kitchen, private balcony"
+     }
+    },
+    {
+     "n": "2 BED | Penthouse w/ Pool",
+     "m2": 175,
+     "max": "5",
+     "x": {
+      "ru": "2 King Beds, личный бассейн",
+      "uz": "2 ta King yotoq, shaxsiy hovuz",
+      "en": "2 King Beds, private pool"
+     }
+    },
+    {
+     "n": "2 BED | Skyline Suite | Sea View",
+     "m2": 132,
+     "max": "5",
+     "x": {
+      "ru": "1 King и 1 Queen Bed, вид на море",
+      "uz": "1 ta King va 1 ta Queen yotoq, dengiz manzarasi",
+      "en": "1 King Bed & 1 Queen Bed, sea view"
+     }
+    },
+    {
+     "n": "3 BED | Skyline Suite | Sea View",
+     "m2": 196,
+     "max": "7",
+     "x": {
+      "ru": "3 King Beds, вид на море",
+      "uz": "3 ta King yotoq, dengiz manzarasi",
+      "en": "3 King Beds, sea view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-21",
+   "src": [
+    "https://palmjumeirah.fivehotelsandresorts.com/",
+    "https://palmjumeirah.fivehotelsandresorts.com/accommodation/",
+    "https://palmjumeirah.fivehotelsandresorts.com/spa-wellbeing/",
+    "https://palmjumeirah.fivehotelsandresorts.com/gallery/",
+    "https://palmjumeirah.fivehotelsandresorts.com/faqs/",
+    "https://palmjumeirah.fivehotelsandresorts.com/accommodation/superior/",
+    "https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2024/06/Beach-by-FIVE-palm-jumeirah.jpg",
+    "https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2024/05/FB_Web-13.jpg",
+    "https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2026/03/FB-WEB.jpg",
+    "https://palmjumeirah.fivehotelsandresorts.com/wp-content/uploads/2026/05/Lifestyle-2.jpg-1.jpg"
+   ]
   }
  },
  "skip": {
@@ -56749,34 +57502,32 @@
   "cvk park bosphorus hotel istanbul 5*": "2026-12-20",
   "the marmara taksim 5*": "2026-12-20",
   "divan istanbul 5*": "2026-12-20",
-  "titanic city taksim 4*": "2026-12-14",
-  "ramada plaza by wyndham istanbul city center 5*": "2026-12-14",
-  "elite world grand istanbul basın ekspres 5*": "2026-12-14",
-  "elite world istanbul taksim 5*": "2026-12-14",
-  "point hotel taksim 5*": "2026-12-14",
-  "barcelo istanbul 5*": "2026-12-14",
-  "intercontinental istanbul 5*": "2026-12-14",
-  "golden tulip istanbul bayrampasa 5*": "2026-12-14",
-  "dosso dossi hotels & spa downtown 5*": "2026-12-14",
-  "akra istanbul 5*": "2026-12-14",
-  "orient express hotel by orka hotels 4*": "2026-12-14",
-  "sura hagia sophia hotel 5*": "2026-12-14",
-  "burj al arab jumeirah": "2026-12-14",
-  "jumeirah beach hotel": "2026-12-14",
-  "atlantis, the palm": "2026-12-14",
-  "rixos the palm dubai hotel & suites": "2026-12-14",
-  "habtoor grand resort, autograph collection": "2026-12-14",
-  "madinat jumeirah mina a'salam": "2026-12-14",
-  "atlantis the royal": "2026-12-14",
-  "w dubai - the palm": "2026-12-14",
-  "sofitel dubai the palm": "2026-12-14",
-  "five palm jumeirah dubai": "2026-12-14",
-  "one&only royal mirage": "2026-12-14",
-  "armani hotel dubai": "2026-12-14",
-  "address downtown": "2026-12-14",
-  "address sky view": "2026-12-14",
-  "palace downtown": "2026-12-14",
-  "vida downtown": "2026-12-14",
+  "titanic city taksim 4*": "2026-12-21",
+  "ramada plaza by wyndham istanbul city center 5*": "2026-12-21",
+  "elite world grand istanbul basın ekspres 5*": "2026-12-21",
+  "elite world istanbul taksim 5*": "2026-12-21",
+  "point hotel taksim 5*": "2026-12-21",
+  "barcelo istanbul 5*": "2026-12-21",
+  "intercontinental istanbul 5*": "2026-12-21",
+  "golden tulip istanbul bayrampasa 5*": "2026-12-21",
+  "dosso dossi hotels & spa downtown 5*": "2026-12-21",
+  "akra istanbul 5*": "2026-12-21",
+  "orient express hotel by orka hotels 4*": "2026-12-21",
+  "sura hagia sophia hotel 5*": "2026-12-21",
+  "burj al arab jumeirah": "2026-12-21",
+  "atlantis, the palm": "2026-12-21",
+  "rixos the palm dubai hotel & suites": "2026-12-21",
+  "habtoor grand resort, autograph collection": "2026-12-21",
+  "madinat jumeirah mina a'salam": "2026-12-21",
+  "atlantis the royal": "2026-12-21",
+  "w dubai - the palm": "2026-12-21",
+  "sofitel dubai the palm": "2026-12-21",
+  "one&only royal mirage": "2026-12-21",
+  "armani hotel dubai": "2026-12-21",
+  "address downtown": "2026-12-21",
+  "address sky view": "2026-12-21",
+  "palace downtown": "2026-12-21",
+  "vida downtown": "2026-12-21",
   "grand hyatt dubai": "2026-12-14",
   "sheraton grand hotel, dubai": "2026-12-14",
   "hyatt regency dubai creek heights": "2026-12-14",
