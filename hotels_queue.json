@@ -1371,11 +1371,6 @@
    "resort": "Рас-эль-Хайма"
   },
   {
-   "raw": "Mövenpick Resort Al Marjan Island",
-   "c": "uae",
-   "resort": "Рас-эль-Хайма"
-  },
-  {
    "raw": "Radisson Resort Ras Al Khaimah Marjan Island",
    "c": "uae",
    "resort": "Рас-эль-Хайма"
@@ -1602,11 +1597,6 @@
   },
   {
    "raw": "Sharjah Premiere Hotel & Resort 3*",
-   "c": "uae",
-   "resort": "Шарджа"
-  },
-  {
-   "raw": "Lou'lou'a Beach Resort Sharjah 3*",
    "c": "uae",
    "resort": "Шарджа"
   },

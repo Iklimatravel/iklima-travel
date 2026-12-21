@@ -58824,6 +58824,219 @@
    "src": [
     "https://movenpick.accor.com/en/hotels/ras-al-khaimah/B4W0.html"
    ]
+  },
+  "lou-lou-a-beach-resort-sharjah": {
+   "name": "Lou'lou'a Beach Resort Sharjah",
+   "stars": null,
+   "c": "uae",
+   "city": {
+    "ru": "Шарджа, ОАЭ",
+    "uz": "Sharja, BAA",
+    "en": "Sharjah, UAE"
+   },
+   "addr": "Al Khan Area-sea Front, P.O. Box 6015",
+   "site": "https://loulouabeach.com/",
+   "match": [
+    "lou'lou'a beach resort sharjah",
+    "lou'lou'a beach resort sharjah 3*"
+   ],
+   "imgs": [
+    "/img/hotels/lou-lou-a-beach-resort-sharjah-1.jpg",
+    "/img/hotels/lou-lou-a-beach-resort-sharjah-2.jpg",
+    "/img/hotels/lou-lou-a-beach-resort-sharjah-3.jpg",
+    "/img/hotels/lou-lou-a-beach-resort-sharjah-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "Всего в отеле 134 номера различных категорий.",
+     "uz": "Mehmonxonada jami 134 ta xona mavjud.",
+     "en": "Total of 134 rooms in the hotel."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны завтраки, обеды, ужины, а также круглосуточное обслуживание номеров.",
+     "uz": "Nonushta, tushki va kechki ovqatlar, shuningdek 24 soatlik xonaga xizmat ko'rsatish mavjud.",
+     "en": "Breakfast, lunch, dinner, and 24-hour room service are available."
+    },
+    {
+     "i": "📍",
+     "ru": "Расположен в районе Аль-Хан, на первой береговой линии у моря.",
+     "uz": "Al-Xan hududida, dengiz bo'yida joylashgan.",
+     "en": "Located in Al Khan Area, sea front."
+    },
+    {
+     "i": "👔",
+     "ru": "Имеются условия для проведения деловых встреч и мероприятий до 150 человек.",
+     "uz": "150 kishigacha bo'lgan tadbirlar va uchrashuvlarni o'tkazish imkoniyatlari mavjud.",
+     "en": "Facilities for hosting meetings and events up to 150 persons are available."
+    }
+   ],
+   "desc": {
+    "ru": "Lou'lou'a Beach Resort Sharjah предлагает гостям 134 номера с видом на город или море, а также люксы с традиционной элегантностью. На территории работают рестораны международной кухни, кафе и круглосуточная доставка еды в номер. Отель отлично подойдет для спокойного отдыха пар и семей. Обратите внимание на правила: гостей нельзя приглашать в номер, принимать их можно только в лобби.",
+    "uz": "Lou'lou'a Beach Resort Sharjah mehmonlarga shahar yoki dengiz manzarali 134 ta xonani hamda an'anaviy nafosatga ega lyuks xonalarni taklif etadi. Hududda xalqaro oshxona restoranlari, kafe va 24 soatlik xonaga ovqat buyurtma qilish xizmati ishlaydi. Mehmonxona juftliklar va oilalar uchun qulay dam olishga mos keladi. E'tibor bering: mehmonlarni xonaga kiritish taqiqlangan, ular bilan faqat lobbida uchrashish mumkin.",
+    "en": "Lou'lou'a Beach Resort Sharjah offers 134 rooms with city or sea view, as well as suites with traditional elegance. International restaurants, a cafe, and 24-hour room service are available on-site. The hotel is well-suited for relaxing stays of couples and families. Please note the policy: visitors are not allowed in the room and may be met in the lobby only."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🚫",
+     "w": true,
+     "ru": "Посетители не допускаются в номер; встречаться с гостями можно только в лобби.",
+     "uz": "Mehmonlarni xonaga kiritish taqiqlangan; mehmonlar bilan faqat lobbida uchrashish mumkin.",
+     "en": "Visitors are not allowed in the room; visitors may be met in the lobby only."
+    },
+    {
+     "i": "💳",
+     "w": true,
+     "ru": "При регистрации заезда необходимо предъявить оригинальную кредитную карту, использованную при бронировании.",
+     "uz": "Ro'yxatdan o'tish paytida bron qilish uchun ishlatilgan asl kredit kartasini taqdim etish shart.",
+     "en": "Guests must present the original credit card used at the time of the booking upon check in."
+    },
+    {
+     "i": "💵",
+     "w": true,
+     "ru": "Если карта отличается, вас попросят оплатить счет за отель наличными.",
+     "uz": "Agar karta boshqa bo'lsa, mehmonxona hisobini naqd pulda to'lash talab etiladi.",
+     "en": "If different, guest will be asked to settle the hotel bill in cash."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "Применяются дополнительные налоги.",
+     "uz": "Qo'shimcha soliqlar qo'llaniladi.",
+     "en": "Taxes are applicable."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Международная кухня",
+       "uz": "Xalqaro oshxona",
+       "en": "International cuisine",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан a la carte",
+       "uz": "A la carte restorani",
+       "en": "A la carte",
+       "paid": true
+      },
+      {
+       "ru": "Шведский стол на завтрак, обед и ужин",
+       "uz": "Nonushta, tushki va kechki ovqat uchun Shved stoli",
+       "en": "Buffets for breakfast, lunch and dinner",
+       "paid": false
+      },
+      {
+       "ru": "Легкие закуски и напитки",
+       "uz": "Yengil gazaklar va ichimliklar",
+       "en": "Light snacks and reviving beverages",
+       "paid": true
+      },
+      {
+       "ru": "Горячие напитки, чай и свежесваренный кофе",
+       "uz": "Issiq ichimliklar, choy yoki yangi damlangan qahva",
+       "en": "Hot beverage, tea or freshly brewed coffee",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Al Khaimah",
+       "uz": "Al Khaimah restorani",
+       "en": "Al Khaimah Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан у бассейна Al Waha",
+       "uz": "Al Waha basseyn restorani",
+       "en": "Al Waha Pool Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Кафе Lou Lou",
+       "uz": "Lou Lou kafe",
+       "en": "Lou Lou Cafe",
+       "paid": true
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "24 soatlik xonaga xizmat ko'rsatish",
+       "en": "Room Service / In-Room Dinning service available 24 hours a day",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Банкетный зал и инфраструктура для проведения конференций, семинаров и свадеб до 150 человек",
+       "uz": "150 kishigacha bo'lgan anjumanlar, seminarlar, banketlar va to'ylar uchun zallar va infratuzilma",
+       "en": "Ballroom / infrastructure of hosting conferences, seminars, banquets, weddings up to 150 persons",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Room with City View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на город",
+      "uz": "Shahar manzarasi",
+      "en": "City view"
+     }
+    },
+    {
+     "n": "Room with Sea View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Традиционная элегантность, современные удобства и живописный вид",
+      "uz": "An'anaviy nafosat, zamonaviy qulayliklar va go'zal manzara",
+      "en": "Traditional elegance and modern facilities, picturesque view"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-21",
+   "src": [
+    "https://loulouabeach.com/",
+    "https://loulouabeach.com/en/about",
+    "https://loulouabeach.com/en/rooms",
+    "https://loulouabeach.com/en/restaurant",
+    "https://loulouabeach.com/en/information",
+    "https://loulouabeach.com/en/gallery",
+    "https://loulouabeach.com/gallery/Reception.jpg",
+    "https://loulouabeach.com/gallery/Private_Pool.jpg",
+    "https://loulouabeach.com/gallery/Standard_Double_Room.jpg",
+    "https://loulouabeach.com/gallery/Standard_Twin_Room.jpg"
+   ]
   }
  },
  "skip": {
@@ -59178,35 +59391,34 @@
   "sahara beach resort & spa 5*": "2026-12-21",
   "radisson blu resort sharjah 5*": "2026-12-21",
   "occidental sharjah grand 4*": "2026-12-21",
-  "copthorne hotel sharjah 4*": "2026-12-14",
+  "copthorne hotel sharjah 4*": "2026-12-21",
   "four points by sheraton sharjah 4*": "2026-12-21",
-  "city max hotel sharjah 3*": "2026-12-14",
+  "city max hotel sharjah 3*": "2026-12-21",
   "al seef resort & spa by andalus 5*": "2026-12-21",
-  "crystal plaza hotel 2*": "2026-12-14",
-  "ramada beach hotel sharjah 4*": "2026-12-14",
-  "sharjah premiere hotel & resort 3*": "2026-12-14",
-  "lou'lou'a beach resort sharjah 3*": "2026-12-14",
-  "luxuria hotel sharjah 4*": "2026-12-14",
-  "hotel holiday international 4*": "2026-12-14",
-  "aldar hotel 3*": "2026-12-14",
-  "verona resort 3*": "2026-12-14",
-  "golden tulip sharjah 4*": "2026-12-14",
-  "time ruby hotel apartments 4*": "2026-12-14",
-  "sun island resort & spa": "2026-12-14",
-  "royal island resort & spa": "2026-12-14",
-  "holiday island resort & spa": "2026-12-14",
-  "sun siyam olhuveli": "2026-12-14",
-  "oblu nature helengeli": "2026-12-14",
-  "oblu select sangeli": "2026-12-14",
-  "hard rock hotel maldives": "2026-12-14",
-  "saii lagoon maldives, curio collection by hilton": "2026-12-14",
-  "sheraton maldives full moon resort & spa": "2026-12-14",
-  "jw marriott maldives resort & spa": "2026-12-14",
-  "the westin maldives miriandhoo resort": "2026-12-14",
-  "le meridien phuket beach resort": "2026-12-14",
-  "riu atoll": "2026-12-14",
-  "sawaddi patong resort & spa by deragatzki": "2026-12-14",
-  "novotel phuket kata avista resort and spa": "2026-12-14",
+  "crystal plaza hotel 2*": "2026-12-21",
+  "ramada beach hotel sharjah 4*": "2026-12-21",
+  "sharjah premiere hotel & resort 3*": "2026-12-21",
+  "luxuria hotel sharjah 4*": "2026-12-21",
+  "hotel holiday international 4*": "2026-12-21",
+  "aldar hotel 3*": "2026-12-21",
+  "verona resort 3*": "2026-12-21",
+  "golden tulip sharjah 4*": "2026-12-21",
+  "time ruby hotel apartments 4*": "2026-12-21",
+  "sun island resort & spa": "2026-12-21",
+  "royal island resort & spa": "2026-12-21",
+  "holiday island resort & spa": "2026-12-21",
+  "sun siyam olhuveli": "2026-12-21",
+  "oblu nature helengeli": "2026-12-21",
+  "oblu select sangeli": "2026-12-21",
+  "hard rock hotel maldives": "2026-12-21",
+  "saii lagoon maldives, curio collection by hilton": "2026-12-21",
+  "sheraton maldives full moon resort & spa": "2026-12-21",
+  "jw marriott maldives resort & spa": "2026-12-21",
+  "the westin maldives miriandhoo resort": "2026-12-21",
+  "le meridien phuket beach resort": "2026-12-21",
+  "riu atoll": "2026-12-21",
+  "sawaddi patong resort & spa by deragatzki": "2026-12-21",
+  "novotel phuket kata avista resort and spa": "2026-12-21",
   "sunwing bangtao beach": "2026-12-15",
   "angsana laguna phuket": "2026-12-15",
   "banthai beach resort": "2026-12-15",
