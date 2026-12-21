@@ -1,5 +1,5 @@
 {
- "updated": "20.12.2026",
+ "updated": "21.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
@@ -1281,56 +1281,6 @@
    "dep": "2027-01-17"
   },
   {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Sheyx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Edge by Rotana Sea Beach 4★",
-   "d": {
-    "ru": "22 декабря 2026 · 7 ночей, перелёт из Ташкента",
-    "uz": "2026-yil 22-dekabr · 7 kecha, Toshkentdan parvoz",
-    "en": "22 Dec 2026 · 7 nights, flight from Tashkent"
-   },
-   "m": {
-    "ru": "всё включено",
-    "uz": "hammasi ichida",
-    "en": "all inclusive"
-   },
-   "p": "2 400 $",
-   "pp": "fam",
-   "dep": "2026-12-22"
-  },
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Sheyx",
-    "en": "Sharm El Sheikh"
-   },
-   "h": "Pickalbatros Royal Moderna 5★",
-   "d": {
-    "ru": "22 декабря 2026 · 7 ночей, перелёт из Ташкента",
-    "uz": "2026-yil 22-dekabr · 7 kecha, Toshkentdan parvoz",
-    "en": "22 Dec 2026 · 7 nights, flight from Tashkent"
-   },
-   "m": {
-    "ru": "всё включено",
-    "uz": "hammasi ichida",
-    "en": "all inclusive"
-   },
-   "p": "2 800 $",
-   "pp": "fam",
-   "dep": "2026-12-22"
-  },
-  {
    "c": "china",
    "ph": "vietnam",
    "fb": "china",
@@ -1354,35 +1304,6 @@
    "p": "1 300 $",
    "pp": "pp",
    "dep": "2026-12-23"
-  },
-  {
-   "c": "vietnam",
-   "ph": "vietnam",
-   "fb": "vietnam",
-   "hot": 1,
-   "r": {
-    "ru": "Фукуок",
-    "uz": "Fukuok",
-    "en": "Phu Quoc"
-   },
-   "h": "Luxor Boutique Hotel Phu Quoc 4★",
-   "d": {
-    "ru": "22 декабря 2026 · 7 ночей, прямой перелёт из Ташкента, трансфер; цена при 2-местном размещении (за двоих — от 1 618 $)",
-    "uz": "2026-yil 22-dekabr · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 618 $ dan)",
-    "en": "22 Dec 2026 · 7 nights, direct flight from Tashkent, transfer; price per person in a double room (for two — from 1 618 $)"
-   },
-   "m": {
-    "ru": "питание — уточняйте у менеджера",
-    "uz": "ovqatlanish — menejerdan aniqlang",
-    "en": "meals — ask our manager"
-   },
-   "p": {
-    "ru": "от 809 $",
-    "uz": "809 $ dan",
-    "en": "from 809 $"
-   },
-   "pp": "pp",
-   "dep": "2026-12-22"
   },
   {
    "c": "uae",
@@ -1516,6 +1437,85 @@
    },
    "pp": "pp",
    "dep": "2026-12-25"
+  },
+  {
+   "c": "azer",
+   "ph": "baku",
+   "fb": "custom",
+   "hot": 1,
+   "r": {
+    "ru": "Баку, Новый год",
+    "uz": "Boku, Yangi yil",
+    "en": "Baku, New Year"
+   },
+   "h": "Premier Palace Baku 5★",
+   "d": {
+    "ru": "31 декабря 2026 – 7 января 2027 · 7 ночей, перелёт из Ташкента; цена при 2-местном размещении (за двоих — 1 000 $)",
+    "uz": "31.12.2026–07.01.2027 · 7 kecha, Toshkentdan parvoz; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 000 $)",
+    "en": "31 Dec 2026–7 Jan 2027 · 7 nights, flight from Tashkent; price per person in a double room (for two — 1 000 $)"
+   },
+   "m": {
+    "ru": "Завтраки",
+    "uz": "Nonushta",
+    "en": "Breakfast"
+   },
+   "p": "500 $",
+   "pp": "pp",
+   "dep": "2026-12-31"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Шарджа",
+    "uz": "Shorja",
+    "en": "Sharjah"
+   },
+   "h": "Sheraton Sharjah Beach Resort and Spa 5★",
+   "d": {
+    "ru": "Вылет 24 декабря 2026 · 6 ночей, перелёт, трансфер, страховка; цена для семьи 2+2 (от 755 $ с человека)",
+    "uz": "Uchish 2026-yil 24-dekabr · 6 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 755 $ dan)",
+    "en": "Departure 24 Dec 2026 · 6 nights, flight, transfer, insurance; price for a family of 2+2 (from 755 $ per person)"
+   },
+   "m": "All Inclusive",
+   "p": {
+    "ru": "от 3 020 $",
+    "uz": "3 020 $ dan",
+    "en": "from 3 020 $"
+   },
+   "pp": "fam",
+   "dep": "2026-12-24"
+  },
+  {
+   "c": "maldives",
+   "ph": "maldives",
+   "fb": "maldives",
+   "hot": 1,
+   "r": {
+    "ru": "Мальдивы",
+    "uz": "Maldiv orollari",
+    "en": "Maldives"
+   },
+   "h": "Malahini Kuda Bandos",
+   "d": {
+    "ru": "23–30 декабря 2026 · 7 ночей, прямой перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — от 4 512 $); акция 2+2: дети до 12 лет летят бесплатно",
+    "uz": "2026-yil 23–30-dekabr · 7 kecha, to‘g‘ridan-to‘g‘ri parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 4 512 $ dan); 2+2 aksiyasi: 12 yoshgacha bolalar bepul uchadi",
+    "en": "23–30 Dec 2026 · 7 nights, direct flight, transfer, insurance; price per person in a double room (for two — from 4 512 $); 2+2 offer: children under 12 fly free"
+   },
+   "m": {
+    "ru": "питание включено (тип уточняйте у менеджера)",
+    "uz": "ovqatlanish kiritilgan (turini menejerdan aniqlang)",
+    "en": "meals included (ask our manager for the board type)"
+   },
+   "p": {
+    "ru": "от 2 256 $",
+    "uz": "2 256 $ dan",
+    "en": "from 2 256 $"
+   },
+   "pp": "pp",
+   "dep": "2026-12-23"
   }
  ]
 }
