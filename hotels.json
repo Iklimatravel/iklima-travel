@@ -57651,14 +57651,15 @@
    "stars": null,
    "c": "uae",
    "city": {
-    "ru": "Рас-эль-Хайма",
-    "uz": "Ras Al-Xayma",
-    "en": "Ras Al Khaimah"
+    "ru": "Рас-эль-Хайма, ОАЭ",
+    "uz": "Ras al-Xayma, BAA",
+    "en": "Ras Al Khaimah, UAE"
    },
-   "addr": "Ras Al Khaimah",
+   "addr": "Ras Al Khaimah, UAE",
    "site": "https://www.bmhotelsresorts.com/",
    "match": [
-    "bm beach resort"
+    "bm beach resort",
+    "bm beach resort 4*"
    ],
    "imgs": [
     "/img/hotels/bm-beach-resort-1.jpg",
@@ -57672,50 +57673,54 @@
    "key": [
     {
      "i": "🍽️",
-     "ru": "Доступно питание «все включено» и большой выбор ресторанов с международной кухней",
-     "uz": "All-inclusive ovqatlanish paketi va xalqaro taomlar mavjud",
-     "en": "All-inclusive package available and various restaurants with international cuisine"
+     "ru": "Доступен пакет все включено и шведский стол",
+     "uz": "Barchasi kiritilgan paketi va shved stoli mavjud",
+     "en": "All-inclusive package and buffet available"
     },
     {
      "i": "👶",
-     "ru": "Для детей работают клуб Kiddos Club и водные горки",
-     "uz": "Bolalar uchun Kiddos Club va suv slaydlari mavjud",
-     "en": "Kiddos Club and water slides for kids"
+     "ru": "Есть детский клуб Kiddos Club и семейные развлечения",
+     "uz": "Kiddos Club bolalar klubi va oilaviy o'yinlar mavjud",
+     "en": "Kiddos Club and family oriented activities available"
     },
     {
-     "i": "🏊",
-     "ru": "На территории есть несколько бассейнов, включая открытые и с водными горками",
-     "uz": "Hududda bir nechta hovuzlar, jumladan ochiq va suv slaydlari bor",
-     "en": "Several pools on-site, including outdoor pools and water slide pools"
+     "i": "🏊‍♂️",
+     "ru": "Бассейны с водяными горками",
+     "uz": "Suv slaydlari bo'lgan hovuzlar",
+     "en": "Pools with water slides"
     }
    ],
    "desc": {
-    "ru": "Отель BM Beach Resort расположен в живописном регионе Рас-эль-Хайма на первой береговой линии. Прекрасно подходит для отдыха с семьей, парами и компаниями друзей. Гостей ждут широкий песчаный пляж, бассейны, водные горки и разнообразные развлечения от йоги до кинотеатра под луной. Доступно питание по системе «все включено».",
-    "uz": "BM Beach Resort mehmonxonasi Ras Al-Xaymada birinchi qirg'oq chizig'ida joylashgan. Oilalar, juftliklar va do'stlar guruhlari uchun juda mos keladi. Mehmonlarni keng qumli plyaj, hovuzlar, suv slaydlari va yogadan tortib oydin kinoteatrgacha bo'lgan turli ko'ngilochar tadbirlar kutmoqda. All-inclusive tizimi bo'yicha ovqatlanish mavjud.",
-    "en": "BM Beach Resort is located in Ras Al Khaimah on the first coastline. It is ideal for families, couples, and groups of friends. Guests can enjoy a wide sandy beach, pools, water slides, and various activities from yoga to moonlight cinema. All-inclusive meal plans are available."
+    "ru": "Отель BM Beach Resort открылся в 1986 году и предлагает 136 номеров для комфортного отдыха пар и семей. К услугам гостей собственный песчаный пляж, бассейны с водными горками и система все включено. На территории работает несколько ресторанов, баров и кафе, а также доступны разнообразные виды спорта и развлечений.",
+    "uz": "BM Beach Resort mehmonxonasi 1986 yilda ochilgan bo'lib, juftliklar va oilalar uchun qulay dam olish uchun 136 ta xonani taklif etadi. Mehmonlar ixtiyorida xususiy qumli plyaj, suv slaydlari bo'lgan hovuzlar va barchasi kiritilgan tizim mavjud. Hududda bir nechta restoran, bar va kafelar ishlaydi, shuningdek turli xil sport va ko'ngilochar turlar mavjud.",
+    "en": "BM Beach Resort opened in 1986 and offers 136 rooms for a comfortable stay for couples and families. Guests have access to a private sandy beach, pools with water slides, and an all-inclusive system. Several restaurants, bars, and cafes operate on-site, along with various sports and entertainment options."
    },
-   "facts": [],
+   "facts": [
+    {
+     "ru": "Год открытия: 1986",
+     "uz": "Ochilgan yili: 1986",
+     "en": "Opening year: 1986"
+    },
+    {
+     "ru": "Всего номеров: 136",
+     "uz": "Jami xonalar soni: 136",
+     "en": "Total rooms: 136"
+    }
+   ],
    "notes": [
     {
      "i": "🏖️",
      "w": false,
-     "ru": "Пляж: собственный, первая береговая линия",
-     "uz": "Plyaj: xususiy, 1-qirg'oq chizig'i",
-     "en": "Beach: private, 1st line"
+     "ru": "Пляж: собственный песчаный, 1-я линия",
+     "uz": "Plyaj: xususiy qumli, 1-chi liniya",
+     "en": "Beach: private sandy, 1st line"
     },
     {
      "i": "👨‍👩‍👧‍👦",
      "w": false,
-     "ru": "Отель подходит для семейного отдыха",
-     "uz": "Mehmonxona oilaviy hordiq uchun mos keladi",
-     "en": "Family friendly hotel"
-    },
-    {
-     "i": "📶",
-     "w": false,
-     "ru": "На территории доступен Wi-Fi",
-     "uz": "Hududda Wi-Fi mavjud",
-     "en": "Wi-Fi is available"
+     "ru": "Отель семейный, подходит для отдыха с детьми",
+     "uz": "Mehmonxona oilaviy, bolalar bilan dam olish uchun mos",
+     "en": "Family hotel, suitable for holidays with children"
     }
    ],
    "sections": [
@@ -57727,9 +57732,9 @@
      },
      "items": [
       {
-       "ru": "Собственный песчаный пляж",
-       "uz": "Xususiy qumli plyaj",
-       "en": "Private sandy beach",
+       "ru": "Собственный песчаный пляж протяженностью 300 метров",
+       "uz": "300 metrlik xususiy qumli plyaj",
+       "en": "300 meter stretch of private sandy beach",
        "paid": false
       }
      ]
@@ -57742,20 +57747,44 @@
      },
      "items": [
       {
-       "ru": "Пакет «все включено» (завтрак, обед, ужин и напитки)",
-       "uz": "All-inclusive paketi (nonushta, tushlik, kechki ovqat va ichimliklar)",
-       "en": "All-inclusive package (breakfast, lunch, dinner, and drinks)",
+       "ru": "Пакет все включено",
+       "uz": "Barchasi kiritilgan paketi",
+       "en": "All-inclusive package",
        "paid": false
       },
       {
-       "ru": "Рестораны и бары на территории",
-       "uz": "Hududdagi restoran va barlar",
-       "en": "Restaurants and bars on-site",
+       "ru": "Завтрак, обед, ужин «шведский стол» и напитки",
+       "uz": "Shved stoli nonushta, tushlik, kechki ovqat va ichimliklar",
+       "en": "Buffet breakfast, lunch, dinner and drinks",
        "paid": false
       },
       {
-       "ru": "Обслуживание номеров (In Room Dining)",
-       "uz": "Xonaga buyurtma berish (In Room Dining)",
+       "ru": "Ресторан Al Rahala",
+       "uz": "Al Rahala restorani",
+       "en": "Al Rahala Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Кофейня Arcadia Coffee House",
+       "uz": "Arcadia Coffee House kafelari",
+       "en": "Arcadia Coffee House",
+       "paid": false
+      },
+      {
+       "ru": "Бары у бассейна и на пляже",
+       "uz": "Hovuz va plyaj barlari",
+       "en": "Pool and beach bars",
+       "paid": false
+      },
+      {
+       "ru": "Спортивный бар Pebbles",
+       "uz": "Pebbles sport bari",
+       "en": "Pebbles Sports Bar",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров",
+       "uz": "Xonaga xizmat ko'rsatish",
        "en": "In Room Dining",
        "paid": true
       }
@@ -57769,15 +57798,15 @@
      },
      "items": [
       {
-       "ru": "Детский клуб Kiddos Club",
+       "ru": "Клуб Kiddos Club",
        "uz": "Kiddos Club bolalar klubi",
        "en": "Kiddos Club",
        "paid": false
       },
       {
-       "ru": "Детские водные горки",
-       "uz": "Bolalar suv slaydlari",
-       "en": "Kids water slides",
+       "ru": "Семейные развлечения",
+       "uz": "Oilaviy o'yinlar",
+       "en": "Family oriented activities",
        "paid": false
       }
      ]
@@ -57785,27 +57814,39 @@
     {
      "t": {
       "ru": "Бассейны и отдых",
-      "uz": "Hovuzlar va hordiq",
+      "uz": "Hovuzlar va dam olish",
       "en": "Pools and leisure"
      },
      "items": [
       {
-       "ru": "Открытые бассейны",
-       "uz": "Ochiq hovuzlar",
-       "en": "Outdoor pools",
+       "ru": "Бассейны и водяные горки",
+       "uz": "Hovuzlar va suv slaydlari",
+       "en": "Pools and water slides",
        "paid": false
       },
       {
-       "ru": "Водный спорт",
+       "ru": "Водные виды спорта",
        "uz": "Suv sporti turlari",
        "en": "Watersports",
        "paid": true
       },
       {
-       "ru": "Тренажерный зал и спа",
-       "uz": "Sport zali va spa",
-       "en": "Gym and spa",
-       "paid": true
+       "ru": "Тренажерный зал",
+       "uz": "Trenajyor zali",
+       "en": "Gym",
+       "paid": false
+      },
+      {
+       "ru": "Йога, стрельба из лука и пляжные игры",
+       "uz": "Yoga, kamondan otish va plyaj o'yinlari",
+       "en": "Yoga, archery and beach games",
+       "paid": false
+      },
+      {
+       "ru": "Развлекательные программы и кинотеатр",
+       "uz": "Ko'ngilochar dasturlar va kino",
+       "en": "Entertainment programs and cinema",
+       "paid": false
       }
      ]
     },
@@ -57829,10 +57870,10 @@
        "paid": true
       },
       {
-       "ru": "Услуга побудки",
-       "uz": "Uyg'otish xizmati",
-       "en": "Wake up service",
-       "paid": false
+       "ru": "Услуги в номер",
+       "uz": "Xonaga xizmat",
+       "en": "Room service",
+       "paid": true
       }
      ]
     }
@@ -57841,81 +57882,31 @@
     {
      "n": "Deluxe Room",
      "m2": 26.42,
-     "max": "3",
+     "max": "3 Adults",
      "x": {
-      "ru": "Первый этаж, king-size или две односпальные кровати, вид на море или город",
-      "uz": "Birinchi qavat, king-size yoki ikkita bir kishilik yotoq, dengiz yoki shahar manzarasi",
-      "en": "First floor, king-size or two twin beds, sea or city view"
+      "ru": "первый этаж, king-size или 2 twin, вид на море или город",
+      "uz": "birinchi qavat, king-size yoki 2 ta twin, dengiz yoki shahar manzarasi",
+      "en": "first floor, king-size or 2 twin, sea or city view"
      }
     },
     {
      "n": "Premium Room",
      "m2": 26.42,
-     "max": "3",
+     "max": "3 Adults",
      "x": {
-      "ru": "King или две односпальные кровати, вид на море или город",
-      "uz": "King yoki ikkita bir kishilik yotoq, dengiz yoki shahar manzarasi",
-      "en": "King or twin beds, sea or city view"
+      "ru": "king или twin кровати, вид на море или город",
+      "uz": "king yoki twin karovatlar, dengiz yoki shahar manzarasi",
+      "en": "king or twin beds, sea or city view"
      }
     },
     {
      "n": "Executive Suite",
      "m2": 79.26,
-     "max": "3",
+     "max": "3 Adults",
      "x": {
-      "ru": "Четвертый этаж, спальня с king-size, гостиная и столовая, две ванные, вид на море или город",
-      "uz": "To'rtinchi qavat, king-size yotoqxonasi, alohida mehmonxona va ovqatlanish xonasi, ikkita hammom",
-      "en": "Fourth floor, master bedroom with king-size bed, separate lounge and dining area, two bathrooms"
-     }
-    },
-    {
-     "n": "Authentic Deluxe Tent",
-     "m2": 13,
-     "max": "3",
-     "x": {
-      "ru": "Пляжная палатка, queen-size или две односпальные кровати, общие ванные комнаты",
-      "uz": "Plyaj chodiri, queen-size yoki ikkita bir kishilik matras, umumiy hammomlar",
-      "en": "Beachfront bell tent, queen-size or two twin mattresses, shared bathrooms"
-     }
-    },
-    {
-     "n": "Authentic Family Tent",
-     "m2": 28,
-     "max": "6",
-     "x": {
-      "ru": "Два матраса queen-size или queen и две односпальные кровати, общие ванные комнаты",
-      "uz": "Ikkita queen-size matras yoki queen va ikkita bir kishilik yotoq, umumiy hammomlar",
-      "en": "Two queen-size mattresses or queen and two single beds, shared bathrooms"
-     }
-    },
-    {
-     "n": "Safari Suite Tent",
-     "m2": 45,
-     "max": "6",
-     "x": {
-      "ru": "Кровать queen-size, две односпальные кровати, зона отдыха, личная ванная, патио",
-      "uz": "Queen-size yotoq, ikkita bir kishilik yotoq, o'tirish burchagi, shaxsiy hammom, patio",
-      "en": "Queen-size bed, two twin beds, sitting nook, private bathroom, private patio"
-     }
-    },
-    {
-     "n": "Panoramic Dome Suite Tent",
-     "m2": 56,
-     "max": "6",
-     "x": {
-      "ru": "Кровать queen-size, двухъярусные кровати, ванная, открытая зона с джакузи",
-      "uz": "Queen-size yotoq, ikki qavatli yotoqlar, shaxsiy hammom, o'tirish joyi va jakuzi bor ochiq hudud",
-      "en": "Queen-size bed, twin bunk beds, private bathroom, private outdoor area with seating and jacuzzi"
-     }
-    },
-    {
-     "n": "Sunset Terrace Suite",
-     "m2": 143,
-     "max": "2",
-     "x": {
-      "ru": "Спальня с кондиционером, queen-size, ванная, сауна, джакузи, гамак, терраса, вид на океан",
-      "uz": "Konditsionerli yotoqxona, queen-size yotoq, shaxsiy hammom, sauna, ochiq jakuzi, gamak, terrasa",
-      "en": "Air-conditioned bedroom, queen-size bed, private bathroom, sauna, outdoor jacuzzi, hammock, terrace"
+      "ru": "четвертый этаж, спальня с king-size, гостиная и столовая, 2 ванные, вид на море или город",
+      "uz": "to'rtinchi qavat, king-size yotoqxona, yashash va ovqatlanish xonasi, 2 ta hammom, dengiz yoki shahar manzarasi",
+      "en": "fourth floor, king-size bedroom, lounge and dining area, 2 bathrooms, sea or city view"
      }
     }
    ],
@@ -57931,6 +57922,907 @@
     "https://www.bmhotelsresorts.com/wp-content/uploads/2025/04/IMG_5378-Edit-min-scaled.webp",
     "https://www.bmhotelsresorts.com/wp-content/uploads/2025/04/sundown-min-scaled.webp",
     "https://www.bmhotelsresorts.com/wp-content/uploads/2025/04/IMG_3848-copy-min-scaled.webp"
+   ]
+  },
+  "sandy-beach-hotel-resort": {
+   "name": "Sandy Beach Hotel & Resort",
+   "stars": null,
+   "c": "uae",
+   "city": {
+    "ru": "Эль-Ака, ОАЭ",
+    "uz": "Al Aqah, BAA",
+    "en": "Al Aqah, UAE"
+   },
+   "addr": "Al Aqah United Arab Emirates",
+   "site": "https://sandybeach.ae/",
+   "match": [
+    "sandy beach hotel & resort",
+    "sandy beach hotel & resort 3*"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "1-я линия",
+     "uz": "1-chi liniya",
+     "en": "1st line"
+    },
+    {
+     "ru": "Для семей",
+     "uz": "Oilalar uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "ru": "Подходит для семей и пар",
+     "uz": "Oilalar va juftliklar uchun mos",
+     "en": "Suitable for families and couples"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Инфраструктура: инфинити-бассейн и водный спорт",
+     "uz": "Infratuzilma: cheksiz hovuz va suv sporti",
+     "en": "Infrastructure: infinity pool and water sports"
+    }
+   ],
+   "desc": {
+    "ru": "Sandy Beach Hotel & Resort расположен на курорте Эль-Ака. Отель отлично подходит для семей, пар, друзей и соло-путешественников. Гостей ждет собственный золотой пляж с видом на знаменитый остров Снупи, где можно заняться сноркелингом и водными видами спорта.",
+    "uz": "Sandy Beach Hotel & Resort Al Aqah kurortida joylashgan. Mehmonxona oilalar, juftliklar, do'stlar va yolg'iz sayohatchilar uchun juda mos keladi. Mehmonlarni Snoopy oroliga qaraydigan xususiy oltin rangli plyaj kutmoqda, u yerda snorkeling va suv sporti bilan shug'ullanish mumkin.",
+    "en": "Sandy Beach Hotel & Resort is located in Al Aqah. The hotel is great for families, couples, friends, and solo travelers. Guests will enjoy a private golden beach overlooking the iconic Snoopy Island, perfect for snorkeling and water sports."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Plyaj: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "📏",
+     "w": false,
+     "ru": "Береговая линия: 1",
+     "uz": "Qirg'oq chizig'i: 1",
+     "en": "Beach line: 1"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Семейный отель",
+     "uz": "Oila uchun mehmonxona",
+     "en": "Family hotel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Золотой пляж с видом на остров Снупи",
+       "uz": "Snoopy oroliga qaraydigan oltin rangli plyaj",
+       "en": "Golden beach overlooking Snoopy Island",
+       "paid": false
+      },
+      {
+       "ru": "Сноркелинг и кристально чистая вода",
+       "uz": "Snorkeling va tiniq suv",
+       "en": "Snorkeling and crystalline waters",
+       "paid": false
+      },
+      {
+       "ru": "Каякинг и сапбординг до острова Снупи",
+       "uz": "Snoopy oroliga kayaking va sapboarding",
+       "en": "Kayaking and paddleboarding to Snoopy Island",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский бассейн Splash Pad",
+       "uz": "Bolalar uchun Splash Pad hovuzi",
+       "en": "Splash Pad kids pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Инфинити-бассейн",
+       "uz": "Cheksiz hovuz (infinity pool)",
+       "en": "Infinity pool",
+       "paid": false
+      },
+      {
+       "ru": "Центр дайвинга и водных видов спорта",
+       "uz": "Dayving va suv sporti markazi",
+       "en": "Dive and watersports centre",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Chalets",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Панорамный вид на океан",
+      "uz": "Ummonning panoramali manzarasi",
+      "en": "Panoramic ocean views"
+     }
+    },
+    {
+     "n": "Ocean View Complex",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Номера с видом на океан или сад",
+      "uz": "Ummon yoki bog' manzarasiga ega xonalar",
+      "en": "Ocean- or garden-view rooms"
+     }
+    },
+    {
+     "n": "Snoopy Standard Rooms",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Номера с видом на океан или сад",
+      "uz": "Ummon yoki bog' manzarasiga ega xonalar",
+      "en": "Ocean- or garden-view rooms"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-21",
+   "src": [
+    "https://sandybeach.ae/"
+   ]
+  },
+  "the-cove-rotana-resort-ras-al-khaimah": {
+   "name": "The Cove Rotana Resort - Ras Al Khaimah",
+   "stars": null,
+   "c": "uae",
+   "city": {
+    "ru": "Рас-эль-Хайма, ОАЭ",
+    "uz": "Ras al-Xayma, BAA",
+    "en": "Ras Al Khaimah, UAE"
+   },
+   "addr": "Al Dhaith South, Ras Al Khaimah, United Arab Emirates",
+   "site": "https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort",
+   "match": [
+    "the cove rotana resort - ras al khaimah",
+    "the cove rotana resort 5*"
+   ],
+   "imgs": [
+    "/img/hotels/the-cove-rotana-resort-ras-al-khaimah-1.jpg",
+    "/img/hotels/the-cove-rotana-resort-ras-al-khaimah-2.jpg",
+    "/img/hotels/the-cove-rotana-resort-ras-al-khaimah-3.jpg",
+    "/img/hotels/the-cove-rotana-resort-ras-al-khaimah-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Частный пляж длиной 600 метров с мягким золотистым песком и спокойными водами залива.",
+     "uz": "Yumshoq oltin qumli va ko‘rfazning tinch suvli 600 metrlik xususiy plyaji.",
+     "en": "600-metre private beach with soft golden sand and calm Gulf waters."
+    },
+    {
+     "i": "✈️",
+     "ru": "Международный аэропорт Рас-эль-Хайма (RKT) находится в 15 км от отеля.",
+     "uz": "Ras al-Xayma xalqaro aeroporti (RKT) 15 km masofada joylashgan.",
+     "en": "Ras Al Khaimah International Airport (RKT) is 15 km away."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Доступны различные типы питания: от «Все включено» до заказа по меню и ресторанов.",
+     "uz": "Turli ovqatlanish turlari mavjud: “Barchasi kiritilgan”dan tortib menyu bo‘yicha va restoranlargacha.",
+     "en": "Various meal plans available from room-only to All-Inclusive and restaurants."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей работают клуб Flipper’s, детские бассейны и водные горки Aqua Fun.",
+     "uz": "Bolalar uchun Flipper’s klubi, bolalar basseynlari va Aqua Fun suv slaydlari ishlaydi.",
+     "en": "Flipper’s kids club, dedicated children's pools, and Aqua Fun waterslides for kids."
+    }
+   ],
+   "desc": {
+    "ru": "The Cove Rotana Resort — прекрасный выбор для семейного отдыха и романтических поездок пар из Узбекистана. Отель расположен на первой береговой линии и предлагает частный песчаный пляж, просторные виллы и номера, а также множество ресторанов и развлечений для детей. Обратите внимание, что бассейн Sunset Pool временно закрыт на реконструкцию до 31 марта 2027 года, а бар Sunset Bar также временно закрыт до дальнейшего уведомления.",
+    "uz": "The Cove Rotana Resort O‘zbekistondan kelgan oilalar va juftliklar uchun ajoyib tanlovdir. Mehmonxona birinchi qirg‘oq chizig‘ida joylashgan bo‘lib, xususiy qumli plyaj, keng villa va xonalar, shuningdek, bolalar uchun ko‘plab restoran va ko‘ngilochar maskanlarni taklif etadi. E'tibor bering, Sunset Pool basseyni 2027-yil 31-martgacha rekonstruksiya uchun vaqtincha yopiq, Sunset Bar bori ham keyingi xabarnomaga qadar yopiq.",
+    "en": "The Cove Rotana Resort is an excellent choice for families and couples. Located on the beachfront, it offers a private sandy beach, spacious rooms and villas, restaurants, and children's facilities. Please note that the Sunset Pool is temporarily closed for enhancement works until 31 March 2027, and the Sunset Bar is temporarily closed until further notice."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Всего в отеле 381 номер и вилла.",
+     "uz": "Mehmonxonada jami 381 ta xona va villa mavjud.",
+     "en": "Total of 381 rooms and villas."
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель имеет собственный пляж на первой береговой линии.",
+     "uz": "Mehmonxona birinchi qirg‘oq chizig‘ida o‘zining xususiy plyajiga ega.",
+     "en": "The hotel has a private beach on the 1st line."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб Flipper's открыт ежедневно с 9:00 до 17:30.",
+     "uz": "Flipper's bolalar klubi har kuni soat 9:00 dan 17:30 gacha ochiq.",
+     "en": "Flipper's Kids Club is open daily from 9:00 am to 5:30 pm."
+    },
+    {
+     "i": "🍸",
+     "w": false,
+     "ru": "План питания «Ультра Все включено» включает подачу алкогольных напитков в определенных точках.",
+     "uz": "“Ultra Barchasi kiritilgan” ovqatlanish rejasi ayrim nuqtalarda alkogolli ichimliklar xizmatini o‘z ichiga oladi.",
+     "en": "Ultra All-Inclusive extends alcoholic beverage service at selected outlets."
+    },
+    {
+     "i": "🏊‍♂️",
+     "w": true,
+     "ru": "Бассейн Sunset Pool временно закрыт на реконструкцию до 31 марта 2027 года.",
+     "uz": "Sunset Pool basseyni 2027 yil 31 martgacha rekonstruksiya uchun vaqtincha yopiq.",
+     "en": "Sunset Pool is temporarily closed for enhancement works until 31 March 2027."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Частный пляж длиной 600 метров с мягким золотистым песком",
+       "uz": "Yumshoq oltin qumli 600 metrlik xususiy plyaj",
+       "en": "600-metre private beach with soft golden sand",
+       "paid": false
+      },
+      {
+       "ru": "Спокойные воды залива",
+       "uz": "Ko‘rfazning tinch suvlari",
+       "en": "Calm Gulf waters",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Планы питания: Все включено, Ультра Все включено, без питания и с завтраком",
+       "uz": "Ovqatlanish rejalari: Barchasi kiritilgan, Ultra Barchasi kiritilgan, ovqatsiz va nonushta bilan",
+       "en": "All-Inclusive, Ultra All-Inclusive, room-only and bed and breakfast rates",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны и бары: Basilico, Cinnamon, Breeze, Laguna Bay, Breakers Beach Bar & Lounge и другие",
+       "uz": "Restoran va barlar: Basilico, Cinnamon, Breeze, Laguna Bay, Breakers Beach Bar & Lounge va boshqalar",
+       "en": "Restaurants and bars including Basilico, Cinnamon, Breeze, Laguna Bay, Breakers Beach Bar & Lounge",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточное обслуживание номеров",
+       "uz": "Krujlosutno xonalarga buyurtma berish xizmati",
+       "en": "24-hour In-Room Dining",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Flipper’s (ежедневно с 9:00 до 17:30)",
+       "uz": "Flipper’s bolalar klubi (har kuni soat 9:00 dan 17:30 gacha)",
+       "en": "Flipper’s Kids Club (daily from 9:00 AM to 5:30 PM)",
+       "paid": false
+      },
+      {
+       "ru": "Два детских бассейна и водные горки Aqua Fun",
+       "uz": "Ikki bolalar basseyni va Aqua Fun suv slaydlari",
+       "en": "Two dedicated kids' pools and Aqua Fun waterslides",
+       "paid": false
+      },
+      {
+       "ru": "Ежедневная мини-дискотека для малышей в 19:30",
+       "uz": "Kichkintoylar uchun har kuni soat 19:30 da mini diskoteka",
+       "en": "Daily mini disco for little ones at 7:30 PM",
+       "paid": false
+      },
+      {
+       "ru": "Игровая комната (бильярд, настольный футбол и теннис)",
+       "uz": "O'yin xonasi (bilyard, stol tennisi va futbol)",
+       "en": "Games room (billiards, foosball and table tennis)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "3 бассейна (включая панорамные бассейны для взрослых и семей)",
+       "uz": "3 ta basseyn (kattalar va oilalar uchun cheksiz basseynlar bilan birga)",
+       "en": "3 swimming pools (including serene infinity pools for adults and families)",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-клуб Bodylines Fitness & Wellness Club",
+       "uz": "Bodylines Fitness & Wellness Club fitnes klubi",
+       "en": "Bodylines Fitness & Wellness Club",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр с массажем, сауной, парной и джакузи",
+       "uz": "Massaj, sauna, par xonasi va jakuzi bilan jihozlangan spa markazi",
+       "en": "Spa with Massage, Sauna, Steam room and Jacuzzi",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта (каяки, сапборды, гидроциклы, парасейлинг и др.)",
+       "uz": "Suv sporti turlari (kayaklar, sup-bordlar, gidrosikllar va boshqalar)",
+       "en": "Watersports (kayaks, stand-up paddleboards, jet skis, parasailing and others)",
+       "paid": true
+      },
+      {
+       "ru": "Ежедневная программа мероприятий (йога, растяжка, водное поло и др.)",
+       "uz": "Har kunlik tadbirlar dasturi (yoga, cho‘zilish, suv polosi va boshqalar)",
+       "en": "Daily activity programme (stretching, yoga, water polo and others)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Беспроводной интернет Wi-Fi",
+       "uz": "Simsiz internet Wi-Fi",
+       "en": "Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Доступные зоны и номера для гостей с ограниченными возможностями",
+       "uz": "Imkoniyati cheklangan mehmonlar uchun maxsus xonalar va hududlar",
+       "en": "Accessible Areas and Rooms",
+       "paid": false
+      },
+      {
+       "ru": "Парковка и услуги парковщика",
+       "uz": "Avtoturargoh va vays-servis xizmati",
+       "en": "Designated parking spots and Valet service",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Guest Room",
+     "m2": 30,
+     "max": "2+2",
+     "x": {
+      "ru": "1 King или 2 Twin кровати",
+      "uz": "1 King yoki 2 ta Twin krovat",
+      "en": "1 x King or 2 Twin"
+     }
+    },
+    {
+     "n": "Garden View Room",
+     "m2": 38,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на сад, 1 King или 2 Twin кровати",
+      "uz": "Bog‘ manzarasi, 1 King yoki 2 ta Twin krovat",
+      "en": "Garden views, 1 x King or 2 Twin"
+     }
+    },
+    {
+     "n": "Pool View Room",
+     "m2": 38,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на бассейн, 1 King или 2 Twin кровати",
+      "uz": "Basseyn manzarasi, 1 King yoki 2 ta Twin krovat",
+      "en": "Pool views, 1 x King or 2 Twin"
+     }
+    },
+    {
+     "n": "Lagoon View Room",
+     "m2": 30,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на лагуну, 1 King или 2 Twin кровати",
+      "uz": "Laguna manzarasi, 1 King yoki 2 ta Twin krovat",
+      "en": "Lagoon views, 1 x King or 2 Twin"
+     }
+    },
+    {
+     "n": "Sea View Room",
+     "m2": 30,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на море, 1 King или 2 Twin кровати",
+      "uz": "Dengiz manzarasi, 1 King yoki 2 ta Twin krovat",
+      "en": "Sea views, 1 x King or 2 Twin"
+     }
+    },
+    {
+     "n": "Garden View - One Bedroom Suite",
+     "m2": 62,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на сад, отдельная гостиная, 1 King",
+      "uz": "Bog‘ manzarasi, alohida yashash xonasi, 1 King",
+      "en": "Garden views, separate living area, 1 x King"
+     }
+    },
+    {
+     "n": "Pool View - One Bedroom Suite",
+     "m2": 62,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на бассейн, отдельная гостиная, 1 King",
+      "uz": "Basseyn manzarasi, alohida yashash xonasi, 1 King",
+      "en": "Pool views, separate living area, 1 x King"
+     }
+    },
+    {
+     "n": "Garden View One Bedroom Villa",
+     "m2": 119,
+     "max": "2",
+     "x": {
+      "ru": "Вид на сад, терраса, без личного бассейна, 1 King",
+      "uz": "Bog‘ manzarasi, terassa, shaxsiy basseynsiz, 1 King",
+      "en": "Garden views, private terrace, no plunge pool, 1 x King"
+     }
+    },
+    {
+     "n": "Sea View One Bedroom Villa",
+     "m2": 119,
+     "max": "2",
+     "x": {
+      "ru": "Вид на море, терраса, без личного бассейна, 1 King",
+      "uz": "Dengiz manzarasi, terassa, shaxsiy basseynsiz, 1 King",
+      "en": "Sea views, private terrace, no plunge pool, 1 x King"
+     }
+    },
+    {
+     "n": "Garden View Two Bedroom Pool Villa",
+     "m2": 171,
+     "max": "4",
+     "x": {
+      "ru": "Вид на сад, частный небольшой бассейн, 2 спальни",
+      "uz": "Bog‘ manzarasi, shaxsiy kichik basseyn, 2 ta yotoq xonasi",
+      "en": "Garden views, private plunge pool, 2 bedrooms"
+     }
+    },
+    {
+     "n": "Sea View Two Bedroom Pool Villa",
+     "m2": 171,
+     "max": "4",
+     "x": {
+      "ru": "Вид на море, частный небольшой бассейн, 2 спальни",
+      "uz": "Dengiz manzarasi, shaxsiy kichik basseyn, 2 ta yotoq xonasi",
+      "en": "Sea views, private plunge pool, 2 bedrooms"
+     }
+    },
+    {
+     "n": "Garden View Three Bedroom Pool Villa",
+     "m2": 249,
+     "max": "6",
+     "x": {
+      "ru": "Вид на сад, частный небольшой бассейн, 3 спальни",
+      "uz": "Bog‘ manzarasi, shaxsiy kichik basseyn, 3 ta yotoq xonasi",
+      "en": "Garden views, private plunge pool, 3 bedrooms"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-21",
+   "src": [
+    "https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort",
+    "https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/accommodation",
+    "https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/dining",
+    "https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/activities",
+    "https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/gallery",
+    "https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/accommodation/suites",
+    "https://media.rotana.com/images/thecoverotanaresort/rc_175488654331_655.jpg",
+    "https://media.rotana.com/images/thecoverotanaresort/rc_175488655483_655.jpg",
+    "https://media.rotana.com/images/thecoverotanaresort/rc_175488656669_655.jpg",
+    "https://media.rotana.com/images/thecoverotanaresort/rc_175488657889_655.jpg"
+   ]
+  },
+  "movenpick-resort-al-marjan-island": {
+   "name": "Mövenpick Resort Al Marjan Island",
+   "stars": null,
+   "c": "uae",
+   "city": {
+    "ru": "Рас-эль-Хайма, ОАЭ",
+    "uz": "Ras al-Xayma, BAA",
+    "en": "Ras Al Khaimah, UAE"
+   },
+   "addr": "Al Marjan Island Boulevard, PO Box 322277, 6636, RAS AL KHAIMAH, United Arab Emirates",
+   "site": "https://movenpick.accor.com/en/hotels/ras-al-khaimah/B4W0.html",
+   "match": [
+    "mövenpick resort al marjan island",
+    "mövenpick resort al marjan island 5*"
+   ],
+   "imgs": [],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Доступно питание: завтраки и рестораны",
+     "uz": "Ovqatlanish mavjud: nonushta va restoranlar",
+     "en": "Meal options: breakfast and restaurants"
+    },
+    {
+     "i": "👶",
+     "ru": "Условия и удобства для детей",
+     "uz": "Bolalar uchun sharoitlar va qulayliklar",
+     "en": "Facilities and amenities for children"
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Бассейны и водные виды спорта",
+     "uz": "Basseynlar va suv sporti turlari",
+     "en": "Pools and watersports"
+    }
+   ],
+   "desc": {
+    "ru": "Отличный курорт для семейного отдыха и романтических поездок пар из Узбекистана. Отель расположен на первой линии и предлагает собственный пляж, бассейны, рестораны и развлечения для детей. К услугам гостей разнообразные номера, включая варианты с террасами и собственными бассейнами.",
+    "uz": "O'zbekistondan kelgan juftliklar va oilaviy hordiq chiqaruvchilar uchun ajoyib kurort. Mehmonxona birinchi liniyada joylashgan bo'lib, xususiy plyaj, basseynlar, restoranlar va bolalar uchun ko'ngilochar maskanlarni taklif etadi. Mehmonlar ixtiyorida turli xil xonalar, jumladan terrasalar va shaxsiy basseynli variantlar mavjud.",
+    "en": "An excellent resort for family holidays and romantic trips for couples from Uzbekistan. The hotel is located on the first coastline and offers a private beach, swimming pools, restaurants, and entertainment for children. Guests have access to a variety of rooms, including options with terraces and private pools."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный",
+     "uz": "Plyaj: xususiy",
+     "en": "Beach: private"
+    },
+    {
+     "i": "📍",
+     "w": false,
+     "ru": "Береговая линия: 1-я линия",
+     "uz": "Qirg'oq chizig'i: 1-chi liniya",
+     "en": "Beach line: 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха",
+     "uz": "Mehmonxona oilaviy dam olish uchun mos keladi",
+     "en": "Family-friendly hotel"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Wi-Fi: бесплатно",
+     "uz": "Wi-Fi: bepul",
+     "en": "Wi-Fi: free"
+    },
+    {
+     "i": "🌱",
+     "w": false,
+     "ru": "Имеет сертификат Green Globe для экологически устойчивых путешествий",
+     "uz": "Barqaror sayohatlar uchun Green Globe sertifikatiga ega",
+     "en": "Green Globe certification for sustainable travel"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж",
+       "uz": "Xususiy plyaj",
+       "en": "Private beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак",
+       "uz": "Nonushta",
+       "en": "Breakfast",
+       "paid": false
+      },
+      {
+       "ru": "Рестораны и бары (включая международную и марокканскую кухню)",
+       "uz": "Restoranlar va barlar (xalqaro va marokash taomlari)",
+       "en": "Restaurants and bars (including international and Moroccan cuisine)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Полный доступ к детским объектам",
+       "uz": "Bolalar obyektlaridan to'liq foydalanish",
+       "en": "Full access to kids' facilities",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseynlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Плавательный бассейн",
+       "uz": "Suzish havzasi",
+       "en": "Swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Частный открытый бассейн в определенных люксах",
+       "uz": "Ayrim lyuks xonalarda xususiy ochiq basseyn",
+       "en": "Private outdoor pool in specific suites",
+       "paid": false
+      },
+      {
+       "ru": "Водные виды спорта",
+       "uz": "Suv sporti turlari",
+       "en": "Watersports",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Гольф",
+       "uz": "Golf",
+       "en": "Golf",
+       "paid": true
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": true
+      },
+      {
+       "ru": "Ежедневный ритуал «Шоколадный час»",
+       "uz": "Kundalik 'Shokolad soati' marosimi",
+       "en": "Chocolate hour daily ritual",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free WiFi",
+       "paid": false
+      },
+      {
+       "ru": "Бизнес-центр",
+       "uz": "Biznes markaz",
+       "en": "Business center",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Island Sea View King Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Кровать king-size, балкан, душ, диван-кровать",
+      "uz": "King-size karavoti, balkon, dush, divan-karavot",
+      "en": "King-size bed, balcony, rain shower, sofa bed"
+     }
+    },
+    {
+     "n": "Deluxe Island Sea View Twin Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати, балкон, вид на бульвар",
+      "uz": "Ikki kishilik alohida karavotlar, balkon, bulvar manzarasi",
+      "en": "Twin beds, balcony, boulevard view"
+     }
+    },
+    {
+     "n": "Deluxe Beach and Pool King Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Кровать king-size, балкон, вид на Персидский залив",
+      "uz": "King-size karavoti, balkon, Fors ko'rfazi manzarasi",
+      "en": "King bed, balcony, Arabian Gulf view"
+     }
+    },
+    {
+     "n": "Deluxe Beach and Pool Twin Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати, ТВ 55 дюймов, вид на море",
+      "uz": "Ikki kishilik karavotlar, 55 dyuymli TV, dengiz manzarasi",
+      "en": "Twin beds, 55 inch TV, sea view"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Отдельная спальня king, гостиная с диваном-кроватью",
+      "uz": "Alohida king yotoqxonasi, divan-karavotli yashash xonasi",
+      "en": "Separate king bedroom, living area with sofa bed"
+     }
+    },
+    {
+     "n": "Superior Island Sea View King Room",
+     "m2": 35,
+     "max": null,
+     "x": {
+      "ru": "Нижние этажи, кровать king-size, вид на набережную",
+      "uz": "Pastki qavatlar, king-size karavoti, qirg'oq manzarasi",
+      "en": "Lower floors, king-size bed, waterfront view"
+     }
+    },
+    {
+     "n": "Superior Island Sea View Twin Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати, нижний этаж, вид на остров",
+      "uz": "Ikki kishilik karavotlar, pastki qavat, orol manzarasi",
+      "en": "Twin beds, lower-level, island view"
+     }
+    },
+    {
+     "n": "Premium Beach and Pool King Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Кровать king-size, кофемашина, вид на сады и пляж",
+      "uz": "King-size karavoti, kofe mashinasi, bog' va plyaj manzarasi",
+      "en": "King-size bed, espresso machine, gardens and beach view"
+     }
+    },
+    {
+     "n": "Premium Beach and Pool Twin Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Две односпальные кровати, кофемашина, вид на залив",
+      "uz": "Ikki kishilik karavotlar, kofe mashinasi, qo'ltiq manzarasi",
+      "en": "Twin beds, espresso machine, Arabian Gulf view"
+     }
+    },
+    {
+     "n": "Beach View Corner Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Панорамный вид на Персидский залив, балкон, кровать king",
+      "uz": "Fors ko'rfazining panoramali manzarasi, balkon, king karavot",
+      "en": "Panoramic Arabian Gulf views, balcony, king bed"
+     }
+    },
+    {
+     "n": "Panoramic Bridge Junior Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Верхний этаж, большой балкон, ванна и душ",
+      "uz": "Yuqori qavat, katta balkon, vanna va dush",
+      "en": "Top floor, large balcony, bathtub and rain shower"
+     }
+    },
+    {
+     "n": "Beachfront Junior Suite with Private Terrace",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Терраса 27 кв.м с джакузи, стиль шале, кровать king",
+      "uz": "Jakuzili 27 kv.m terrasa, shale uslubi, king karavot",
+      "en": "27 sqm sun terrace with Jacuzzi, chalet-style, king bed"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-21",
+   "src": [
+    "https://movenpick.accor.com/en/hotels/ras-al-khaimah/B4W0.html"
    ]
   }
  },
@@ -58263,37 +59155,33 @@
   "bm acacia hotel and apartments": "2026-12-21",
   "le meridien al aqah beach resort 5*": "2026-12-21",
   "cove rotana resort": "2026-12-21",
-  "radisson blu resort fujairah 5*": "2026-12-14",
+  "radisson blu resort fujairah 5*": "2026-12-21",
   "intercontinental fujairah resort 5*": "2026-12-21",
-  "miramar al aqah beach resort 5*": "2026-12-14",
-  "fujairah rotana resort & spa 5*": "2026-12-14",
-  "novotel fujairah 4*": "2026-12-14",
-  "ibis fujairah 3*": "2026-12-14",
-  "city tower hotel 4*": "2026-12-14",
-  "royal m hotel fujairah 5*": "2026-12-14",
-  "sandy beach hotel & resort 3*": "2026-12-14",
-  "oceanic khorfakkan resort & spa 4*": "2026-12-14",
-  "nour arjaan by rotana 4*": "2026-12-14",
-  "address beach resort fujairah 5*": "2026-12-14",
-  "palace beach resort fujairah 5*": "2026-12-14",
-  "doubletree by hilton resort & spa marjan island 5*": "2026-12-14",
-  "the cove rotana resort 5*": "2026-12-14",
-  "bm beach resort 4*": "2026-12-14",
-  "marjan island resort & spa 5*": "2026-12-14",
-  "rixos bab al bahr 5*": "2026-12-14",
-  "intercontinental residences fujairah 5*": "2026-12-14",
-  "mövenpick resort al marjan island 5*": "2026-12-14",
-  "sheraton sharjah beach resort & spa 5*": "2026-12-14",
-  "coral beach resort sharjah 4*": "2026-12-14",
-  "marbella resort 4*": "2026-12-14",
-  "hilton sharjah 5*": "2026-12-14",
-  "sahara beach resort & spa 5*": "2026-12-14",
-  "radisson blu resort sharjah 5*": "2026-12-14",
-  "occidental sharjah grand 4*": "2026-12-14",
+  "miramar al aqah beach resort 5*": "2026-12-21",
+  "fujairah rotana resort & spa 5*": "2026-12-21",
+  "novotel fujairah 4*": "2026-12-21",
+  "ibis fujairah 3*": "2026-12-21",
+  "city tower hotel 4*": "2026-12-21",
+  "royal m hotel fujairah 5*": "2026-12-21",
+  "oceanic khorfakkan resort & spa 4*": "2026-12-21",
+  "nour arjaan by rotana 4*": "2026-12-21",
+  "address beach resort fujairah 5*": "2026-12-21",
+  "palace beach resort fujairah 5*": "2026-12-21",
+  "doubletree by hilton resort & spa marjan island 5*": "2026-12-21",
+  "marjan island resort & spa 5*": "2026-12-21",
+  "rixos bab al bahr 5*": "2026-12-21",
+  "intercontinental residences fujairah 5*": "2026-12-21",
+  "sheraton sharjah beach resort & spa 5*": "2026-12-21",
+  "coral beach resort sharjah 4*": "2026-12-21",
+  "marbella resort 4*": "2026-12-21",
+  "hilton sharjah 5*": "2026-12-21",
+  "sahara beach resort & spa 5*": "2026-12-21",
+  "radisson blu resort sharjah 5*": "2026-12-21",
+  "occidental sharjah grand 4*": "2026-12-21",
   "copthorne hotel sharjah 4*": "2026-12-14",
-  "four points by sheraton sharjah 4*": "2026-12-14",
+  "four points by sheraton sharjah 4*": "2026-12-21",
   "city max hotel sharjah 3*": "2026-12-14",
-  "al seef resort & spa by andalus 5*": "2026-12-14",
+  "al seef resort & spa by andalus 5*": "2026-12-21",
   "crystal plaza hotel 2*": "2026-12-14",
   "ramada beach hotel sharjah 4*": "2026-12-14",
   "sharjah premiere hotel & resort 3*": "2026-12-14",
