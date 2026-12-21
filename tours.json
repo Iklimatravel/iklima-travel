@@ -1516,6 +1516,81 @@
    },
    "pp": "pp",
    "dep": "2026-12-23"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Шейх Зайед Роуд",
+    "uz": "Dubay, Shayx Zayed Road",
+    "en": "Dubai, Sheikh Zayed Road"
+   },
+   "h": "voco Dubai, an IHG Hotel 5★",
+   "d": {
+    "ru": "25–31 декабря 2026 · 6 ночей, перелёт, трансфер, страховка; цена для семьи 2+2 (от 895 $ с человека); для двоих взрослых — 1 230 $ с человека (за двоих — 2 460 $)",
+    "uz": "2026-yil 25–31-dekabr · 6 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 895 $ dan); ikki katta uchun — 1 kishiga 1 230 $ (ikki kishi uchun — 2 460 $)",
+    "en": "25–31 Dec 2026 · 6 nights, flight, transfer, insurance; price for a family of 2+2 (from 895 $ per person); for two adults — 1 230 $ per person (for two — 2 460 $)"
+   },
+   "m": {
+    "ru": "Завтраки",
+    "uz": "Nonushta",
+    "en": "Breakfast"
+   },
+   "p": {
+    "ru": "от 3 580 $",
+    "uz": "3 580 $ dan",
+    "en": "from 3 580 $"
+   },
+   "pp": "fam",
+   "dep": "2026-12-25"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 0,
+   "r": {
+    "ru": "Белек",
+    "uz": "Belek",
+    "en": "Belek"
+   },
+   "h": "Maxx Royal Belek Golf Resort 5★",
+   "d": {
+    "ru": "Вылет 28 мая 2027 · 7 ночей, перелёт Uzbekistan Airways; цена для семьи 2+2 (2 800 $ с человека)",
+    "uz": "Uchish 2027-yil 28-may · 7 kecha, Uzbekistan Airways parvozi; narx 2+2 oila uchun (1 kishiga 2 800 $)",
+    "en": "Departure 28 May 2027 · 7 nights, Uzbekistan Airways flight; price for a family of 2+2 (2 800 $ per person)"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "11 200 $",
+   "pp": "fam",
+   "dep": "2027-05-28"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Китай: Чэнду – Чжанцзяцзе",
+    "uz": "Xitoy: Chengdu – Chjanszyaszye",
+    "en": "China: Chengdu – Zhangjiajie"
+   },
+   "h": "Экскурсионный тур Чэнду – Чжанцзяцзе – Чэнду",
+   "d": {
+    "ru": "Вылет 6 января 2027 · 7 ночей, перелёт Ташкент – Чэнду – Ташкент, отели, экскурсии, русскоговорящий гид, трансферы, скоростные поезда",
+    "uz": "Uchish 2027-yil 6-yanvar · 7 kecha, Toshkent – Chengdu – Toshkent parvozi, mehmonxonalar, ekskursiyalar, rus tilida gid, transferlar, tezyurar poyezdlar",
+    "en": "Departure 6 Jan 2027 · 7 nights, Tashkent – Chengdu – Tashkent flight, hotels, excursions, Russian-speaking guide, transfers, high-speed trains"
+   },
+   "m": {
+    "ru": "Завтраки",
+    "uz": "Nonushta",
+    "en": "Breakfast"
+   },
+   "p": "1 073 $",
+   "pp": "pp",
+   "dep": "2027-01-06"
   }
  ]
 }
