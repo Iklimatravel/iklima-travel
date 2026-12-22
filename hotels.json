@@ -59037,6 +59037,458 @@
     "https://loulouabeach.com/gallery/Standard_Double_Room.jpg",
     "https://loulouabeach.com/gallery/Standard_Twin_Room.jpg"
    ]
+  },
+  "a-one-the-royal-cruise-hotel": {
+   "name": "A-One The Royal Cruise Hotel",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "Pattaya, Thailand (A-One The Royal Cruise Hotel is the flagship hotel for the A-One luxury hotel chain)",
+   "site": "https://www.a-onehotel.com/",
+   "match": [
+    "a-one the royal cruise hotel"
+   ],
+   "imgs": [
+    "/img/hotels/a-one-the-royal-cruise-hotel-1.jpg",
+    "/img/hotels/a-one-the-royal-cruise-hotel-2.jpg",
+    "/img/hotels/a-one-the-royal-cruise-hotel-3.jpg",
+    "/img/hotels/a-one-the-royal-cruise-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание: рестораны Malibrew, Fat Coco, Pippin, The Boat Restaurant и завтраки с обедами/ужинами более чем из 40 блюд.",
+     "uz": "Turli xil ovqatlanish: Malibrew, Fat Coco, Pippin, The Boat Restaurant restoranlari hamda 40 dan ortiq taomdan iborat nonushta va tushlik/kechki ovqat.",
+     "en": "Diverse dining: Malibrew, Fat Coco, Pippin, The Boat Restaurant, and breakfast/dinner selections with over 40 entrees."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей работает Coco Play — крупнейший детский клуб в Паттайе.",
+     "uz": "Bolalar uchun Pattayadagi eng yirik Coco Play bolalar klubi mavjud.",
+     "en": "For kids, Coco Play operates as the largest kids' club in Pattaya."
+    },
+    {
+     "i": "⚡",
+     "ru": "Доступны экспресс-регистрация при заезде и поздний выезд до 14:00.",
+     "uz": "Tezkor ro'yxatdan o'tish va 14:00 gacha kechki chiqish xizmatlari mavjud.",
+     "en": "Express check-in and late check-out until 14:00 hrs are available."
+    }
+   ],
+   "desc": {
+    "ru": "A-One The Royal Cruise Hotel — это флагманский отель сети в Паттайе. Он отлично подходит для семей и пар, предлагая большой выбор заведений питания и самый крупный в районе детский клуб Coco Play. Гостям доступны удобные услуги экспресс-регистрации и позднего выезда.",
+    "uz": "A-One The Royal Cruise Hotel — bu Pattayadagi tarmoqning flagman mehmonxonasi. U oilalar va juftliklar uchun juda mos kelib, ko'plab ovqatlanish maskanlari hamda mintaqadagi eng yirik Coco Play bolalar klubini taklif etadi. Mehmonlarga tezkor ro'yxatdan o'tish va kechki chiqish xizmatlari mavjud.",
+    "en": "A-One The Royal Cruise Hotel is the flagship hotel of the chain in Pattaya. It is great for families and couples, offering a wide selection of dining venues and the largest kids' club in the area, Coco Play. Guests can benefit from express check-in and late check-out services."
+   },
+   "facts": [],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Завтрак и ужин в виде выбора из более чем 40 блюд",
+       "uz": "40 dan ortiq taomlar tanlovidan iborat nonushta va kechki ovqat",
+       "en": "Breakfast and Dinner as a feast of your own selection with over 40 entrees",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Malibrew",
+       "uz": "Malibrew restorani",
+       "en": "Malibrew Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан Fat Coco",
+       "uz": "Fat Coco restorani",
+       "en": "Fat Coco",
+       "paid": false
+      },
+      {
+       "ru": "Кафе-пекарня Pippin",
+       "uz": "Pippin qahvaxona-nonvoyxonasi",
+       "en": "Pippin All-day eatery",
+       "paid": false
+      },
+      {
+       "ru": "Ресторан The Boat",
+       "uz": "The Boat restorani",
+       "en": "The Boat Restaurant",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Coco Play (самый большой в районе)",
+       "uz": "Coco Play bolalar klubi (hududdagi eng yirigi)",
+       "en": "Coco Play kids' club (largest in the area)",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Экспресс-регистрация заезда",
+       "uz": "Tezkor ro'yxatdan o'tish",
+       "en": "Express Check-in",
+       "paid": false
+      },
+      {
+       "ru": "Поздний выезд до 14:00 (при наличии номеров)",
+       "uz": "14:00 gacha kechki chiqish (xonalar mavjudligiga qarab)",
+       "en": "Late Check-out till 14.00 hrs (Subject to room availability)",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-22",
+   "src": [
+    "https://www.a-onehotel.com/",
+    "https://www.a-onehotel.com/aonepattayabeachresort/",
+    "https://www.a-onehotel.com/the-boat-restaurant/",
+    "https://www.a-onehotel.com/wp-content/uploads/2022/07/memeber_web_banner_01_eng.jpg",
+    "https://www.a-onehotel.com/wp-content/uploads/2022/07/memeber_web_banner_01.jpg",
+    "https://www.a-onehotel.com/wp-content/uploads/2022/06/Instant_Discount_800x800-1.jpg",
+    "https://www.a-onehotel.com/wp-content/uploads/2022/06/Summer_package800x800.jpg"
+   ]
+  },
+  "the-zign-hotel": {
+   "name": "The Zign Hotel",
+   "stars": 5,
+   "c": "thai",
+   "city": {
+    "ru": "Паттайя, Таиланд",
+    "uz": "Pattaya, Tailand",
+    "en": "Pattaya, Thailand"
+   },
+   "addr": "555/65 MOO 5, 12 NAKLUA RD., BANGLAMUNG, CHONBURI 20150 THAILAND",
+   "site": "https://www.thezignhotel.com/",
+   "match": [
+    "the zign hotel"
+   ],
+   "imgs": [
+    "/img/hotels/the-zign-hotel-1.jpg",
+    "/img/hotels/the-zign-hotel-2.jpg",
+    "/img/hotels/the-zign-hotel-3.jpg",
+    "/img/hotels/the-zign-hotel-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Пляж: Naklua beach и Wongprachan Beach, первая береговая линия",
+     "uz": "Plyaj: Naklua va Wongprachan, birinchi qirg'oq chizig'i",
+     "en": "Beach: Naklua and Wongprachan Beach, 1st coastline"
+    },
+    {
+     "i": "✈️",
+     "ru": "До аэропорта Суварнабхуми — 80 минут",
+     "uz": "Suvarnabhumi aeroportigacha — 80 daqiqa",
+     "en": "To Suvarnabhumi Airport — 80 minutes"
+    },
+    {
+     "i": "🏊",
+     "ru": "Бассейны: 2 бассейна, большой бассейн и отдельный бассейн в виллах",
+     "uz": "Hovuzlar: 2 ta hovuz, katta hovuz va villalar uchun alohida hovuz",
+     "en": "Pools: 2 swimming pools, large pool and villa zone pool"
+    },
+    {
+     "i": "🛜",
+     "ru": "Бесплатный высокоскоростной Wi-Fi на территории",
+     "uz": "Hududda bepul yuqori tezlikdagi Wi-Fi",
+     "en": "Free high-speed Wi-Fi available"
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный отель The Zign Hotel расположен на первой береговой линии рядом с пляжами Наклуа и Вонграчан. Комплекс предлагает 959 номеров, включая просторные виллы и люксы с панорамным видом на море. Это отличное место для спокойного семейного отдыха и романтических поездок для пар. На территории работают фитнес-центр, спа и несколько бассейнов.",
+    "uz": "Besh yulduzli The Zign Hotel Naklua va Wongprachan plyajlari yaqinida, birinchi qirg'oq chizig'ida joylashgan. Majmua 959 ta xonani, jumladan keng villalar va dengiz manzarali lyukslarni taklif etadi. Bu oilaviy hordiq va juftliklar uchun ajoyib maskan. Hududda fitnes-markaz, spa va hovuzlar faoliyat yuritadi.",
+    "en": "The 5-star Zign Hotel is located on the 1st coastline near Naklua and Wongprachan beaches. The complex features 959 rooms, including spacious villas and sea view suites. It is an ideal choice for families and couples seeking a relaxing getaway, offering fitness, spa, and swimming pools."
+   },
+   "facts": [
+    {
+     "i": "🏢",
+     "ru": "Количество номеров: 959",
+     "uz": "Xonalar soni: 959",
+     "en": "Total rooms: 959"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Собственный пляж, 1-я линия",
+     "uz": "Xususiy plyaj, 1-qirg'oq chizig'i",
+     "en": "Private beach, 1st coastline"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семейного отдыха и пар",
+     "uz": "Mehmonxona oilaviy hordiq va juftliklar uchun mos",
+     "en": "Suitable for families and couples"
+    },
+    {
+     "i": "🛜",
+     "w": false,
+     "ru": "Бесплатный Wi-Fi на всей территории",
+     "uz": "Butun hududda bepul Wi-Fi",
+     "en": "Free Wi-Fi in all areas"
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Возможно размещение с домашними животными (в специальных виллах)",
+     "uz": "Uy hayvonlari bilan joylashish mumkin (maxsus villalarda)",
+     "en": "Pet-friendly villa available"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Naklua beach",
+       "uz": "Naklua beach",
+       "en": "Naklua beach",
+       "paid": false
+      },
+      {
+       "ru": "Wongprachan Beach",
+       "uz": "Wongprachan Beach",
+       "en": "Wongprachan Beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "2 бассейна",
+       "uz": "2 ta hovuz",
+       "en": "2 swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Большой бассейн",
+       "uz": "Katta hovuz",
+       "en": "Large swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн в зоне вилл",
+       "uz": "Villa zonasidagi hovuz",
+       "en": "Villa zone swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес",
+       "uz": "Fitnes",
+       "en": "Fitness",
+       "paid": false
+      },
+      {
+       "ru": "Спа",
+       "uz": "Spa",
+       "en": "Spa",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free WIFI",
+       "paid": false
+      },
+      {
+       "ru": "Бесплатная парковка",
+       "uz": "Bepul avtoturargoh",
+       "en": "Free car parking",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "SUPERIOR",
+     "m2": 36,
+     "max": "2+1",
+     "x": {
+      "ru": "Без курения, ванна",
+      "uz": "Chekish taqiqlangan, vanna",
+      "en": "No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "SUPERIOR SEA VIEW",
+     "m2": 36,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на море, без курения, ванна",
+      "uz": "Dengiz manzarasi, chekish taqiqlangan, vanna",
+      "en": "Sea View, No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "1-BEDROOM SUITE SEA VIEW",
+     "m2": 72,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на море, без курения, ванна",
+      "uz": "Dengiz manzarasi, chekish taqiqlangan, vanna",
+      "en": "Sea View, No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "CORNER SUITE",
+     "m2": 84,
+     "max": "2+1",
+     "x": {
+      "ru": "Панорамный вид на океан, без курения, ванна",
+      "uz": "Panoramali okean manzarasi, chekish taqiqlangan, vanna",
+      "en": "Panoramic ocean view, No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "SUITE SEAFRONT",
+     "m2": 84,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на пляж Паттайи, без курения, ванна",
+      "uz": "Pattaya plyaji manzarasi, chekish taqiqlangan, vanna",
+      "en": "Pattaya beach views, No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "1-BEDROOM WOW SUITE",
+     "m2": 112,
+     "max": "2+1",
+     "x": {
+      "ru": "Вид на море, без курения, ванна",
+      "uz": "Dengiz manzarasi, chekish taqiqlangan, vanna",
+      "en": "Sea View, No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "2-BEDROOM OCEANFRONT ROYAL SUITE",
+     "m2": 126,
+     "max": "4+1",
+     "x": {
+      "ru": "Вид на море, без курения, ванна",
+      "uz": "Dengiz manzarasi, chekish taqiqlangan, vanna",
+      "en": "Sea View, No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "2-BEDROOM OCEANFRONT EXTREME SUITE",
+     "m2": 168,
+     "max": "4+1",
+     "x": {
+      "ru": "Вид на море, без курения, ванна",
+      "uz": "Dengiz manzarasi, chekish taqiqlangan, vanna",
+      "en": "Sea View, No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "Standard Twin Bed",
+     "m2": 32,
+     "max": "2",
+     "x": {
+      "ru": "Без курения, ванна",
+      "uz": "Chekish taqiqlangan, vanna",
+      "en": "No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "Standard Double Bed",
+     "m2": 32,
+     "max": "2",
+     "x": {
+      "ru": "Без курения, ванна",
+      "uz": "Chekish taqiqlangan, vanna",
+      "en": "No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "PREMIUM VILLA GARDEN VIEW",
+     "m2": 44,
+     "max": "2+1",
+     "x": {
+      "ru": "Зона вилл, вид на сад, без курения, ванна",
+      "uz": "Villa zonasi, bog' manzarasi, chekish taqiqlangan, vanna",
+      "en": "Villa zone, Garden view, No Smoking, Bathtub"
+     }
+    },
+    {
+     "n": "POP ART PREMIUM VILLA POOL VIEW",
+     "m2": 44,
+     "max": "2+1",
+     "x": {
+      "ru": "Зона вилл, вид на бассейн, без курения, ванна",
+      "uz": "Villa zonasi, hovuz manzarasi, chekish taqiqlangan, vanna",
+      "en": "Villa zone, Pool view, No Smoking, Bathtub"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-22",
+   "src": [
+    "https://www.thezignhotel.com/",
+    "https://www.thezignhotel.com/premium-villa-pattaya/",
+    "https://www.thezignhotel.com/sea-view-rooms-suites-pattaya/",
+    "http://www.thezignhotel.com/rooms/superior-room-5-star-hotel-pattaya/",
+    "http://www.thezignhotel.com/rooms/sea-view-room-5-star-hotel-pattaya/",
+    "http://www.thezignhotel.com/rooms/1-bedroom-suite-sea-view-5-star-hotel-pattaya/",
+    "https://www.thezignhotel.com/wp-content/uploads/2026/12/THE-ZIGN_.jpg",
+    "https://www.thezignhotel.com/wp-content/uploads/2020/01/front-welcome.jpg",
+    "https://www.thezignhotel.com/wp-content/uploads/2020/01/front-welcome-premium-villa.jpg",
+    "http://www.thezignhotel.com/wp-content/uploads/2020/01/slide1.jpg"
+   ]
   }
  },
  "skip": {
@@ -59419,34 +59871,32 @@
   "riu atoll": "2026-12-21",
   "sawaddi patong resort & spa by deragatzki": "2026-12-21",
   "novotel phuket kata avista resort and spa": "2026-12-21",
-  "sunwing bangtao beach": "2026-12-15",
-  "angsana laguna phuket": "2026-12-15",
-  "banthai beach resort": "2026-12-15",
-  "patong resort hotel": "2026-12-15",
-  "novotel phuket resort": "2026-12-15",
-  "twinpalms phuket": "2026-12-15",
-  "beyond resort kata": "2026-12-15",
-  "swissotel phuket kamala beach": "2026-12-15",
-  "ambassador city jomtien hotel": "2026-12-15",
-  "centara grand mirage beach resort pattaya": "2026-12-15",
-  "hard rock hotel pattaya": "2026-12-15",
-  "grand jomtien palace hotel": "2026-12-15",
-  "cholchan pattaya beach resort": "2026-12-15",
-  "a-one the royal cruise hotel": "2026-12-15",
-  "mercure pattaya ocean resort": "2026-12-15",
-  "grande centre point space pattaya": "2026-12-15",
-  "d varee jomtien beach, pattaya": "2026-12-15",
-  "nova gold hotel": "2026-12-15",
-  "lk the empress": "2026-12-15",
-  "the zign hotel": "2026-12-15",
-  "centara pattaya hotel": "2026-12-15",
-  "sea two pool villa resort pattaya": "2026-12-15",
-  "centara grand beach resort samui": "2026-12-15",
-  "banyan tree samui": "2026-12-15",
-  "w koh samui": "2026-12-15",
+  "sunwing bangtao beach": "2026-12-22",
+  "angsana laguna phuket": "2026-12-22",
+  "banthai beach resort": "2026-12-22",
+  "patong resort hotel": "2026-12-22",
+  "novotel phuket resort": "2026-12-22",
+  "twinpalms phuket": "2026-12-22",
+  "beyond resort kata": "2026-12-22",
+  "swissotel phuket kamala beach": "2026-12-22",
+  "ambassador city jomtien hotel": "2026-12-22",
+  "centara grand mirage beach resort pattaya": "2026-12-22",
+  "hard rock hotel pattaya": "2026-12-22",
+  "grand jomtien palace hotel": "2026-12-22",
+  "cholchan pattaya beach resort": "2026-12-22",
+  "mercure pattaya ocean resort": "2026-12-22",
+  "grande centre point space pattaya": "2026-12-22",
+  "d varee jomtien beach, pattaya": "2026-12-22",
+  "nova gold hotel": "2026-12-22",
+  "lk the empress": "2026-12-22",
+  "centara pattaya hotel": "2026-12-22",
+  "sea two pool villa resort pattaya": "2026-12-22",
+  "centara grand beach resort samui": "2026-12-22",
+  "banyan tree samui": "2026-12-22",
+  "w koh samui": "2026-12-22",
   "intercontinental koh samui resort": "2026-12-15",
   "explorar koh samui": "2026-12-15",
-  "conrad koh samui": "2026-12-15",
+  "conrad koh samui": "2026-12-22",
   "kimpton kitalay samui": "2026-12-15",
   "the ritz-carlton koh samui": "2026-12-15",
   "sheraton samui resort": "2026-12-15",
@@ -59472,8 +59922,8 @@
   "amari koh samui": "2026-12-15",
   "the anam cam ranh": "2026-12-15",
   "radisson blu resort cam ranh": "2026-12-15",
-  "fourteen roses beach hotel": "2026-12-15",
-  "oasia suites kuala lumpur": "2026-12-15",
+  "fourteen roses beach hotel": "2026-12-22",
+  "oasia suites kuala lumpur": "2026-12-22",
   "duni hotel nha trang": "2026-12-15",
   "starcode hotel nha trang": "2026-12-15",
   "majestic star hotel": "2026-12-15",
