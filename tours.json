@@ -1491,6 +1491,56 @@
    },
    "pp": "pp",
    "dep": "2027-01-12"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 0,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "The Up Phu Quoc 4★",
+   "d": {
+    "ru": "10–23 февраля 2027 · 13 ночей, прямой перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — 2 480 $)",
+    "uz": "2027-yil 10–23-fevral · 13 kecha, to‘g‘ridan-to‘g‘ri parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 480 $)",
+    "en": "10–23 Feb 2027 · 13 nights, direct flight, transfer, insurance; price per person in a double room (for two — 2 480 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 240 $",
+   "pp": "pp",
+   "dep": "2027-02-10"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 0,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Wyndham Garden Grandworld Phu Quoc 4★",
+   "d": {
+    "ru": "10–23 февраля 2027 · 13 ночей, прямой перелёт, трансфер, страховка; водные горки в бассейне; цена при 2-местном размещении (за двоих — 2 800 $)",
+    "uz": "2027-yil 10–23-fevral · 13 kecha, to‘g‘ridan-to‘g‘ri parvoz, transfer, sug‘urta; basseynda suv sirpanchiqlari; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 800 $)",
+    "en": "10–23 Feb 2027 · 13 nights, direct flight, transfer, insurance; water slides in the pool; price per person in a double room (for two — 2 800 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 400 $",
+   "pp": "pp",
+   "dep": "2027-02-10"
   }
  ]
 }
