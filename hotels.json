@@ -60256,11 +60256,327 @@
     "https://media.onyx-hospitality.com/-/media/project/amari/common/property/koh-samui/index/main-full_garden-wing-exterior_xl.jpg?w=1400&rev=c831c9456a354ff5bceae8b0dc8c8845&hash=7F2210E1A2A593E71E50775A6E7D334A",
     "https://media.onyx-hospitality.com/-/media/project/amari/amari-koh-samui/special-offers/festive-offer-campaign.jpg?w=1200&rev=6cee0c10304942ffa99db80a9b0d5443&hash=416A5587240AB198536FBB0670AAFF62"
    ]
+  },
+  "best-western-premier-sonasea-phu-quoc": {
+   "name": "Best Western Premier Sonasea Phu Quoc",
+   "stars": 5,
+   "c": "vietnam",
+   "city": {
+    "ru": "Фукуок, Вьетнам",
+    "uz": "Phu Quoc, Vyetnam",
+    "en": "Phu Quoc, Vietnam"
+   },
+   "addr": "Phu Quoc, Vietnam",
+   "site": "https://bwpremier-sonaseaphuquoc.com/",
+   "match": [
+    "best western premier sonasea phu quoc"
+   ],
+   "imgs": [
+    "/img/hotels/best-western-premier-sonasea-phu-quoc-1.jpg",
+    "/img/hotels/best-western-premier-sonasea-phu-quoc-2.jpg",
+    "/img/hotels/best-western-premier-sonasea-phu-quoc-3.jpg",
+    "/img/hotels/best-western-premier-sonasea-phu-quoc-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на собственном пляже западного побережья Фукуока с видом на Сиамский залив.",
+     "uz": "Mehxona Phu Quoc g'arbiy qirg'og'idagi xususiy plyajda va Siam ko'rfazi manzarali joylashgan.",
+     "en": "The hotel is located on a private beach on the west coast of Phu Quoc overlooking the Gulf of Thailand."
+    },
+    {
+     "i": "🍽️",
+     "ru": "На территории работают ресторан Essence, бар у бассейна Oasis и скай-бар CView.",
+     "uz": "Hududda Essence restorani, Oasis basseyn bari va CView skay-bari faoliyat yuritadi.",
+     "en": "On-site dining includes Essence Restaurant, Oasis Pool Bar, and CView sky bar."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей предусмотрен специальный клуб Nemo.",
+     "uz": "Bolalar uchun Nemo nomli maxsus klub mavjud.",
+     "en": "Children will be entertained at the Nemo Kids Club."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Гостям доступны лагуноподобные бассейны, включая бассейн длиной 300 метров.",
+     "uz": "Mehmonlarga lagunsimon hovuzlar, jumladan 300 metrlik suzish havzasi taqdim etiladi.",
+     "en": "Guests can enjoy lagoon-style pools, including a 300-meter-long swimming pool."
+    }
+   ],
+   "desc": {
+    "ru": "Best Western Premier Sonasea Phu Quoc отлично подходит для семей и пар. К услугам гостей 565 номеров, собственный пляж, бассейны в виде лагун, а также рестораны и бары. Для юных путешественников работает детский клуб Nemo. Отель предлагает фитнес-центр, спа-салон и конференц-зал.",
+    "uz": "Best Western Premier Sonasea Phu Quoc oilalar va juftliklar uchun juda mos keladi. Mehmonlarga 565 ta xona, xususiy plyaj, laguna shaklidagi hovuzlar, shuningdek restoran va barlar taqdim etiladi. Kichkintoylar uchun Nemo bolalar klubi ishlaydi. Mehxona fitnes-markaz, spa va konferents-zalni taklif etadi.",
+    "en": "Best Western Premier Sonasea Phu Quoc is ideal for families and couples. It offers 565 rooms, a private beach, lagoon-style pools, and restaurants and bars. A kids' club named Nemo is available for young travelers. The hotel also features a fitness center, a spa, and a meeting room."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 565",
+     "uz": "Xonalar soni: 565",
+     "en": "Number of rooms: 565"
+    },
+    {
+     "ru": "Количество звезд: 5",
+     "uz": "Yulduzlar soni: 5",
+     "en": "Star rating: 5"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж: собственный, 1-я линия",
+     "uz": "Plyaj: xususiy, 1-chi liniya",
+     "en": "Beach: private, 1st line"
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель подходит для семей",
+     "uz": "Mehxona oilalar uchun mos keladi",
+     "en": "Family-friendly hotel"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Есть детский клуб Nemo",
+     "uz": "Nemo bolalar klubi mavjud",
+     "en": "Nemo Kids Club available"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Беспроводной интернет (Wi-Fi) предоставляется бесплатно",
+     "uz": "Simsiz internet (Wi-Fi) bepul taqdim etiladi",
+     "en": "Wireless internet (WiFi) is complimentary"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Расположен на собственном пляже",
+       "uz": "Xususiy plyajda joylashgan",
+       "en": "Located directly on a private beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан Essence",
+       "uz": "Essence restorani",
+       "en": "Essence Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Бар у бассейна Oasis",
+       "uz": "Oasis basseyn bari",
+       "en": "Oasis Pool Bar",
+       "paid": false
+      },
+      {
+       "ru": "Скай-бар CView",
+       "uz": "CView skay-bari",
+       "en": "CView sky bar",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб Nemo",
+       "uz": "Nemo bolalar klubi",
+       "en": "Nemo Kids Club",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейны в стиле лагун",
+       "uz": "Laguna uslubidagi hovuzlar",
+       "en": "Lagoon-style pools",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн длиной 300 метров",
+       "uz": "Uzunligi 300 metr bo'lgan hovuz",
+       "en": "300 meter-long swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Thala",
+       "uz": "Thala spa markazi",
+       "en": "Thala Spa",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitnes-markaz",
+       "en": "Fitness center",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Высокоскоростной Wi-Fi",
+       "uz": "Yuqori tezlikdagi Wi-Fi",
+       "en": "High-speed WiFi",
+       "paid": false
+      },
+      {
+       "ru": "Обслуживание номеров круглосуточно",
+       "uz": "Kruglosutochno xonalarga xizmat ko'rsatish",
+       "en": "24-hour room service",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe King Garden View",
+     "m2": 37,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на сад, одна двуспальная или две односпальные кровати",
+      "uz": "Bog' manzarasi, bitta katta yoki ikkita alohida karavot",
+      "en": "Garden view, king-size bed or two single beds"
+     }
+    },
+    {
+     "n": "Deluxe King Pool View",
+     "m2": 37,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Basseyn manzarasi",
+      "en": "Pool view"
+     }
+    },
+    {
+     "n": "Deluxe Twin Garden View",
+     "m2": 37,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на сад, одна двуспальная или две односпальные кровати",
+      "uz": "Bog' manzarasi, bitta katta yoki ikkita alohida karavot",
+      "en": "Garden view, king-size bed or two single beds"
+     }
+    },
+    {
+     "n": "Executive Deluxe Garden View",
+     "m2": 56,
+     "max": "3+2",
+     "x": {
+      "ru": "Вид на сад, отдельная гостиная с диваном, двуспальная кровать",
+      "uz": "Bog' manzarasi, divanli alohida yashash xonasi, ikki kishilik karavot",
+      "en": "Garden view, separate living room with sofa, double bed"
+     }
+    },
+    {
+     "n": "Executive Deluxe Sea View",
+     "m2": 56,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Executive Suite 2 Bed Room Sea View",
+     "m2": 73,
+     "max": "4+2",
+     "x": {
+      "ru": "Двуспальный сьют, вид на море, отдельная гостиная, две двуспальные кровати",
+      "uz": "Ikki yotoqxonali lyuks, dengiz manzarasi, alohida yashash xonasi, ikkita ikki kishilik karavot",
+      "en": "Two-bedroom suite, sea view, separate living room, two double beds"
+     }
+    },
+    {
+     "n": "Executive Suite 2 Bed Room Garden View",
+     "m2": 73,
+     "max": "4+2",
+     "x": {
+      "ru": "Двуспальный сьют, вид на сад, отдельная гостиная, две двуспальные кровати",
+      "uz": "Ikki yotoqxonali lyuks, bog' manzarasi, alohida yashash xonasi, ikkita ikki kishilik karavot",
+      "en": "Two-bedroom suite, garden view, separate living room, two double beds"
+     }
+    },
+    {
+     "n": "Grand Suite 3 Bedroom Sea View",
+     "m2": 116,
+     "max": null,
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Grand Suite 3 Bedroom Garden View",
+     "m2": 116,
+     "max": "6+2",
+     "x": {
+      "ru": "Трехспальный сьют, вид на сад, отдельная гостиная, две двуспальные и две односпальные кровати",
+      "uz": "Uch yotoqxonali lyuks, bog' manzarasi, alohida yashash xonasi, ikkita ikki kishilik va ikkita bir kishilik karavot",
+      "en": "Three-bedroom suite, garden view, separate living room, two double beds, two single beds"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-22",
+   "src": [
+    "https://bwpremier-sonaseaphuquoc.com/",
+    "https://bwpremier-sonaseaphuquoc.com/accommodation/",
+    "https://bwpremier-sonaseaphuquoc.com/cus_accommodation/deluxe/",
+    "https://bwpremier-sonaseaphuquoc.com/cus_accommodation/executive-deluxe/",
+    "https://bwpremier-sonaseaphuquoc.com/cus_accommodation/executive-suite/",
+    "https://bwpremier-sonaseaphuquoc.com/cus_accommodation/grande-suite/",
+    "https://bwpremier-sonaseaphuquoc.com/wp-content/uploads/2025/09/Deluxe-King-Pool-View-1.jpg",
+    "https://bwpremier-sonaseaphuquoc.com/wp-content/uploads/2025/09/Premier-Deluxe.jpg",
+    "https://bwpremier-sonaseaphuquoc.com/wp-content/uploads/2025/09/1.jpg",
+    "https://bwpremier-sonaseaphuquoc.com/wp-content/uploads/2025/09/excutive-suite.jpg"
+   ]
   }
  },
  "skip": {
   "rove dubai marina": "2026-12-08",
-  "wyndham garden grandworld phu quoc": "2026-12-08",
+  "wyndham garden grandworld phu quoc": "2026-12-22",
   "copthorne": "2026-12-08",
   "md hotel": "2026-12-08",
   "holiday inn resort nusa dua": "2026-12-08",
@@ -60690,31 +61006,30 @@
   "fourteen roses beach hotel": "2026-12-22",
   "oasia suites kuala lumpur": "2026-12-22",
   "duni hotel nha trang": "2026-12-22",
-  "starcode hotel nha trang": "2026-12-15",
-  "majestic star hotel": "2026-12-15",
-  "galliot hotel": "2026-12-15",
-  "green world hotel nha trang": "2026-12-15",
-  "vdb nha trang hotel": "2026-12-15",
-  "ibex hotel nha trang": "2026-12-15",
-  "panorama hotel & apartment nha trang": "2026-12-15",
-  "vinpearl resort & spa phu quoc": "2026-12-15",
-  "senia nha trang hotel": "2026-12-15",
-  "vinpearl wonderworld phu quoc": "2026-12-15",
-  "vinpearl resort phu quoc": "2026-12-15",
-  "novotel phu quoc resort": "2026-12-15",
-  "intercontinental phu quoc long beach resort": "2026-12-15",
-  "jw marriott phu quoc emerald bay resort & spa": "2026-12-15",
-  "mövenpick resort waverly phu quoc": "2026-12-15",
-  "sol by melia phu quoc": "2026-12-15",
-  "radisson blu resort phu quoc": "2026-12-15",
-  "best western premier sonasea phu quoc": "2026-12-15",
-  "novotel villas": "2026-12-15",
-  "wyndham grand phu quoc": "2026-12-15",
-  "sheraton phu quoc long beach resort": "2026-12-15",
-  "pullman phu quoc beach resort": "2026-12-15",
-  "dusit princess moonrise beach resort": "2026-12-15",
-  "amour resort phu quoc": "2026-12-15",
-  "lahana resort phu quoc & spa": "2026-12-15",
+  "starcode hotel nha trang": "2026-12-22",
+  "majestic star hotel": "2026-12-22",
+  "galliot hotel": "2026-12-22",
+  "green world hotel nha trang": "2026-12-22",
+  "vdb nha trang hotel": "2026-12-22",
+  "ibex hotel nha trang": "2026-12-22",
+  "panorama hotel & apartment nha trang": "2026-12-22",
+  "vinpearl resort & spa phu quoc": "2026-12-22",
+  "senia nha trang hotel": "2026-12-22",
+  "vinpearl wonderworld phu quoc": "2026-12-22",
+  "vinpearl resort phu quoc": "2026-12-22",
+  "novotel phu quoc resort": "2026-12-22",
+  "intercontinental phu quoc long beach resort": "2026-12-22",
+  "jw marriott phu quoc emerald bay resort & spa": "2026-12-22",
+  "mövenpick resort waverly phu quoc": "2026-12-22",
+  "sol by melia phu quoc": "2026-12-22",
+  "radisson blu resort phu quoc": "2026-12-22",
+  "novotel villas": "2026-12-22",
+  "wyndham grand phu quoc": "2026-12-22",
+  "sheraton phu quoc long beach resort": "2026-12-22",
+  "pullman phu quoc beach resort": "2026-12-22",
+  "dusit princess moonrise beach resort": "2026-12-22",
+  "amour resort phu quoc": "2026-12-22",
+  "lahana resort phu quoc & spa": "2026-12-22",
   "regent phu quoc": "2026-12-15",
   "new world phu quoc resort": "2026-12-15",
   "crowne plaza phu quoc starbay": "2026-12-15",
@@ -60802,6 +61117,8 @@
   "seti sharm resort": "2026-12-17",
   "sheraton sharjah beach resort and spa": "2026-12-21",
   "premier palace baku": "2026-12-21",
-  "voco dubai, an ihg hotel": "2026-12-21"
+  "voco dubai, an ihg hotel": "2026-12-21",
+  "worldhotels long beach resort phu quoc": "2026-12-22",
+  "the up phu quoc": "2026-12-22"
  }
 }
