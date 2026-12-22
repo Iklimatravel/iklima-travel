@@ -1,107 +1,7 @@
 {
- "updated": "21.12.2026",
+ "updated": "22.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай, Дейра",
-    "uz": "Dubay, Deyra",
-    "en": "Dubai, Deira"
-   },
-   "h": "Crowne Plaza Dubai Deira 5★",
-   "d": {
-    "ru": "Вылет 23 декабря 2026 · 5 ночей, 2 парка Yas Island в подарок; цена при 2-местном размещении",
-    "uz": "Uchish 2026-yil 23-dekabr · 5 kecha, sovg‘a sifatida Yas Islanddagi 2 ta park; narx 2 kishilik joylashuvda",
-    "en": "Departure 23 Dec 2026 · 5 nights, 2 Yas Island parks as a gift; price based on double occupancy"
-   },
-   "m": {
-    "ru": "питание — уточняйте у менеджера",
-    "uz": "ovqatlanish — menejerdan aniqlang",
-    "en": "meals — ask our manager"
-   },
-   "p": "595 $",
-   "pp": "pp",
-   "dep": "2026-12-23"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай",
-    "uz": "Dubay",
-    "en": "Dubai"
-   },
-   "h": "Elite Byblos Hotel Mall of the Emirates 5★",
-   "d": {
-    "ru": "Вылет 23 декабря 2026 · 5 ночей, 2 парка Абу-Даби в подарок; цена при 2-местном размещении (за двоих — 1 230 $)",
-    "uz": "Uchish 2026-yil 23-dekabr · 5 kecha, Abu-Dabidagi 2 ta park sovg‘a; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 230 $)",
-    "en": "Departure 23 Dec 2026 · 5 nights, 2 Abu Dhabi parks as a gift; price per person in a double room (for two — 1 230 $)"
-   },
-   "m": {
-    "ru": "питание — уточняйте у менеджера",
-    "uz": "ovqatlanish — menejerdan aniqlang",
-    "en": "meals — ask our manager"
-   },
-   "p": "615 $",
-   "pp": "pp",
-   "dep": "2026-12-23"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай Марина",
-    "uz": "Dubay Marina",
-    "en": "Dubai Marina"
-   },
-   "h": "Stella Di Mare Dubai Marina 5★",
-   "d": {
-    "ru": "Вылет 23 декабря 2026 · 5 ночей, 2 парка Абу-Даби в подарок; цена при 2-местном размещении (за двоих — 1 470 $)",
-    "uz": "Uchish 2026-yil 23-dekabr · 5 kecha, Abu-Dabidagi 2 ta park sovg‘a; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 470 $)",
-    "en": "Departure 23 Dec 2026 · 5 nights, 2 Abu Dhabi parks as a gift; price per person in a double room (for two — 1 470 $)"
-   },
-   "m": {
-    "ru": "питание — уточняйте у менеджера",
-    "uz": "ovqatlanish — menejerdan aniqlang",
-    "en": "meals — ask our manager"
-   },
-   "p": "735 $",
-   "pp": "pp",
-   "dep": "2026-12-23"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай",
-    "uz": "Dubay",
-    "en": "Dubai"
-   },
-   "h": "MD Hotel by Gewan 4★",
-   "d": {
-    "ru": "Вылет 23 декабря 2026 · 6 ночей, 6 экскурсий; цена при 2-местном размещении (за двоих — 1 880 $)",
-    "uz": "Uchish 2026-yil 23-dekabr · 6 kecha, 6 ta ekskursiya; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 880 $)",
-    "en": "Departure 23 Dec 2026 · 6 nights, 6 excursions; price per person in a double room (for two — 1 880 $)"
-   },
-   "m": {
-    "ru": "Завтраки",
-    "uz": "Nonushta",
-    "en": "Breakfast"
-   },
-   "p": "940 $",
-   "pp": "pp",
-   "dep": "2026-12-23"
-  },
   {
    "c": "china",
    "ph": "vietnam",
@@ -1231,31 +1131,6 @@
    "dep": "2027-06-06"
   },
   {
-   "c": "china",
-   "ph": "vietnam",
-   "fb": "china",
-   "hot": 1,
-   "r": {
-    "ru": "Хайнань, Санья, Новый год",
-    "uz": "Xaynan, Sanya, Yangi yil",
-    "en": "Hainan, Sanya, New Year"
-   },
-   "h": "VOCO Sanya Bay by IHG 5★",
-   "d": {
-    "ru": "23–31 декабря 2026 · 7 ночей, прямой рейс Uzbekistan Airways из Ташкента, трансфер и страховка; цена при 2-местном размещении (за двоих — 2 900 $)",
-    "uz": "2026-yil 23–31-dekabr · 7 kecha, Toshkentdan Uzbekistan Airways to‘g‘ridan-to‘g‘ri reysi, transfer va sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 900 $)",
-    "en": "23–31 Dec 2026 · 7 nights, direct Uzbekistan Airways flight from Tashkent, transfer and insurance; price per person in a double room (for two — 2 900 $)"
-   },
-   "m": {
-    "ru": "завтрак + халяль-ужин",
-    "uz": "nonushta + halol kechki ovqat",
-    "en": "breakfast + halal dinner"
-   },
-   "p": "1 450 $",
-   "pp": "pp",
-   "dep": "2026-12-23"
-  },
-  {
    "c": "bali",
    "ph": "bali",
    "fb": "bali",
@@ -1279,31 +1154,6 @@
    "p": "1 600 $",
    "pp": "pp",
    "dep": "2027-01-17"
-  },
-  {
-   "c": "china",
-   "ph": "vietnam",
-   "fb": "china",
-   "hot": 1,
-   "r": {
-    "ru": "Санья, 2 отеля",
-    "uz": "Sanya, 2 ta mehmonxona",
-    "en": "Sanya, 2 hotels"
-   },
-   "h": "Crowne Plaza Resort Sanya Bay 5★ + Atlantis Sanya 5★",
-   "d": {
-    "ru": "23–31 декабря 2026 · 8 ночей, перелёт из Ташкента",
-    "uz": "2026-yil 23–31-dekabr · 8 kecha, Toshkentdan parvoz",
-    "en": "23–31 Dec 2026 · 8 nights, flight from Tashkent"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "1 300 $",
-   "pp": "pp",
-   "dep": "2026-12-23"
   },
   {
    "c": "uae",
@@ -1489,35 +1339,6 @@
    "dep": "2026-12-24"
   },
   {
-   "c": "maldives",
-   "ph": "maldives",
-   "fb": "maldives",
-   "hot": 1,
-   "r": {
-    "ru": "Мальдивы",
-    "uz": "Maldiv orollari",
-    "en": "Maldives"
-   },
-   "h": "Malahini Kuda Bandos",
-   "d": {
-    "ru": "23–30 декабря 2026 · 7 ночей, прямой перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — от 4 512 $); акция 2+2: дети до 12 лет летят бесплатно",
-    "uz": "2026-yil 23–30-dekabr · 7 kecha, to‘g‘ridan-to‘g‘ri parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 4 512 $ dan); 2+2 aksiyasi: 12 yoshgacha bolalar bepul uchadi",
-    "en": "23–30 Dec 2026 · 7 nights, direct flight, transfer, insurance; price per person in a double room (for two — from 4 512 $); 2+2 offer: children under 12 fly free"
-   },
-   "m": {
-    "ru": "питание включено (тип уточняйте у менеджера)",
-    "uz": "ovqatlanish kiritilgan (turini menejerdan aniqlang)",
-    "en": "meals included (ask our manager for the board type)"
-   },
-   "p": {
-    "ru": "от 2 256 $",
-    "uz": "2 256 $ dan",
-    "en": "from 2 256 $"
-   },
-   "pp": "pp",
-   "dep": "2026-12-23"
-  },
-  {
    "c": "uae",
    "ph": "uae",
    "fb": "uae",
@@ -1591,6 +1412,85 @@
    "p": "1 073 $",
    "pp": "pp",
    "dep": "2027-01-06"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Аль-Барша",
+    "uz": "Dubay, Al-Barsha",
+    "en": "Dubai, Al Barsha"
+   },
+   "h": "MD Hotel by Gewan 4★",
+   "d": {
+    "ru": "25–31 декабря 2026 · 6 ночей, перелёт, трансфер, страховка; цена для семьи 2+2 (790 $ с человека); вдвоём — 950 $ с человека (за двоих — 1 900 $)",
+    "uz": "2026-yil 25–31-dekabr · 6 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 790 $); ikki kishi — 1 kishiga 950 $ (ikki kishi uchun — 1 900 $)",
+    "en": "25–31 Dec 2026 · 6 nights, flight, transfer, insurance; price for a family of 2+2 (790 $ per person); two adults — 950 $ per person (for two — 1 900 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "3 160 $",
+   "pp": "fam",
+   "dep": "2026-12-25"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Китай: Пекин + Шанхай, Новый год",
+    "uz": "Xitoy: Pekin + Shanxay, Yangi yil",
+    "en": "China: Beijing + Shanghai, New Year"
+   },
+   "h": "Отели 4★ (Пекин + Шанхай)",
+   "d": {
+    "ru": "26 декабря 2026 – 2 января 2027 · 7 ночей (Пекин 3 + Шанхай 4), перелёт, трансферы, скоростной поезд; цена при 2-местном размещении (за двоих — 2 892 $)",
+    "uz": "2026-yil 26-dekabr – 2027-yil 2-yanvar · 7 kecha (Pekin 3 + Shanxay 4), parvoz, transferlar, tezyurar poyezd; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 892 $)",
+    "en": "26 Dec 2026 – 2 Jan 2027 · 7 nights (Beijing 3 + Shanghai 4), flight, transfers, high-speed train; price per person in a double room (for two — 2 892 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 446 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "WorldHotels Long Beach Resort Phu Quoc 5★",
+   "d": {
+    "ru": "12–20 января 2027 · 8 ночей, перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — от 3 976 $)",
+    "uz": "2027-yil 12–20-yanvar · 8 kecha, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 976 $ dan)",
+    "en": "12–20 Jan 2027 · 8 nights, flight, transfer, insurance; price per person in a double room (for two — from 3 976 $)"
+   },
+   "m": {
+    "ru": "BB/HB (завтраки или полупансион)",
+    "uz": "BB/HB (nonushta yoki yarim pansion)",
+    "en": "BB/HB (breakfast or half board)"
+   },
+   "p": {
+    "ru": "от 1 988 $",
+    "uz": "1 988 $ dan",
+    "en": "from 1 988 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-12"
   }
  ]
 }
