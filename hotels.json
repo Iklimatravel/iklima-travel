@@ -59489,6 +59489,773 @@
     "https://www.thezignhotel.com/wp-content/uploads/2020/01/front-welcome-premium-villa.jpg",
     "http://www.thezignhotel.com/wp-content/uploads/2020/01/slide1.jpg"
    ]
+  },
+  "bo-phut-resort-spa": {
+   "name": "Bo Phut Resort & Spa",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Ко Самуи, Таиланд",
+    "uz": "Koh Samui, Tailand",
+    "en": "Koh Samui, Thailand"
+   },
+   "addr": "12/12 Tambol Bo Phut Amphur Koh Samui Surat Thani 84320 Thailand",
+   "site": "https://www.bophutresort.com/",
+   "match": [
+    "bo phut resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/bo-phut-resort-spa-1.jpg",
+    "/img/hotels/bo-phut-resort-spa-2.jpg",
+    "/img/hotels/bo-phut-resort-spa-3.jpg",
+    "/img/hotels/bo-phut-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на великолепном пляже Бо Пхут с золотым песком.",
+     "uz": "Mehmonxona Bo Phut oltin qumli ajoyib plyajida joylashgan.",
+     "en": "The hotel is located on a superb Bo Phut beach with golden sand."
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до аэропорта составляет 7.5 км.",
+     "uz": "Aeroportgacha bo'lgan masofa 7.5 km.",
+     "en": "The distance to the airport is 7.5 km."
+    },
+    {
+     "i": "🍽️",
+     "ru": "На территории работают рестораны с местной, средиземноморской и тайской кухней.",
+     "uz": "Hududda mahalliy, o'rta yer dengizi va tay taomlari taklif qiluvchi restoranlar ishlaydi.",
+     "en": "Restaurants on-site offer local, Mediterranean and Thai cuisine."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей предусмотрен отдельный детский бассейн.",
+     "uz": "Bolalar uchun alohida bolalar havzasi mavjud.",
+     "en": "A separate children's pool is provided for kids."
+    }
+   ],
+   "desc": {
+    "ru": "Bo Phut Resort & Spa идеально подходит для спокойного отдыха пар и семей с детьми. Гостей ждут уютная территория с 61 номером и виллами, живописный пляж с золотым песком и развитая инфраструктура для отдыха. Дорога до аэропорта занимает совсем немного времени. Отель предлагает высокий уровень сервиса для комфортного проживания.",
+    "uz": "Bo Phut Resort & Spa juftliklar va bolali oilalar uchun qulay dam olishga mo'ljallangan. Mehmonlarni 61 ta xona va villa, oltin qumli go'zal plyaj hamda qulay dam olish infratuzilmasi kutmoqda. Aeroportga yo'l juda qisqa vaqt oladi.",
+    "en": "Bo Phut Resort & Spa is ideal for a relaxing holiday for couples and families with children. Guests will find a cozy area with 61 rooms and villas, a scenic golden sand beach, and great leisure infrastructure."
+   },
+   "facts": [
+    {
+     "i": "🏨",
+     "ru": "Всего в отеле 61 номер и вилла",
+     "uz": "Mehmonxonada jami 61 ta xona va villa mavjud",
+     "en": "Total of 61 rooms and villas"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Отель имеет собственный пляж на 1-й линии.",
+     "uz": "Mehmonxona 1-chi liniyada o'zining xususiy plyajiga ega.",
+     "en": "The hotel has its own beach on the 1st line."
+    },
+    {
+     "i": "🚗",
+     "w": false,
+     "ru": "Доступен трансфер из аэропорта.",
+     "uz": "Aeroportdan transfer xizmati mavjud.",
+     "en": "Airport shuttle is available."
+    },
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi.",
+     "en": "The hotel is great for families."
+    },
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "Отель никогда не связывается с гостями через WhatsApp по поводу бронирования.",
+     "uz": "Mehmonxona bron qilish bo'yicha mehmonlar bilan hech qachon WhatsApp orqali bog'lanmaydi.",
+     "en": "Bo Phut Resort & Spa will never contact guests via WhatsApp regarding bookings."
+    },
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "Никогда не запрашивайте платежи через внешние сайты или ссылки, если это не требуется для дополнительных услуг.",
+     "uz": "Qo'shimcha xizmatlar uchun talab qilinmasa, tashqi saytlar yoki havolalar orqali to'lovlarni amalga oshirmang.",
+     "en": "Never request payments through external websites or links unless specifically asked to prepay."
+    },
+    {
+     "i": "⚠️",
+     "w": true,
+     "ru": "Никогда не сообщайте данные кредитной карты по электронной почте, в сообщениях или по телефону.",
+     "uz": "Kredit karta ma'lumotlarini hech qachon elektron pochta, xabar yoki telefon orqali ulashmang.",
+     "en": "Never ask to share credit card details by email, message, or phone."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Великолепный пляж Бо Пхут с золотым песком",
+       "uz": "Oltin qumli ajoyib Bo Phut plyaji",
+       "en": "Superb Bo Phut beach with golden sand",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Ресторан L' Ocean: завтрак, обед и ужин",
+       "uz": "L' Ocean restorani: nonushta, tushlik va kechki ovqat",
+       "en": "L' Ocean restaurant: breakfast, lunch and dinner",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Sala Thai: аутентичная тайская кухня (ужин)",
+       "uz": "Sala Thai restorani: haqiqiy tay taomlari (kechki ovqat)",
+       "en": "Sala Thai restaurant: authentic Thai cuisine (dinner)",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан Krua Bo Phut в Рыбацкой деревне",
+       "uz": "Baliqchilar qishlog'idagi Krua Bo Phut restorani",
+       "en": "Krua Bo Phut restaurant in Fisherman Village",
+       "paid": true
+      },
+      {
+       "ru": "Ресторан KRUA SAMUI в современном лофт-стиле",
+       "uz": "Zamonaviy loft uslubidagi KRUA SAMUI restorani",
+       "en": "KRUA SAMUI restaurant in modern loft style",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Детский бассейн",
+       "uz": "Bolalar havzasi",
+       "en": "Children's pool",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Havzalar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Бассейн с открытым джакузи",
+       "uz": "Ochiq jakuzili suzish havzasi",
+       "en": "Swimming Pool with Outdoor Jacuzzi",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр",
+       "uz": "Fitness markazi",
+       "en": "Fitness centre",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Bo Phut Spa",
+       "uz": "Bo Phut Spa markazi",
+       "en": "Bo Phut Spa",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг и снорклинг",
+       "uz": "Dayving va snorkling",
+       "en": "Scuba diving and snorkeling",
+       "paid": true
+      },
+      {
+       "ru": "Каякинг и сапбординг",
+       "uz": "Kayaking va sup-serfing",
+       "en": "Kayaking and Paddle Board",
+       "paid": true
+      },
+      {
+       "ru": "Настольный теннис и библиотека",
+       "uz": "Stol tennisi va kutubxona",
+       "en": "Table tennis and library",
+       "paid": false
+      },
+      {
+       "ru": "Гольф-клуб Santiburi Samui Country Club",
+       "uz": "Santiburi Samui Country Club golf klubi",
+       "en": "Santiburi Samui Country Club",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Кондиционер в номерах",
+       "uz": "Xonalarda konditsioner",
+       "en": "Air conditioning",
+       "paid": false
+      },
+      {
+       "ru": "Бар и обслуживание номеров",
+       "uz": "Bar va xonaga xizmat ko'rsatish",
+       "en": "Bar and room service",
+       "paid": true
+      },
+      {
+       "ru": "Парковка",
+       "uz": "Avtoturargoh",
+       "en": "Car parking",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из аэропорта",
+       "uz": "Aeroport transferi",
+       "en": "Airport shuttle",
+       "paid": true
+      },
+      {
+       "ru": "Услуги проведения свадеб",
+       "uz": "To'y Xizmatlari",
+       "en": "Wedding services",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Доступно 29 номеров",
+      "uz": "29 ta xona mavjud",
+      "en": "29 rooms available"
+     }
+    },
+    {
+     "n": "Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Доступно 32 виллы",
+      "uz": "32 ta villa mavjud",
+      "en": "32 villas available"
+     }
+    },
+    {
+     "n": "Deluxe Garden",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden view"
+     }
+    },
+    {
+     "n": "Deluxe Room With Outdoor Jacuzzi",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "С открытым джакузи",
+      "uz": "Ochiq jakuzi bilan",
+      "en": "With outdoor jacuzzi"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Люкс",
+      "uz": "Lyuks xona",
+      "en": "Junior Suite"
+     }
+    },
+    {
+     "n": "Garden Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла в саду",
+      "uz": "Bog'dagi villa",
+      "en": "Garden Villa"
+     }
+    },
+    {
+     "n": "Garden Plunge Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла с мини-бассейном в саду",
+      "uz": "Kichik hovuzli bog' villasi",
+      "en": "Garden Plunge Pool Villa"
+     }
+    },
+    {
+     "n": "Garden Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Вилла с бассейном в саду",
+      "uz": "Hovuzli bog' villasi",
+      "en": "Garden Pool Villa"
+     }
+    },
+    {
+     "n": "Beachfront Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжная вилла",
+      "uz": "Plyaj bo'yidagi villa",
+      "en": "Beachfront Villa"
+     }
+    },
+    {
+     "n": "Premier Pool Villa",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Премьер вилла с бассейном",
+      "uz": "Hovuzli Premyer villa",
+      "en": "Premier Pool Villa"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-22",
+   "src": [
+    "https://www.bophutresort.com/",
+    "https://www.bophutresort.com/index/room/1?L=en&ID=1&iframe=true&width=900&height=500",
+    "https://www.bophutresort.com/index/room/2?L=en&ID=2&iframe=true&width=900&height=500",
+    "https://www.bophutresort.com/index/room/3?L=en&ID=3&iframe=true&width=900&height=500",
+    "https://www.bophutresort.com/index/room/4?L=en&ID=4&iframe=true&width=900&height=500",
+    "https://www.bophutresort.com/includes/images/living-deluxe-garden-1.jpg",
+    "https://www.bophutresort.com/includes/images/living-deluxe-garden-2.jpg",
+    "https://www.bophutresort.com/includes/images/living-deluxe-garden-3.jpg",
+    "https://www.bophutresort.com/includes/images/living-deluxe-garden-4.jpg"
+   ]
+  },
+  "amari-koh-samui": {
+   "name": "Amari Koh Samui",
+   "stars": null,
+   "c": "thai",
+   "city": {
+    "ru": "Кох Самуи, Таиланд",
+    "uz": "Koh Samui, Tailand",
+    "en": "Koh Samui, Thailand"
+   },
+   "addr": "14/3 Chaweng Beach Road, Bophut, Koh Samui, Surat Thani 84320 Thailand",
+   "site": "https://www.amari.com/koh-samui",
+   "match": [
+    "amari koh samui"
+   ],
+   "imgs": [
+    "/img/hotels/amari-koh-samui-1.jpg",
+    "/img/hotels/amari-koh-samui-2.jpg",
+    "/img/hotels/amari-koh-samui-3.jpg",
+    "/img/hotels/amari-koh-samui-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Отель расположен на уединенном участке пляжа Чавенг с пляжной полосой 890 метров.",
+     "uz": "Mehmonxona Chaveng plyajining sokin qismida joylashgan bo'lib, 890 metrli plyaj chizig'iga ega.",
+     "en": "The hotel is set along a secluded stretch of Chaweng Beach with an 890-metre beachfront."
+    },
+    {
+     "i": "✈️",
+     "ru": "Расстояние до международного аэропорта Самуи составляет 5 км.",
+     "uz": "Samui xalqaro aeroportigacha bo'lgan masofa 5 km.",
+     "en": "The distance to Samui International Airport is 5 km."
+    },
+    {
+     "i": "🍽️",
+     "ru": "На территории работают рестораны Amaya Food Gallery и Prego Italian Restaurant, а также бар Amaya Bar.",
+     "uz": "Hududda Amaya Food Gallery va Prego Italian Restaurant restoranlari hamda Amaya Bar ishlaydi.",
+     "en": "Amaya Food Gallery and Prego Italian Restaurant, as well as Amaya Bar, operate on-site."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей предусмотрен детский клуб с водными игрушками.",
+     "uz": "Bolalar uchun suv o'yinchoqlari bo'lgan bolalar klubi mavjud.",
+     "en": "A kids club with water toys is provided for children."
+    }
+   ],
+   "desc": {
+    "ru": "Amari Koh Samui отлично подходит для семейного отдыха и пар. Отель предлагает уединенный пляж, три бассейна и развитую инфраструктуру. Обратите внимание, что сад и тайская деревня отделены от пляжного крыла дорогой Chaweng Beach Road, которую нужно переходить.",
+    "uz": "Amari Koh Samui oilaviy dam olish va juftliklar uchun juda mos keladi. Mehmonxona sokin plyaj, uchta basseyn va rivojlangan infratuzilmani taklif etadi. Shuni yodda tutingki, bog' va tay qishlog'i plyaj qanotidan Chaweng Beach Road yo'li bilan ajratilgan bo'lib, uni kesib o'tish kerak.",
+    "en": "Amari Koh Samui is well-suited for family holidays and couples. The hotel offers a secluded beach, three pools, and developed infrastructure. Please note that the garden and Thai village wing are separated from the beach wing by Chaweng Beach Road, which needs to be crossed."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 1992",
+     "uz": "Ochilgan yili: 1992",
+     "en": "Opened in: 1992"
+    },
+    {
+     "ru": "Год реновации: 2015",
+     "uz": "Renovatsiya qilingan yili: 2015",
+     "en": "Renovated in: 2015"
+    },
+    {
+     "ru": "Всего номеров: 193",
+     "uz": "Xonalar soni: 193",
+     "en": "Total rooms: 193"
+    }
+   ],
+   "notes": [
+    {
+     "i": "👨‍👩‍👧‍👦",
+     "w": false,
+     "ru": "Отель отлично подходит для семейного отдыха.",
+     "uz": "Mehmonxona oilaviy dam olish uchun juda mos keladi.",
+     "en": "The hotel is great for family holidays."
+    },
+    {
+     "i": "💰",
+     "w": true,
+     "ru": "При заезде требуется депозит за ущерб в размере 1000 бат за ночь. Все тарифы и услуги облагаются сервисной сбором 10% и государственным налогом 7%.",
+     "uz": "Kelganda har bir kecha uchun 1000 bat miqdorida zarar uchun omonat talab qilinadi. Barcha narxlar va xizmatlarga 10% xizmat haqi va 7% davlat solig'i qo'shiladi.",
+     "en": "A damage deposit of THB 1,000 per night is required on arrival. All room rates and services are subject to 10% Service Charge and 7% government tax."
+    },
+    {
+     "i": "🚸",
+     "w": false,
+     "ru": "Дети до 6 лет могут проживать на имеющихся кроватях с родителями и питаться в отеле бесплатно.",
+     "uz": "6 yoshgacha bo'lgan bolalar ota-onalari bilan mavjud krovatda yashashlari va mehmonxonada bepul ovqatlanishlari mumkin.",
+     "en": "Children below the age of 6 years can stay by sharing existing bed with parent and eat for free at our hotel."
+    },
+    {
+     "i": "🛌",
+     "w": false,
+     "ru": "Для детей от 0 до 2 лет детская кроватка предоставляется бесплатно (по запросу). Для детей 3–11 лет за дополнительную кровать взимается 1000 бат за ночь, для гостей старше 12 лет применяется тариф для взрослых (1500 бат).",
+     "uz": "0-2 yoshli bolalar uchun chaqaloq krovati bepul taqdim etiladi (so'rov bo'yicha). 3-11 yoshli bolalar uchun qo'shimcha krovat 1000 bat, 12 yoshdan oshganlar uchun kattalar tarifi (1500 bat) qo'llaniladi.",
+     "en": "Children aged 0-2 years old, complimentary baby cot (on request). Children aged 3–11 years requesting an extra bed will be charged THB 1,000 net per night, children above 12 years old apply adult extra bed rate (THB 1,500)."
+    },
+    {
+     "i": "🚶",
+     "w": true,
+     "ru": "Сад и тайское крыло отделены от пляжного крыла дорогой Chaweng Beach Road, которую необходимо переходить для доступа к пляжным удобствам.",
+     "uz": "Bog' va tay qanoti plyaj qanotidan Chaweng Beach Road yo'li bilan ajratilgan bo'lib, plyaj imkoniyatlaridan foydalanish uchun uni kesib o'tish kerak.",
+     "en": "Our Garden and Thai Village Wing are separated from the Beach Wing by Chaweng Beach Road and that you will need to cross it in order to use our facilities in the Beach Wing."
+    },
+    {
+     "i": "🆔",
+     "w": false,
+     "ru": "При заезде необходимо предъявить документ, удостоверяющий личность (паспорт, удостоверение личности или водительские права), а также физическую банковскую карту, использованную при бронировании.",
+     "uz": "Kelganda shaxsni tasdiqlovchi hujjat (pasport, shaxsiy guvohnoma yoki haydovchilik guvohnomasi) va bron qilishda foydalanilgan jismoniy bank kartasini taqdim etish shart.",
+     "en": "Identification documents may include a passport, national ID card, or driver's license. Physical credit card used for booking required upon arrival."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен бесплатный Wi-Fi.",
+     "uz": "Hududda bepul Wi-Fi mavjud.",
+     "en": "Free Wi-Fi is available on-site."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный пляж",
+       "uz": "Xususiy plyaj",
+       "en": "Private beach",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Amaya Food Gallery",
+       "uz": "Amaya Food Gallery",
+       "en": "Amaya Food Gallery",
+       "paid": true
+      },
+      {
+       "ru": "Prego Italian Restaurant",
+       "uz": "Prego Italian Restaurant",
+       "en": "Prego Italian Restaurant",
+       "paid": true
+      },
+      {
+       "ru": "Amaya Bar",
+       "uz": "Amaya Bar",
+       "en": "Amaya Bar",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Детский клуб и водные игрушки",
+       "uz": "Bolalar klubi va suv o'yinchoqlari",
+       "en": "Kids Club and Aqua Toys",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Три бассейна свободной формы",
+       "uz": "Uchta erkin shakldagi basseyn",
+       "en": "Three free-form swimming pools",
+       "paid": false
+      },
+      {
+       "ru": "Спа-центр Breeze Spa",
+       "uz": "Breeze Spa markazi",
+       "en": "Breeze Spa",
+       "paid": true
+      },
+      {
+       "ru": "Лаунж Voyager Lounge",
+       "uz": "Voyager Lounge",
+       "en": "Voyager Lounge",
+       "paid": true
+      },
+      {
+       "ru": "Дайвинг-центр Discovery Dive Centre",
+       "uz": "Discovery Dive Centre dayving markazi",
+       "en": "Discovery Dive Centre",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-центр FIT Centre",
+       "uz": "FIT Centre fitnes markazi",
+       "en": "FIT Centre",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Бесплатный Wi-Fi",
+       "uz": "Bepul Wi-Fi",
+       "en": "Free Wi-Fi",
+       "paid": false
+      },
+      {
+       "ru": "Круглосуточная стойка регистрации",
+       "uz": "Krujlosutka qabulxona",
+       "en": "24-hour front desk",
+       "paid": false
+      },
+      {
+       "ru": "Многоязычный консьерж",
+       "uz": "Ko'p tilli konsensh xizmati",
+       "en": "Multi-lingual concierge",
+       "paid": false
+      },
+      {
+       "ru": "Онлайн-регистрация",
+       "uz": "Onlayn ro'yxatdan o'tish",
+       "en": "Online Check-in",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Superior Pool View",
+     "m2": 41,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на бассейн / балкон",
+      "uz": "Basseyn manzarasi / balkon",
+      "en": "Pool view / private balcony"
+     }
+    },
+    {
+     "n": "Superior Pool Side",
+     "m2": 41,
+     "max": "3 adults",
+     "x": {
+      "ru": "Частичный вид на бассейн / балкон",
+      "uz": "Basseynning qisman manzarasi / balkon",
+      "en": "Partial pool view / private balcony"
+     }
+    },
+    {
+     "n": "Tropical Pool Side Connecting",
+     "m2": 82,
+     "max": "6 adults",
+     "x": {
+      "ru": "Частичный вид на бассейн / соединенные номера / балкон",
+      "uz": "Basseynning qisman manzarasi / tutash xonalar / balkon",
+      "en": "Partial pool view / connecting rooms / balcony"
+     }
+    },
+    {
+     "n": "Deluxe Thai Village Wing",
+     "m2": 37,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на сад / крыло Thai Village / балкон",
+      "uz": "Bog' manzarasi / Thai Village qanoti / balkon",
+      "en": "Garden view / Thai Village Wing / private balcony"
+     }
+    },
+    {
+     "n": "Deluxe Pool View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Крыло Thai Village / вид на бассейн / балкон",
+      "uz": "Thai Village qanoti / basseyn manzarasi / balkon",
+      "en": "Thai Village Wing / pool view / private balcony"
+     }
+    },
+    {
+     "n": "Deluxe Family",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Два уровня / вид на сад / балкон",
+      "uz": "Ikki qavatli / bog' manzarasi / balkon",
+      "en": "Two levels / garden view / private balcony"
+     }
+    },
+    {
+     "n": "Two Bedroom Family Suite Pool View",
+     "m2": null,
+     "max": "4 adults",
+     "x": {
+      "ru": "Крыло Thai Village / вид на бассейн",
+      "uz": "Thai Village qanoti / basseyn manzarasi",
+      "en": "Thai Village wing / pool view"
+     }
+    },
+    {
+     "n": "Grand Deluxe Ocean View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляж Чавенг / вид на океан / балкон",
+      "uz": "Chaveng plyaji / okean manzarasi / balkon",
+      "en": "Chaweng Beach / ocean view / private balcony"
+     }
+    },
+    {
+     "n": "Junior Suite Beach Wing",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжное крыло / вид на сад / балкон",
+      "uz": "Plyaj qanoti / bog' manzarasi / balkon",
+      "en": "Beach Wing / garden view / private balcony"
+     }
+    },
+    {
+     "n": "Junior Suite Ocean View",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляж Чавенг / вид на океан / балкон",
+      "uz": "Chaveng plyaji / okean manzarasi / balkon",
+      "en": "Chaweng Beach / ocean view / private balcony"
+     }
+    },
+    {
+     "n": "Two Bedroom Family Suite Beach Wing",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Пляжное крыло",
+      "uz": "Plyaj qanoti",
+      "en": "Beach Wing"
+     }
+    },
+    {
+     "n": "Superior Garden View",
+     "m2": null,
+     "max": "3 adults",
+     "x": {
+      "ru": "Вид на сад / балкон",
+      "uz": "Bog' manzarasi / balkon",
+      "en": "Garden view / private balcony"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-22",
+   "src": [
+    "https://www.amari.com/koh-samui",
+    "https://www.amari.com/koh-samui/location",
+    "https://www.amari.com/koh-samui/about-us",
+    "https://www.amari.com/koh-samui/hotel-policies",
+    "https://www.amari.com/koh-samui/stay/superior-pool-view",
+    "https://www.amari.com/koh-samui/stay/superior-pool-side",
+    "https://media.onyx-hospitality.com/-/media/project/amari/common/property/koh-samui/index/main-full_garden-wing-exterior_xl.jpg?w=2560&rev=c831c9456a354ff5bceae8b0dc8c8845&hash=41375F7406CD45D65E5D5F8A8B037379",
+    "https://media.onyx-hospitality.com/-/media/project/amari/common/property/koh-samui/index/main-full_garden-wing-exterior_xl.jpg?w=1920&rev=c831c9456a354ff5bceae8b0dc8c8845&hash=7B2833C08E4A5FFCE8453973F3DA5CC2",
+    "https://media.onyx-hospitality.com/-/media/project/amari/common/property/koh-samui/index/main-full_garden-wing-exterior_xl.jpg?w=1400&rev=c831c9456a354ff5bceae8b0dc8c8845&hash=7F2210E1A2A593E71E50775A6E7D334A",
+    "https://media.onyx-hospitality.com/-/media/project/amari/amari-koh-samui/special-offers/festive-offer-campaign.jpg?w=1200&rev=6cee0c10304942ffa99db80a9b0d5443&hash=416A5587240AB198536FBB0670AAFF62"
+   ]
   }
  },
  "skip": {
@@ -59894,37 +60661,35 @@
   "centara grand beach resort samui": "2026-12-22",
   "banyan tree samui": "2026-12-22",
   "w koh samui": "2026-12-22",
-  "intercontinental koh samui resort": "2026-12-15",
-  "explorar koh samui": "2026-12-15",
+  "intercontinental koh samui resort": "2026-12-22",
+  "explorar koh samui": "2026-12-22",
   "conrad koh samui": "2026-12-22",
-  "kimpton kitalay samui": "2026-12-15",
-  "the ritz-carlton koh samui": "2026-12-15",
-  "sheraton samui resort": "2026-12-15",
-  "le meridien koh samui resort & spa": "2026-12-15",
-  "renaissance koh samui resort & spa": "2026-12-15",
-  "centara villas samui": "2026-12-15",
-  "napasai a belmond hotel koh samui": "2026-12-15",
-  "bandara resort & spa": "2026-12-15",
-  "bo phut resort & spa": "2026-12-15",
-  "lub d koh samui chaweng beach": "2026-12-15",
-  "ozo chaweng samui": "2026-12-15",
-  "first house hotel samui": "2026-12-15",
-  "amiana resort nha trang": "2026-12-15",
-  "vinpearl resort nha trang": "2026-12-15",
-  "cinnamon beach resort": "2026-12-15",
-  "vinpearl luxury nha trang": "2026-12-15",
-  "sheraton nha trang hotel & spa": "2026-12-15",
-  "intercontinental nha trang": "2026-12-15",
-  "vinpearl beachfront nha trang": "2026-12-15",
-  "panorama nha trang": "2026-12-15",
-  "merperle hon tam resort": "2026-12-15",
-  "evason ana mandara": "2026-12-15",
-  "amari koh samui": "2026-12-15",
-  "the anam cam ranh": "2026-12-15",
-  "radisson blu resort cam ranh": "2026-12-15",
+  "kimpton kitalay samui": "2026-12-22",
+  "the ritz-carlton koh samui": "2026-12-22",
+  "sheraton samui resort": "2026-12-22",
+  "le meridien koh samui resort & spa": "2026-12-22",
+  "renaissance koh samui resort & spa": "2026-12-22",
+  "centara villas samui": "2026-12-22",
+  "napasai a belmond hotel koh samui": "2026-12-22",
+  "bandara resort & spa": "2026-12-22",
+  "lub d koh samui chaweng beach": "2026-12-22",
+  "ozo chaweng samui": "2026-12-22",
+  "first house hotel samui": "2026-12-22",
+  "amiana resort nha trang": "2026-12-22",
+  "vinpearl resort nha trang": "2026-12-22",
+  "cinnamon beach resort": "2026-12-22",
+  "vinpearl luxury nha trang": "2026-12-22",
+  "sheraton nha trang hotel & spa": "2026-12-22",
+  "intercontinental nha trang": "2026-12-22",
+  "vinpearl beachfront nha trang": "2026-12-22",
+  "panorama nha trang": "2026-12-22",
+  "merperle hon tam resort": "2026-12-22",
+  "evason ana mandara": "2026-12-22",
+  "the anam cam ranh": "2026-12-22",
+  "radisson blu resort cam ranh": "2026-12-22",
   "fourteen roses beach hotel": "2026-12-22",
   "oasia suites kuala lumpur": "2026-12-22",
-  "duni hotel nha trang": "2026-12-15",
+  "duni hotel nha trang": "2026-12-22",
   "starcode hotel nha trang": "2026-12-15",
   "majestic star hotel": "2026-12-15",
   "galliot hotel": "2026-12-15",
