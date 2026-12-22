@@ -1541,6 +1541,85 @@
    "p": "1 400 $",
    "pp": "pp",
    "dep": "2027-02-10"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "Millennium Plaza Doha 5★",
+   "d": {
+    "ru": "11–18 января 2027 · 7 ночей, перелёт из Ташкента, трансфер, страховка; цена для семьи 2+2 (635 $ с человека)",
+    "uz": "2027-yil 11–18-yanvar · 7 kecha, Toshkentdan parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 635 $)",
+    "en": "11–18 Jan 2027 · 7 nights, flight from Tashkent, transfer, insurance; price for a family of 2+2 (635 $ per person)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "2 540 $",
+   "pp": "fam",
+   "dep": "2027-01-11"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Gevora Hotel 4★",
+   "d": {
+    "ru": "14–19 января 2027 · 5 ночей, перелёт из Ташкента, трансфер, страховка; цена с человека при 2-местном (за двоих — 1 610 $); 2+1 — 700 $ с человека (2 100 $)",
+    "uz": "2027-yil 14–19-yanvar · 5 kecha, Toshkentdan parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 1 610 $); 2+1 — 1 kishiga 700 $ (2 100 $)",
+    "en": "14–19 Jan 2027 · 5 nights, flight from Tashkent, transfer, insurance; price per person in a double room (for two — 1 610 $); 2+1 — 700 $ per person (2 100 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "805 $",
+   "pp": "pp",
+   "dep": "2027-01-14"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Шарджа",
+    "uz": "Shorja",
+    "en": "Sharjah"
+   },
+   "h": "Sharjah Palace Hotel",
+   "d": {
+    "ru": "Вылет 26 декабря 2026 · 10 ночей, перелёт flydubai из Ташкента, групповой трансфер; цена с человека при 2-местном (за двоих — от 1 896 $)",
+    "uz": "Uchish 2026-yil 26-dekabr · 10 kecha, Toshkentdan flydubai parvozi, guruh transferi; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 1 896 $ dan)",
+    "en": "Departure 26 Dec 2026 · 10 nights, flydubai flight from Tashkent, group transfer; price per person in a double room (for two — from 1 896 $)"
+   },
+   "m": {
+    "ru": "питание по концепции отеля",
+    "uz": "mehmonxona tizimi bo'yicha",
+    "en": "per hotel concept"
+   },
+   "p": {
+    "ru": "от 948 $",
+    "uz": "948 $ dan",
+    "en": "from 948 $"
+   },
+   "pp": "pp",
+   "dep": "2026-12-26"
   }
  ]
 }
