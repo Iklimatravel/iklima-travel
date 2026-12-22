@@ -1,25 +1,8 @@
 {
- "time": "2026-12-22 17:53 UTC",
- "model": "gemini-3.5-flash-lite",
- "todo": [
-  "Gevora Hotel 4★",
-  "Altus Hotel Baku",
-  "Sapphire Hotel Baku",
-  "Ganjlik Hotel Baku",
-  "Baku Palace Hotel",
-  "Meridia Hotel Baku",
-  "Central Park Hotel Baku"
- ],
+ "time": "2026-12-22 21:46 UTC",
+ "model": null,
+ "todo": [],
  "added": 0,
- "report": [
-  "⚠️ Altus Hotel Baku: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Sapphire Hotel Baku: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Ganjlik Hotel Baku: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Baku Palace Hotel: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Gevora Hotel: оценка Booking не найдена — будет проверена позже",
-  "⚠️ Meridia Hotel Baku: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Central Park Hotel Baku: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Gevora Hotel: проверка не пройдена: desc, key, sections"
- ],
+ "report": [],
  "errors": []
 }
