@@ -62136,6 +62136,317 @@
     "https://www.shahdag.az/storage/app/uploads/public/69f/32c/fdb/69f32cfdb375b131166685.webp",
     "https://www.shahdag.az/storage/app/uploads/public/69f/32d/00b/69f32d00b7c9b987784118.webp"
    ]
+  },
+  "sultan-gardens-resort": {
+   "name": "Sultan Gardens Resort",
+   "stars": 5,
+   "c": "egypt",
+   "city": {
+    "ru": "Шарм-эль-Шейх, Египет",
+    "uz": "Sharm al-Shayx, Misr",
+    "en": "Sharm El Sheikh, Egypt"
+   },
+   "addr": "Coast Rd. Qesm Sharm Ash Sheikh, South Sinai Governorate, Egypt",
+   "site": "https://www.sultangardens.com/",
+   "match": [
+    "sultan gardens resort",
+    "sultan gardens resort sharm el sheikh"
+   ],
+   "imgs": [
+    "/img/hotels/sultan-gardens-resort-1.jpg",
+    "/img/hotels/sultan-gardens-resort-2.jpg",
+    "/img/hotels/sultan-gardens-resort-3.jpg",
+    "/img/hotels/sultan-gardens-resort-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный песчаный пляж протяженностью 220 метров с коралловыми рифами",
+     "uz": "220 metr uzunlikdagi xususiy qumli plyaj va marjon riflari",
+     "en": "220-meter private sandy beach with coral formations"
+    },
+    {
+     "i": "✈️",
+     "ru": "Всего 6 км от аэропорта Шарм-эль-Шейха",
+     "uz": "Sharm al-Shayx aeroportigacha atigi 6 km",
+     "en": "Only 6 km from Sharm El Sheikh airport"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Концепция Ultra All Inclusive, 5 ресторанов и 10 баров",
+     "uz": "Ultra All Inclusive konsepsiyasi, 5 ta restoran va 10 ta bar",
+     "en": "Ultra All Inclusive concept, 5 restaurants and 10 bars"
+    },
+    {
+     "i": "👶",
+     "ru": "Детский клуб Magic Carpet Club для детей от 4 до 12 лет",
+     "uz": "4 yoshdan 12 yoshgacha bo'lgan bolalar uchun Magic Carpet Club",
+     "en": "Magic Carpet Club for children aged 4 to 12"
+    },
+    {
+     "i": "🏊",
+     "ru": "5 бассейнов (некоторые с подогревом зимой)",
+     "uz": "5 ta basseyn (ba'zilari qishda isitiladi)",
+     "en": "5 swimming pools (some heated in winter)"
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный курортный отель Sultan Gardens Resort идеально подходит для комфортного семейного отдыха и романтических поездок пар. К услугам гостей 520 номеров, собственный песчаный пляж с великолепными кораллами и видом на остров Тиран, а также развитая инфраструктура для детей. На территории работают пять ресторанов и десять баров с системой Ultra All Inclusive, акцент сделан на разнообразие досуга и отдыха у бассейнов.",
+    "uz": "Sultan Gardens Resort besh yulduzli kurort mehmonxonasi oilaviy hordiq va juftliklar uchun mukammal mos keladi. Mehmonlarga 520 ta xona, Tiran oroliga manzarali xususiy qumli plyaj hamda bolalar uchun qulay sharoitlar taqdim etiladi. Hududda Ultra All Inclusive tizimi asosida ishlaydigan beshta restoran va o'nta bar mavjud.",
+    "en": "The 5-star Sultan Gardens Resort is ideal for family vacations and couples. It features 520 rooms, a private sandy beach with stunning coral views of Tiran Island, and great children's facilities. Five restaurants and ten bars operate on an Ultra All Inclusive basis."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "Пляж собственный, первая линия",
+     "uz": "Xususiy plyaj, birinchi liniya",
+     "en": "Private beach, 1st line"
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Бассейны North 38, Sultana Pool и Rock Pool подогреваются зимой",
+     "uz": "North 38, Sultana Pool va Rock Pool basseynlari qishda isitiladi",
+     "en": "North 38, Sultana Pool and Rock Pool are heated in winter"
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Детский клуб Magic Carpet Club для детей от 4 до 12 лет работает ежедневно с 10:00 до 20:00",
+     "uz": "4-12 yoshli bolalar uchun Magic Carpet Club bolalar klubi har kuni 10:00 dan 20:00 gacha ishlaydi",
+     "en": "Magic Carpet Club for children aged 4-12 is open daily from 10:00 to 20:00"
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "Беспроводной доступ в интернет доступен во всех типах номеров",
+     "uz": "Barcha turdagi xonalarda simsiz internet mavjud",
+     "en": "Wireless internet access is available in all room types"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "220 метров частных песчаных пляжей с кораллами и видом на остров Тиран",
+       "uz": "Marjon riflari va Tiran oroli manzarali 220 metr xususiy qumli plyaj",
+       "en": "220 meters of private sandy beaches with coral formations and Tiran Island view",
+       "paid": false
+      },
+      {
+       "ru": "Аренда пляжного павильона (Beach Cabana)",
+       "uz": "Plyaj kabanasini ijaraga olish",
+       "en": "Beach Cabana for rent",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Dining"
+     },
+     "items": [
+      {
+       "ru": "Ultra All Inclusive и 5 ресторанов (Linah, Dana, Casa Mia, Fleur De Lis, House of Spice)",
+       "uz": "Ultra All Inclusive va 5 ta restoran",
+       "en": "Ultra All Inclusive and 5 restaurants",
+       "paid": false
+      },
+      {
+       "ru": "10 баров и 24-часовое обслуживание номеров",
+       "uz": "10 ta bar va 24 soatlik xona xizmati",
+       "en": "10 vibrant bars and 24-hour room service",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For kids"
+     },
+     "items": [
+      {
+       "ru": "Magic Carpet Club для детей от 4 до 12 лет",
+       "uz": "4-12 yoshli bolalar uchun Magic Carpet Club",
+       "en": "Magic Carpet Club for children aged 4 to 12",
+       "paid": false
+      },
+      {
+       "ru": "Детские игровые площадки, горки и качели",
+       "uz": "Bolalar maydonchalari, sirpanchiqlar va arg'imchoqlar",
+       "en": "Children's playgrounds, slides and swings",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va hordiq",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "5 пресноводных бассейнов (некоторые с подогревом зимой)",
+       "uz": "5 ta chuchuk suvli basseyn (ba'zilari qishda isitiladi)",
+       "en": "5 freshwater swimming pools (some heated in winter)",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-комната / тренажерный зал",
+       "uz": "Fitnes xonasi / trenajyor zali",
+       "en": "Fitness room / gym",
+       "paid": false
+      },
+      {
+       "ru": "Бильярд и американский пул",
+       "uz": "Bilyard va Amerika puli",
+       "en": "Billiards and American pool",
+       "paid": true
+      },
+      {
+       "ru": "Водные виды спорта (виндсерфинг, каноэ, парасейлинг и др.)",
+       "uz": "Suv sporti turlari (vindserfing, kanoe, paraseyling va h.k.)",
+       "en": "Water sports (windsurfing, canoeing, parasailing, etc.)",
+       "paid": true
+      },
+      {
+       "ru": "Elysium Spa (массаж, хаммам, косметические услуги)",
+       "uz": "Elysium Spa (massaj, hammom, kosmetik xizmatlar)",
+       "en": "Elysium Spa (massage, hammam, beauty services)",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi в номерах",
+       "uz": "Xonalarda Wi-Fi",
+       "en": "Wi-Fi in rooms",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Select Room With Garden View",
+     "m2": 45,
+     "max": "3",
+     "x": {
+      "ru": "Вид на сад",
+      "uz": "Bog' manzarasi",
+      "en": "Garden view"
+     }
+    },
+    {
+     "n": "Select Room With Pool View",
+     "m2": 45,
+     "max": "3",
+     "x": {
+      "ru": "Вид на бассейн",
+      "uz": "Basseyn manzarasi",
+      "en": "Pool view"
+     }
+    },
+    {
+     "n": "Select Room With Sea View",
+     "m2": 45,
+     "max": "3",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Suite",
+     "m2": 69,
+     "max": "3+1",
+     "x": {
+      "ru": "Спальня и отдельная гостиная",
+      "uz": "Yotoqxona va alohida yashash xonasi",
+      "en": "Bedroom and separate living room"
+     }
+    },
+    {
+     "n": "Family Suite",
+     "m2": 69,
+     "max": "4+1",
+     "x": {
+      "ru": "Две спальни, вид на сад",
+      "uz": "Ikki yotoqxona, bog' manzarasi",
+      "en": "Two bedrooms, garden view"
+     }
+    },
+    {
+     "n": "Premium Jacuzzi Room With Sea View (Adults Only)",
+     "m2": 45,
+     "max": "2",
+     "x": {
+      "ru": "Только для взрослых, джакузи, вид на море",
+      "uz": "Faqat kattalar uchun, jakuzi, dengiz manzarasi",
+      "en": "Adults only, jacuzzi, sea view"
+     }
+    },
+    {
+     "n": "Premium Jacuzzi Suite Pool View (Adults Only)",
+     "m2": 69,
+     "max": "2",
+     "x": {
+      "ru": "Только для взрослых, джакузи для двоих, у бассейна North 38",
+      "uz": "Faqat kattalar uchun, ikki kishilik jakuzi, North 38 basseynida",
+      "en": "Adults only, jacuzzi for two, near North 38 pool"
+     }
+    },
+    {
+     "n": "Sea View Villa with Private Pool",
+     "m2": 232,
+     "max": "6",
+     "x": {
+      "ru": "3 спальни, частный бассейн, вид на море",
+      "uz": "3 ta yotoqxona, xususiy basseyn, dengiz manzarasi",
+      "en": "3 bedrooms, private pool, sea view"
+     }
+    }
+   ],
+   "inroom": {
+    "ru": "Wi-Fi, обслуживание номеров круглосуточно",
+    "uz": "Wi-Fi, 24 soatlik xona xizmati",
+    "en": "Wi-Fi, 24-hour room service"
+   },
+   "auto": "2026-12-23",
+   "src": [
+    "https://www.sultangardens.com/",
+    "https://www.sultangardens.com/rooms",
+    "https://www.sultangardens.com/dining",
+    "https://www.sultangardens.com/facilities",
+    "https://www.sultangardens.com/gallery",
+    "https://irp.cdn-website.com/cfc540a7/dms3rep/multi/opt/Al+Shalal+Pool-+-+08-1920w.jpg",
+    "https://irp.cdn-website.com/cfc540a7/dms3rep/multi/opt/Hotel+Lobby+%281%29+R-2304w.jpg",
+    "https://irp.cdn-website.com/cfc540a7/dms3rep/multi/opt/Family+Suite+King+Bed+%282%29-2304w.jpg",
+    "https://irp.cdn-website.com/cfc540a7/dms3rep/multi/opt/Lobby+Bar+%281%29-2304w.jpg"
+   ]
   }
  },
  "skip": {
@@ -62670,9 +62981,9 @@
   "intercontinental mauritius resort balaclava fort": "2026-12-23",
   "the westin turtle bay resort & spa, mauritius": "2026-12-23",
   "edge by rotana sea beach": "2026-12-16",
-  "oberoi beach resort, mauritius": "2026-12-16",
-  "heritage le telfair golf & wellness resort": "2026-12-16",
-  "heritage awali golf & spa resort": "2026-12-16",
+  "oberoi beach resort, mauritius": "2026-12-23",
+  "heritage le telfair golf & wellness resort": "2026-12-23",
+  "heritage awali golf & spa resort": "2026-12-23",
   "orchid hotel al barsha": "2026-12-17",
   "seti sharm resort": "2026-12-17",
   "sheraton sharjah beach resort and spa": "2026-12-21",
@@ -62681,6 +62992,13 @@
   "worldhotels long beach resort phu quoc": "2026-12-22",
   "the up phu quoc": "2026-12-22",
   "gevora hotel": "2026-12-22",
-  "mövenpick hotel apartments al mamzar dubai": "2026-12-23"
+  "mövenpick hotel apartments al mamzar dubai": "2026-12-23",
+  "the cove rotana resort ras al khaimah": "2026-12-23",
+  "royal m al aqah beach resort by gewan": "2026-12-23",
+  "grand millennium al wahda abu dhabi": "2026-12-23",
+  "address beach resort fujairah": "2026-12-23",
+  "ngoc chau hotel": "2026-12-23",
+  "crystal paraiso aqua collection": "2026-12-23",
+  "barceló nasandhura malé": "2026-12-23"
  }
 }
