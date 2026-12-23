@@ -42,3 +42,10 @@ API/DO/Turnstile/реальная доставка и новая мобильн�
 ## History
 
 Previous full Claude/GPT project status is preserved in [docs/CLAUDE_STATUS_ad91ee1.md](docs/CLAUDE_STATUS_ad91ee1.md). Earlier GPT audit remains in docs/AUDIT_2026-11-28.md. SOURCE_MANIFEST.json retains the historical gpt-dev b3f8fbd record; current checked file hashes are in docs/GPT_SOURCE_HASHES.json.
+
+## Фото отелей: 7 отелей без фото (2026-12-23, claude/hotels-photos)
+- Добавлены фото (2–4 на отель) для: Desert Rose Hurghada, LTI Akassia, Liberty Hotels Lara, Calista Luxury, Port River Hotel & Spa, Royal Dragon, Ali Pasha El Gouna. Источник: официальные сайты отелей. Отбор визуальный.
+- Ali Pasha: только 2 фото (больше не найдено). Calista: кадр с текстом «Yenilenen...» исключён.
+- Не исправлено: 7 отелей всё ещё без фото (Novotel Dubai Al Barsha, Movenpick Sharm el-Sheikh, Movenpick Spa El Gouna, Saturn Palace, Spice Hotel & Spa, Ali Bey Resort Sorgun, Rixos Premium Belek). Официальные сайты для Movenpick/Accor отдают фото через JavaScript, Ali Bey и Rixos Premium дают смешанные фото других отелей сети.
+- Не исправлено: 32 группы одинаковых фото у разных отелей (сети The Three Corners, Rixos Sungate/Park Belek, Papillon, Cleopatra, Kamelya и др.) и подозрительные фото по направлению (Rixos Park Belek, Sugar Beach, La Pirogue).
+- Не проверено: сборка страниц /hotels/, визуальный вид на сайте.
