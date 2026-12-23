@@ -1,34 +1,8 @@
 {
- "time": "2026-12-23 09:55 UTC",
- "model": "gemini-3.5-flash-lite",
- "todo": [
-  "The Cove Rotana Resort Ras Al Khaimah 5★",
-  "Royal M Al Aqah Beach Resort by Gewan 5★",
-  "Grand Millennium Al Wahda Abu Dhabi 5★",
-  "Address Beach Resort Fujairah 5★",
-  "Sultan Gardens Resort Sharm El Sheikh 5★",
-  "Barceló Nasandhura Malé 5★",
-  "Ngoc Chau Hotel 3★",
-  "Crystal Paraiso Aqua Collection 5★",
-  "Oberoi Beach Resort, Mauritius",
-  "Heritage Le Telfair Golf & Wellness Resort",
-  "Heritage Awali Golf & Spa Resort"
- ],
- "added": 1,
- "report": [
-  "⚠️ The Cove Rotana Resort Ras Al Khaimah: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Royal M Al Aqah Beach Resort by Gewan: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Grand Millennium Al Wahda Abu Dhabi: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Address Beach Resort Fujairah: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Ngoc Chau Hotel: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Crystal Paraiso Aqua Collection: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Barceló Nasandhura Malé: оценка Booking не найдена — будет проверена позже",
-  "⚠️ Oberoi Beach Resort, Mauritius: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Barceló Nasandhura Malé: проверка не пройдена: key, sections",
-  "⚠️ Heritage Le Telfair Golf & Wellness Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Heritage Awali Golf & Spa Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "ℹ️ Sultan Gardens Resort Sharm El Sheikh: оценка Booking не найдена — будет проверена позже",
-  "✅ Sultan Gardens Resort → /hotels/sultan-gardens-resort/ (фото: 4)"
- ],
+ "time": "2026-12-23 09:56 UTC",
+ "model": null,
+ "todo": [],
+ "added": 0,
+ "report": [],
  "errors": []
 }
