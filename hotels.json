@@ -60572,6 +60572,880 @@
     "https://bwpremier-sonaseaphuquoc.com/wp-content/uploads/2025/09/1.jpg",
     "https://bwpremier-sonaseaphuquoc.com/wp-content/uploads/2025/09/excutive-suite.jpg"
    ]
+  },
+  "porto-bello-hotel-resort-spa": {
+   "name": "Porto Bello Hotel Resort & Spa",
+   "stars": 5,
+   "c": "turkey",
+   "city": {
+    "ru": "Анталья, Коньяалты",
+    "uz": "Antaliya, Konyaalti",
+    "en": "Antalya, Konyaalti"
+   },
+   "addr": "Liman neighbourhood of Antalya's Konyaaltı district, at No:4A/4B",
+   "site": "https://www.portobello.com.tr/en",
+   "match": [
+    "porto bello hotel resort",
+    "porto bello hotel resort & spa"
+   ],
+   "imgs": [
+    "/img/hotels/porto-bello-hotel-resort-spa-1.jpg",
+    "/img/hotels/porto-bello-hotel-resort-spa-2.jpg",
+    "/img/hotels/porto-bello-hotel-resort-spa-3.jpg",
+    "/img/hotels/porto-bello-hotel-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "🏖️",
+     "ru": "Собственный пляж с синим флагом в 150 метрах, вход в море от пологого к глубокому.",
+     "uz": "150 metrlik xususiy Moviy bayroqli plyaj, dengizga kirish sayozdan chuqurlashadi.",
+     "en": "Private Blue Flag beach 150 meters away, shallow to deep sea entry."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Разнообразное питание: шведский стол, халяль-меню, диетическое меню и рестораны a la carte.",
+     "uz": "Turfa ovqatlanish: ochiq bufet, halol va parhez menyusi, a la carte restoranlar.",
+     "en": "Diverse dining: open buffet, halal menu, diet menu, and a la carte restaurants."
+    },
+    {
+     "i": "👶",
+     "ru": "Отличные условия для детей: мини-клуб, бассейн, парк, детские программы и стульчики.",
+     "uz": "Bolalar uchun ajoyib sharoitlar: mini-klub, hovuz, park, bolalar dasturlari va stullar.",
+     "en": "Great conditions for kids: mini club, pool, park, children's programs and chairs."
+    },
+    {
+     "i": "🏊‍♂️",
+     "ru": "Открытый, закрытый с подогревом бассейны и бассейн с водной горкой.",
+     "uz": "Ochiq, isitiladigan yopiq hovuzlar va suv slayderli hovuz.",
+     "en": "Outdoor pool, heated indoor pool, and pool with water slide."
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего 346 номеров, отель построен в 2002 году и обновлен в 2019 году.",
+     "uz": "Jami 346 ta xona, mehmonxona 2002 yilda qurilgan va 2019 yilda yangilangan.",
+     "en": "Total of 346 rooms, hotel built in 2002 and renovated in 2019."
+    }
+   ],
+   "desc": {
+    "ru": "Пятизвездочный курортный отель Porto Bello Hotel Resort & Spa идеально подходит для спокойного семейного отдыха и пар. Гостей ждет собственный пляж, разнообразные рестораны с халяль-меню, бассейны с аквапарком и насыщенная анимация. Отель расположен в живописном районе Коньяалты и предлагает 346 комфортабельных номеров с современными удобствами.",
+    "uz": "Besh yulduzli Porto Bello Hotel Resort & Spa dam olish maskani oilaviy hordiq va juftliklar uchun juda mos keladi. Mehmonlarni xususiy plyaj, halol menyuga ega turli restoranlar, akvaparkli hovuzlar va qiziqarli animatsiya kutmoqda. Mehmonxona Konyaalti tumanida joylashgan bo‘lib, zamonaviy qulayliklarga ega 346 ta xonani taklif etadi.",
+    "en": "The 5-star Porto Bello Hotel Resort & Spa is ideal for family holidays and couples. Guests will enjoy a private beach, diverse restaurants with halal menus, pools with an aquapark, and animation. Located in Konyaalti, the hotel offers 346 comfortable rooms with modern amenities."
+   },
+   "facts": [
+    {
+     "ru": "Год открытия: 2002 (реновация в 2019)",
+     "uz": "Ochilgan yili: 2002 (2019 yilda yangilangan)",
+     "en": "Opened in: 2002 (renovated in 2019)"
+    },
+    {
+     "ru": "Всего номеров: 346",
+     "uz": "Jami xonalar: 346",
+     "en": "Total rooms: 346"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": false,
+     "ru": "У отеля собственный пляж на 1-й линии в 150 метрах.",
+     "uz": "Mehmonxonaning 150 metr masofada 1-liniyada xususiy plyaji bor.",
+     "en": "The hotel has a private beach on the 1st line, 150 meters away."
+    },
+    {
+     "i": "🌊",
+     "w": false,
+     "ru": "Вход в море осуществляется от пологого к глубокому.",
+     "uz": "Dengizga kirish sayozdan chuqurlashadi.",
+     "en": "Sea entry is from shallow to deep."
+    },
+    {
+     "i": "🏊",
+     "w": false,
+     "ru": "Крытый бассейн подогревается.",
+     "uz": "Yopiq hovuz isitiladi.",
+     "en": "Indoor pool is heated."
+    },
+    {
+     "i": "🎢",
+     "w": false,
+     "ru": "В отеле есть аквапарк с водными горками.",
+     "uz": "Mehmonxonada suv slayderlari bo‘lgan akvapark mavjud.",
+     "en": "The hotel features an aquapark with water slides."
+    },
+    {
+     "i": "👶",
+     "w": false,
+     "ru": "Для детей работает мини-клуб.",
+     "uz": "Bolalar uchun mini-klub ishlaydi.",
+     "en": "Mini club is available for children."
+    },
+    {
+     "i": "✈️",
+     "w": false,
+     "ru": "Доступен трансфер из/в аэропорт.",
+     "uz": "Aeroportdan/aeroportga transfer mavjud.",
+     "en": "Airport transfer is available."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Предлагаются халяльные блюда и меню.",
+     "uz": "Halol taomlar va menyu taqdim etiladi.",
+     "en": "Halal dishes and menu are available."
+    },
+    {
+     "i": "🍷",
+     "w": false,
+     "ru": "В барах и ресторанах доступен алкоголь.",
+     "uz": "Bar va restoranlarda alkogol mavjud.",
+     "en": "Alcohol is available in bars and restaurants."
+    },
+    {
+     "i": "🗣️",
+     "ru": "Персонал говорит на немецком, английском, русском и турецком языках.",
+     "uz": "Xodimlar nemis, ingliz, rus va turk tillarida gaplashadi.",
+     "en": "Staff speak German, English, Russian and Turkish."
+    },
+    {
+     "i": "📶",
+     "w": false,
+     "ru": "На территории доступен Wi-Fi.",
+     "uz": "Hududda Wi-Fi mavjud.",
+     "en": "Wi-Fi is available on site."
+    },
+    {
+     "i": "🐾",
+     "w": true,
+     "ru": "Размещение с домашними животными не допускается.",
+     "uz": "Uy hayvonlari bilan joylashishga ruxsat berilmaydi.",
+     "en": "Pets are not allowed."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Пляж",
+      "uz": "Plyaj",
+      "en": "Beach"
+     },
+     "items": [
+      {
+       "ru": "Собственный песчано-галечный пляж (150 метров)",
+       "uz": "Xususiy qum-shag‘alli plyaj (150 metr)",
+       "en": "Private sandy-pebble beach (150 meters)",
+       "paid": false
+      },
+      {
+       "ru": "Шезлонги, матрасы, полотенца и зонты",
+       "uz": "Shezlonglar, matraslar, sochiqlar va soyabonlar",
+       "en": "Sunbeds, cushions, towels and umbrellas",
+       "paid": false
+      },
+      {
+       "ru": "Спасатель на пляже и Синий флаг",
+       "uz": "Plyajda qutqaruvchi va Moviy bayroq",
+       "en": "Lifeguard on the beach and Blue Flag",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Главный ресторан (шведский стол, халяль-меню, диетическое меню)",
+       "uz": "Asosiy restoran (ochiq bufet, halol menyu, parhez menyusi)",
+       "en": "Main restaurant (open buffet, halal menu, diet menu)",
+       "paid": false
+      },
+      {
+       "ru": "A la carte ресторан (средиземноморская кухня)",
+       "uz": "A la carte restorani (o‘rta yer dengizi oshxonasi)",
+       "en": "A la carte restaurant (Mediterranean cuisine)",
+       "paid": false
+      },
+      {
+       "ru": "Снек-ресторан и бары (Porto Cafe, Beach Bar)",
+       "uz": "Snek-restoran va barlar (Porto Cafe, Beach Bar)",
+       "en": "Snack restaurant and bars (Porto Cafe, Beach Bar)",
+       "paid": false
+      },
+      {
+       "ru": "Мороженое",
+       "uz": "Muzqaymoq",
+       "en": "Ice cream",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For Kids"
+     },
+     "items": [
+      {
+       "ru": "Мини-клуб и детская анимация",
+       "uz": "Mini-klub va bolalar animatsiyasi",
+       "en": "Mini club and children's animation",
+       "paid": false
+      },
+      {
+       "ru": "Детский бассейн и парк",
+       "uz": "Bolalar hovuzi va parki",
+       "en": "Children's pool and park",
+       "paid": false
+      },
+      {
+       "ru": "Детские стульчики, кроватки и игрушки",
+       "uz": "Bolalar stullari, krovatlari va o‘yinchoqlar",
+       "en": "Baby chairs, cots and toys",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va hordiq",
+      "en": "Pools and Leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый бассейн и крытый бассейн с подогревом",
+       "uz": "Ochiq hovuz va isitiladigan yopiq hovuz",
+       "en": "Outdoor pool and heated indoor pool",
+       "paid": false
+      },
+      {
+       "ru": "Бассейн с водными горками",
+       "uz": "Suv slayderli hovuz",
+       "en": "Pool with water slide",
+       "paid": false
+      },
+      {
+       "ru": "Турецкая баня (хамам), сауна, парная",
+       "uz": "Turk hammomi, sauna, bug‘ xonasi",
+       "en": "Turkish bath (hamam), sauna, steam room",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-центр, анимация, живая музыка",
+       "uz": "Fitness markazi, animatsiya, jonli musiqa",
+       "en": "Fitness center, animation, live music",
+       "paid": false
+      },
+      {
+       "ru": "Услуги парикмахера и доктора",
+       "uz": "Sartarosh va shifokor xizmatlari",
+       "en": "Hairdresser and doctor services",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Wi-Fi на территории",
+       "uz": "Hududda Wi-Fi",
+       "en": "Wi-Fi on site",
+       "paid": false
+      },
+      {
+       "ru": "Трансфер из/в аэропорт",
+       "uz": "Aeroportdan/aeroportga transfer",
+       "en": "Airport transfer",
+       "paid": false
+      },
+      {
+       "ru": "Аренда автомобилей и велосипедов, такси",
+       "uz": "Avtomobil va velosiped ijarasi, taksi",
+       "en": "Car and bicycle rental, taxi",
+       "paid": false
+      },
+      {
+       "ru": "Прачечная и химчистка",
+       "uz": "Kir yuvish va kimyoviy tozalash",
+       "en": "Laundry and dry cleaning",
+       "paid": false
+      },
+      {
+       "ru": "Консьерж-сервис, камера хранения, парковка",
+       "uz": "Konserj xizmati, yuk saqlash joyi, avtoturargoh",
+       "en": "Concierge service, luggage storage, car park",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Standard Double Room",
+     "m2": 22,
+     "max": "2+1",
+     "x": {
+      "ru": "Частичный вид или вид на море",
+      "uz": "Qisman yoki dengiz manzarasi",
+      "en": "Sea, Partial view"
+     }
+    },
+    {
+     "n": "Family Room",
+     "m2": 40,
+     "max": "4+3",
+     "x": {
+      "ru": "Семейный номер",
+      "uz": "Oila uchun xona",
+      "en": "Family room"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 45,
+     "max": "2+2",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Senior Suit",
+     "m2": 54,
+     "max": "2+0",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Standard Single Room",
+     "m2": 22,
+     "max": "1+1",
+     "x": {
+      "ru": "Вид на море",
+      "uz": "Dengiz manzarasi",
+      "en": "Sea view"
+     }
+    },
+    {
+     "n": "Standard Triple Room",
+     "m2": 22,
+     "max": "3+0",
+     "x": {
+      "ru": "Стандартный трехместный номер",
+      "uz": "Standard uch kishilik xona",
+      "en": "Standard triple room"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-23",
+   "src": [
+    "https://www.portobello.com.tr/en",
+    "https://www.portobello.com.tr/en/about",
+    "https://www.portobello.com.tr/en/gallery",
+    "https://www.portobello.com.tr/en/rooms",
+    "https://www.portobello.com.tr/en/place-category/food-beverage-1",
+    "https://www.portobello.com.tr/en/place-category/pool-beach-aquapark-2",
+    "https://cdn.extranetwork.com/property-photos/163/1605699877_YMKVKLYIDE.jpg",
+    "https://cdn.extranetwork.com/property-photos/163/1607071077_FEJRF37WQZ.jpg",
+    "https://cdn.extranetwork.com/property-photos/163/1605699877_YMKVKLYIDE_medium.jpg",
+    "https://cdn.extranetwork.com/property-photos/163/1607071077_FEJRF37WQZ_medium.jpg"
+   ]
+  },
+  "chenot-palace-health-wellness-hotel-gabala": {
+   "name": "Chenot Palace Health Wellness Hotel Gabala",
+   "stars": null,
+   "c": "azer",
+   "city": {
+    "ru": "Габала, Азербайджан",
+    "uz": "Gabala, Ozarbayjon",
+    "en": "Gabala, Azerbaijan"
+   },
+   "addr": "Nohurgishlag Gabala, 3600, Azerbaijan",
+   "site": "https://www.chenot.com/chenot-palace/gabala/",
+   "match": [
+    "chenot palace health wellness hotel gabala"
+   ],
+   "imgs": [
+    "/img/hotels/chenot-palace-health-wellness-hotel-gabala-1.jpg",
+    "/img/hotels/chenot-palace-health-wellness-hotel-gabala-2.jpg",
+    "/img/hotels/chenot-palace-health-wellness-hotel-gabala-3.jpg",
+    "/img/hotels/chenot-palace-health-wellness-hotel-gabala-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [],
+   "key": [
+    {
+     "i": "✈️",
+     "ru": "Дорога от международного аэропорта Гейдар Алиев в Баку занимает около 2,5 часов",
+     "uz": "Boku shahridagi Heydar Aliyev xalqaro aeroportidan taxminan 2,5 soatlik masofa",
+     "en": "About 2.5 hours drive from Heydar Aliyev International Airport in Baku"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Организовано питание по системе Chenot Diet ®",
+     "uz": "Chenot Diet ® tizimi bo'yicha ovqatlanish tashkil etilgan",
+     "en": "Meals are organized according to the Chenot Diet ® system"
+    },
+    {
+     "i": "🏨",
+     "ru": "Всего в отеле насчитывается 75 номеров",
+     "uz": "Mehmonxonada jami 75 ta xona mavjud",
+     "en": "The hotel has a total of 75 rooms"
+    }
+   ],
+   "desc": {
+    "ru": "Chenot Palace Health Wellness Hotel Gabala предлагает спокойный отдых в живописном районе Габалы. Отель располагает 75 номерами, открытым бассейном и обширной медицинской спа-зоной площадью 6000 кв.м. Это место отлично подойдет как для пар, так и для семей, желающих укрепить здоровье.",
+    "uz": "Chenot Palace Health Wellness Hotel Gabala Ozarbayjonning go'zal tabiatli Gabala tumanida joylashgan. Mehmonxona 75 ta xona, ochiq basseyn hamda 6000 kv.m maydonga ega yirik tibbiy spa markazi bilan ta'minlangan. Bu maskan juftliklar va oilaviy hordiq chiqarish uchun mos keladi.",
+    "en": "Chenot Palace Health Wellness Hotel Gabala offers a serene stay in the scenic area of Gabala. The hotel features 75 rooms, an outdoor pool, and a 6,000 sqm medical spa area. It is a great choice for couples and families looking for wellness retreats."
+   },
+   "facts": [
+    {
+     "ru": "Количество номеров: 75",
+     "uz": "Xonalar soni: 75 ta",
+     "en": "Number of rooms: 75"
+    }
+   ],
+   "notes": [],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Chenot Diet ®",
+       "uz": "Chenot Diet ®",
+       "en": "Chenot Diet ®",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Basseyn va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Открытый бассейн",
+       "uz": "Ochiq basseyn",
+       "en": "Outdoor pool",
+       "paid": false
+      },
+      {
+       "ru": "Частный инфинити-бассейн (площадью 62 кв.м на вилле с тремя спальнями)",
+       "uz": "Shaxsiy infiniti basseyn (uch xonali villada 62 kv.m)",
+       "en": "Private infinity pool (62 sqm in three-bedroom villa)",
+       "paid": false
+      },
+      {
+       "ru": "Фитнес-занятия",
+       "uz": "Fitness mashg'ulotlari",
+       "en": "Fitness classes",
+       "paid": false
+      },
+      {
+       "ru": "Теннисные корты",
+       "uz": "Tennis kortlari",
+       "en": "Tennis courts",
+       "paid": false
+      },
+      {
+       "ru": "Сеансы йоги",
+       "uz": "Yoga mashg'ulotlari",
+       "en": "Yoga sessions",
+       "paid": false
+      },
+      {
+       "ru": "Пешие и горные экскурсии с гидом",
+       "uz": "Gid hamrohligida piyoda sayr va tog'ga chiqish turlari",
+       "en": "Guided walking and hiking tours",
+       "paid": false
+      },
+      {
+       "ru": "Медицинский спа-центр площадью 6000 кв.м",
+       "uz": "6000 kv.m maydonga ega tibbiy spa markazi",
+       "en": "6,000 sqm medical spa",
+       "paid": true
+      },
+      {
+       "ru": "Метаболическая и спортивная лаборатория",
+       "uz": "Metabolik va sport laboratoriyasi",
+       "en": "Metabolic and sports laboratory",
+       "paid": true
+      },
+      {
+       "ru": "Эпигенетическое профилирование",
+       "uz": "Epigenetik profillash",
+       "en": "Epigenetic profiling",
+       "paid": true
+      },
+      {
+       "ru": "Криокамера всего тела при температуре -110°C",
+       "uz": "-110°C haroratdagi umumiy tana kriokamerasi",
+       "en": "Whole body cryochamber at -110°C",
+       "paid": true
+      },
+      {
+       "ru": "Антигравитационные технологии",
+       "uz": "Antigravitatsiya texnologiyalari",
+       "en": "Antigravity technologies",
+       "paid": true
+      },
+      {
+       "ru": "Барокамера",
+       "uz": "Barokamera",
+       "en": "Altitude chamber",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-зона",
+       "uz": "Fitness hududi",
+       "en": "Fitness area",
+       "paid": false
+      },
+      {
+       "ru": "Услуги парикмахера и стилиста по предварительной записи",
+       "uz": "Oldindan yozilish bo'yicha sartaroshxona va stilist xizmatlari",
+       "en": "Haircut and hairstyling services by appointment",
+       "paid": true
+      },
+      {
+       "ru": "Услуги маникюра и педикюра",
+       "uz": "Manikyur va pedikyur xizmatlari",
+       "en": "Manicure and pedicure services",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Услуги",
+      "uz": "Xizmatlar",
+      "en": "Services"
+     },
+     "items": [
+      {
+       "ru": "Трансфер и услуги лимузина",
+       "uz": "Transfer va limuzin xizmatlari",
+       "en": "Transfer & Limousine Services",
+       "paid": true
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "Deluxe Room",
+     "m2": 46,
+     "max": "2",
+     "x": {
+      "ru": "Вид на озеро Нохур с балкона, king-size или две односпальные кровати, мраморная ванная",
+      "uz": "Balkondan Nohur ko'li manzarasi, king-size yoki ikkita bir kishilik yotoq, marmar yotoqxona",
+      "en": "Balcony with Nohur Lake view, king-size or twin beds, marble bathroom"
+     }
+    },
+    {
+     "n": "Junior Suite",
+     "m2": 60,
+     "max": "3",
+     "x": {
+      "ru": "Вид на озеро Нохур с балкона, кровать king-size, стильный интерьер",
+      "uz": "Balkondan Nohur ko'li manzarasi, king-size yotoq, zamonaviy dizayn",
+      "en": "Balcony with Nohur Lake view, king-size bed, stylish decor"
+     }
+    },
+    {
+     "n": "Deluxe Suite",
+     "m2": 75,
+     "max": "3",
+     "x": {
+      "ru": "Частная терраса и балкон с видом на озеро Нохур, кровать king-size",
+      "uz": "Nohur ko'li manzarali shaxsiy terrasa va balkon, king-size yotoq",
+      "en": "Private terrace and balcony with Nohur Lake views, king-size bed"
+     }
+    },
+    {
+     "n": "Executive Suite",
+     "m2": 190,
+     "max": "3",
+     "x": {
+      "ru": "Вид на озеро Нохур и Кавказские горы, терраса, гостиная и столовая зоны",
+      "uz": "Nohur ko'li va Kavkaz tog'lari manzarasi, terrasa, alohida mehmonxona va ovqatlanish zonalari",
+      "en": "Views of Nohur Lake and Caucasus Mountains, terrace, separate living and dining areas"
+     }
+    },
+    {
+     "n": "Presidential Suite",
+     "m2": 474,
+     "max": "6",
+     "x": {
+      "ru": "Расположен на 6 и 7 этажах, личный спа-центр, кухня, джакузи, сауна и паровая баня",
+      "uz": "6 va 7-qavatlarda joylashgan, shaxsiy spa hududi, oshxona, jakuzi, sauna va hammom",
+      "en": "Located on 6th-7th floors, private spa area, kitchen, jacuzzi, sauna and steam bath"
+     }
+    },
+    {
+     "n": "Three-bedroom villa",
+     "m2": 572,
+     "max": "7",
+     "x": {
+      "ru": "Три спальни, гостиная, личная сауна с массажной зоной, гараж, частный инфинити-бассейн",
+      "uz": "Uchta yotoqxona, mehmonxona, massaj zonasiga ega shaxsiy sauna, garaj, shaxsiy infiniti basseyn",
+      "en": "Three bedrooms, seating area, private sauna with massage area, garage, private infinity pool"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-23",
+   "src": [
+    "https://www.chenot.com/chenot-palace/gabala/",
+    "https://www.chenot.com/chenot-palace/gabala/accommodations/deluxe-room/",
+    "https://www.chenot.com/chenot-palace/gabala/accommodations/junior-suite/",
+    "https://www.chenot.com/chenot-palace/gabala/accommodations/deluxe-suite/",
+    "https://www.chenot.com/chenot-palace/gabala/accommodations/executive-suite/",
+    "https://www.chenot.com/chenot-palace/gabala/accommodations/presidential-suite/",
+    "https://www.chenot.com/wp-content/uploads/2025/12/gabala-hotel-winter.jpg",
+    "https://www.chenot.com/wp-content/uploads/2024/12/Chenot-Palace-Gabala-Accommodation-Deluxe-Room.jpg",
+    "https://www.chenot.com/wp-content/uploads/2024/12/Chenot-Palace-Gabala-Accommodation-Junior-Suite.jpg",
+    "https://www.chenot.com/wp-content/uploads/2024/12/Chenot-Palace-Gabala-Deluxe-Suite-scaled.jpg"
+   ]
+  },
+  "marxal-resort-spa": {
+   "name": "Marxal Resort & Spa",
+   "stars": 5,
+   "c": "azer",
+   "city": {
+    "ru": "Шеки, Азербайджан",
+    "uz": "Shaki, Ozarbayjon",
+    "en": "Shaki, Azerbaijan"
+   },
+   "addr": "Azərbaycan, Şəki",
+   "site": "https://marxalresort.az/",
+   "match": [
+    "marxal resort & spa",
+    "marxal resort & spa gabala"
+   ],
+   "imgs": [
+    "/img/hotels/marxal-resort-spa-1.jpg",
+    "/img/hotels/marxal-resort-spa-2.jpg",
+    "/img/hotels/marxal-resort-spa-3.jpg",
+    "/img/hotels/marxal-resort-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "🏨",
+     "ru": "5-звездочный отель Marxal Resort & Spa",
+     "uz": "5 yulduzli Marxal Resort & Spa mehmonxonasi",
+     "en": "5-star Marxal Resort & Spa hotel"
+    },
+    {
+     "i": "🛏️",
+     "ru": "Всего 175 номеров и люксов",
+     "uz": "Jami 175 ta xona va lyuks",
+     "en": "Total of 175 rooms and suites"
+    },
+    {
+     "i": "🍽️",
+     "ru": "Несколько ресторанов с блюдами национальной и зарубежной кухни",
+     "uz": "Milliy va xorijiy oshxona taomlari taklif etiluvchi bir nechta restoran",
+     "en": "Several restaurants with national and international cuisine"
+    },
+    {
+     "i": "🏊",
+     "ru": "На территории есть плавательный бассейн",
+     "uz": "Hududda suzish havzasi mavjud",
+     "en": "There is a swimming pool on site"
+    }
+   ],
+   "desc": {
+    "ru": "Marxal Resort & Spa 5* предлагает комфортный отдых для всей семьи, деловых поездок и компаний друзей. К услугам гостей 175 номеров и люксов, несколько ресторанов, а также широкий выбор спа- и развлекательных процедур. Обратите внимание, что пляжа на территории нет.",
+    "uz": "Marxal Resort & Spa 5* butun oila, ish safarlari va do'stlar kompaniyalari uchun qulay dam olishni taklif etadi. Mehmonlarning xizmatida 175 ta xona va lyuks, bir nechta restoranlar, shuningdek, spa va ko'ngilochar muolajalarning keng tanlovi mavjud. Shuni yodda tutingki, hududda plyaj yo'q.",
+    "en": "Marxal Resort & Spa 5* offers a comfortable stay for the whole family, business trips, and groups of friends. Guests have access to 175 rooms and suites, several restaurants, and a wide range of spa and entertainment treatments. Please note that there is no beach on-site."
+   },
+   "facts": [
+    {
+     "i": "🛏️",
+     "ru": "175 номеров",
+     "uz": "175 ta xona",
+     "en": "175 rooms"
+    }
+   ],
+   "notes": [
+    {
+     "i": "🏖️",
+     "w": true,
+     "ru": "Пляж на территории отсутствует",
+     "uz": "Hududda plyaj mavjud emas",
+     "en": "There is no beach on site"
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Несколько ресторанов",
+       "uz": "Bir nechta restoran",
+       "en": "Several restaurants",
+       "paid": false
+      },
+      {
+       "ru": "Блюда национальной и зарубежной кухни",
+       "uz": "Milliy va xorijiy oshxona taomlari",
+       "en": "National and international dishes",
+       "paid": false
+      },
+      {
+       "ru": "Легкие закуски и напитки в развлекательном центре",
+       "uz": "Ko'ngilochar markazda yengil qovurilgan taomlar va ichimliklar",
+       "en": "Light snacks and drinks in the entertainment center",
+       "paid": true
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Havzalar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Плавательный бассейн",
+       "uz": "Suzish havzasi",
+       "en": "Swimming pool",
+       "paid": false
+      },
+      {
+       "ru": "Боулинг",
+       "uz": "Boulinq",
+       "en": "Bowling",
+       "paid": true
+      },
+      {
+       "ru": "Русский бильярд",
+       "uz": "Rus bilyardi",
+       "en": "Russian billiards",
+       "paid": true
+      },
+      {
+       "ru": "Турецкий хаммам",
+       "uz": "Turk hamami",
+       "en": "Turkish hammam",
+       "paid": true
+      },
+      {
+       "ru": "Сухая сауна",
+       "uz": "Quru sauna",
+       "en": "Dry sauna",
+       "paid": true
+      },
+      {
+       "ru": "Паровая комната",
+       "uz": "Buxar otaği",
+       "en": "Steam room",
+       "paid": true
+      },
+      {
+       "ru": "Фитнес-зал",
+       "uz": "Fitnes zali",
+       "en": "Fitness room",
+       "paid": false
+      },
+      {
+       "ru": "Массажи (лицом, люкс, лечебные)",
+       "uz": "Masajlar (luks, davolovchi va boshqalar)",
+       "en": "Massages (luxury, therapeutic and others)",
+       "paid": true
+      },
+      {
+       "ru": "Комнаты для массажа для пар",
+       "uz": "Cütlüklər üçün masaj otaqları",
+       "en": "Massage rooms for couples",
+       "paid": true
+      },
+      {
+       "ru": "Янтарная, песчаная и соляная комнаты",
+       "uz": "Kəhrəba, qum va duz otaqlari",
+       "en": "Amber, sand and salt rooms",
+       "paid": true
+      },
+      {
+       "ru": "Салон красоты",
+       "uz": "Gozallik saloni",
+       "en": "Beauty salon",
+       "paid": true
+      },
+      {
+       "ru": "Комната отдыха",
+       "uz": "Dam olish xonasi",
+       "en": "Relaxation room",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [
+    {
+     "n": "otaq və suitlərimiz",
+     "m2": null,
+     "max": null,
+     "x": {
+      "ru": "Стандартные номера и сьюты отеля",
+      "uz": "Mehmonxona xonalari va suitlari",
+      "en": "Hotel rooms and suites"
+     }
+    }
+   ],
+   "inroom": null,
+   "auto": "2026-12-23",
+   "src": [
+    "https://marxalresort.az/",
+    "https://marxalresort.az/spa.html",
+    "https://marxalresort.az/assets/images/marxal-2000x1355.jpg",
+    "https://marxalresort.az/assets/images/img-2719-hdr-3-1280x851.jpg",
+    "https://marxalresort.az/assets/images/img-2697-edit-2000x1297.jpg",
+    "https://marxalresort.az/assets/images/img-2612-2000x1333.jpg"
+   ]
   }
  },
  "skip": {
@@ -60582,25 +61456,25 @@
   "holiday inn resort nusa dua": "2026-12-08",
   "gashalti health hotel": "2026-12-08",
   "cinnamon velifushi maldives": "2026-12-08",
-  "baron resort sharm el sheikh": "2026-12-16",
+  "baron resort sharm el sheikh": "2026-12-23",
   "rixos radamis": "2026-12-09",
   "sunrise remal resort": "2026-12-16",
   "sunrise remal beach resort": "2026-12-16",
   "fujairah rotana resort & spa": "2026-12-16",
   "crowne plaza dubai deira": "2026-12-16",
-  "avani ibn battuta dubai": "2026-12-16",
-  "sharm grand plaza": "2026-12-16",
-  "doubletree by hilton resort & spa marjan island": "2026-12-16",
-  "mövenpick myth hotel patong": "2026-12-16",
-  "canonnier beachcomber golf resort & spa": "2026-12-16",
-  "victoria beachcomber resort & spa": "2026-12-16",
+  "avani ibn battuta dubai": "2026-12-23",
+  "sharm grand plaza": "2026-12-23",
+  "doubletree by hilton resort & spa marjan island": "2026-12-23",
+  "mövenpick myth hotel patong": "2026-12-23",
+  "canonnier beachcomber golf resort & spa": "2026-12-23",
+  "victoria beachcomber resort & spa": "2026-12-23",
   "rehana royal beach resort": "2026-12-09",
-  "lapita, dubai parks and resorts, autograph collection": "2026-12-16",
+  "lapita, dubai parks and resorts, autograph collection": "2026-12-23",
   "sheraton sharjah beach resort & spa": "2026-12-09",
-  "trou aux biches beachcomber golf resort & spa": "2026-12-16",
-  "dinarobin beachcomber golf resort & spa": "2026-12-16",
-  "экскурсионный тур «великолепный век», отели 4–": "2026-12-16",
-  "экскурсионный тур, отели 4–": "2026-12-16",
+  "trou aux biches beachcomber golf resort & spa": "2026-12-23",
+  "dinarobin beachcomber golf resort & spa": "2026-12-23",
+  "экскурсионный тур «великолепный век», отели 4–": "2026-12-23",
+  "экскурсионный тур, отели 4–": "2026-12-23",
   "karon village": "2026-12-17",
   "jiraporn hill resort": "2026-12-17",
   "swandor hotels & resorts cam ranh": "2026-12-17",
@@ -61064,20 +61938,18 @@
   "meridia hotel baku": "2026-12-22",
   "ganjlik hotel baku": "2026-12-22",
   "central park hotel baku": "2026-12-22",
-  "winter park hotel baku": "2026-12-16",
-  "rich hotel baku": "2026-12-16",
-  "austin hotel baku": "2026-12-16",
-  "qafqaz resort hotel gabala": "2026-12-16",
-  "qafqaz sport hotel gabala": "2026-12-16",
-  "qafqaz riverside hotel gabala": "2026-12-16",
-  "qafqaz karvansaray hotel": "2026-12-16",
-  "marxal resort & spa gabala": "2026-12-16",
-  "chenot palace health wellness hotel gabala": "2026-12-16",
-  "lacin hotel gabala": "2026-12-16",
-  "ganja hotel gabala": "2026-12-16",
-  "duyqu hotel gabala": "2026-12-16",
-  "gabala garden hotel": "2026-12-16",
-  "gabala city hotel": "2026-12-16",
+  "winter park hotel baku": "2026-12-23",
+  "rich hotel baku": "2026-12-23",
+  "austin hotel baku": "2026-12-23",
+  "qafqaz resort hotel gabala": "2026-12-23",
+  "qafqaz sport hotel gabala": "2026-12-23",
+  "qafqaz riverside hotel gabala": "2026-12-23",
+  "qafqaz karvansaray hotel": "2026-12-23",
+  "lacin hotel gabala": "2026-12-23",
+  "ganja hotel gabala": "2026-12-23",
+  "duyqu hotel gabala": "2026-12-23",
+  "gabala garden hotel": "2026-12-23",
+  "gabala city hotel": "2026-12-23",
   "yeddi gozel hotel gabala": "2026-12-16",
   "emerald hotel gabala": "2026-12-16",
   "baku palace hotel gabala": "2026-12-16",
@@ -61102,7 +61974,7 @@
   "paradis beachcomber golf resort & spa": "2026-12-16",
   "mauricia beachcomber resort & spa": "2026-12-16",
   "luxor boutique hotel phu quoc": "2026-12-16",
-  "ajman beach hotel": "2026-12-16",
+  "ajman beach hotel": "2026-12-23",
   "pickalbatros royal moderna": "2026-12-16",
   "radisson blu azuri resort & spa": "2026-12-16",
   "radisson blu poste lafayette resort & spa": "2026-12-16",
@@ -61112,7 +61984,6 @@
   "oberoi beach resort, mauritius": "2026-12-16",
   "heritage le telfair golf & wellness resort": "2026-12-16",
   "heritage awali golf & spa resort": "2026-12-16",
-  "porto bello hotel resort": "2026-12-16",
   "orchid hotel al barsha": "2026-12-17",
   "seti sharm resort": "2026-12-17",
   "sheraton sharjah beach resort and spa": "2026-12-21",
