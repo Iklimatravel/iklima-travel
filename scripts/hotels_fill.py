@@ -138,7 +138,7 @@ def gemini(parts, *, search=False, json_out=False, temperature=0.3):
             body.pop('tools', None)
             search = False
             continue
-        if r.status_code in (404, 400) and ('not found' in r.text.lower() or 'not supported' in r.text.lower()):
+        if r.status_code in (404, 400) and ('not found' in r.text.lower() or 'not supported' in r.text.lower() or 'no longer available' in r.text.lower()):
             LAST_ERR.append(f'{r.status_code} {m}: {r.text[:300]}')
             DEAD.add(m)
             continue
