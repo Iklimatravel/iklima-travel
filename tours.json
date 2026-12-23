@@ -1824,6 +1824,89 @@
    },
    "pp": "pp",
    "dep": "2027-01-12"
+  },
+  {
+   "c": "maldives",
+   "ph": "maldives",
+   "fb": "maldives",
+   "hot": 1,
+   "r": {
+    "ru": "Мальдивы, Мале — Новый год",
+    "uz": "Maldiv orollari, Male — Yangi yil",
+    "en": "Maldives, Malé — New Year"
+   },
+   "h": "Barceló Nasandhura Malé 5★",
+   "d": {
+    "ru": "30 декабря 2026 – 6 января 2027 · 7 ночей, перелёт Uzbekistan Airways, трансфер и страховка; новогодний гала-ужин; цена с человека (за двоих — 3 850 $)",
+    "uz": "2026-yil 30-dekabr – 2027-yil 6-yanvar · 7 kecha, Uzbekistan Airways parvozi, transfer va sug‘urta; Yangi yil gala-kechasi; narx bir kishi uchun (ikki kishiga — 3 850 $)",
+    "en": "30 Dec 2026 – 6 Jan 2027 · 7 nights, Uzbekistan Airways flight, transfer and insurance; New Year gala dinner; price per person (for two — 3 850 $)"
+   },
+   "m": {
+    "ru": "Завтраки",
+    "uz": "Nonushta",
+    "en": "Breakfast"
+   },
+   "p": "1 925 $",
+   "pp": "pp",
+   "dep": "2026-12-30"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Ngoc Chau Hotel 3★",
+   "d": {
+    "ru": "2–12 января 2027 · 10 ночей, перелёт из Ташкента, трансфер и страховка; цена при 2-местном размещении (за двоих — от 3 272 $)",
+    "uz": "2027-yil 2–12-yanvar · 10 kecha, Toshkentdan parvoz, transfer va sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 3 272 $ dan)",
+    "en": "2–12 Jan 2027 · 10 nights, flight from Tashkent, transfer and insurance; price based on double occupancy (for two — from 3 272 $)"
+   },
+   "m": {
+    "ru": "Завтраки",
+    "uz": "Nonushta",
+    "en": "Breakfast"
+   },
+   "p": {
+    "ru": "от 1 636 $",
+    "uz": "1 636 $ dan",
+    "en": "from 1 636 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-02"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 0,
+   "r": {
+    "ru": "Белек",
+    "uz": "Belek",
+    "en": "Belek"
+   },
+   "h": "Crystal Paraiso Aqua Collection 5★",
+   "d": {
+    "ru": "22–29 мая 2027 · 7 ночей, перелёт, трансфер и страховка; цена при 2-местном размещении (за двоих — от 2 316 $)",
+    "uz": "2027-yil 22–29-may · 7 kecha, parvoz, transfer va sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 316 $ dan)",
+    "en": "22–29 May 2027 · 7 nights, flight, transfer and insurance; price based on double occupancy (for two — from 2 316 $)"
+   },
+   "m": {
+    "ru": "Всё включено по концепции отеля",
+    "uz": "Mehmonxona konsepsiyasi bo‘yicha hammasi ichida",
+    "en": "All inclusive per hotel concept"
+   },
+   "p": {
+    "ru": "от 1 158 $",
+    "uz": "1 158 $ dan",
+    "en": "from 1 158 $"
+   },
+   "pp": "pp",
+   "dep": "2027-05-22"
   }
  ]
 }
