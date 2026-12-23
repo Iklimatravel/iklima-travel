@@ -5884,7 +5884,12 @@
     "desert rose resort",
     "desert rose resort hurghada"
    ],
-   "imgs": [],
+   "imgs": [
+    "/img/hotels/desert-rose-resort-hurghada-1.jpg",
+    "/img/hotels/desert-rose-resort-hurghada-2.jpg",
+    "/img/hotels/desert-rose-resort-hurghada-3.jpg",
+    "/img/hotels/desert-rose-resort-hurghada-4.jpg"
+   ],
    "rating": null,
    "ota": "",
    "tags": [],
@@ -6214,7 +6219,11 @@
     "https://www.desertrose.com/rooms",
     "https://www.desertrose.com/restaurants",
     "https://www.desertrose.com/activities",
-    "https://www.desertrose.com/about"
+    "https://www.desertrose.com/about",
+    "https://www.desertrose.com/uploads/9adc949908ffdff68794b7afda9f7bd0.jpg",
+    "https://www.desertrose.com/uploads/91094df6224432b120856e5d05b12776.jpg",
+    "https://www.desertrose.com/uploads/aa33dcd91cb481296a494346b75da07f.jpg",
+    "https://www.desertrose.com/uploads/bb2e046396846a4051cbd2f0058ed35c.jpg"
    ]
   },
   "cleopatra-luxury-resort-makadi-bay": {
@@ -10155,7 +10164,10 @@
     "ali pasha hotel",
     "ali pasha hotel el gouna"
    ],
-   "imgs": [],
+   "imgs": [
+    "/img/hotels/ali-pasha-hotel-el-gouna-1.jpg",
+    "/img/hotels/ali-pasha-hotel-el-gouna-2.jpg"
+   ],
    "rating": null,
    "ota": "",
    "tags": [],
@@ -10381,7 +10393,9 @@
     "https://www.elgouna.com/hotels/ali-pasha-hotel/facilities",
     "https://www.elgouna.com/hotels/ali-pasha-hotel/rooms",
     "https://www.elgouna.com/hotels/ali-pasha-hotel/dining",
-    "https://www.elgouna.com/hotels/ali-pasha-hotel/gallery"
+    "https://www.elgouna.com/hotels/ali-pasha-hotel/gallery",
+    "https://cms.elgouna.com/api/media/file/1702943986-f3522803.webp",
+    "https://cms.elgouna.com/api/media/file/Salon%20Ali%20Pasha%20-%20Website%20-October.webp"
    ]
   },
   "captain-s-inn-el-gouna": {
@@ -11856,7 +11870,12 @@
    "match": [
     "lti akassia beach resort"
    ],
-   "imgs": [],
+   "imgs": [
+    "/img/hotels/lti-akassia-beach-resort-1.jpg",
+    "/img/hotels/lti-akassia-beach-resort-2.jpg",
+    "/img/hotels/lti-akassia-beach-resort-3.jpg",
+    "/img/hotels/lti-akassia-beach-resort-4.jpg"
+   ],
    "rating": null,
    "ota": "",
    "tags": [
@@ -12032,7 +12051,11 @@
    "inroom": null,
    "auto": "2026-12-12",
    "src": [
-    "https://pearl-resorts.com/"
+    "https://pearl-resorts.com/",
+    "https://pearl-resorts.com/wp-content/uploads/2026/06/Lobby-at-sentido-akassia-beach.webp",
+    "https://pearl-resorts.com/wp-content/uploads/2026/06/pool_bar_with_people.webp",
+    "https://pearl-resorts.com/wp-content/uploads/2026/06/hotel_restaurant_1_enhanced.webp",
+    "https://pearl-resorts.com/wp-content/uploads/2026/06/sports_courts_with_people.webp"
    ]
   },
   "delphin-be-grand-resort": {
@@ -13033,7 +13056,12 @@
    "match": [
     "liberty hotels lara"
    ],
-   "imgs": [],
+   "imgs": [
+    "/img/hotels/liberty-hotels-lara-1.jpg",
+    "/img/hotels/liberty-hotels-lara-2.jpg",
+    "/img/hotels/liberty-hotels-lara-3.jpg",
+    "/img/hotels/liberty-hotels-lara-4.jpg"
+   ],
    "rating": null,
    "ota": "",
    "tags": [],
@@ -13348,7 +13376,11 @@
     "https://www.libertyhotels.com/oteller/liberty-lara/",
     "https://www.libertyhotels.com/oteller/liberty-lara/restoran-barlar/",
     "https://www.libertyhotels.com/oteller/liberty-lara/libby-berty-kids-club/",
-    "https://www.libertyhotels.com/oteller/liberty-lara/spa-wellbeing/"
+    "https://www.libertyhotels.com/oteller/liberty-lara/spa-wellbeing/",
+    "https://www.libertyhotels.com/wp-content/uploads/2023/07/liberty-lara-scaled.webp",
+    "https://www.libertyhotels.com/wp-content/uploads/2025/12/Liberty-Lara-Adult-Pool-With-Slide-scaled.jpg",
+    "https://www.libertyhotels.com/wp-content/uploads/2026/10/Liberty-Lara-Pavillion-1.jpg",
+    "https://www.libertyhotels.com/wp-content/uploads/2025/12/Liberty-Lara-Tatre-Ala-Carte-Restaurant-scaled.jpg"
    ]
   },
   "saturn-palace-resort": {
@@ -13785,7 +13817,12 @@
    "match": [
     "calista luxury resort"
    ],
-   "imgs": [],
+   "imgs": [
+    "/img/hotels/calista-luxury-resort-1.jpg",
+    "/img/hotels/calista-luxury-resort-2.jpg",
+    "/img/hotels/calista-luxury-resort-3.jpg",
+    "/img/hotels/calista-luxury-resort-4.jpg"
+   ],
    "rating": null,
    "ota": "",
    "tags": [],
@@ -14228,7 +14265,11 @@
     "https://www.calista.com.tr/tr/spa",
     "https://www.calista.com.tr/tr/villalar/villa-leo",
     "https://www.calista.com.tr/tr/odalar/family-deluxe-swim-up",
-    "https://www.calista.com.tr/tr/villalar/twin-villa"
+    "https://www.calista.com.tr/tr/villalar/twin-villa",
+    "https://www.calista.com.tr/media/tskjq4l3/01-calista-luxury-resort-villa-leo-ozel-havuz-ve-teras.jpg",
+    "https://www.calista.com.tr/media/2ucis13r/04-calista-luxury-resort-villa-leo-deniz-manzarali-yatak-odasi.jpg",
+    "https://www.calista.com.tr/media/gfqdbvrq/13-calista-luxury-resort-villa-leo-salon-yemek-alani.jpg",
+    "https://www.calista.com.tr/media/1ehbizxr/14-calista-luxury-resort-villa-leo-havuz-manzarali-salon.jpg"
    ]
   },
   "gloria-golf-resort": {
@@ -19233,7 +19274,12 @@
    "match": [
     "port river hotel & spa"
    ],
-   "imgs": [],
+   "imgs": [
+    "/img/hotels/port-river-hotel-spa-1.jpg",
+    "/img/hotels/port-river-hotel-spa-2.jpg",
+    "/img/hotels/port-river-hotel-spa-3.jpg",
+    "/img/hotels/port-river-hotel-spa-4.jpg"
+   ],
    "rating": null,
    "ota": "",
    "tags": [],
@@ -19525,7 +19571,11 @@
    "src": [
     "https://www.portriverhotel.com/",
     "https://www.portriverhotel.com/f/restoran-barlar/7",
-    "https://www.portriverhotel.com/f/spa-wellness/8"
+    "https://www.portriverhotel.com/f/spa-wellness/8",
+    "https://www.portriverhotel.com/images/room/7206/large/28537.jpg",
+    "https://www.portriverhotel.com/images/gallery/950-5d0b2bd55a704.jpg",
+    "https://www.portriverhotel.com/images/gallery/278-portslide1-3-7168.jpg",
+    "https://www.portriverhotel.com/images/gallery/74-portslide1-4-5285.jpg"
    ]
   },
   "royal-dragon-hotel": {
@@ -19542,7 +19592,12 @@
    "match": [
     "royal dragon hotel"
    ],
-   "imgs": [],
+   "imgs": [
+    "/img/hotels/royal-dragon-hotel-1.jpg",
+    "/img/hotels/royal-dragon-hotel-2.jpg",
+    "/img/hotels/royal-dragon-hotel-3.jpg",
+    "/img/hotels/royal-dragon-hotel-4.jpg"
+   ],
    "rating": null,
    "ota": "",
    "tags": [],
@@ -19775,7 +19830,11 @@
     "https://www.royaldragonhotel.com.tr/odalar/dublex-aile-odasi",
     "https://www.royaldragonhotel.com.tr/odalar/superior-standart-oda",
     "https://www.royaldragonhotel.com.tr/odalar/king-suit",
-    "https://www.royaldragonhotel.com.tr/odalar/engelli-odasi"
+    "https://www.royaldragonhotel.com.tr/odalar/engelli-odasi",
+    "https://images.ctfassets.net/dk5ltsd4f9sm/2ofbWY8wGN8XNeySSRYVH4/5294600708cbdb0faa6801af092cdff7/genel_1.jpg",
+    "https://images.ctfassets.net/dk5ltsd4f9sm/2Aq6gpezDxL6FtfnFQ8qFV/ce5b7c81e1b9925bfca773b24fbf681d/havuz_aquapark_3.jpg",
+    "https://images.ctfassets.net/dk5ltsd4f9sm/742m3FuZrbWwoMJIqvv5ev/be9cf9bf4f53150fd157dbe10c41cf1f/havuz_20.jpg",
+    "https://images.ctfassets.net/dk5ltsd4f9sm/6qbm6AevifawBgZkkeRmXD/079833db055f82613109637066c723b7/ARA_KAPILI_AÄ_LE_ODASI_DM_1.jpg"
    ]
   },
   "royal-alhambra-palace": {
