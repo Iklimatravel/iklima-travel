@@ -17007,7 +17007,12 @@
    "match": [
     "spice hotel & spa"
    ],
-   "imgs": [],
+   "imgs": [
+    "/img/hotels/spice-hotel-spa-1.jpg",
+    "/img/hotels/spice-hotel-spa-2.jpg",
+    "/img/hotels/spice-hotel-spa-3.jpg",
+    "/img/hotels/spice-hotel-spa-4.jpg"
+   ],
    "rating": null,
    "ota": "",
    "tags": [],
@@ -17348,7 +17353,11 @@
     "https://spice.com.tr/tr/konaklama/odalar/family-suit",
     "https://spice.com.tr/tr/konaklama/villalar",
     "https://spice.com.tr/tr/konaklama/villalar/susam-villa",
-    "https://spice.com.tr/tr/konaklama/villalar/safran-villa"
+    "https://spice.com.tr/tr/konaklama/villalar/safran-villa",
+    "https://spice.com.tr/uploads/standart-oda-1.jpg",
+    "https://spice.com.tr/uploads/suit-oda-1.jpg",
+    "https://spice.com.tr/uploads/queen-suit-1.jpg",
+    "https://spice.com.tr/uploads/mint-villa-1.jpg"
    ]
   },
   "sueno-hotels-deluxe-belek": {
