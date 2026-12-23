@@ -13397,7 +13397,12 @@
    "match": [
     "saturn palace resort"
    ],
-   "imgs": [],
+   "imgs": [
+    "/img/hotels/saturn-palace-resort-1.jpg",
+    "/img/hotels/saturn-palace-resort-2.jpg",
+    "/img/hotels/saturn-palace-resort-3.jpg",
+    "/img/hotels/saturn-palace-resort-4.jpg"
+   ],
    "rating": null,
    "ota": "",
    "tags": [
@@ -13669,7 +13674,11 @@
    "inroom": null,
    "auto": "2026-12-12",
    "src": [
-    "https://www.saturnpalace.com.tr/www/index.php"
+    "https://www.saturnpalace.com.tr/www/index.php",
+    "https://www.saturnpalace.com.tr/www/images/slider/6.jpg",
+    "https://www.saturnpalace.com.tr/www/images/slider/SaturnPalaceGeneral5.jpg",
+    "https://www.saturnpalace.com.tr/www/images/slider/DSCF4233.jpg",
+    "https://www.saturnpalace.com.tr/www/images/slider/5.jpg"
    ]
   },
   "rixos-premium-belek": {
