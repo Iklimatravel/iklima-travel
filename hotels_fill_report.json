@@ -1,10 +1,7 @@
 {
- "time": "2026-12-23 21:10 UTC",
+ "time": "2026-12-23 21:49 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
-  "Fourteen Roses Beach Hotel 3★",
-  "Oasia Suites Kuala Lumpur 4★",
-  "Ajman Beach Hotel 3★",
   "Seti Sharm Resort 4★",
   "Premier Palace Baku 5★",
   "voco Dubai, an IHG Hotel 5★",
@@ -29,14 +26,17 @@
   "Jaz Fanara Resort",
   "Sierra Sharm El Sheikh",
   "Sentido Reef Oasis Senses Resort",
-  "Xperience Kiroseiz Park Land"
+  "Xperience Kiroseiz Park Land",
+  "Sharm El Sheikh Marriott Resort",
+  "Novotel Sharm El Sheikh",
+  "Steigenberger Al Dau Beach Hotel"
  ],
  "added": 0,
  "report": [
-  "⚠️ Fourteen Roses Beach Hotel: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Seti Sharm Resort: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ Ajman Beach Hotel: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Oasia Suites Kuala Lumpur: ни официального сайта, ни страницы туроператора не найдено"
+  "⚠️ voco Dubai, an IHG Hotel: ни официального сайта, ни страницы туроператора не найдено",
+  "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)"
  ],
  "errors": [
   "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
