@@ -216,11 +216,28 @@ def ddg_sites(q):
     return out[:4]
 
 
+def grounded_urls(q):
+    """Ссылки из поиска Google через Gemini (google_search). DuckDuckGo с серверов GitHub отдаёт заглушку (HTTP 202), поэтому используем его как основной источник."""
+    try:
+        txt = gemini([{'text': f'Найди в интернете страницы по запросу: {q}. Ответь только полными адресами https://... по одному в строке, без пояснений.'}], search=True, temperature=0)
+    except Exception as e:
+        LAST_ERR.append(f'grounded_urls: {str(e)[:200]}')
+        return []
+    out = []
+    for u in re.findall(r'https?://[^\s)\]"\'<>]+', txt or ''):
+        u = u.rstrip('.,;')
+        if u not in out:
+            out.append(u)
+    return out[:8]
+
+
 def find_site(name, country, resort):
     ans = parse_json(gemini([{'text': SITE_PROMPT.format(name=name, country=country, resort=resort)}], json_out=True, temperature=0))
     toks = name_tokens(ans.get('official_name') or name)
     sites = [u for u in (ans.get('sites') or [])[:3] if isinstance(u, str)]
-    sites += ddg_sites(f'{ans.get("official_name") or name} {resort} official site')
+    q_site = f'{ans.get("official_name") or name} {resort} official site'
+    sites += grounded_urls(q_site)
+    sites += ddg_sites(q_site)
     for u in sites[:7]:
         if not isinstance(u, str) or urlparse(u).scheme not in ('http', 'https'):
             continue
@@ -261,8 +278,8 @@ def find_ota(name, resort):
     """Запасной источник, когда у отеля нет доступного официального сайта: страница отеля у туроператора
     (Kompas, Pegas и др.). Берём только факты и фото с этой страницы, цены не используем."""
     toks = name_tokens(name)
-    for q in (f'{name} {resort} kompastour', f'{name} {resort} pegas tour'):
-        for u in ddg_all(q):
+    for q in (f'{name} {resort} kompastour', f'{name} {resort} pegas tour', f'{name} {resort} tez tour anex'):
+        for u in grounded_urls(q) + ddg_all(q):
             if not OTA_DOMAINS.search(urlparse(u).netloc):
                 continue
             h, final = get(u)
