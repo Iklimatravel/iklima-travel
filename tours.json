@@ -4,6 +4,248 @@
  "tours": [
   {
    "c": "uae",
+   "ph": "rak",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Рас-эль-Хайма, Новый год",
+    "uz": "Ras al-Xayma, Yangi yil",
+    "en": "Ras Al Khaimah, New Year"
+   },
+   "h": "The Cove Rotana Resort Ras Al Khaimah 5★",
+   "d": {
+    "ru": "26 декабря 2026 – 1 января 2027 · 6 ночей, прямой рейс flydubai из Ташкента, багаж 20 кг, трансфер, страховка; цена при 2-местном размещении (за двоих — 2 600 $)",
+    "uz": "2026-yil 26-dekabr – 2027-yil 1-yanvar · 6 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri flydubai parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 600 $)",
+    "en": "26 Dec 2026 – 1 Jan 2027 · 6 nights, direct flydubai flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 600 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 300 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Фуджейра, Новый год",
+    "uz": "Fujayra, Yangi yil",
+    "en": "Fujairah, New Year"
+   },
+   "h": "Royal M Al Aqah Beach Resort by Gewan 5★",
+   "d": {
+    "ru": "26 декабря 2026 – 1 января 2027 · 6 ночей, прямой рейс flydubai из Ташкента, багаж 20 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 2 640 $)",
+    "uz": "2026-yil 26-dekabr – 2027-yil 1-yanvar · 6 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri flydubai parvozi, bagaj 20 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 2 640 $)",
+    "en": "26 Dec 2026 – 1 Jan 2027 · 6 nights, direct flydubai flight from Tashkent, 20 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 2 640 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 320 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Абу-Даби, Новый год",
+    "uz": "Abu-Dabi, Yangi yil",
+    "en": "Abu Dhabi, New Year"
+   },
+   "h": "Grand Millennium Al Wahda Abu Dhabi 5★",
+   "d": {
+    "ru": "26 декабря 2026 – 1 января 2027 · 6 ночей, прямой рейс flydubai из Ташкента, багаж 20 кг, трансфер, страховка; цена при 2-местном размещении (за двоих — 2 700 $)",
+    "uz": "2026-yil 26-dekabr – 2027-yil 1-yanvar · 6 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri flydubai parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 700 $)",
+    "en": "26 Dec 2026 – 1 Jan 2027 · 6 nights, direct flydubai flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 700 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 350 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Фуджейра, Новый год",
+    "uz": "Fujayra, Yangi yil",
+    "en": "Fujairah, New Year"
+   },
+   "h": "Address Beach Resort Fujairah 5★",
+   "d": {
+    "ru": "26 декабря 2026 – 1 января 2027 · 6 ночей, прямой рейс flydubai из Ташкента, багаж 20 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 3 300 $)",
+    "uz": "2026-yil 26-dekabr – 2027-yil 1-yanvar · 6 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri flydubai parvozi, bagaj 20 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 3 300 $)",
+    "en": "26 Dec 2026 – 1 Jan 2027 · 6 nights, direct flydubai flight from Tashkent, 20 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 3 300 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 650 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Baron Resort Sharm El Sheikh 5★",
+   "d": {
+    "ru": "26 декабря 2026 – 2 января 2027 · 7 ночей, прямой перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 3 400 $)",
+    "uz": "2026-yil 26-dekabr – 2027-yil 2-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 3 400 $)",
+    "en": "26 Dec 2026 – 2 Jan 2027 · 7 nights, direct flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 3 400 $)"
+   },
+   "m": "Premium All Inclusive",
+   "p": "1 700 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Cleopatra Luxury Resort Sharm – Adults Only 16+ 5★",
+   "d": {
+    "ru": "26 декабря 2026 – 2 января 2027 · 7 ночей, прямой перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 3 600 $)",
+    "uz": "2026-yil 26-dekabr – 2027-yil 2-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 3 600 $)",
+    "en": "26 Dec 2026 – 2 Jan 2027 · 7 nights, direct flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 3 600 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 800 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх, Новый год",
+    "uz": "Sharm al-Shayx, Yangi yil",
+    "en": "Sharm El Sheikh, New Year"
+   },
+   "h": "Sultan Gardens Resort Sharm El Sheikh 5★",
+   "d": {
+    "ru": "26 декабря 2026 – 2 января 2027 · 7 ночей, прямой перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 4 040 $)",
+    "uz": "2026-yil 26-dekabr – 2027-yil 2-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 4 040 $)",
+    "en": "26 Dec 2026 – 2 Jan 2027 · 7 nights, direct flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 4 040 $)"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "2 020 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "srilanka",
+   "ph": "srilanka",
+   "fb": "custom",
+   "hot": 1,
+   "r": {
+    "ru": "Калутара, Новый год",
+    "uz": "Kalutara, Yangi yil",
+    "en": "Kalutara, New Year"
+   },
+   "h": "Hibiscus Beach Hotel & Villas 4★",
+   "d": {
+    "ru": "26 декабря 2026 – 2 января 2027 · 7 ночей, прямой перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 3 100 $); виза отдельно — 60 $ с человека",
+    "uz": "2026-yil 26-dekabr – 2027-yil 2-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 3 100 $); viza alohida — kishi boshiga 60 $",
+    "en": "26 Dec 2026 – 2 Jan 2027 · 7 nights, direct flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 3 100 $); visa extra — 60 $ per person"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 550 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "srilanka",
+   "ph": "srilanka",
+   "fb": "custom",
+   "hot": 1,
+   "r": {
+    "ru": "Калутара, Новый год",
+    "uz": "Kalutara, Yangi yil",
+    "en": "Kalutara, New Year"
+   },
+   "h": "Mermaid Hotel & Club 4★",
+   "d": {
+    "ru": "26 декабря 2026 – 2 января 2027 · 7 ночей, прямой перелёт из Ташкента, багаж 23 кг, трансфер, страховка; цена при 2-местном размещении (за двоих — 3 400 $); виза отдельно — 60 $ с человека",
+    "uz": "2026-yil 26-dekabr – 2027-yil 2-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri parvoz, bagaj 23 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 3 400 $); viza alohida — kishi boshiga 60 $",
+    "en": "26 Dec 2026 – 2 Jan 2027 · 7 nights, direct flight from Tashkent, 23 kg baggage, transfer, insurance; price per person in a double room (for two — 3 400 $); visa extra — 60 $ per person"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 700 $",
+   "pp": "pp",
+   "dep": "2026-12-26"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Доха, Новый год",
+    "uz": "Doha, Yangi yil",
+    "en": "Doha, New Year"
+   },
+   "h": "The Bentley Luxury Hotel & Suites Doha 5★",
+   "d": {
+    "ru": "28 декабря 2026 – 4 января 2027 · 7 ночей, прямой перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена при 2-местном размещении (за двоих — 3 800 $)",
+    "uz": "2026-yil 28-dekabr – 2027-yil 4-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 3 800 $)",
+    "en": "28 Dec 2026 – 4 Jan 2027 · 7 nights, direct flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 3 800 $)"
+   },
+   "m": {
+    "ru": "Soft All Inclusive (без алкоголя)",
+    "uz": "Soft All Inclusive (alkogolsiz)",
+    "en": "Soft All Inclusive (no alcohol)"
+   },
+   "p": "1 900 $",
+   "pp": "pp",
+   "dep": "2026-12-28"
+  },
+  {
+   "c": "uae",
    "ph": "uae",
    "fb": "uae",
    "hot": 1,
