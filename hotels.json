@@ -61446,6 +61446,619 @@
     "https://marxalresort.az/assets/images/img-2697-edit-2000x1297.jpg",
     "https://marxalresort.az/assets/images/img-2612-2000x1333.jpg"
    ]
+  },
+  "shahdag-hotel-spa": {
+   "name": "Shahdag Hotel & Spa",
+   "stars": null,
+   "c": "azer",
+   "city": {
+    "ru": "Шахдаг, Кусарский район, Азербайджан",
+    "uz": "Shahdag, Qusar tumani, Ozarbayjon",
+    "en": "Shahdag, Qusar region, Azerbaijan"
+   },
+   "addr": "Azərbaycan, Qusar rayonu (Şahdağ kurortu)",
+   "site": "https://www.shahdag.az/az",
+   "match": [
+    "shahdag hotel & spa",
+    "shahdag hotel gabala"
+   ],
+   "imgs": [
+    "/img/hotels/shahdag-hotel-spa-1.jpg",
+    "/img/hotels/shahdag-hotel-spa-2.jpg",
+    "/img/hotels/shahdag-hotel-spa-3.jpg",
+    "/img/hotels/shahdag-hotel-spa-4.jpg"
+   ],
+   "rating": null,
+   "ota": "",
+   "tags": [
+    {
+     "ru": "Для семей",
+     "uz": "Oila uchun",
+     "en": "For families"
+    },
+    {
+     "ru": "Для пар",
+     "uz": "Juftliklar uchun",
+     "en": "For couples"
+    }
+   ],
+   "key": [
+    {
+     "i": "📍",
+     "ru": "Расположение: Шахдаг курорт, в 29 км от города Кусар.",
+     "uz": "Joylashuvi: Shahdag kurorti, Qusar shahridan 29 km uzoqlikda.",
+     "en": "Location: Shahdag resort, 29 km from Qusar city."
+    },
+    {
+     "i": "🍽️",
+     "ru": "Питание: рестораны и бары с местной и международной кухней.",
+     "uz": "Ovqatlanish: mahalliy va xalqaro taomlarni taklif qiluvchi restoran va barlar.",
+     "en": "Dining: restaurants and bars offering local and international cuisine."
+    },
+    {
+     "i": "👶",
+     "ru": "Для детей: развлекательный центр, катки, батуты и аттракционы.",
+     "uz": "Bolalar uchun: ko'ngilochar markaz, batutlar va attraktsionlar.",
+     "en": "For children: entertainment center, trampolines and attractions."
+    },
+    {
+     "i": "⛷️",
+     "ru": "Отдых: горнолыжные трассы, канатные дороги, экстрим-развлечения.",
+     "uz": "Dam olish: tog'-chang'i yo'llari, kanat yo'llari va faol o'yin-kulgilar.",
+     "en": "Leisure: ski slopes, cable cars, and extreme entertainment."
+    }
+   ],
+   "desc": {
+    "ru": "Shahdag Hotel & Spa расположен в живописном горном курорте Азербайджана. Отель отлично подходит для семей с детьми, любителей приключений и пар, желающих активно провести время. К услугам гостей множество ресторанов, развлечений и горнолыжных возможностей.",
+    "uz": "Shahdag Hotel & Spa Ozarbayjonning go'zal tog' kurortida joylashgan. Mehmonxona butun oila, juftliklar va macəra həvəskarları uchun juda mos keladi. Mehmonlarga ko'plab restoranlar, dam olish imkoniyatlari va tog'-chang'i faoliyati taqdim etiladi.",
+    "en": "Shahdag Hotel & Spa is located in the scenic mountain resort of Azerbaijan. The hotel is ideal for families, couples, and adventure seekers. Guests can enjoy a wide variety of restaurants, entertainment, and skiing activities."
+   },
+   "facts": [],
+   "notes": [
+    {
+     "i": "ℹ️",
+     "w": false,
+     "ru": "Бесплатный вход на канатные дороги предоставляется детям до четырёх лет, лицам от 70 лет и старше, инвалидам, ветеранам и их семьям, а также семьям шехидов.",
+     "uz": "Dörd yaşından kiçik uşaqlar, 70 yaş və yuxarı olan şəxslər, əlillər, veteranlar və onların ailələri, həmçinin şəhid ailələri üçün kanat yollarına giriş pulsuzdur.",
+     "en": "Cable car access is free for children under four, persons aged 70 and older, disabled people, veterans and their families, and families of martyrs."
+    }
+   ],
+   "sections": [
+    {
+     "t": {
+      "ru": "Питание",
+      "uz": "Ovqatlanish",
+      "en": "Food"
+     },
+     "items": [
+      {
+       "ru": "Местные и международные блюда",
+       "uz": "Mahalliy va xalqaro taomlar",
+       "en": "Local and international dishes",
+       "paid": false
+      },
+      {
+       "ru": "Xezine Bar",
+       "uz": "Xezine Bar",
+       "en": "Xezine Bar",
+       "paid": false
+      },
+      {
+       "ru": "Menzere",
+       "uz": "Menzere",
+       "en": "Menzere",
+       "paid": false
+      },
+      {
+       "ru": "Miras",
+       "uz": "Miras",
+       "en": "Miras",
+       "paid": false
+      },
+      {
+       "ru": "Ferma Art",
+       "uz": "Ferma Art",
+       "en": "Ferma Art",
+       "paid": false
+      },
+      {
+       "ru": "Shahdag 2351",
+       "uz": "Shahdag 2351",
+       "en": "Shahdag 2351",
+       "paid": false
+      },
+      {
+       "ru": "Ovdan Bar",
+       "uz": "Ovdan Bar",
+       "en": "Ovdan Bar",
+       "paid": false
+      },
+      {
+       "ru": "Mocca",
+       "uz": "Mocca",
+       "en": "Mocca",
+       "paid": false
+      },
+      {
+       "ru": "Alpina",
+       "uz": "Alpina",
+       "en": "Alpina",
+       "paid": false
+      },
+      {
+       "ru": "Aspen Bar",
+       "uz": "Aspen Bar",
+       "en": "Aspen Bar",
+       "paid": false
+      },
+      {
+       "ru": "Pik Lounge",
+       "uz": "Pik Lounge",
+       "en": "Pik Lounge",
+       "paid": false
+      },
+      {
+       "ru": "Galateya",
+       "uz": "Galateya",
+       "en": "Galateya",
+       "paid": false
+      },
+      {
+       "ru": "Badam",
+       "uz": "Badam",
+       "en": "Badam",
+       "paid": false
+      },
+      {
+       "ru": "Scalini",
+       "uz": "Scalini",
+       "en": "Scalini",
+       "paid": false
+      },
+      {
+       "ru": "Aspen Lounge",
+       "uz": "Aspen Lounge",
+       "en": "Aspen Lounge",
+       "paid": false
+      },
+      {
+       "ru": "Aspen Restaurant",
+       "uz": "Aspen Restaurant",
+       "en": "Aspen Restaurant",
+       "paid": false
+      },
+      {
+       "ru": "Slices by Elio",
+       "uz": "Slices by Elio",
+       "en": "Slices by Elio",
+       "paid": false
+      },
+      {
+       "ru": "Fryday",
+       "uz": "Fryday",
+       "en": "Fryday",
+       "paid": false
+      },
+      {
+       "ru": "Alov",
+       "uz": "Alov",
+       "en": "Alov",
+       "paid": false
+      },
+      {
+       "ru": "“Sess” Restobar",
+       "uz": "“Sess” Restobar",
+       "en": "“Sess” Restobar",
+       "paid": false
+      },
+      {
+       "ru": "Shahdag Pub",
+       "uz": "Shahdag Pub",
+       "en": "Shahdag Pub",
+       "paid": false
+      },
+      {
+       "ru": "Durna",
+       "uz": "Durna",
+       "en": "Durna",
+       "paid": false
+      },
+      {
+       "ru": "Lviv Handmade Chocolate",
+       "uz": "Lviv Handmade Chocolate",
+       "en": "Lviv Handmade Chocolate",
+       "paid": false
+      },
+      {
+       "ru": "Gondola Cafe",
+       "uz": "Gondola Cafe",
+       "en": "Gondola Cafe",
+       "paid": false
+      },
+      {
+       "ru": "4243 Fusion Bar",
+       "uz": "4243 Fusion Bar",
+       "en": "4243 Fusion Bar",
+       "paid": false
+      },
+      {
+       "ru": "Oriental",
+       "uz": "Oriental",
+       "en": "Oriental",
+       "paid": false
+      },
+      {
+       "ru": "Xirtaxirt",
+       "uz": "Xirtaxirt",
+       "en": "Xirtaxirt",
+       "paid": false
+      },
+      {
+       "ru": "Sky Breeze",
+       "uz": "Sky Breeze",
+       "en": "Sky Breeze",
+       "paid": false
+      },
+      {
+       "ru": "Mytcha",
+       "uz": "Mytcha",
+       "en": "Mytcha",
+       "paid": false
+      },
+      {
+       "ru": "Kumpir",
+       "uz": "Kumpir",
+       "en": "Kumpir",
+       "paid": false
+      },
+      {
+       "ru": "Chimney Love",
+       "uz": "Chimney Love",
+       "en": "Chimney Love",
+       "paid": false
+      },
+      {
+       "ru": "Big Ben",
+       "uz": "Big Ben",
+       "en": "Big Ben",
+       "paid": false
+      },
+      {
+       "ru": "Shabalid",
+       "uz": "Shabalid",
+       "en": "Shabalid",
+       "paid": false
+      },
+      {
+       "ru": "UFO Burgers",
+       "uz": "UFO Burgers",
+       "en": "UFO Burgers",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Для детей",
+      "uz": "Bolalar uchun",
+      "en": "For children"
+     },
+     "items": [
+      {
+       "ru": "Кирши для детей",
+       "uz": "Uşaqlar üçün kirşələr",
+       "en": "Sleds for children",
+       "paid": false
+      },
+      {
+       "ru": "Батутная башня для детей",
+       "uz": "Uşaqlar üçün batut qülləsi",
+       "en": "Trampoline tower for children",
+       "paid": false
+      },
+      {
+       "ru": "Детские квадроциклы (с надувными стенами)",
+       "uz": "Uşaqlar üçün kvadrosikllar (şişmə divarlar ilə)",
+       "en": "Children's quad bikes",
+       "paid": false
+      },
+      {
+       "ru": "Детский развлекательный пакет",
+       "uz": "Uşaqlar üçün əyləncə paketi",
+       "en": "Children's entertainment package",
+       "paid": false
+      },
+      {
+       "ru": "Детский развлекательный центр",
+       "uz": "Uşaqlar üçün əyləncə mərkəzi",
+       "en": "Children's entertainment center",
+       "paid": false
+      },
+      {
+       "ru": "Водная горка для детей",
+       "uz": "Uşaqlar üçün su üzərindən sürüşmə",
+       "en": "Water slide for children",
+       "paid": false
+      },
+      {
+       "ru": "Детский электромобиль",
+       "uz": "Uşaqlar üçün elektromobil",
+       "en": "Children's electric car",
+       "paid": false
+      },
+      {
+       "ru": "Детский картинг Шахдаг",
+       "uz": "Şahdağ uşaq kartinqi",
+       "en": "Shahdag kids karting",
+       "paid": false
+      }
+     ]
+    },
+    {
+     "t": {
+      "ru": "Бассейны и отдых",
+      "uz": "Hovuzlar va dam olish",
+      "en": "Pools and leisure"
+     },
+     "items": [
+      {
+       "ru": "Zip-Line / Спуск на канате",
+       "uz": "Zip-Line / Kanatla sürüşmə",
+       "en": "Zip-Line",
+       "paid": true
+      },
+      {
+       "ru": "Shahdag Coaster",
+       "uz": "Shahdag Coaster",
+       "en": "Shahdag Coaster",
+       "paid": true
+      },
+      {
+       "ru": "Сноуборд",
+       "uz": "Snoubord",
+       "en": "Snowboard",
+       "paid": false
+      },
+      {
+       "ru": "Лыжный спорт",
+       "uz": "Xizəksürmə",
+       "en": "Skiing",
+       "paid": false
+      },
+      {
+       "ru": "Polaris тур",
+       "uz": "Polaris tur",
+       "en": "Polaris tour",
+       "paid": true
+      },
+      {
+       "ru": "Тюбинг на снегу",
+       "uz": "Qarda tübinq",
+       "en": "Snow tubing",
+       "paid": false
+      },
+      {
+       "ru": "Внедорожные туры и экспедиции",
+       "uz": "Yolsuzluq turları və ekspedisiyaları",
+       "en": "Off-road tours and expeditions",
+       "paid": true
+      },
+      {
+       "ru": "Стрельба",
+       "uz": "Atıcılıq",
+       "en": "Shooting",
+       "paid": false
+      },
+      {
+       "ru": "Ледовый каток",
+       "uz": "Buz meydançası",
+       "en": "Ice rink",
+       "paid": false
+      },
+      {
+       "ru": "Стрельба из лука",
+       "uz": "Oxatma",
+       "en": "Archery",
+       "paid": true
+      },
+      {
+       "ru": "Горная пешеходная экспедиция / Треккинг",
+       "uz": "Dağlarda gəzinti ekspedisiyası / Trekking",
+       "en": "Mountain hiking expedition / Trekking",
+       "paid": false
+      },
+      {
+       "ru": "Лыжный тур",
+       "uz": "Xizək turu",
+       "en": "Ski tour",
+       "paid": false
+      },
+      {
+       "ru": "Квадроциклы и Buggy туры",
+       "uz": "Kvadrosikl və Buggy turları",
+       "en": "Quad bike and Buggy tours",
+       "paid": true
+      },
+      {
+       "ru": "Поездка на ратраке",
+       "uz": "Qarsıxıcı maşında gəzinti",
+       "en": "Snowcat ride",
+       "paid": false
+      },
+      {
+       "ru": "Поездка на снегоходе",
+       "uz": "Avtoxizəkdə gəzinti",
+       "en": "Snowmobile ride",
+       "paid": false
+      },
+      {
+       "ru": "Конные прогулки",
+       "uz": "At üzərinde gəzinti",
+       "en": "Horse riding",
+       "paid": true
+      },
+      {
+       "ru": "Канатные дороги для пешеходов",
+       "uz": "Piyadalar üçün kanat yolları",
+       "en": "Cable cars for pedestrians",
+       "paid": true
+      },
+      {
+       "ru": "Park Cinema Shahdag",
+       "uz": "Park Cinema Shahdag",
+       "en": "Park Cinema Shahdag",
+       "paid": false
+      },
+      {
+       "ru": "VR Zone",
+       "uz": "VR Zone",
+       "en": "VR Zone",
+       "paid": false
+      },
+      {
+       "ru": "Катапульта",
+       "uz": "Katapult",
+       "en": "Catapult",
+       "paid": false
+      },
+      {
+       "ru": "Качели",
+       "uz": "Yelləncək",
+       "en": "Swing",
+       "paid": false
+      },
+      {
+       "ru": "Shahdag Gaming",
+       "uz": "Shahdag Gaming",
+       "en": "Shahdag Gaming",
+       "paid": false
+      },
+      {
+       "ru": "Телескоп",
+       "uz": "Teleskop",
+       "en": "Telescope",
+       "paid": false
+      },
+      {
+       "ru": "Фотоуслуги",
+       "uz": "Foto xidmətləri",
+       "en": "Photo services",
+       "paid": false
+      },
+      {
+       "ru": "Лыжный симулятор",
+       "uz": "Xizək simulatoru",
+       "en": "Ski simulator",
+       "paid": true
+      },
+      {
+       "ru": "Сегвей",
+       "uz": "Seqvey",
+       "en": "Segway",
+       "paid": true
+      },
+      {
+       "ru": "Плавание на Шахдагском озере",
+       "uz": "Şahdağ gölündə üzgüçülük",
+       "en": "Swimming in Shahdag lake",
+       "paid": false
+      },
+      {
+       "ru": "Горный велосипед",
+       "uz": "Dağ velosipedi",
+       "en": "Mountain bike",
+       "paid": false
+      },
+      {
+       "ru": "Бобкарт",
+       "uz": "Bobkart",
+       "en": "Bobkart",
+       "paid": false
+      },
+      {
+       "ru": "Палатка / Кемпинг",
+       "uz": "Çadır / Kempinq",
+       "en": "Tent / Camping",
+       "paid": false
+      },
+      {
+       "ru": "Катамараны",
+       "uz": "Katamaranlar",
+       "en": "Catamarans",
+       "paid": false
+      },
+      {
+       "ru": "Футбол",
+       "uz": "Futbol",
+       "en": "Football",
+       "paid": false
+      },
+      {
+       "ru": "Волейбол",
+       "uz": "Voleybol",
+       "en": "Volleyball",
+       "paid": false
+      },
+      {
+       "ru": "Батут",
+       "uz": "Batut",
+       "en": "Trampoline",
+       "paid": false
+      },
+      {
+       "ru": "Баскетбол",
+       "uz": "Basketbol",
+       "en": "Basketball",
+       "paid": false
+      },
+      {
+       "ru": "Мотокросс",
+       "uz": "Motokross",
+       "en": "Motocross",
+       "paid": false
+      },
+      {
+       "ru": "Скутер",
+       "uz": "Skuter",
+       "en": "Scooter",
+       "paid": false
+      },
+      {
+       "ru": "Рыбалка",
+       "uz": "Balıqçılıq",
+       "en": "Fishing",
+       "paid": false
+      },
+      {
+       "ru": "Внедорожные скутеры",
+       "uz": "Yolsuzluq skuterləri",
+       "en": "Off-road scooters",
+       "paid": false
+      },
+      {
+       "ru": "Тюбинг",
+       "uz": "Tübinq",
+       "en": "Tubing",
+       "paid": false
+      }
+     ]
+    }
+   ],
+   "rooms": [],
+   "inroom": null,
+   "auto": "2026-12-23",
+   "src": [
+    "https://www.shahdag.az/az",
+    "https://www.shahdag.az/az/activity/xizek-simulatoru",
+    "https://www.shahdag.az/az/activity/shahdag-coaster-2",
+    "https://www.shahdag.az/az/activity/zip-line-kanatla-surusme",
+    "https://www.shahdag.az/az/activity/kanat-yollari",
+    "https://www.shahdag.az/az/activity/off-roud-turlari",
+    "https://www.shahdag.az/storage/app/media/Homepage/taste%20of%20shahdag/taste_20210203141601.webp",
+    "https://www.shahdag.az/storage/app/uploads/public/69f/32c/fd7/69f32cfd751b2332168162.webp",
+    "https://www.shahdag.az/storage/app/uploads/public/69f/32c/fdb/69f32cfdb375b131166685.webp",
+    "https://www.shahdag.az/storage/app/uploads/public/69f/32d/00b/69f32d00b7c9b987784118.webp"
+   ]
   }
  },
  "skip": {
@@ -61950,36 +62563,35 @@
   "duyqu hotel gabala": "2026-12-23",
   "gabala garden hotel": "2026-12-23",
   "gabala city hotel": "2026-12-23",
-  "yeddi gozel hotel gabala": "2026-12-16",
-  "emerald hotel gabala": "2026-12-16",
-  "baku palace hotel gabala": "2026-12-16",
-  "karvan palace gabala": "2026-12-16",
-  "shahdag hotel gabala": "2026-12-16",
-  "tufandag mountain resort gabala": "2026-12-16",
-  "cennet bagi hotel gabala": "2026-12-16",
-  "korona hotel gabala": "2026-12-16",
-  "el resort gabala": "2026-12-16",
-  "bтаni hotel gabala": "2026-12-16",
-  "gabala resort hotel": "2026-12-16",
-  "macara village resort gabala": "2026-12-16",
-  "akkard hotel gabala": "2026-12-16",
-  "lux* belle mare": "2026-12-16",
-  "shangri-la le touessrok, mauritius": "2026-12-16",
-  "four seasons resort mauritius at anahita": "2026-12-16",
-  "constance belle mare plage": "2026-12-16",
-  "park chalet gabala": "2026-12-16",
-  "constance prince maurice": "2026-12-16",
-  "jw marriott mauritius resort": "2026-12-16",
-  "the st. regis mauritius resort": "2026-12-16",
-  "paradis beachcomber golf resort & spa": "2026-12-16",
-  "mauricia beachcomber resort & spa": "2026-12-16",
+  "yeddi gozel hotel gabala": "2026-12-23",
+  "emerald hotel gabala": "2026-12-23",
+  "baku palace hotel gabala": "2026-12-23",
+  "karvan palace gabala": "2026-12-23",
+  "tufandag mountain resort gabala": "2026-12-23",
+  "cennet bagi hotel gabala": "2026-12-23",
+  "korona hotel gabala": "2026-12-23",
+  "el resort gabala": "2026-12-23",
+  "bтаni hotel gabala": "2026-12-23",
+  "gabala resort hotel": "2026-12-23",
+  "macara village resort gabala": "2026-12-23",
+  "akkard hotel gabala": "2026-12-23",
+  "lux* belle mare": "2026-12-23",
+  "shangri-la le touessrok, mauritius": "2026-12-23",
+  "four seasons resort mauritius at anahita": "2026-12-23",
+  "constance belle mare plage": "2026-12-23",
+  "park chalet gabala": "2026-12-23",
+  "constance prince maurice": "2026-12-23",
+  "jw marriott mauritius resort": "2026-12-23",
+  "the st. regis mauritius resort": "2026-12-23",
+  "paradis beachcomber golf resort & spa": "2026-12-23",
+  "mauricia beachcomber resort & spa": "2026-12-23",
   "luxor boutique hotel phu quoc": "2026-12-16",
   "ajman beach hotel": "2026-12-23",
   "pickalbatros royal moderna": "2026-12-16",
-  "radisson blu azuri resort & spa": "2026-12-16",
-  "radisson blu poste lafayette resort & spa": "2026-12-16",
-  "intercontinental mauritius resort balaclava fort": "2026-12-16",
-  "the westin turtle bay resort & spa, mauritius": "2026-12-16",
+  "radisson blu azuri resort & spa": "2026-12-23",
+  "radisson blu poste lafayette resort & spa": "2026-12-23",
+  "intercontinental mauritius resort balaclava fort": "2026-12-23",
+  "the westin turtle bay resort & spa, mauritius": "2026-12-23",
   "edge by rotana sea beach": "2026-12-16",
   "oberoi beach resort, mauritius": "2026-12-16",
   "heritage le telfair golf & wellness resort": "2026-12-16",
@@ -61991,6 +62603,7 @@
   "voco dubai, an ihg hotel": "2026-12-21",
   "worldhotels long beach resort phu quoc": "2026-12-22",
   "the up phu quoc": "2026-12-22",
-  "gevora hotel": "2026-12-22"
+  "gevora hotel": "2026-12-22",
+  "mövenpick hotel apartments al mamzar dubai": "2026-12-23"
  }
 }
