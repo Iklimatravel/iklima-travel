@@ -49,3 +49,9 @@ Previous full Claude/GPT project status is preserved in [docs/CLAUDE_STATUS_ad91
 - Не исправлено: 7 отелей всё ещё без фото (Novotel Dubai Al Barsha, Movenpick Sharm el-Sheikh, Movenpick Spa El Gouna, Saturn Palace, Spice Hotel & Spa, Ali Bey Resort Sorgun, Rixos Premium Belek). Официальные сайты для Movenpick/Accor отдают фото через JavaScript, Ali Bey и Rixos Premium дают смешанные фото других отелей сети.
 - Не исправлено: 32 группы одинаковых фото у разных отелей (сети The Three Corners, Rixos Sungate/Park Belek, Papillon, Cleopatra, Kamelya и др.) и подозрительные фото по направлению (Rixos Park Belek, Sugar Beach, La Pirogue).
 - Не проверено: сборка страниц /hotels/, визуальный вид на сайте.
+
+## Фото отелей — статус (23.12.2026, Claude)
+- Готово: Spice Hotel & Spa — 4 фото с официального сайта spice.com.tr (PR #12, слит в gpt-dev).
+- Осталось без фото: Novotel Dubai Al Barsha, Movenpick Sharm el-Sheikh, Movenpick Spa El Gouna (Accor CDN не отдаёт галерею), Saturn Palace (прямая загрузка отдаёт HTML вместо изображений), Ali Bey Resort Sorgun, Rixos Premium Belek.
+- Осталось исправить: 32 группы одинаковых фото у разных отелей; подозрительные фото не того направления: rixos-park-belek (4-е фото), sugar-beach-mauritius, la-pirogue-mauritius, stella-di-mare-dubai (1-е фото).
+- Следующий шаг: получать фото через Chrome, сверять визуально по контактному листу, затем PR в gpt-dev.
