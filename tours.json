@@ -3,6 +3,181 @@
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 0,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "Rixos Gulf Hotel Doha 5★",
+   "d": {
+    "ru": "28 января – 1 февраля 2027 · 4 ночи, прямой рейс Qatar Airways из Ташкента, багаж 25 кг, страховка; цена при 2-местном размещении (за двоих — 1 752 $)",
+    "uz": "2027-yil 28-yanvar – 1-fevral · 4 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Qatar Airways parvozi, bagaj 25 kg, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 1 752 $)",
+    "en": "28 Jan – 1 Feb 2027 · 4 nights, direct Qatar Airways flight from Tashkent, 25 kg baggage, insurance; price per person in a double room (for two — 1 752 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "876 $",
+   "pp": "pp",
+   "dep": "2027-01-28"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 0,
+   "r": {
+    "ru": "Лусаил",
+    "uz": "Lusayl",
+    "en": "Lusail"
+   },
+   "h": "Velero Hotel Doha Lusail 5★",
+   "d": {
+    "ru": "28 января – 1 февраля 2027 · 4 ночи, прямой рейс Qatar Airways из Ташкента, багаж 25 кг, страховка; цена при 2-местном размещении (за двоих — 2 074 $); наличие мест подтвердим по запросу",
+    "uz": "2027-yil 28-yanvar – 1-fevral · 4 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Qatar Airways parvozi, bagaj 25 kg, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 074 $); joylar mavjudligi so‘rov bo‘yicha tasdiqlanadi",
+    "en": "28 Jan – 1 Feb 2027 · 4 nights, direct Qatar Airways flight from Tashkent, 25 kg baggage, insurance; price per person in a double room (for two — 2 074 $); availability confirmed on request"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 037 $",
+   "pp": "pp",
+   "dep": "2027-01-28"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 0,
+   "r": {
+    "ru": "Месаид",
+    "uz": "Mesaid",
+    "en": "Mesaieed"
+   },
+   "h": "Sealine Beach, a Murwab Resort 5★",
+   "d": {
+    "ru": "28 января – 1 февраля 2027 · 4 ночи, прямой рейс Qatar Airways из Ташкента, багаж 25 кг, страховка; цена при 2-местном размещении (за двоих — 2 113 $); наличие мест подтвердим по запросу",
+    "uz": "2027-yil 28-yanvar – 1-fevral · 4 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Qatar Airways parvozi, bagaj 25 kg, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 113 $); joylar mavjudligi so‘rov bo‘yicha tasdiqlanadi",
+    "en": "28 Jan – 1 Feb 2027 · 4 nights, direct Qatar Airways flight from Tashkent, 25 kg baggage, insurance; price per person in a double room (for two — 2 113 $); availability confirmed on request"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 057 $",
+   "pp": "pp",
+   "dep": "2027-01-28"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 0,
+   "r": {
+    "ru": "Фувайрит",
+    "uz": "Fuvayrit",
+    "en": "Fuwairit"
+   },
+   "h": "Fuwairit Kite Beach, Tapestry Collection by Hilton 4★",
+   "d": {
+    "ru": "28 января – 1 февраля 2027 · 4 ночи, прямой рейс Qatar Airways из Ташкента, багаж 25 кг, страховка; цена при 2-местном размещении (за двоих — 2 133 $); наличие мест подтвердим по запросу",
+    "uz": "2027-yil 28-yanvar – 1-fevral · 4 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Qatar Airways parvozi, bagaj 25 kg, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 133 $); joylar mavjudligi so‘rov bo‘yicha tasdiqlanadi",
+    "en": "28 Jan – 1 Feb 2027 · 4 nights, direct Qatar Airways flight from Tashkent, 25 kg baggage, insurance; price per person in a double room (for two — 2 133 $); availability confirmed on request"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 067 $",
+   "pp": "pp",
+   "dep": "2027-01-28"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 0,
+   "r": {
+    "ru": "Лусаил",
+    "uz": "Lusayl",
+    "en": "Lusail"
+   },
+   "h": "Rixos Premium Qetaifan Island North 5★",
+   "d": {
+    "ru": "28 января – 1 февраля 2027 · 4 ночи, прямой рейс Qatar Airways из Ташкента, багаж 25 кг, страховка; цена при 2-местном размещении (за двоих — 2 313 $)",
+    "uz": "2027-yil 28-yanvar – 1-fevral · 4 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Qatar Airways parvozi, bagaj 25 kg, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 313 $)",
+    "en": "28 Jan – 1 Feb 2027 · 4 nights, direct Qatar Airways flight from Tashkent, 25 kg baggage, insurance; price per person in a double room (for two — 2 313 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 157 $",
+   "pp": "pp",
+   "dep": "2027-01-28"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 0,
+   "r": {
+    "ru": "Абу-Самра",
+    "uz": "Abu Samra",
+    "en": "Abu Samra"
+   },
+   "h": "Hilton Salwa Beach Resort & Villas 5★",
+   "d": {
+    "ru": "28 января – 1 февраля 2027 · 4 ночи, прямой рейс Qatar Airways из Ташкента, багаж 25 кг, страховка; цена при 2-местном размещении (за двоих — 2 355 $); аквапарк отеля закрыт на обслуживание до 20 февраля",
+    "uz": "2027-yil 28-yanvar – 1-fevral · 4 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Qatar Airways parvozi, bagaj 25 kg, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 355 $); mehmonxona akvaparki 20-fevralgacha texnik xizmat uchun yopiq",
+    "en": "28 Jan – 1 Feb 2027 · 4 nights, direct Qatar Airways flight from Tashkent, 25 kg baggage, insurance; price per person in a double room (for two — 2 355 $); hotel water park closed for maintenance until 20 February"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 178 $",
+   "pp": "pp",
+   "dep": "2027-01-28"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 0,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "Sheraton Grand Doha Resort & Convention Hotel 5★",
+   "d": {
+    "ru": "28 января – 1 февраля 2027 · 4 ночи, прямой рейс Qatar Airways из Ташкента, багаж 25 кг, страховка; цена при 2-местном размещении (за двоих — 2 623 $)",
+    "uz": "2027-yil 28-yanvar – 1-fevral · 4 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Qatar Airways parvozi, bagaj 25 kg, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 623 $)",
+    "en": "28 Jan – 1 Feb 2027 · 4 nights, direct Qatar Airways flight from Tashkent, 25 kg baggage, insurance; price per person in a double room (for two — 2 623 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 312 $",
+   "pp": "pp",
+   "dep": "2027-01-28"
+  },
+  {
    "c": "uae",
    "ph": "rak",
    "fb": "uae",
