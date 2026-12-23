@@ -1,82 +1,7 @@
 {
- "updated": "22.12.2026",
+ "updated": "23.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
-  {
-   "c": "china",
-   "ph": "vietnam",
-   "fb": "china",
-   "hot": 1,
-   "r": {
-    "ru": "Хайнань, Санья, Новый год",
-    "uz": "Xaynan, Sanya, Yangi yil",
-    "en": "Hainan, Sanya, New Year"
-   },
-   "h": "Grand Soluxe Hotel & Resort Sanya 5★",
-   "d": {
-    "ru": "24–31 декабря 2026 · 7 ночей, с перелётом, трансфер и страховка; цена при 2-местном размещении",
-    "uz": "2026-yil 24–31-dekabr · 7 kecha, parvoz bilan, transfer va sug‘urta; narx 2 kishilik joylashuvda",
-    "en": "24–31 Dec 2026 · 7 nights, flight incl., transfer and insurance; price per person in a double room"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "945 $",
-   "pp": "pp",
-   "dep": "2026-12-24"
-  },
-  {
-   "c": "china",
-   "ph": "vietnam",
-   "fb": "china",
-   "hot": 1,
-   "r": {
-    "ru": "Хайнань, Санья, Новый год",
-    "uz": "Xaynan, Sanya, Yangi yil",
-    "en": "Hainan, Sanya, New Year"
-   },
-   "h": "Crowne Plaza Resort Sanya Bay 5★",
-   "d": {
-    "ru": "24–31 декабря 2026 · 7 ночей, с перелётом, трансфер и страховка; цена при 2-местном размещении",
-    "uz": "2026-yil 24–31-dekabr · 7 kecha, parvoz bilan, transfer va sug‘urta; narx 2 kishilik joylashuvda",
-    "en": "24–31 Dec 2026 · 7 nights, flight incl., transfer and insurance; price per person in a double room"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "1 030 $",
-   "pp": "pp",
-   "dep": "2026-12-24"
-  },
-  {
-   "c": "china",
-   "ph": "vietnam",
-   "fb": "china",
-   "hot": 1,
-   "r": {
-    "ru": "Хайнань, Санья, Новый год",
-    "uz": "Xaynan, Sanya, Yangi yil",
-    "en": "Hainan, Sanya, New Year"
-   },
-   "h": "Mangrove Tree Resort World Sanya Bay 5★",
-   "d": {
-    "ru": "24–31 декабря 2026 · 7 ночей, с перелётом, трансфер и страховка; цена при 2-местном размещении (за двоих — 1 820 $)",
-    "uz": "2026-yil 24–31-dekabr · 7 kecha, parvoz bilan, transfer va sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 820 $)",
-    "en": "24–31 Dec 2026 · 7 nights, flight incl., transfer and insurance; price per person in a double room (for two — 1 820 $)"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "910 $",
-   "pp": "pp",
-   "dep": "2026-12-24"
-  },
   {
    "c": "uae",
    "ph": "uae",
@@ -1235,31 +1160,6 @@
    "dep": "2027-01-07"
   },
   {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай, Аль-Барша",
-    "uz": "Dubay, Al-Barsha",
-    "en": "Dubai, Al Barsha"
-   },
-   "h": "Orchid Hotel Al Barsha 4★",
-   "d": {
-    "ru": "Вылет 24 декабря 2026 · 5 ночей, 2 экскурсии (Dinner Cruise + Desert Safari), перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — 1 190 $)",
-    "uz": "2026-yil 24-dekabr · 5 kecha, 2 ta ekskursiya (Dinner Cruise + Desert Safari), parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 190 $)",
-    "en": "24 Dec 2026 · 5 nights, 2 excursions (Dinner Cruise + Desert Safari), flight, transfer, insurance; price per person in a double room (for two — 1 190 $)"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "595 $",
-   "pp": "pp",
-   "dep": "2026-12-24"
-  },
-  {
    "c": "turkey",
    "ph": "turkey",
    "fb": "turkey",
@@ -1312,31 +1212,6 @@
    "p": "500 $",
    "pp": "pp",
    "dep": "2026-12-31"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Шарджа",
-    "uz": "Shorja",
-    "en": "Sharjah"
-   },
-   "h": "Sheraton Sharjah Beach Resort and Spa 5★",
-   "d": {
-    "ru": "Вылет 24 декабря 2026 · 6 ночей, перелёт, трансфер, страховка; цена для семьи 2+2 (от 755 $ с человека)",
-    "uz": "Uchish 2026-yil 24-dekabr · 6 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 755 $ dan)",
-    "en": "Departure 24 Dec 2026 · 6 nights, flight, transfer, insurance; price for a family of 2+2 (from 755 $ per person)"
-   },
-   "m": "All Inclusive",
-   "p": {
-    "ru": "от 3 020 $",
-    "uz": "3 020 $ dan",
-    "en": "from 3 020 $"
-   },
-   "pp": "fam",
-   "dep": "2026-12-24"
   },
   {
    "c": "uae",
@@ -1620,6 +1495,93 @@
    },
    "pp": "pp",
    "dep": "2026-12-26"
+  },
+  {
+   "c": "maldives",
+   "ph": "maldives",
+   "fb": "maldives",
+   "hot": 1,
+   "r": {
+    "ru": "Мальдивы, Новый год",
+    "uz": "Maldiv orollari, Yangi yil",
+    "en": "Maldives, New Year"
+   },
+   "h": "Отель подбирается при бронировании",
+   "d": {
+    "ru": "Вылет 1 января 2027 · 7 ночей; цена с человека при 2-местном размещении (за двоих — от 1 998 $)",
+    "uz": "2027-yil 1-yanvar uchish · 7 kecha; narx 2 kishilik joylashuvda bir kishi uchun (ikki kishiga — 1 998 $ dan)",
+    "en": "Departure 1 Jan 2027 · 7 nights; price per person in a double room (for two — from 1 998 $)"
+   },
+   "m": {
+    "ru": "уточняется при бронировании",
+    "uz": "bron qilishda aniqlanadi",
+    "en": "confirmed at booking"
+   },
+   "p": {
+    "ru": "от 999 $",
+    "uz": "999 $ dan",
+    "en": "from 999 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-01"
+  },
+  {
+   "c": "georgia",
+   "ph": "georgia",
+   "fb": "custom",
+   "hot": 1,
+   "r": {
+    "ru": "Тбилиси, Новый год",
+    "uz": "Tbilisi, Yangi yil",
+    "en": "Tbilisi, New Year"
+   },
+   "h": "Отель подбирается при бронировании",
+   "d": {
+    "ru": "Вылет 1 января 2027 · 7 ночей; цена с человека при 2-местном размещении (за двоих — от 1 354 $)",
+    "uz": "2027-yil 1-yanvar uchish · 7 kecha; narx 2 kishilik joylashuvda bir kishi uchun (ikki kishiga — 1 354 $ dan)",
+    "en": "Departure 1 Jan 2027 · 7 nights; price per person in a double room (for two — from 1 354 $)"
+   },
+   "m": {
+    "ru": "уточняется при бронировании",
+    "uz": "bron qilishda aniqlanadi",
+    "en": "confirmed at booking"
+   },
+   "p": {
+    "ru": "от 677 $",
+    "uz": "677 $ dan",
+    "en": "from 677 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-01"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Аль-Мамзар",
+    "uz": "Dubay, Al-Mamzar",
+    "en": "Dubai, Al Mamzar"
+   },
+   "h": "Mövenpick Hotel Apartments Al Mamzar Dubai 4★",
+   "d": {
+    "ru": "12–17 января 2027 · 5 ночей, с перелётом, трансфер и страховка; цена с человека для семьи 2+1 (за семью — от 1 755 $)",
+    "uz": "2027-yil 12–17-yanvar · 5 kecha, parvoz bilan, transfer va sug‘urta; narx 2+1 oila uchun bir kishiga (oilaga — 1 755 $ dan)",
+    "en": "12–17 Jan 2027 · 5 nights, flight incl., transfer and insurance; price per person for a 2+1 family (family total — from 1 755 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": {
+    "ru": "от 585 $",
+    "uz": "585 $ dan",
+    "en": "from 585 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-12"
   }
  ]
 }
