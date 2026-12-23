@@ -1,10 +1,7 @@
 {
- "time": "2026-12-23 21:07 UTC",
+ "time": "2026-12-23 21:10 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
-  "Crystal Tat Beach Pearl 5★",
-  "Armas Gul Beach 5★",
-  "Amara Comfort Resort 5★",
   "Fourteen Roses Beach Hotel 3★",
   "Oasia Suites Kuala Lumpur 4★",
   "Ajman Beach Hotel 3★",
@@ -29,23 +26,26 @@
   "Nubian Island",
   "Coral Sea Water World",
   "Coral Sea Sensatori",
-  "Jaz Fanara Resort"
+  "Jaz Fanara Resort",
+  "Sierra Sharm El Sheikh",
+  "Sentido Reef Oasis Senses Resort",
+  "Xperience Kiroseiz Park Land"
  ],
  "added": 0,
  "report": [
-  "⚠️ Crystal Tat Beach Pearl: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Fourteen Roses Beach Hotel: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ Amara Comfort Resort: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Armas Gul Beach: ни официального сайта, ни страницы туроператора не найдено"
+  "⚠️ Ajman Beach Hotel: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Oasia Suites Kuala Lumpur: ни официального сайта, ни страницы туроператора не найдено"
  ],
  "errors": [
+  "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
   "grounded_urls: Gemini: нет ответа",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
-  "grounded_urls: у всех бесплатных моделей исчерпан лимит",
-  "grounded_urls: у всех бесплатных моделей исчерпан лимит",
-  "grounded_urls: у всех бесплатных моделей исчерпан лимит",
+  "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
+  "grounded_urls: Gemini: нет ответа",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит"
