@@ -1,10 +1,8 @@
 {
- "time": "2026-12-23 21:49 UTC",
+ "time": "2026-12-24 02:13 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
-  "Seti Sharm Resort 4★",
   "Premier Palace Baku 5★",
-  "voco Dubai, an IHG Hotel 5★",
   "MD Hotel by Gewan 4★",
   "WorldHotels Long Beach Resort Phu Quoc 5★",
   "The Up Phu Quoc 4★",
@@ -29,14 +27,16 @@
   "Xperience Kiroseiz Park Land",
   "Sharm El Sheikh Marriott Resort",
   "Novotel Sharm El Sheikh",
-  "Steigenberger Al Dau Beach Hotel"
+  "Steigenberger Al Dau Beach Hotel",
+  "Sunrise Crystal Bay Resort -Grand Select",
+  "Sunrise Mamlouk Palace Resort"
  ],
  "added": 0,
  "report": [
-  "⚠️ Seti Sharm Resort: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Premier Palace Baku: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ voco Dubai, an IHG Hotel: ни официального сайта, ни страницы туроператора не найдено",
-  "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)"
+  "⚠️ MD Hotel by Gewan: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ WorldHotels Long Beach Resort Phu Quoc: ни официального сайта, ни страницы туроператора не найдено"
  ],
  "errors": [
   "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
