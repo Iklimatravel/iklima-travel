@@ -1,5 +1,5 @@
 {
- "updated": "23.12.2026",
+ "updated": "24.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
@@ -418,31 +418,6 @@
    "p": "1 900 $",
    "pp": "pp",
    "dep": "2026-12-28"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай, Новый год",
-    "uz": "Dubay, Yangi yil",
-    "en": "Dubai, New Year"
-   },
-   "h": "Avani Ibn Battuta Dubai 4★",
-   "d": {
-    "ru": "25 декабря 2026 – 1 января 2027 · 7 ночей, прямой рейс flydubai из Ташкента, багаж 20 кг, трансфер, страховка; цена при 2-местном размещении (за двоих — 2 000 $)",
-    "uz": "2026-yil 25-dekabr – 2027-yil 1-yanvar · 7 kecha, Toshkentdan flydubai to‘g‘ridan-to‘g‘ri reysi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 000 $)",
-    "en": "25 Dec 2026 – 1 Jan 2027 · 7 nights, direct flydubai flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 000 $)"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "1 000 $",
-   "pp": "pp",
-   "dep": "2026-12-25"
   },
   {
    "c": "egypt",
@@ -1498,31 +1473,6 @@
    "dep": "2027-01-17"
   },
   {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Аджман",
-    "uz": "Ajmon",
-    "en": "Ajman"
-   },
-   "h": "Ajman Beach Hotel 3★",
-   "d": {
-    "ru": "25 декабря 2026 · 6 ночей, перелёт, трансфер; цена при 2-местном размещении (за двоих — 1 342 $)",
-    "uz": "2026-yil 25-dekabr · 6 kecha, parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 342 $)",
-    "en": "25 Dec 2026 · 6 nights, flight, transfer; price per person in a double room (for two — 1 342 $)"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "671 $",
-   "pp": "pp",
-   "dep": "2026-12-25"
-  },
-  {
    "c": "turkey",
    "ph": "turkey",
    "fb": "turkey",
@@ -1577,35 +1527,6 @@
    "dep": "2027-01-07"
   },
   {
-   "c": "turkey",
-   "ph": "turkey",
-   "fb": "turkey",
-   "hot": 1,
-   "r": {
-    "ru": "Стамбул · Анкара · Каппадокия · Памуккале · Анталья",
-    "uz": "Istanbul · Anqara · Kappadokiya · Pamukkale · Antalya",
-    "en": "Istanbul · Ankara · Cappadocia · Pamukkale · Antalya"
-   },
-   "h": "Экскурсионный тур «5 городов»",
-   "d": {
-    "ru": "25 декабря 2026 – 1 января 2027 · 7 ночей, перелёт, отели, экскурсии, трансфер, страховка (за двоих — 1 100 $ + гид)",
-    "uz": "2026-yil 25-dekabr – 2027-yil 1-yanvar · 7 kecha, parvoz, mehmonxonalar, ekskursiyalar, transfer, sug‘urta (ikki kishi uchun — 1 100 $ + gid)",
-    "en": "25 Dec 2026 – 1 Jan 2027 · 7 nights, flight, hotels, excursions, transfer, insurance (for two — 1 100 $ + guide)"
-   },
-   "m": {
-    "ru": "питание включено",
-    "uz": "ovqatlanish kiritilgan",
-    "en": "meals included"
-   },
-   "p": {
-    "ru": "550 $ + 300 $ гиду",
-    "uz": "550 $ + 300 $ gid xizmati",
-    "en": "550 $ + 300 $ guide fee"
-   },
-   "pp": "pp",
-   "dep": "2026-12-25"
-  },
-  {
    "c": "azer",
    "ph": "baku",
    "fb": "custom",
@@ -1629,35 +1550,6 @@
    "p": "500 $",
    "pp": "pp",
    "dep": "2026-12-31"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай, Шейх Зайед Роуд",
-    "uz": "Dubay, Shayx Zayed Road",
-    "en": "Dubai, Sheikh Zayed Road"
-   },
-   "h": "voco Dubai, an IHG Hotel 5★",
-   "d": {
-    "ru": "25–31 декабря 2026 · 6 ночей, перелёт, трансфер, страховка; цена для семьи 2+2 (от 895 $ с человека); для двоих взрослых — 1 230 $ с человека (за двоих — 2 460 $)",
-    "uz": "2026-yil 25–31-dekabr · 6 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 895 $ dan); ikki katta uchun — 1 kishiga 1 230 $ (ikki kishi uchun — 2 460 $)",
-    "en": "25–31 Dec 2026 · 6 nights, flight, transfer, insurance; price for a family of 2+2 (from 895 $ per person); for two adults — 1 230 $ per person (for two — 2 460 $)"
-   },
-   "m": {
-    "ru": "Завтраки",
-    "uz": "Nonushta",
-    "en": "Breakfast"
-   },
-   "p": {
-    "ru": "от 3 580 $",
-    "uz": "3 580 $ dan",
-    "en": "from 3 580 $"
-   },
-   "pp": "fam",
-   "dep": "2026-12-25"
   },
   {
    "c": "turkey",
@@ -1704,31 +1596,6 @@
    "p": "1 073 $",
    "pp": "pp",
    "dep": "2027-01-06"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай, Аль-Барша",
-    "uz": "Dubay, Al-Barsha",
-    "en": "Dubai, Al Barsha"
-   },
-   "h": "MD Hotel by Gewan 4★",
-   "d": {
-    "ru": "25–31 декабря 2026 · 6 ночей, перелёт, трансфер, страховка; цена для семьи 2+2 (790 $ с человека); вдвоём — 950 $ с человека (за двоих — 1 900 $)",
-    "uz": "2026-yil 25–31-dekabr · 6 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 790 $); ikki kishi — 1 kishiga 950 $ (ikki kishi uchun — 1 900 $)",
-    "en": "25–31 Dec 2026 · 6 nights, flight, transfer, insurance; price for a family of 2+2 (790 $ per person); two adults — 950 $ per person (for two — 1 900 $)"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "3 160 $",
-   "pp": "fam",
-   "dep": "2026-12-25"
   },
   {
    "c": "china",
