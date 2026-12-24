@@ -854,9 +854,9 @@
    },
    "h": "Экскурсионный тур 3 в 1",
    "d": {
-    "ru": "3 января 2027 · 6 ночей, перелёт, экскурсии, гид, трансфер, страховка",
-    "uz": "2027-yil 3-yanvar · 6 kecha, parvoz, ekskursiyalar, gid, transfer, sug‘urta",
-    "en": "3 Jan 2027 · 6 nights, flight, excursions, guide, transfer, insurance"
+    "ru": "3–9 января 2027 · 6 ночей, перелёт, экскурсии, трансфер, страховка; цена с человека (за двоих — 1 230 $), гид 250 $ с человека",
+    "uz": "2027-yil 3–9-yanvar · 6 kecha, parvoz, ekskursiyalar, transfer, sug‘urta; narx bir kishi uchun (ikki kishiga — 1 230 $), gid har bir kishiga 250 $",
+    "en": "3–9 Jan 2027 · 6 nights, flight, excursions, transfer, insurance; price per person (for two — 1 230 $), guide 250 $ per person"
    },
    "m": {
     "ru": "2-разовое питание",
@@ -864,9 +864,9 @@
     "en": "half board (2 meals a day)"
    },
    "p": {
-    "ru": "640 $ + 250 $ услуги гида",
-    "uz": "640 $ + 250 $ gid xizmati",
-    "en": "640 $ + 250 $ guide fee"
+    "ru": "615 $ + 250 $ услуги гида",
+    "uz": "615 $ + 250 $ gid xizmati",
+    "en": "615 $ + 250 $ guide fee"
    },
    "pp": "pp",
    "dep": "2027-01-03"
@@ -1949,6 +1949,56 @@
    },
    "pp": "pp",
    "dep": "2027-05-22"
+  },
+  {
+   "c": "malaysia",
+   "ph": "malaysia",
+   "fb": "malaysia",
+   "hot": 1,
+   "r": {
+    "ru": "Лангкави",
+    "uz": "Langkavi",
+    "en": "Langkawi"
+   },
+   "h": "Bella Vista Waterfront Resort 3★",
+   "d": {
+    "ru": "Вылет 2 января 2027 · 6 ночей, перелёт Ташкент – Лангкави, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 1 988 $)",
+    "uz": "2027-yil 2-yanvar uchish · 6 kecha, Toshkent – Langkavi parvozi, transfer, sug‘urta; narx ikki kishilik joylashuvda bir kishi uchun (ikki kishiga — 1 988 $)",
+    "en": "Departure 2 Jan 2027 · 6 nights, Tashkent – Langkawi flight, transfer, insurance; price per person in a double room (for two — 1 988 $)"
+   },
+   "m": {
+    "ru": "По программе тура",
+    "uz": "Tur dasturi bo‘yicha",
+    "en": "As per tour package"
+   },
+   "p": "994 $",
+   "pp": "pp",
+   "dep": "2027-01-02"
+  },
+  {
+   "c": "maldives",
+   "ph": "maldives",
+   "fb": "maldives",
+   "hot": 1,
+   "r": {
+    "ru": "Мальдивы — Новый год",
+    "uz": "Maldiv orollari — Yangi yil",
+    "en": "Maldives — New Year"
+   },
+   "h": "Swarn by Hawks Hotels 4★",
+   "d": {
+    "ru": "30 декабря 2026 – 6 января 2027 · 7 ночей, перелёт Uzbekistan Airways, трансфер и страховка; новогодний гала-ужин; цена с человека при 2-местном размещении (за двоих — 2 900 $)",
+    "uz": "2026-yil 30-dekabr – 2027-yil 6-yanvar · 7 kecha, Uzbekistan Airways parvozi, transfer va sug‘urta; Yangi yil gala-kechasi; narx ikki kishilik joylashuvda bir kishi uchun (ikki kishiga — 2 900 $)",
+    "en": "30 Dec 2026 – 6 Jan 2027 · 7 nights, Uzbekistan Airways flight, transfer and insurance; New Year gala dinner; price per person in a double room (for two — 2 900 $)"
+   },
+   "m": {
+    "ru": "Завтраки",
+    "uz": "Nonushta",
+    "en": "Breakfast"
+   },
+   "p": "1 450 $",
+   "pp": "pp",
+   "dep": "2026-12-30"
   }
  ]
 }
