@@ -1,14 +1,12 @@
 {
- "time": "2026-12-24 05:59 UTC",
+ "time": "2026-12-24 09:58 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
-  "The Up Phu Quoc 4★",
-  "Wyndham Garden Grandworld Phu Quoc 4★",
-  "Gevora Hotel 4★",
   "Mövenpick Hotel Apartments Al Mamzar Dubai 4★",
   "Barceló Nasandhura Malé 5★",
   "Ngoc Chau Hotel 3★",
   "Crystal Paraiso Aqua Collection 5★",
+  "Swarn by Hawks Hotels 4★",
   "Rixos Sharm El Sheikh",
   "Sunrise Arabian Beach Resort",
   "Sunrise Montemare Resort",
@@ -29,14 +27,15 @@
   "Sunrise Mamlouk Palace Resort",
   "Sunrise Royal Makadi Resort",
   "Sunrise Holidays Resort",
-  "Pickalbatros White Beach Resort - Hurghada"
+  "Pickalbatros White Beach Resort - Hurghada",
+  "Pickalbatros Palace Hurghada",
+  "Pickalbatros Jungle Aqua Park - Neverland"
  ],
  "added": 0,
  "report": [
-  "⚠️ The Up Phu Quoc: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ Wyndham Garden Grandworld Phu Quoc: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Gevora Hotel: ни официального сайта, ни страницы туроператора не найдено"
+  "⚠️ Ngoc Chau Hotel: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Mövenpick Hotel Apartments Al Mamzar Dubai: ни официального сайта, ни страницы туроператора не найдено"
  ],
  "errors": [
   "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
@@ -45,7 +44,7 @@
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
-  "grounded_urls: Gemini: нет ответа",
+  "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит"
