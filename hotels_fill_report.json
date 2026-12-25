@@ -1,10 +1,9 @@
 {
- "time": "2026-12-24 21:47 UTC",
+ "time": "2026-12-25 02:12 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
   "Barceló Nasandhura Malé 5★",
   "Rixos Sharm El Sheikh",
-  "Sunrise Montemare Resort",
   "Four Seasons Resort Sharm El Sheikh",
   "Pickalbatros Moderna Aqua Park",
   "Nubian Village",
@@ -29,12 +28,13 @@
   "Pickalbatros Dana Beach Resort",
   "Jaz Aquamarine Resort",
   "Titanic Palace",
-  "Titanic Beach Spa & Aqua Park"
+  "Titanic Beach Spa & Aqua Park",
+  "Albatros Blu Resort"
  ],
  "added": 0,
  "report": [
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ Sunrise Montemare Resort: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Four Seasons Resort Sharm El Sheikh: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)"
  ],
  "errors": [
