@@ -1765,6 +1765,81 @@
    },
    "pp": "pp",
    "dep": "2026-12-31"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Шарджа",
+    "uz": "Shorja",
+    "en": "Sharjah"
+   },
+   "h": "Sheraton Sharjah Beach Resort & Spa 5★",
+   "d": {
+    "ru": "11–18 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена с человека для семьи 2+2 (за семью — 3 830 $)",
+    "uz": "2027-yil 11–18-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun bir kishiga (oilaga — 3 830 $)",
+    "en": "11–18 Jan 2027 · 7 nights, flight, transfer, insurance; price per person for a 2+2 family (family total — 3 830 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi kiritilgan",
+    "en": "all inclusive"
+   },
+   "p": "958 $",
+   "pp": "pp",
+   "dep": "2027-01-11"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "qatar",
+   "hot": 1,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "Rixos Premium Qetaifan Island North 5★",
+   "d": {
+    "ru": "4–11 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена с человека для семьи 2+2 (за семью — 5 450 $)",
+    "uz": "2027-yil 4–11-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun bir kishiga (oilaga — 5 450 $)",
+    "en": "4–11 Jan 2027 · 7 nights, flight, transfer, insurance; price per person for a 2+2 family (family total — 5 450 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi kiritilgan",
+    "en": "all inclusive"
+   },
+   "p": "1 363 $",
+   "pp": "pp",
+   "dep": "2027-01-04"
+  },
+  {
+   "c": "srilanka",
+   "ph": "srilanka",
+   "fb": "srilanka",
+   "hot": 1,
+   "r": {
+    "ru": "Хиккадува, Новый год",
+    "uz": "Hikkaduva, Yangi yil",
+    "en": "Hikkaduwa, New Year"
+   },
+   "h": "Citrus Hikkaduwa 4★",
+   "d": {
+    "ru": "29 декабря 2026 – 5 января 2027 · 7 ночей, перелёт Uzbekistan Airways, трансфер, страховка, виза, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 3 480 $)",
+    "uz": "29.12.2026–05.01.2027 · 7 kecha, Uzbekistan Airways parvozi, transfer, sug‘urta, viza, Yangi yil gala-kechki ovqati; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 480 $)",
+    "en": "29 Dec 2026–5 Jan 2027 · 7 nights, Uzbekistan Airways flight, transfer, insurance, visa, New Year gala dinner; price per person in a double room (for two — 3 480 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 740 $",
+   "pp": "pp",
+   "dep": "2026-12-29"
   }
  ]
 }
