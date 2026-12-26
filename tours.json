@@ -1743,6 +1743,81 @@
    "p": "2 012 $",
    "pp": "pp",
    "dep": "2026-12-29"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Аль-Барша, Новый год",
+    "uz": "Dubay, Al-Barsha, Yangi yil",
+    "en": "Dubai, Al Barsha, New Year"
+   },
+   "h": "MD Hotel by Gewan 4★",
+   "d": {
+    "ru": "29 декабря 2026 – 3 января 2027 · 5 ночей, перелёт, трансфер; цена при 2-местном размещении (за двоих — 2 470 $)",
+    "uz": "29.12.2026–03.01.2027 · 5 kecha, parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 470 $)",
+    "en": "29 Dec 2026–3 Jan 2027 · 5 nights, flight, transfer; price per person in a double room (for two — 2 470 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 235 $",
+   "pp": "pp",
+   "dep": "2026-12-29"
+  },
+  {
+   "c": "mauritius",
+   "ph": "mauritius",
+   "fb": "mauritius",
+   "hot": 1,
+   "r": {
+    "ru": "Маврикий",
+    "uz": "Mavrikiy",
+    "en": "Mauritius"
+   },
+   "h": "The Westin Turtle Bay Resort & Spa 5★",
+   "d": {
+    "ru": "11–19 января 2027 · 8 ночей, перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — 5 402 $)",
+    "uz": "2027-yil 11–19-yanvar · 8 kecha, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 5 402 $)",
+    "en": "11–19 Jan 2027 · 8 nights, flight, transfer, insurance; price per person in a double room (for two — 5 402 $)"
+   },
+   "m": {
+    "ru": "питание",
+    "uz": "ovqatlanish",
+    "en": "meals"
+   },
+   "p": "2 701 $",
+   "pp": "pp",
+   "dep": "2027-01-11"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "qatar",
+   "hot": 1,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "Hilton Salwa Beach Resort & Villas 5★",
+   "d": {
+    "ru": "4–11 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена с человека для семьи 2+2 (за семью — 5 150 $)",
+    "uz": "2027-yil 4–11-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun bir kishiga (oilaga — 5 150 $)",
+    "en": "4–11 Jan 2027 · 7 nights, flight, transfer, insurance; price per person for a 2+2 family (family total — 5 150 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi kiritilgan",
+    "en": "all inclusive"
+   },
+   "p": "1 288 $",
+   "pp": "pp",
+   "dep": "2027-01-04"
   }
  ]
 }
