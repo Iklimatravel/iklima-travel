@@ -142,6 +142,19 @@ test('6а. Месяц из текста: предложения на друго�
   assert.equal(d.dates, 'Хочу в Египет в июле');
 });
 
+test('6б. Вопрос о визе или местах не отправляет незаконченную заявку, даже если модель просит менеджера', async () => {
+  await sql(`DELETE FROM meta WHERE k='ai_off_until'`);
+  const id = ++user; await text(id, '/start');
+  await set({ ai: { reply: 'Менеджер уточнит правила. Куда хотите поехать?', fields: { dest: 'Дубай' }, country: 'uae', manager: true } });
+  const { out } = await text(id, 'В Дубай виза нужна? И есть ли места?');
+  assert.equal((await sql('SELECT COUNT(*) n FROM leads WHERE tg_id=?', String(id)))[0].n, 0);
+  assert.match(all(out), /Менеджер уточнит правила/); assert.match(all(out), /Когда планируете/);
+  assert.doesNotMatch(all(out), /Куда хотите поехать/); // модель не переспрашивает уже названное
+  assert.ok(buttons(out).some(b => b.callback_data === 'mgr'));
+  await text(id, 'Вы меня обманули, верните деньги');
+  assert.equal((await sql('SELECT wants_manager w FROM leads WHERE tg_id=?', String(id)))[0].w, 1);
+});
+
 test('7. Просьба о менеджере сразу создаёт обращение', async () => {
   const id = ++user; await text(id, '/start');
   const { out } = await text(id, 'Позовите менеджера, пожалуйста');

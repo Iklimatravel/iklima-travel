@@ -11,6 +11,7 @@ const SOURCES = { ig: 'instagram', instagram: 'instagram', fb: 'facebook', faceb
 export const sourceOf = p => SOURCES[String(p || '').toLowerCase().split(/[_-]/)[0]] || '';
 export const MANAGER = /^\/(?:manager|human)\b|(?:позов|соедин|свяжите|переключ|дайте)[\p{L}]*\s+(?:\S+\s+){0,3}(?:менеджер|человек|оператор)|нужен\s+(?:живой\s+)?(?:менеджер|оператор|человек)(?!\p{L})|(?:поговорить|связаться|пообщаться)\s+(?:\S+\s+){0,2}(?:менеджер|человеком|оператор)|жив(?:ой|ого|ому|ым)\s+(?:человек|менеджер|оператор)|(?:menejer|operator)\S*\s+(?:\S+\s+){0,2}(?:kerak|bilan|chaqir|ulang|gaplash)|(?:jonli\s+odam|odam\s+bilan\s+gaplash)|(?:speak|talk|connect)\s+(?:\S+\s+){0,3}(?:human|manager|agent|person)/iu;
 const ASKS_PRICE = /цен[аыу]|сколько|стоит|стоимост|почём|narx|qancha|necha pul|price|cost|how much/iu;
+const ASKS_INFO = /виз[аыуе]|мест[ао]?(?!\p{L})|налич|viza|visa|joy|availab/iu;
 const CHILD = /реб[её]н|дет(?:и|ей|ьми)|bola|child|kid/iu;
 
 const nextStep = s => STEPS.find(k => !s.draft[k] && !s.skip?.[k]) || 'confirm';
@@ -140,12 +141,15 @@ export async function clientTurn(env, s, { msg, cb, from, useAi = true }) {
   if (before === 'phone' && !phone && /^[\d\s()+-]{5,}$/.test(text)) { plan.out = [ask(s, 'phone', t('nophone'))]; return plan; }
   if (s.needAges) { s.draft.people = cut(`${s.needAges}: ${redact(text)}`, LIMITS.people); s.needAges = false; plan.out = await proceed(env, s, '', before); return plan; }
 
-  const step = STEPS.includes(s.step) ? s.step : 'confirm', nq = nextStep(s);
+  const step = STEPS.includes(s.step) ? s.step : 'confirm';
   const names = [from.first_name, from.last_name];
-  const r = useAi ? await askAi(env, { text, lang: L(), draft: s.draft, next: nq === 'confirm' || nq === 'phone' ? '' : t(nq), history: s.hist || [], tgId: from.id, names }) : null;
+  const r = useAi ? await askAi(env, { text, lang: L(), draft: s.draft, history: s.hist || [], tgId: from.id, names }) : null;
   if (!r) { fillPlain(s, step, text); plan.out = await proceed(env, s, ASKS_PRICE.test(text) ? t('noprice') : '', before); return plan; }
 
-  if (r.manager) return handoff(env, s, from, text, plan);
+  // Модель иногда принимает вопрос о визе, цене или местах за просьбу о менеджере. Сама она заявку в таком случае
+  // не отправляет: клиент получает ответ и кнопку «Менеджер».
+  const soft = r.manager && (/\?/.test(text) || ASKS_PRICE.test(text) || ASKS_INFO.test(text));
+  if (r.manager && !soft) return handoff(env, s, from, text, plan);
   const had = s.draft.dest;
   Object.assign(s.draft, r.fields);
   if (r.country && !r.fields.dest && !s.draft.dest) s.draft.dest = countryName(r.country, L());
@@ -157,9 +161,10 @@ export async function clientTurn(env, s, { msg, cb, from, useAi = true }) {
   const reply = r.reply || (ASKS_PRICE.test(text) ? t('noprice') : t('ok'));
   s.hist = [...(s.hist || []), { role: 'user', content: r.clean }, { role: 'assistant', content: reply }].slice(-6);
   const out = await proceed(env, s, esc(reply), before);
-  // Модель обычно уже задала следующий вопрос сама: не повторяем его, оставляем только кнопки.
-  const last = out[out.length - 1];
-  if (r.reply?.includes('?') && nq === s.step && last.body.text.startsWith(esc(reply)) && !['phone', 'confirm'].includes(s.step) && !s.needAges) last.body.text = esc(reply);
+  if (soft && s.step !== 'confirm') { // у шага с телефоном другая клавиатура, поэтому кнопка идёт отдельным сообщением
+    const rows = out[out.length - 1].body.reply_markup.inline_keyboard, human = [btn(t('human'), 'mgr')];
+    if (rows) rows.push(human); else out.splice(-1, 0, say(0, t('noprice'), kb([human])));
+  }
   plan.out = out;
   return plan;
 }

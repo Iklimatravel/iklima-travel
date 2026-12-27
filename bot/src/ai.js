@@ -3,10 +3,10 @@ import { takeQuota, getMeta, setMetaQ, LIMITS } from './store.js';
 import { COUNTRIES } from './catalog.js';
 
 const LANG = { ru: 'Russian', uz: 'Uzbek (Latin script)', en: 'English' };
-const system = (lang, draft, next, today) => `You are the assistant of IKLIMA TRAVEL, a small travel agency in Bukhara, Uzbekistan. You help a client describe the trip they want. Today is ${today}.
+const system = (lang, draft, today) => `You are the assistant of IKLIMA TRAVEL, a small travel agency in Bukhara, Uzbekistan. You help a client describe the trip they want. Today is ${today}.
 Reply in ${LANG[lang]}, 1-3 short friendly sentences, plain text.
 Already collected: ${JSON.stringify(draft)}.
-${next ? `If the client's message does not need anything else, end by asking this question in your own words: "${next}"` : 'Everything needed is collected. Do not ask more questions.'}
+Do not ask the client anything: the app adds the next question itself. Briefly react to what the client wrote and answer their question within the rules.
 Hard rules:
 - Never state or estimate any price, discount, exchange rate, flight time or flight number. Never say that seats or rooms are available, booked or guaranteed. Say that a manager will confirm.
 - For visa, medical, safety or legal questions say that a manager will check the current rules.
@@ -42,11 +42,13 @@ export function safeReply(reply, known) {
   const allowed = new Set(digitsOf(known));
   return digitsOf(reply).every(d => allowed.has(d) || (d.length === 1 && known.includes(d)));
 }
+/** Вопросы клиенту задаёт только код: модель не знает, что именно ещё не заполнено, и спрашивает уже названное. */
+export const dropQuestions = s => (String(s ?? '').match(/[^.!?…]+(?:[.!?…]+|$)/gu) || []).filter(x => !x.includes('?')).join('').trim();
 /** Поле принимается, только если все числа в нём назвал клиент: модель не может дописать бюджет или дату. */
 export const groundedField = (v, said) => { const a = new Set(digitsOf(said)); return digitsOf(v).every(d => a.has(d)); };
 
 /** null означает «работаем без ИИ»: лимит, сбой, выключено или непригодный ответ. */
-export async function askAi(env, { text, lang, draft, next, history, tgId, names }) {
+export async function askAi(env, { text, lang, draft, history, tgId, names }) {
   if (env.AI_ENABLED !== 'true' || !env.AI) return null;
   const t = now(), day = new Date(t).toISOString().slice(0, 10); // лимит Cloudflare сбрасывается в 00:00 UTC
   if (Number(await getMeta(env, 'ai_off_until')) > t) return null;
@@ -54,7 +56,7 @@ export async function askAi(env, { text, lang, draft, next, history, tgId, names
   if (!await takeQuota(env, `ai:${day}`, Number(env.AI_DAILY_LIMIT) || 350)) return null;
   const clean = redact(cut(text, 1000), names);
   const safeDraft = Object.fromEntries(['dest', 'dates', 'departure', 'people', 'budget', 'wish'].filter(k => draft[k]).map(k => [k, redact(draft[k], names)]));
-  const messages = [{ role: 'system', content: system(lang, safeDraft, next, localDay(t)) }, ...history.slice(-6), { role: 'user', content: clean }];
+  const messages = [{ role: 'system', content: system(lang, safeDraft, localDay(t)) }, ...history.slice(-6), { role: 'user', content: clean }];
   let out;
   try {
     out = await Promise.race([
@@ -75,5 +77,6 @@ export async function askAi(env, { text, lang, draft, next, history, tgId, names
     const v = cut(r.fields?.[k], LIMITS[k]);
     if (v && !/^(?:-|none|null|n\/a|нет|unknown)$/i.test(v) && !/\[(?:имя|телефон|документ|номер|email|ник)\]/.test(v) && groundedField(v, said)) fields[k] = v;
   }
-  return { reply: safeReply(r.reply, said + ' ' + localDay(t).slice(0, 4)) ? r.reply.trim() : null, fields, country: COUNTRIES[r.country] ? r.country : '', manager: r.manager === true, clean };
+  const reply = typeof r.reply === 'string' ? dropQuestions(r.reply) : '';
+  return { reply: safeReply(reply, said + ' ' + localDay(t).slice(0, 4)) ? reply : null, fields, country: COUNTRIES[r.country] ? r.country : '', manager: r.manager === true, clean };
 }
