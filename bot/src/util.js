@@ -38,16 +38,27 @@ export function findPhone(text) {
   }
   return '';
 }
-/** Убирает личные данные из текста перед отправкой в модель и в задание на КП. */
-export function redact(text, names = []) {
+// Имя после слов, которыми представляют себя или родных. Имя должно быть с большой буквы: «я хочу» и «это море» не трогаем.
+const INTRO = /((?<!\p{L})(?:[Яя]|[Ээ]то|[Ии]мя|ИМЯ|ФИО|[Фф]амилия|[Жж]ен[аыу]|[Мм]уж[ауем]*|[Сс]ын[ауом]*|[Дд]оч(?:ь|ка|ери)|[Мм]ам[аыу]|[Пп]ап[аыу]|[Бб]рат[ау]?|[Сс]естр[аыу]|[Мм]ен|[Ii]sm|[Xx]otinim|[Tt]urmush o[‘'ʻ’`]rtog[‘'ʻ’`]im|[Oo][‘'ʻ’`]g[‘'ʻ’`]lim|[Qq]izim|[Ii] am|I'm|[Nn]ame|[Tt]his is|[Ww]ife|[Hh]usband|[Ss]on|[Dd]aughter)\s*[:—-]?\s+)(\p{Lu}[\p{L}'’ʻ‘-]+(?:\s+\p{Lu}[\p{L}'’ʻ‘-]+){0,2})/gu;
+const PLACE = /^(?:Дуба|Егип|Турц|Мальдив|Таил|Тайл|Вьетн|Катар|Бали|Груз|Кита|Малайз|Шри|Азерб|Маврик|Бухар|Ташкент|Самарк|Dubai|Dubay|Egypt|Misr|Turk|Maldiv|Thai|Tail|Vyet|Viet|Qatar|Bali|Georgia|Gruz|China|Xitoy|Buxoro|Bukhara|Tashkent|Toshkent)/u;
+// Частые имена в Узбекистане: ловит имя и без вводных слов. Полной гарантии список не даёт.
+const NAMES = new RegExp(`(?<!\\p{L})(?:${'акмал[ьяюе]|азиз[ауе]?|алишер|анвар|бахтиёр|баходир|бобур|бекзод|гулнор[ауе]?|дилшод|дилноз[ауе]?|дилором|дильфуз[ауе]?|жасур|жамшид|зафар|зарин[ауе]?|зухр[ауе]?|илхом|камол|лола|лазиз|малик[ауе]|мадин[ауе]?|музаффар|нигор[ауе]?|нодир[ауе]?|ойбек|отабек|рустам|рахим|сардор|санжар|севар[ауе]?|тимур|улугбек|умид[ауе]?|фаррух|феруз[ауе]?|хуршид|шахзод[ауе]?|шерзод|элдор|юлдуз|алексе[йяю]|александр[ауы]?|анастаси[яию]|андре[йяю]|анн[ауы]|дмитри[йяю]|екатерин[ауы]|елен[ауы]|иван[ау]?|ирин[ауы]|мари[яию]|михаил|наталь[яию]|ольг[ауие]|серге[йяю]|татьян[ауы]|юли[яию]|akmal|aziza?|alisher|anvar|baxtiyor|bahodir|bobur|bekzod|gulnora|dilshod|dilnoza|dilfuza|jasur|jamshid|zafar|zarina|ilhom|laziz|malika|madina|muzaffar|nigora|nodira?|oybek|otabek|rustam|rahim|raxim|sardor|sanjar|sevara|timur|ulug.?bek|umida?|farrux|feruza?|xurshid|shahzoda?|sherzod|eldor|john|james|michael|david|anna|elena|ivan|maria|olga'})(?:dan|ga|ni|ning|bilan)?(?!\\p{L})`, 'giu');
+/** Полная дата прошлых лет в разговоре о поездке почти всегда дата рождения. */
+const pastDate = m => { const y = m.match(/20\d\d|19\d\d|\d\d$/)?.[0]; return Number(y.length === 2 ? (Number(y) > 40 ? '19' : '20') + y : y) < local(now()).getUTCFullYear(); };
+const FULLDATE = /(?<!\d)(?:(?:0?[1-9]|[12]\d|3[01])[./-](?:0?[1-9]|1[0-2])[./-](?:19\d\d|20\d\d|\d\d)|(?:19|20)\d\d-\d\d-\d\d)(?!\d)/g;
+/** Убирает личные данные из текста перед отправкой в модель и в задание на КП. guess=false: не искать имена по списку, чтобы не испортить название отеля. */
+export function redact(text, names = [], guess = true) {
   let s = String(text ?? '')
     .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, '[email]')
     .replace(/(^|[^\w])@\w{4,}/g, '$1[ник]')
-    .replace(/\b[A-ZА-Я]{2}\s?\d{7}\b/gi, '[документ]')
+    .replace(/(?<![\p{L}\d])[A-ZА-Я]{2}\s?\d{7}(?!\d)/giu, '[документ]')
+    .replace(FULLDATE, m => pastDate(m) ? '[документ]' : m)
     .replace(PHONE, m => isDate(m) ? m : '[телефон]')
     .replace(/\d{9,}/g, '[номер]')
     .replace(/((?:меня зовут|мо[её] имя|это пишет|ismim|mening ismim|my name is|i am called)\s+)[\p{L}'’ʻ‘-]+(?:\s+\p{Lu}[\p{L}'’ʻ‘-]+)*/giu, '$1[имя]');
-  for (const n of names) if (n && n.length > 2) s = s.replaceAll(n, '[имя]');
+  if (guess) s = s.replace(INTRO, (m, a, n) => PLACE.test(n) ? m : a + '[имя]')
+    .replace(NAMES, '[имя]');
+  for (const n of names) if (n && n.length > 2) s = s.replace(new RegExp(`(?<!\\p{L})${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'giu'), '[имя]');
   return s;
 }
 export async function hmac(secret, value) {

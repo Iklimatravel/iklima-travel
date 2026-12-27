@@ -58,15 +58,12 @@ export async function ownerTurn(env, s, { msg, cb, updateId }) {
     const redraw = async () => { l = await getLeadNo(env, a); const c = card(env, l); plan.out.push({ method: 'editMessageText', body: { chat_id: 0, message_id: cb.message?.message_id, text: c.text, parse_mode: 'HTML', reply_markup: c.reply_markup } }); };
     if (act === 'st' && STATUS[b]) { await setStatus(env, l.id, b); if (cb.message?.text?.startsWith('Задание')) plan.out = [say(0, `№${l.no}: ${STATUS[b]}`)]; else await redraw(); }
     if (act === 'rm') { const t = now(); await setRemind(env, l.id, b === '1h' ? t + HOUR : atHour(t, 10, b === 'tm' ? 1 : 3)); await redraw(); }
-    if (act === 'kp') {
-      const cat = await catalog(env), t = l.tour_id && tourById(cat, l.tour_id);
-      if (t && exactPrice(t)) plan.out = [say(0, `Цена из каталога сайта от ${cat.updated}:\n<b>${esc(tourTitle(t))}</b>\n${esc(tourPrice(t))}\n\nПодтверждаете её для КП?`, kb([[btn('✅ Подтверждаю', `o:kc:${l.no}`), btn('Другая цена', `o:kp2:${l.no}`)]]))];
-      else act2(s, plan, l);
-    }
+    if (act === 'kp') showPrice(await catalog(env), l, s, plan);
     if (act === 'kp2') act2(s, plan, l);
     if (act === 'kc') {
       const cat = await catalog(env), t = tourById(cat, l.tour_id), p = t && parsePrice(exactPrice(t));
       if (!p) act2(s, plan, l);
+      else if (b !== priceTag(t)) showPrice(cat, l, s, plan, 'Цена в каталоге изменилась, проверьте новую.\n\n');
       else {
         const task = kpTask(l, { hotel: t.h, resort: t.r[0], details: tourLine(t, 'ru'), price: { ...p, text: tourPrice(t), basis: t.pp === 'fam' ? 'family_2_2' : 'person', source: 'Каталог сайта, подтвердил Рахим', catalog_date: cat.updated, checked_at: new Date(now()).toISOString() } });
         plan.q = saveKp(env, l, task); plan.out = [kpMessage(task)]; s.await = null;
@@ -99,13 +96,20 @@ export async function ownerTurn(env, s, { msg, cb, updateId }) {
     if (!l) { s.await = null; plan.out = [say(0, 'Заявка не найдена.')]; return plan; }
     if (!p) { plan.out = [say(0, 'Не вижу цены с валютой, поэтому КП не готовлю. Пример: Rixos Radamis 5*, 3504 USD за двоих')]; return plan; }
     if (OPERATORS.test(text)) { plan.out = [say(0, 'В тексте есть название туроператора, в КП оно попасть не должно. Пришлите строку без него.')]; return plan; }
-    const task = kpTask(l, { hotel: redact(cut(text, 300), [l.name]), price: { ...p, text: cut(text, 300), source: 'Ввёл Рахим', checked_at: new Date(now()).toISOString() } });
+    const task = kpTask(l, { hotel: redact(cut(text, 300), [l.name], false), price: { ...p, text: cut(text, 300), source: 'Ввёл Рахим', checked_at: new Date(now()).toISOString() } });
     s.await = null; plan.q = saveKp(env, l, task); plan.out = [kpMessage(task)]; return plan;
   }
   if (!text) { plan.out = [say(0, 'Я понимаю текст и пересланные сообщения.')]; return plan; }
   const found = await listLeads(env, { q: text, limit: 5 });
   plan.out = found.length ? found.map(l => { const c = card(env, l); return say(0, c.text, { reply_markup: c.reply_markup }); }) : [say(0, 'Ничего не нашёл. Чтобы создать заявку, начните сообщение с «+».', menu(env))];
   return plan;
+}
+/** Метка цены в кнопке: подтвердить можно только ту цену, которую владелец видел в сообщении. */
+const priceTag = t => exactPrice(t).replace(/\D/g, '') + (exactPrice(t).includes('€') ? 'e' : 'd');
+function showPrice(cat, l, s, plan, lead = '') {
+  const t = l.tour_id && tourById(cat, l.tour_id);
+  if (!t || !exactPrice(t)) return act2(s, plan, l);
+  plan.out = [say(0, `${lead}Цена из каталога сайта от ${cat.updated}:\n<b>${esc(tourTitle(t))}</b>\n${esc(tourPrice(t))}\n\nПодтверждаете её для КП?`, kb([[btn('✅ Подтверждаю', `o:kc:${l.no}:${priceTag(t)}`), btn('Другая цена', `o:kp2:${l.no}`)]]))];
 }
 function act2(s, plan, l) {
   s.await = { kind: 'kp', no: l.no };

@@ -208,7 +208,10 @@ test('12. КП: без цены не создаётся, личных данны
   await tap(id, t.callback_data); await tap(id, 'people:p2'); await tap(id, 'skip:budget'); await tap(id, 'skip:phone'); await tap(id, 'send');
   const n2 = (await sql('SELECT no FROM leads WHERE tg_id=?', String(id)))[0].no; await sent();
   assert.match(all((await tap(OWNER, `o:kp:${n2}`)).out), /Подтверждаете/); assert.equal((await sql('SELECT COUNT(*) n FROM kp'))[0].n, 1);
-  assert.match(all((await tap(OWNER, `o:kc:${n2}`)).out), /"catalog_date": "\d\d\.\d\d\.\d{4}"/);
+  // Подтвердить можно только увиденную цену: с чужой или старой меткой бот показывает цену заново.
+  const old = all((await tap(OWNER, `o:kc:${n2}:1d`)).out); assert.match(old, /Цена в каталоге изменилась/); assert.doesNotMatch(old, /catalog_date/);
+  const tag = JSON.stringify((await tap(OWNER, `o:kp:${n2}`)).out).match(/o:kc:\d+:\d+[de]/)[0];
+  assert.match(all((await tap(OWNER, tag)).out), /"catalog_date": "\d\d\.\d\d\.\d{4}"/);
   assert.equal(exactPrice({ p: ['от 999 $'] }), ''); assert.equal(exactPrice({ p: ['615 $ + 250 $ на месте'] }), ''); assert.equal(exactPrice({ p: ['1 067 $'] }), '1 067 $');
   assert.deepEqual(parsePrice('$1,250'), { amount: 1250, currency: 'USD' }); assert.deepEqual(parsePrice('12 500 000 сум'), { amount: 12500000, currency: 'UZS' }); assert.equal(parsePrice('5* 2 взр'), null);
 });
@@ -257,6 +260,9 @@ test('17. Служебные функции: обезличивание, тел�
   assert.equal(findPhone('с 10.01.2027 по 17.01.2027'), ''); assert.equal(findPhone('тел 90 123-45-67'), '+998901234567'); assert.equal(findPhone('бюджет 1500'), '');
   assert.doesNotMatch(redact('my name is John Smith, john@x.com @johnny'), /John|x\.com|johnny/);
   assert.match(redact('даты 10.01.2027 - 17.01.2027'), /10\.01\.2027/);
+  for (const [x, bad] of [['Это Мадина, нам в Египет', 'Мадина'], ['Я Акмаль, хочу на море', 'Акмаль'], ['Жена Зульфия и сын Али', 'Зульфия|Али'], ['Имя: Сардор', 'Сардор'], ['паспорт АА1234567, 12.03.1985', '1234567|1985'], ['nodira bilan boramiz', 'nodira']]) assert.doesNotMatch(redact(x), new RegExp(bad), x);
+  for (const x of ['Это Дубай или Турция', 'я хочу в Стамбул 12.03.2027', 'Rixos Radamis, Шарм, 2 взрослых']) assert.equal(redact(x), x);
+  assert.equal(redact('Anna Hotel 5*', [], false), 'Anna Hotel 5*');
   assert.equal(redact('+998 90 12-10-27 11'), '[телефон]');
   for (const x of ['хочу в Дубай на 2 человека', 'нужен тур на 4 человек', '2 odam bilan bormoqchiman', '3 odam uchun kerak', 'a trip for one person']) assert.equal(MANAGER.test(x), false, x);
   for (const x of ['Позовите менеджера', 'нужен живой человек', 'хочу поговорить с человеком', 'menejer kerak', 'operator bilan gaplashmoqchiman', 'can I talk to a human']) assert.equal(MANAGER.test(x), true, x);
