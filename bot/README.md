@@ -20,8 +20,8 @@ cd bot && npm ci && npm test
 
 ## Развёртывание тестовой среды
 
-1. До отправки ветки в GitHub проверить в Cloudflare настройки Builds у существующих Workers: отправка любой ветки запускает там сборку. Она не должна публиковать сайт.
-2. Создать Worker из этой ветки: корневая папка `bot`, команда `npx wrangler deploy`. База создаётся сама, с юрисдикцией `eu`. Позже юрисдикцию изменить нельзя, поэтому проверить её сразу. Если адрес отличается от `PUBLIC_URL` в `wrangler.jsonc`, исправить его.
+1. Среда развёрнута 27.12.2026: Worker `iklima-bot-test`, база D1 `iklima-bot-test` (юрисдикция `eu`), адрес `https://iklima-bot-test.iklimatravel.workers.dev`.
+2. Коммит в `mvp-leads-test`, который меняет `bot/`, сам обновляет тестовый Worker (Workers Builds, корень `bot`, команда `npx wrangler deploy`). Сборки сайта и действующего API настроены только на `gpt-dev`, эта ветка их не публикует.
 3. Владелец вводит токен **тестового** бота в Settings → Variables and Secrets → `TG_BOT_TOKEN` (тип Secret). В чат, код и журнал токен не попадает.
 4. Webhook ставится сам в течение минуты. Бот из `FORBIDDEN_BOTS` и бот с чужим webhook не подключаются.
 5. Владелец отправляет боту `/owner` с аккаунта из `OWNER_USERNAME`. Состояние: `/health`.

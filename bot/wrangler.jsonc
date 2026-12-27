@@ -7,6 +7,7 @@
   // Логи выключены: в них могли бы попасть данные клиентов.
   "observability": { "enabled": false },
   "workers_dev": true,
+  "preview_urls": false,
   "triggers": { "crons": ["* * * * *"] },
   // Юрисдикцию базы можно задать только при создании, поэтому она указана до первого развёртывания.
   "d1_databases": [{ "binding": "DB", "database_name": "iklima-bot-test", "database_id": "7b7539df-8799-4534-acaf-0a9599d82fdb", "jurisdiction": "eu" }],
