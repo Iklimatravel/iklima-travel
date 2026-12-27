@@ -961,12 +961,12 @@
    },
    "h": "Armas Gul Beach 5★",
    "d": {
-    "ru": "22–29 мая 2027 · 7 ночей, перелёт, трансфер, страховка; цена при 2-местном размещении",
-    "uz": "2027-yil 22–29-may · 7 kecha, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda",
-    "en": "22–29 May 2027 · 7 nights, flight, transfer, insurance; price based on double occupancy"
+    "ru": "22–29 мая 2027 · 7 ночей, перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — от 2 170 $)",
+    "uz": "2027-yil 22–29-may · 7 kecha, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 170 $ dan)",
+    "en": "22–29 May 2027 · 7 nights, flight, transfer, insurance; price based on double occupancy (for two — from 2 170 $)"
    },
    "m": "Ultra All Inclusive",
-   "p": "от 1 170 $",
+   "p": "от 1 085 $",
    "pp": "pp",
    "dep": "2027-05-22"
   },
@@ -2091,6 +2091,56 @@
     "en": "meals"
    },
    "p": "2 175 $",
+   "pp": "pp",
+   "dep": "2027-01-11"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "MD Hotel by Gewan 4★",
+   "d": {
+    "ru": "7–14 января 2027 · 7 ночей, перелёт, трансфер; цена с человека при 2-местном (за двоих — 1 640 $)",
+    "uz": "2027-yil 7–14-yanvar · 7 kecha, parvoz, transfer; narx 2 kishilik joylashuvda 1 kishiga (ikki kishiga — 1 640 $)",
+    "en": "7–14 Jan 2027 · 7 nights, flight, transfer; price per person in a double room (for two — 1 640 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "820 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "qatar",
+   "hot": 1,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "Radisson Blu Hotel Doha 5★",
+   "d": {
+    "ru": "11–18 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена с человека при 2-местном (за двоих — 1 740 $)",
+    "uz": "2027-yil 11–18-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishiga — 1 740 $)",
+    "en": "11–18 Jan 2027 · 7 nights, flight, transfer, insurance; price per person in a double room (for two — 1 740 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "870 $",
    "pp": "pp",
    "dep": "2027-01-11"
   }
