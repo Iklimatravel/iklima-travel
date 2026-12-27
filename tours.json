@@ -2043,6 +2043,56 @@
     "en": "11–18 Jan 2027 · 7 nights, flight, transfer, insurance; price per person for a 2+2 family (family total — 2 820 $)"
    },
    "p": "705 $"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Даунтаун",
+    "uz": "Dubay, Downtown",
+    "en": "Dubai, Downtown"
+   },
+   "h": "Millennium Central Downtown",
+   "d": {
+    "ru": "17–22 января 2027 · 5 ночей, перелёт, трансфер, страховка, ужин-круиз на яхте и сафари в пустыне; цена с человека при 2-местном размещении (за двоих — 1 730 $), для семьи 2+1 — от 745 $ с человека (за семью — 2 235 $)",
+    "uz": "2027-yil 17–22-yanvar · 5 kecha, parvoz, transfer, sug‘urta, yaxtada kechki ovqat va cho‘l safarisi; narx 2 kishilik joylashuvda bir kishiga (ikki kishi uchun — 1 730 $), 2+1 oila uchun — bir kishiga 745 $ dan (oilaga — 2 235 $)",
+    "en": "17–22 Jan 2027 · 5 nights, flight, transfer, insurance, dinner cruise and desert safari; price per person in a double room (for two — 1 730 $), for a 2+1 family — from 745 $ per person (family total — 2 235 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "865 $",
+   "pp": "pp",
+   "dep": "2027-01-17"
+  },
+  {
+   "c": "mauritius",
+   "ph": "mauritius",
+   "fb": "mauritius",
+   "hot": 1,
+   "r": {
+    "ru": "Маврикий",
+    "uz": "Mavrikiy",
+    "en": "Mauritius"
+   },
+   "h": "Stella Rina 3★",
+   "d": {
+    "ru": "11–19 января 2027 · 8 ночей, перелёт Uzbekistan Airways, трансфер, страховка; цена при 2-местном размещении (за двоих — 4 350 $)",
+    "uz": "2027-yil 11–19-yanvar · 8 kecha, Uzbekistan Airways parvozi, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 4 350 $)",
+    "en": "11–19 Jan 2027 · 8 nights, Uzbekistan Airways flight, transfer, insurance; price per person in a double room (for two — 4 350 $)"
+   },
+   "m": {
+    "ru": "питание",
+    "uz": "ovqatlanish",
+    "en": "meals"
+   },
+   "p": "2 175 $",
+   "pp": "pp",
+   "dep": "2027-01-11"
   }
  ]
 }
