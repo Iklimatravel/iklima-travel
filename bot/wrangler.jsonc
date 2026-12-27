@@ -9,7 +9,7 @@
   "workers_dev": true,
   "triggers": { "crons": ["* * * * *"] },
   // Юрисдикцию базы можно задать только при создании, поэтому она указана до первого развёртывания.
-  "d1_databases": [{ "binding": "DB", "database_name": "iklima-bot-test", "jurisdiction": "eu" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "iklima-bot-test", "database_id": "7b7539df-8799-4534-acaf-0a9599d82fdb", "jurisdiction": "eu" }],
   "durable_objects": { "bindings": [{ "name": "BUFFER", "class_name": "InboxBuffer" }] },
   "migrations": [{ "tag": "inbox-buffer-v1", "new_sqlite_classes": ["InboxBuffer"] }],
   "ai": { "binding": "AI" },
