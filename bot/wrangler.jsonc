@@ -1,0 +1,31 @@
+{
+  // ТЕСТОВЫЙ бот заявок. Отдельный Worker и отдельная база: сайт и действующий API заявок не используются.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "iklima-bot-test",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-28",
+  // Логи выключены: в них могли бы попасть данные клиентов.
+  "observability": { "enabled": false },
+  "workers_dev": true,
+  "triggers": { "crons": ["* * * * *"] },
+  // Юрисдикцию базы можно задать только при создании, поэтому она указана до первого развёртывания.
+  "d1_databases": [{ "binding": "DB", "database_name": "iklima-bot-test", "jurisdiction": "eu" }],
+  "durable_objects": { "bindings": [{ "name": "BUFFER", "class_name": "InboxBuffer" }] },
+  "migrations": [{ "tag": "inbox-buffer-v1", "new_sqlite_classes": ["InboxBuffer"] }],
+  "ai": { "binding": "AI" },
+  "vars": {
+    "TEST_MODE": "true",
+    "PUBLIC_URL": "https://iklima-bot-test.iklimatravel.workers.dev",
+    "AI_ENABLED": "true",
+    "AI_MODEL": "@cf/google/gemma-4-26b-a4b-it",
+    "AI_DAILY_LIMIT": "350",
+    "AI_USER_DAILY_LIMIT": "40",
+    // Владелец входит командой /owner с этого аккаунта Telegram; дальше бот помнит его числовой ID.
+    "OWNER_USERNAME": "iklimatravelvip",
+    "MANAGER_USERNAME": "iklimatravelvip",
+    // Боты, к которым тестовый Worker никогда не подключится, даже если вставить их токен по ошибке.
+    "FORBIDDEN_BOTS": "iklimatzbot",
+    "TOURS_URL": "https://iklimatravel.uz/tours.json"
+  }
+  // Секрет один: TG_BOT_TOKEN. Вводится только в кабинете Cloudflare.
+}

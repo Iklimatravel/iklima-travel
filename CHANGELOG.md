@@ -4,6 +4,9 @@ R1-R3: response-relative full retry_after; effective recipient readiness and pen
 
 # CHANGELOG
 
+## 27.12.2026 — тестовый бот заявок (Claude, ветка mvp-leads-test)
+- Новая папка bot/: отдельный тестовый Worker iklima-bot-test, описание в bot/README.md. Сайт, действующий бот и API заявок не изменены. Тесты: 18/18, Telegram и ИИ подменены.
+
 ## 09.12.2026 — страницы отелей и ночное автозаполнение (Claude)
 - hotels.json — справочник отелей; build.mjs строит /hotels/<slug>/ на RU/UZ/EN (схема как у каталогов туроператоров: главное за 10 секунд, описание, паспорт, пляж/питание/дети/бассейны/услуги с пометкой платного «$», номера, оценка Booking с годом, адрес, туры в отель из tours.json). Карточки туров берут фото и оценку отеля из /hotels/index.json и ссылаются на страницу отеля.
 - Образец: Stella Di Mare Beach Hotel & Spa (Шарм-эль-Шейх), фото — официальный сайт отеля, оценка Booking 9,0 (2026).
