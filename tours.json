@@ -2018,6 +2018,31 @@
     "uz": "2026-yil 31-dekabr – 2027-yil 7-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Centrum Air parvozi, bagaj 23 kg + qo‘l yuki 5 kg, transfer, sug‘urta; narx 2 kishilik xonada bir kishi uchun",
     "en": "31 Dec – 7 Jan · 7 nights, direct Centrum Air flight from Tashkent, 23 kg baggage + 5 kg hand luggage, transfer, insurance; price per person in a double room"
    }
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "qatar",
+   "hot": 1,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "pp": "pp",
+   "dep": "2027-01-11",
+   "h": "Best Western Plus Doha 4★",
+   "d": {
+    "ru": "11–18 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена с человека для семьи 2+2 (за семью — 2 820 $)",
+    "uz": "2027-yil 11–18-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun bir kishiga (oilaga — 2 820 $)",
+    "en": "11–18 Jan 2027 · 7 nights, flight, transfer, insurance; price per person for a 2+2 family (family total — 2 820 $)"
+   },
+   "p": "705 $"
   }
  ]
 }
