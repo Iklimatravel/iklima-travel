@@ -11,7 +11,8 @@ const SOURCES = { ig: 'instagram', instagram: 'instagram', fb: 'facebook', faceb
 export const sourceOf = p => SOURCES[String(p || '').toLowerCase().split(/[_-]/)[0]] || '';
 export const MANAGER = /^\/(?:manager|human)\b|(?:позов|соедин|свяжите|переключ|дайте)[\p{L}]*\s+(?:\S+\s+){0,3}(?:менеджер|человек|оператор)|нужен\s+(?:живой\s+)?(?:менеджер|оператор|человек)(?!\p{L})|(?:поговорить|связаться|пообщаться)\s+(?:\S+\s+){0,2}(?:менеджер|человеком|оператор)|жив(?:ой|ого|ому|ым)\s+(?:человек|менеджер|оператор)|(?:menejer|operator)\S*\s+(?:\S+\s+){0,2}(?:kerak|bilan|chaqir|ulang|gaplash)|(?:jonli\s+odam|odam\s+bilan\s+gaplash)|(?:speak|talk|connect)\s+(?:\S+\s+){0,3}(?:human|manager|agent|person)/iu;
 const ASKS_PRICE = /цен[аыу]|сколько|стоит|стоимост|почём|narx|qancha|necha pul|price|cost|how much/iu;
-const ASKS_INFO = /виз[аыуе]|мест[ао]?(?!\p{L})|налич|viza|visa|joy|availab/iu;
+const ASKS_ROOMS = /(?<!\p{L})мест[ао]?(?!\p{L})|налич|гарант|joy(?:lar)?(?!\p{L})|kafolat|availab|guarantee/iu;
+const ASKS_VISA = /(?<!\p{L})виз[аыуе]|viza|visa/iu;
 const CHILD = /реб[её]н|дет(?:и|ей|ьми)|bola|child|kid/iu;
 
 const nextStep = s => STEPS.find(k => !s.draft[k] && !s.skip?.[k]) || 'confirm';
@@ -144,11 +145,11 @@ export async function clientTurn(env, s, { msg, cb, from, useAi = true }) {
   const step = STEPS.includes(s.step) ? s.step : 'confirm';
   const names = [from.first_name, from.last_name];
   const r = useAi ? await askAi(env, { text, lang: L(), draft: s.draft, history: s.hist || [], tgId: from.id, names }) : null;
-  if (!r) { fillPlain(s, step, text); plan.out = await proceed(env, s, ASKS_PRICE.test(text) ? t('noprice') : '', before); return plan; }
+  if (!r) { fillPlain(s, step, text); plan.out = await proceed(env, s, ASKS_PRICE.test(text) || ASKS_ROOMS.test(text) ? t('noprice') : '', before); return plan; }
 
   // Модель иногда принимает вопрос о визе, цене или местах за просьбу о менеджере. Сама она заявку в таком случае
   // не отправляет: клиент получает ответ и кнопку «Менеджер».
-  const soft = r.manager && (/\?/.test(text) || ASKS_PRICE.test(text) || ASKS_INFO.test(text));
+  const soft = r.manager && (/\?/.test(text) || ASKS_PRICE.test(text) || ASKS_ROOMS.test(text) || ASKS_VISA.test(text));
   if (r.manager && !soft) return handoff(env, s, from, text, plan);
   const had = s.draft.dest;
   Object.assign(s.draft, r.fields);
@@ -158,7 +159,7 @@ export async function clientTurn(env, s, { msg, cb, from, useAi = true }) {
   if (r.fields.people && CHILD.test(r.fields.people) && !/\d\s*(?:год|лет|мес|yosh|year|month|y\.?o)|\(\s*\d/iu.test(r.fields.people) && !s.agesAsked) {
     s.agesAsked = true; s.needAges = r.fields.people; delete s.draft.people;
   }
-  const reply = r.reply || (ASKS_PRICE.test(text) ? t('noprice') : t('ok'));
+  const reply = r.reply || (ASKS_PRICE.test(text) || ASKS_ROOMS.test(text) ? t('noprice') : t('ok'));
   s.hist = [...(s.hist || []), { role: 'user', content: r.clean }, { role: 'assistant', content: reply }].slice(-6);
   const out = await proceed(env, s, esc(reply), before);
   if (soft && s.step !== 'confirm') { // у шага с телефоном другая клавиатура, поэтому кнопка идёт отдельным сообщением
