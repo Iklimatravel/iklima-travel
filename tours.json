@@ -1,5 +1,5 @@
 {
- "updated": "27.12.2026",
+ "updated": "28.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
@@ -176,56 +176,6 @@
    "p": "1 312 $",
    "pp": "pp",
    "dep": "2027-01-28"
-  },
-  {
-   "c": "azer",
-   "ph": "baku",
-   "fb": "custom",
-   "hot": 1,
-   "r": {
-    "ru": "Баку, Новый год",
-    "uz": "Boku, Yangi yil",
-    "en": "Baku, New Year"
-   },
-   "h": "Congress Hotel / Graaf Hotel Baku 4★",
-   "d": {
-    "ru": "29 декабря 2026 – 3 января 2027 · 5 ночей, прямой перелёт, экскурсии",
-    "uz": "29.12.2026–03.01.2027 · 5 kecha, to'g'ridan-to'g'ri parvoz, ekskursiyalar",
-    "en": "29 Dec 2026–3 Jan 2027 · 5 nights, direct flight, excursions"
-   },
-   "m": {
-    "ru": "новогодний гала-ужин",
-    "uz": "Yangi yil gala-kechasi",
-    "en": "New Year gala dinner"
-   },
-   "p": "1 218 $",
-   "pp": "pp",
-   "dep": "2026-12-29"
-  },
-  {
-   "c": "vietnam",
-   "ph": "vietnam",
-   "fb": "vietnam",
-   "hot": 1,
-   "r": {
-    "ru": "Фукуок, Новый год",
-    "uz": "Fukuok, Yangi yil",
-    "en": "Phu Quoc, New Year"
-   },
-   "h": "Wyndham Grand Phu Quoc",
-   "d": {
-    "ru": "29 декабря 2026 – 6 января 2027 · 8 ночей: 3 в Wyndham Grand Phu Quoc + 5 в Wyndham Garden Grandworld, перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — 3 840 $)",
-    "uz": "2026-yil 29-dekabr – 2027-yil 6-yanvar · 8 kecha: 3 kecha Wyndham Grand Phu Quoc + 5 kecha Wyndham Garden Grandworld, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 840 $)",
-    "en": "29 Dec 2026 – 6 Jan 2027 · 8 nights: 3 at Wyndham Grand Phu Quoc + 5 at Wyndham Garden Grandworld, flight, transfer, insurance; price per person in a double room (for two — 3 840 $)"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "1 920 $",
-   "pp": "pp",
-   "dep": "2026-12-29"
   },
   {
    "c": "egypt",
@@ -1591,31 +1541,6 @@
    "dep": "2027-01-04"
   },
   {
-   "c": "srilanka",
-   "ph": "srilanka",
-   "fb": "srilanka",
-   "hot": 1,
-   "r": {
-    "ru": "Хиккадува, Новый год",
-    "uz": "Hikkaduva, Yangi yil",
-    "en": "Hikkaduwa, New Year"
-   },
-   "h": "Citrus Hikkaduwa 4★",
-   "d": {
-    "ru": "29 декабря 2026 – 5 января 2027 · 7 ночей, перелёт Uzbekistan Airways, трансфер, страховка, виза, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 3 480 $)",
-    "uz": "29.12.2026–05.01.2027 · 7 kecha, Uzbekistan Airways parvozi, transfer, sug‘urta, viza, Yangi yil gala-kechki ovqati; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 480 $)",
-    "en": "29 Dec 2026–5 Jan 2027 · 7 nights, Uzbekistan Airways flight, transfer, insurance, visa, New Year gala dinner; price per person in a double room (for two — 3 480 $)"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "1 740 $",
-   "pp": "pp",
-   "dep": "2026-12-29"
-  },
-  {
    "c": "uae",
    "ph": "uae",
    "fb": "uae",
@@ -1668,56 +1593,6 @@
    "p": "808 $",
    "pp": "pp",
    "dep": "2027-01-11"
-  },
-  {
-   "c": "vietnam",
-   "ph": "vietnam",
-   "fb": "vietnam",
-   "hot": 1,
-   "r": {
-    "ru": "Фукуок, Новый год",
-    "uz": "Fukuok, Yangi yil",
-    "en": "Phu Quoc, New Year"
-   },
-   "h": "Wyndham Garden Grandworld Phu Quoc 4★",
-   "d": {
-    "ru": "29 декабря 2026 – 5 января 2027 · 7 ночей, прямой рейс из Ташкента, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 4 024 $)",
-    "uz": "29.12.2026–05.01.2027 · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri reys, transfer, sug‘urta, Yangi yil gala-kechki ovqati; narx 2 kishilik joylashuvda (ikki kishi uchun — 4 024 $)",
-    "en": "29 Dec 2026–5 Jan 2027 · 7 nights, direct flight from Tashkent, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 4 024 $)"
-   },
-   "m": {
-    "ru": "всё включено",
-    "uz": "hammasi kiritilgan",
-    "en": "all inclusive"
-   },
-   "p": "2 012 $",
-   "pp": "pp",
-   "dep": "2026-12-29"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай, Аль-Барша, Новый год",
-    "uz": "Dubay, Al-Barsha, Yangi yil",
-    "en": "Dubai, Al Barsha, New Year"
-   },
-   "h": "MD Hotel by Gewan 4★",
-   "d": {
-    "ru": "29 декабря 2026 – 3 января 2027 · 5 ночей, перелёт, трансфер; цена при 2-местном размещении (за двоих — 2 470 $)",
-    "uz": "29.12.2026–03.01.2027 · 5 kecha, parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 470 $)",
-    "en": "29 Dec 2026–3 Jan 2027 · 5 nights, flight, transfer; price per person in a double room (for two — 2 470 $)"
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "1 235 $",
-   "pp": "pp",
-   "dep": "2026-12-29"
   },
   {
    "c": "mauritius",
@@ -1818,131 +1693,6 @@
     "en": "11–18 Jan 2027 · 7 nights, flight, transfer, insurance; price per person in a double room (for two — 1 570 $)"
    },
    "p": "785 $"
-  },
-  {
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 0,
-   "c": "egypt",
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "pp": "pp",
-   "m": {
-    "ru": "питание, новогодний ужин",
-    "uz": "ovqat, yangi yil kechki ovqati",
-    "en": "meals, New Year dinner"
-   },
-   "h": "Pickalbatros Laguna Vista & Aqua Park 5★",
-   "p": "1 650 $",
-   "dep": "2026-12-29",
-   "d": {
-    "ru": "29 декабря – 5 января · 7 ночей, прямой рейс Centrum Air из Ташкента, багаж 23 кг + ручная кладь 7 кг, трансфер, страховка; цена за человека в двухместном номере",
-    "uz": "2026-yil 29-dekabr – 2027-yil 5-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Centrum Air parvozi, bagaj 23 kg + qo‘l yuki 7 kg, transfer, sug‘urta; narx 2 kishilik xonada bir kishi uchun",
-    "en": "29 Dec – 5 Jan · 7 nights, direct Centrum Air flight from Tashkent, 23 kg baggage + 7 kg hand luggage, transfer, insurance; price per person in a double room"
-   }
-  },
-  {
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 0,
-   "c": "egypt",
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "pp": "pp",
-   "m": {
-    "ru": "питание, новогодний ужин",
-    "uz": "ovqat, yangi yil kechki ovqati",
-    "en": "meals, New Year dinner"
-   },
-   "h": "V Hotel Sharm El Sheikh 5★",
-   "p": "1 675 $",
-   "dep": "2026-12-29",
-   "d": {
-    "ru": "29 декабря – 5 января · 7 ночей, прямой рейс Centrum Air из Ташкента, багаж 23 кг + ручная кладь 7 кг, трансфер, страховка; цена за человека в двухместном номере",
-    "uz": "2026-yil 29-dekabr – 2027-yil 5-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Centrum Air parvozi, bagaj 23 kg + qo‘l yuki 7 kg, transfer, sug‘urta; narx 2 kishilik xonada bir kishi uchun",
-    "en": "29 Dec – 5 Jan · 7 nights, direct Centrum Air flight from Tashkent, 23 kg baggage + 7 kg hand luggage, transfer, insurance; price per person in a double room"
-   }
-  },
-  {
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 0,
-   "c": "egypt",
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "pp": "pp",
-   "m": {
-    "ru": "питание, новогодний ужин",
-    "uz": "ovqat, yangi yil kechki ovqati",
-    "en": "meals, New Year dinner"
-   },
-   "h": "Monte Carlo Sharm Resort & Spa 5★",
-   "p": "1 800 $",
-   "dep": "2026-12-29",
-   "d": {
-    "ru": "29 декабря – 5 января · 7 ночей, прямой рейс Centrum Air из Ташкента, багаж 23 кг + ручная кладь 7 кг, трансфер, страховка; цена за человека в двухместном номере",
-    "uz": "2026-yil 29-dekabr – 2027-yil 5-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Centrum Air parvozi, bagaj 23 kg + qo‘l yuki 7 kg, transfer, sug‘urta; narx 2 kishilik xonada bir kishi uchun",
-    "en": "29 Dec – 5 Jan · 7 nights, direct Centrum Air flight from Tashkent, 23 kg baggage + 7 kg hand luggage, transfer, insurance; price per person in a double room"
-   }
-  },
-  {
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 0,
-   "c": "egypt",
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "pp": "pp",
-   "m": {
-    "ru": "питание, новогодний ужин",
-    "uz": "ovqat, yangi yil kechki ovqati",
-    "en": "meals, New Year dinner"
-   },
-   "h": "Baron Palms 5★",
-   "p": "1 940 $",
-   "dep": "2026-12-29",
-   "d": {
-    "ru": "29 декабря – 5 января · 7 ночей, прямой рейс Centrum Air из Ташкента, багаж 23 кг + ручная кладь 7 кг, трансфер, страховка; цена за человека в двухместном номере, 16+",
-    "uz": "2026-yil 29-dekabr – 2027-yil 5-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Centrum Air parvozi, bagaj 23 kg + qo‘l yuki 7 kg, transfer, sug‘urta; narx 2 kishilik xonada bir kishi uchun",
-    "en": "29 Dec – 5 Jan · 7 nights, direct Centrum Air flight from Tashkent, 23 kg baggage + 7 kg hand luggage, transfer, insurance; price per person in a double room, 16+"
-   }
-  },
-  {
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 0,
-   "c": "egypt",
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "pp": "pp",
-   "m": {
-    "ru": "питание, новогодний ужин",
-    "uz": "ovqat, yangi yil kechki ovqati",
-    "en": "meals, New Year dinner"
-   },
-   "h": "Steigenberger Alcazar 5★",
-   "p": "2 180 $",
-   "dep": "2026-12-29",
-   "d": {
-    "ru": "29 декабря – 5 января · 7 ночей, прямой рейс Centrum Air из Ташкента, багаж 23 кг + ручная кладь 7 кг, трансфер, страховка; цена за человека в двухместном номере",
-    "uz": "2026-yil 29-dekabr – 2027-yil 5-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Centrum Air parvozi, bagaj 23 kg + qo‘l yuki 7 kg, transfer, sug‘urta; narx 2 kishilik xonada bir kishi uchun",
-    "en": "29 Dec – 5 Jan · 7 nights, direct Centrum Air flight from Tashkent, 23 kg baggage + 7 kg hand luggage, transfer, insurance; price per person in a double room"
-   }
   },
   {
    "ph": "egypt",
@@ -2143,6 +1893,85 @@
    "p": "870 $",
    "pp": "pp",
    "dep": "2027-01-11"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Китай: Пекин + Шанхай",
+    "uz": "Xitoy: Pekin + Shanxay",
+    "en": "China: Beijing + Shanghai"
+   },
+   "h": "Отели 4★ · Universal + Disneyland",
+   "d": {
+    "ru": "Вылет 4 января 2027 · 7 ночей (Пекин 3 + Шанхай 4), перелёт, трансферы, скоростной поезд, билеты в Universal (Пекин) и Disneyland (Шанхай); цена при 2-местном размещении (за двоих — 3 490 $)",
+    "uz": "Uchish 2027-yil 4-yanvar · 7 kecha (Pekin 3 + Shanxay 4), parvoz, transferlar, tezyurar poyezd, Universal (Pekin) va Disneyland (Shanxay) chiptalari; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 490 $)",
+    "en": "Departure 4 Jan 2027 · 7 nights (Beijing 3 + Shanghai 4), flight, transfers, high-speed train, Universal (Beijing) and Disneyland (Shanghai) tickets; price per person in a double room (for two — 3 490 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 745 $",
+   "pp": "pp",
+   "dep": "2027-01-04"
+  },
+  {
+   "c": "mauritius",
+   "ph": "mauritius",
+   "fb": "mauritius",
+   "hot": 1,
+   "r": {
+    "ru": "Маврикий",
+    "uz": "Mavrikiy",
+    "en": "Mauritius"
+   },
+   "h": "Residence Potosi 3★",
+   "d": {
+    "ru": "11–19 января 2027 · 8 ночей, прямой рейс Uzbekistan Airways, трансфер, страховка; цена при 2-местном размещении (за двоих — 4 498 $) + туристический сбор 3 € за ночь",
+    "uz": "2027-yil 11–19-yanvar · 8 kecha, Uzbekistan Airways to‘g‘ridan-to‘g‘ri reysi, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 4 498 $) + turistik yig‘im kechasiga 3 €",
+    "en": "11–19 Jan 2027 · 8 nights, direct Uzbekistan Airways flight, transfer, insurance; price per person in a double room (for two — 4 498 $) + tourist tax 3 € per night"
+   },
+   "p": {
+    "ru": "2 249 $ + тур. сбор 3 €/ночь",
+    "uz": "2 249 $ + turistik yig‘im 3 €/kecha",
+    "en": "2 249 $ + tourist tax 3 €/night"
+   },
+   "pp": "pp",
+   "dep": "2027-01-11",
+   "m": {
+    "ru": "по концепции отеля",
+    "uz": "mehmonxona konsepsiyasiga ko‘ra",
+    "en": "as per hotel concept"
+   }
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Al Khoory Atrium",
+   "d": {
+    "ru": "7–14 января 2027 · 7 ночей, перелёт, трансфер; цена при 2-местном размещении (за двоих — 1 660 $)",
+    "uz": "2027-yil 7–14-yanvar · 7 kecha, parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 660 $)",
+    "en": "7–14 Jan 2027 · 7 nights, flight, transfer; price per person in a double room (for two — 1 660 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "830 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
   }
  ]
 }
