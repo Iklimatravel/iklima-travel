@@ -1972,6 +1972,81 @@
    "p": "830 $",
    "pp": "pp",
    "dep": "2027-01-07"
+  },
+  {
+   "c": "srilanka",
+   "ph": "srilanka",
+   "fb": "srilanka",
+   "hot": 1,
+   "r": {
+    "ru": "Шри-Ланка, Унаватуна",
+    "uz": "Shri-Lanka, Unavatuna",
+    "en": "Sri Lanka, Unawatuna"
+   },
+   "h": "Araliya Beach Resort & Spa 5★",
+   "d": {
+    "ru": "5–12 января 2027 · 7 ночей, перелёт Uzbekistan Airways, трансфер, страховка, виза; цена с человека для семьи 2+2 (за семью — 5 200 $)",
+    "uz": "2027-yil 5–12-yanvar · 7 kecha, Uzbekistan Airways parvozi, transfer, sug‘urta, viza; narx 2+2 oila uchun bir kishiga (oilaga — 5 200 $)",
+    "en": "5–12 Jan 2027 · 7 nights, Uzbekistan Airways flight, transfer, insurance, visa; price per person for a 2+2 family (family total — 5 200 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 300 $",
+   "pp": "pp",
+   "dep": "2027-01-05"
+  },
+  {
+   "c": "srilanka",
+   "ph": "srilanka",
+   "fb": "srilanka",
+   "hot": 1,
+   "r": {
+    "ru": "Шри-Ланка, Хамбантота",
+    "uz": "Shri-Lanka, Hambantota",
+    "en": "Sri Lanka, Hambantota"
+   },
+   "h": "Shangri-La Hambantota 5★",
+   "d": {
+    "ru": "5–12 января 2027 · 7 ночей, перелёт Uzbekistan Airways, трансфер, страховка, виза; цена с человека для семьи 2+2 (за семью — 5 050 $)",
+    "uz": "2027-yil 5–12-yanvar · 7 kecha, Uzbekistan Airways parvozi, transfer, sug‘urta, viza; narx 2+2 oila uchun bir kishiga (oilaga — 5 050 $)",
+    "en": "5–12 Jan 2027 · 7 nights, Uzbekistan Airways flight, transfer, insurance, visa; price per person for a 2+2 family (family total — 5 050 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 263 $",
+   "pp": "pp",
+   "dep": "2027-01-05"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Gevora Hotel 4★",
+   "d": {
+    "ru": "7–12 января 2027 · 5 ночей, перелёт, трансфер, ужин-круиз на яхте и сафари в пустыне; цена с человека при 2-местном размещении (за двоих — 2 200 $)",
+    "uz": "2027-yil 7–12-yanvar · 5 kecha, parvoz, transfer, yaxtada kechki ovqat va cho‘l safarisi; narx 2 kishilik joylashuvda bir kishiga (ikki kishi uchun — 2 200 $)",
+    "en": "7–12 Jan 2027 · 5 nights, flight, transfer, dinner cruise and desert safari; price per person in a double room (for two — 2 200 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 100 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
   }
  ]
 }
