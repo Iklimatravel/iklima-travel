@@ -2047,6 +2047,35 @@
    "p": "1 100 $",
    "pp": "pp",
    "dep": "2027-01-07"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 0,
+   "r": {
+    "ru": "Нячанг",
+    "uz": "Nyachang",
+    "en": "Nha Trang"
+   },
+   "h": "Muong Thanh Luxury Vien Trieu 5★",
+   "d": {
+    "ru": "30 марта – 6 апреля 2027 · 7 ночей, перелёт, трансфер, страховка, приглашение на визу; цена при 2-местном размещении (за двоих — от 2 088 $)",
+    "uz": "2027-yil 30-mart – 6-aprel · 7 kecha, parvoz, transfer, sug‘urta, vizaga taklifnoma; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 088 $ dan)",
+    "en": "30 Mar – 6 Apr 2027 · 7 nights, flight, transfer, insurance, visa invitation; price per person in a double room (for two — from 2 088 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": {
+    "ru": "от 1 044 $",
+    "uz": "1 044 $ dan",
+    "en": "from 1 044 $"
+   },
+   "pp": "pp",
+   "dep": "2027-03-30"
   }
  ]
 }
