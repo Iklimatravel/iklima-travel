@@ -2046,6 +2046,60 @@
     "uz": "mehmonxona konsepsiyasiga ko‘ra",
     "en": "as per hotel concept"
    }
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Абу-Даби, остров Яс",
+    "uz": "Abu-Dabi, Yas oroli",
+    "en": "Abu Dhabi, Yas Island"
+   },
+   "h": "Pulse, Yas World Resort",
+   "d": {
+    "ru": "7–14 января 2027 · 7 ночей, перелёт, трансфер, билеты в 4 парка (Ferrari World, Warner Bros. World, Yas Waterworld, SeaWorld); цена с человека для семьи 2+2 (за семью — 4 395 $)",
+    "uz": "2027-yil 7–14-yanvar · 7 kecha, parvoz, transfer, 4 ta parkka chiptalar (Ferrari World, Warner Bros. World, Yas Waterworld, SeaWorld); narx 2+2 oila uchun bir kishiga (oilaga — 4 395 $)",
+    "en": "7–14 Jan 2027 · 7 nights, flight, transfer, tickets to 4 parks (Ferrari World, Warner Bros. World, Yas Waterworld, SeaWorld); price per person for a 2+2 family (family total — 4 395 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 099 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Хайнань, Санья",
+    "uz": "Xaynan, Sanya",
+    "en": "Hainan, Sanya"
+   },
+   "h": "Palm Beach Sanya 4★",
+   "d": {
+    "ru": "13–21 января 2027 · 7 ночей, прямой рейс Uzbekistan Airways, трансфер, страховка, ранний заезд; цена с человека",
+    "uz": "2027-yil 13–21-yanvar · 7 kecha, Uzbekistan Airways to‘g‘ridan-to‘g‘ri reysi, transfer, sug‘urta, erta joylashish; narx bir kishiga",
+    "en": "13–21 Jan 2027 · 7 nights, direct Uzbekistan Airways flight, transfer, insurance, early check-in; price per person"
+   },
+   "m": {
+    "ru": "по концепции отеля",
+    "uz": "mehmonxona konsepsiyasiga ko‘ra",
+    "en": "as per hotel concept"
+   },
+   "p": {
+    "ru": "от 1 237 $",
+    "uz": "1 237 $ dan",
+    "en": "from 1 237 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-13"
   }
  ]
 }
