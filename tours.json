@@ -1,5 +1,5 @@
 {
- "updated": "28.12.2026",
+ "updated": "29.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
@@ -176,69 +176,6 @@
    "p": "1 312 $",
    "pp": "pp",
    "dep": "2027-01-28"
-  },
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх, Новый год",
-    "uz": "Sharm al-Shayx, Yangi yil",
-    "en": "Sharm El Sheikh, New Year"
-   },
-   "h": "Sunrise Arabian Beach Resort Grand Select 5★",
-   "d": {
-    "ru": "30 декабря 2026 – 6 января 2027 · 7 ночей, перелёт из Ташкента, багаж 23 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 5 000 $)",
-    "uz": "2026-yil 30-dekabr – 2027-yil 6-yanvar · 7 kecha, Toshkentdan parvoz, bagaj 23 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 5 000 $)",
-    "en": "30 Dec 2026 – 6 Jan 2027 · 7 nights, flight from Tashkent, 23 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 5 000 $)"
-   },
-   "m": "All Inclusive",
-   "p": "2 500 $",
-   "pp": "pp",
-   "dep": "2026-12-30"
-  },
-  {
-   "c": "uae",
-   "ph": "rak",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Рас-эль-Хайма, Новый год",
-    "uz": "Ras al-Xayma, Yangi yil",
-    "en": "Ras Al Khaimah, New Year"
-   },
-   "h": "Rixos Bab Al Bahr 5★",
-   "d": {
-    "ru": "30 декабря 2026 – 5 января 2027 · 6 ночей, перелёт flydubai из Самарканда, багаж 20 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 4 650 $)",
-    "uz": "2026-yil 30-dekabr – 2027-yil 5-yanvar · 6 kecha, Samarqanddan flydubai parvozi, bagaj 20 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 4 650 $)",
-    "en": "30 Dec 2026 – 5 Jan 2027 · 6 nights, flydubai flight from Samarkand, 20 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 4 650 $)"
-   },
-   "m": "Ultra All Inclusive",
-   "p": "2 325 $",
-   "pp": "pp",
-   "dep": "2026-12-30"
-  },
-  {
-   "c": "uae",
-   "ph": "rak",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Рас-эль-Хайма, Новый год",
-    "uz": "Ras al-Xayma, Yangi yil",
-    "en": "Ras Al Khaimah, New Year"
-   },
-   "h": "Rixos Al Mairid Ras Al Khaimah 5★",
-   "d": {
-    "ru": "30 декабря 2026 – 5 января 2027 · 6 ночей, перелёт flydubai из Самарканда, багаж 20 кг, трансфер, страховка, новогодний гала-ужин; цена при 2-местном размещении (за двоих — 5 600 $)",
-    "uz": "2026-yil 30-dekabr – 2027-yil 5-yanvar · 6 kecha, Samarqanddan flydubai parvozi, bagaj 20 kg, transfer, sug‘urta, Yangi yil gala-kechasi; narx 2 kishilik joylashuvda (ikki kishiga — 5 600 $)",
-    "en": "30 Dec 2026 – 5 Jan 2027 · 6 nights, flydubai flight from Samarkand, 20 kg baggage, transfer, insurance, New Year gala dinner; price per person in a double room (for two — 5 600 $)"
-   },
-   "m": "Ultra All Inclusive",
-   "p": "2 800 $",
-   "pp": "pp",
-   "dep": "2026-12-30"
   },
   {
    "c": "uae",
@@ -1300,31 +1237,6 @@
    "dep": "2027-01-12"
   },
   {
-   "c": "maldives",
-   "ph": "maldives",
-   "fb": "maldives",
-   "hot": 1,
-   "r": {
-    "ru": "Мальдивы, Мале — Новый год",
-    "uz": "Maldiv orollari, Male — Yangi yil",
-    "en": "Maldives, Malé — New Year"
-   },
-   "h": "Barceló Nasandhura Malé 5★",
-   "d": {
-    "ru": "30 декабря 2026 – 6 января 2027 · 7 ночей, перелёт Uzbekistan Airways, трансфер и страховка; новогодний гала-ужин; цена с человека (за двоих — 3 850 $)",
-    "uz": "2026-yil 30-dekabr – 2027-yil 6-yanvar · 7 kecha, Uzbekistan Airways parvozi, transfer va sug‘urta; Yangi yil gala-kechasi; narx bir kishi uchun (ikki kishiga — 3 850 $)",
-    "en": "30 Dec 2026 – 6 Jan 2027 · 7 nights, Uzbekistan Airways flight, transfer and insurance; New Year gala dinner; price per person (for two — 3 850 $)"
-   },
-   "m": {
-    "ru": "Завтраки",
-    "uz": "Nonushta",
-    "en": "Breakfast"
-   },
-   "p": "1 925 $",
-   "pp": "pp",
-   "dep": "2026-12-30"
-  },
-  {
    "c": "vietnam",
    "ph": "vietnam",
    "fb": "vietnam",
@@ -1406,31 +1318,6 @@
    "p": "994 $",
    "pp": "pp",
    "dep": "2027-01-02"
-  },
-  {
-   "c": "maldives",
-   "ph": "maldives",
-   "fb": "maldives",
-   "hot": 1,
-   "r": {
-    "ru": "Мальдивы — Новый год",
-    "uz": "Maldiv orollari — Yangi yil",
-    "en": "Maldives — New Year"
-   },
-   "h": "Swarn by Hawks Hotels 4★",
-   "d": {
-    "ru": "30 декабря 2026 – 6 января 2027 · 7 ночей, перелёт Uzbekistan Airways, трансфер и страховка; новогодний гала-ужин; цена с человека при 2-местном размещении (за двоих — 2 900 $)",
-    "uz": "2026-yil 30-dekabr – 2027-yil 6-yanvar · 7 kecha, Uzbekistan Airways parvozi, transfer va sug‘urta; Yangi yil gala-kechasi; narx ikki kishilik joylashuvda bir kishi uchun (ikki kishiga — 2 900 $)",
-    "en": "30 Dec 2026 – 6 Jan 2027 · 7 nights, Uzbekistan Airways flight, transfer and insurance; New Year gala dinner; price per person in a double room (for two — 2 900 $)"
-   },
-   "m": {
-    "ru": "Завтраки",
-    "uz": "Nonushta",
-    "en": "Breakfast"
-   },
-   "p": "1 450 $",
-   "pp": "pp",
-   "dep": "2026-12-30"
   },
   {
    "c": "uae",
@@ -2076,6 +1963,89 @@
    },
    "pp": "pp",
    "dep": "2027-03-30"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Хайнань, Санья",
+    "uz": "Xaynan, Sanya",
+    "en": "Hainan, Sanya"
+   },
+   "h": "Sanya Conifer Resort 5★",
+   "d": {
+    "ru": "13–21 января 2027 · 7 ночей, прямой рейс Uzbekistan Airways, трансфер, страховка; цена с человека (за двоих — от 3 036 $)",
+    "uz": "2027-yil 13–21-yanvar · 7 kecha, Uzbekistan Airways to‘g‘ridan-to‘g‘ri reysi, transfer, sug‘urta; narx bir kishiga (ikki kishi uchun — 3 036 $ dan)",
+    "en": "13–21 Jan 2027 · 7 nights, direct Uzbekistan Airways flight, transfer, insurance; price per person (for two — from 3 036 $)"
+   },
+   "m": {
+    "ru": "по концепции отеля",
+    "uz": "mehmonxona konsepsiyasiga ko‘ra",
+    "en": "as per hotel concept"
+   },
+   "p": {
+    "ru": "от 1 518 $",
+    "uz": "1 518 $ dan",
+    "en": "from 1 518 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-13"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Millennium Central Downtown",
+   "d": {
+    "ru": "7–14 января 2027 · 7 ночей, перелёт, трансфер; цена при 2-местном размещении (за двоих — 1 730 $); семья 2+1 — 725 $ с человека (2 175 $)",
+    "uz": "2027-yil 7–14-yanvar · 7 kecha, parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 730 $); 2+1 oila — bir kishiga 725 $ (2 175 $)",
+    "en": "7–14 Jan 2027 · 7 nights, flight, transfer; price per person in a double room (for two — 1 730 $); 2+1 family — 725 $ per person (2 175 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "865 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "mauritius",
+   "ph": "mauritius",
+   "fb": "mauritius",
+   "hot": 1,
+   "r": {
+    "ru": "Маврикий",
+    "uz": "Mavrikiy",
+    "en": "Mauritius"
+   },
+   "h": "Casuarina Resort & Spa 4★",
+   "d": {
+    "ru": "11–19 января 2027 · 8 ночей, прямой рейс Uzbekistan Airways, трансфер, страховка; цена при 2-местном размещении (за двоих — 5 510 $) + туристический сбор 3 € за ночь",
+    "uz": "2027-yil 11–19-yanvar · 8 kecha, Uzbekistan Airways to‘g‘ridan-to‘g‘ri reysi, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 5 510 $) + turistik yig‘im kechasiga 3 €",
+    "en": "11–19 Jan 2027 · 8 nights, direct Uzbekistan Airways flight, transfer, insurance; price per person in a double room (for two — 5 510 $) + tourist tax 3 € per night"
+   },
+   "p": {
+    "ru": "2 755 $ + тур. сбор 3 €/ночь",
+    "uz": "2 755 $ + turistik yig‘im 3 €/kecha",
+    "en": "2 755 $ + tourist tax 3 €/night"
+   },
+   "pp": "pp",
+   "dep": "2027-01-11",
+   "m": {
+    "ru": "по концепции отеля",
+    "uz": "mehmonxona konsepsiyasiga ko‘ra",
+    "en": "as per hotel concept"
+   }
   }
  ]
 }
