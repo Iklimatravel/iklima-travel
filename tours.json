@@ -1989,79 +1989,183 @@
    "dep": "2027-01-10"
   },
   {
-    "c": "egypt",
-    "ph": "egypt",
-    "fb": "egypt",
-    "hot": 1,
-    "r": {
-      "ru": "Шарм-эль-Шейх",
-      "uz": "Sharm-el-Sheyx",
-      "en": "Sharm El Sheikh"
-    },
-    "h": "Amarina Sun Resort 5★",
-    "d": {
-      "ru": "7–21 января 2027 · 14 ночей, всё включено, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 2 294 $)",
-      "uz": "2027-yil 7–21-yanvar · 14 kecha, hammasi ichida, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 2 294 $)",
-      "en": "7–21 Jan 2027 · 14 nights, all inclusive, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 294 $)"
-    },
-    "m": {
-      "ru": "всё включено",
-      "uz": "hammasi ichida",
-      "en": "all inclusive"
-    },
-    "p": "1 147 $",
-    "pp": "pp",
-    "dep": "2027-01-07"
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Amarina Sun Resort 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, всё включено, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 2 294 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, hammasi ichida, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 2 294 $)",
+    "en": "7–21 Jan 2027 · 14 nights, all inclusive, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 294 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 147 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
   },
   {
-    "c": "egypt",
-    "ph": "egypt",
-    "fb": "egypt",
-    "hot": 1,
-    "r": {
-      "ru": "Шарм-эль-Шейх",
-      "uz": "Sharm-el-Sheyx",
-      "en": "Sharm El Sheikh"
-    },
-    "h": "Charmillion Club Resort 5★",
-    "d": {
-      "ru": "7–21 января 2027 · 14 ночей, всё включено, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении",
-      "uz": "2027-yil 7–21-yanvar · 14 kecha, hammasi ichida, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga",
-      "en": "7–21 Jan 2027 · 14 nights, all inclusive, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room"
-    },
-    "m": {
-      "ru": "всё включено",
-      "uz": "hammasi ichida",
-      "en": "all inclusive"
-    },
-    "p": "1 436 $",
-    "pp": "pp",
-    "dep": "2027-01-07"
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Charmillion Club Resort 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, всё включено, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, hammasi ichida, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga",
+    "en": "7–21 Jan 2027 · 14 nights, all inclusive, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 436 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
   },
   {
-    "c": "egypt",
-    "ph": "egypt",
-    "fb": "egypt",
-    "hot": 1,
-    "r": {
-      "ru": "Шарм-эль-Шейх",
-      "uz": "Sharm-el-Sheyx",
-      "en": "Sharm El Sheikh"
-    },
-    "h": "Pickalbatros Royal Moderna 5★",
-    "d": {
-      "ru": "7–21 января 2027 · 14 ночей, всё включено, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении",
-      "uz": "2027-yil 7–21-yanvar · 14 kecha, hammasi ichida, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga",
-      "en": "7–21 Jan 2027 · 14 nights, all inclusive, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room"
-    },
-    "m": {
-      "ru": "всё включено",
-      "uz": "hammasi ichida",
-      "en": "all inclusive"
-    },
-    "p": "1 515 $",
-    "pp": "pp",
-    "dep": "2027-01-07"
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Pickalbatros Royal Moderna 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, всё включено, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, hammasi ichida, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga",
+    "en": "7–21 Jan 2027 · 14 nights, all inclusive, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 515 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "qatar",
+   "hot": 1,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "Jouri, A Murwab Hotel 4★",
+   "d": {
+    "ru": "4–11 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена для семьи 2+2 (818 $ с человека); семья 2+1 — 2 470 $ (823 $ с человека)",
+    "uz": "2027-yil 4–11-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 818 $); 2+1 oila — 2 470 $ (1 kishiga 823 $)",
+    "en": "4–11 Jan 2027 · 7 nights, flight, transfer, insurance; price for a family of 2+2 (818 $ per person); family of 2+1 — 2 470 $ (823 $ per person)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "3 270 $",
+   "pp": "fam",
+   "dep": "2027-01-04"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "qatar",
+   "hot": 1,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "VIP Hotel Doha 5★",
+   "d": {
+    "ru": "4–11 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — 1 820 $)",
+    "uz": "2027-yil 4–11-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 820 $)",
+    "en": "4–11 Jan 2027 · 7 nights, flight, transfer, insurance; price per person in a double room (for two — 1 820 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "910 $",
+   "pp": "pp",
+   "dep": "2027-01-04"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 1,
+   "r": {
+    "ru": "Стамбул · Памуккале · Чанаккале · Анталья",
+    "uz": "Istanbul · Pamukkale · Chanakkale · Antalya",
+    "en": "Istanbul · Pamukkale · Çanakkale · Antalya"
+   },
+   "h": "Экскурсионный тур, 4 города",
+   "d": {
+    "ru": "27 января – 2 февраля 2027 · 6 ночей, перелёт, экскурсии, гид, трансфер, страховка",
+    "uz": "2027-yil 27-yanvar – 2-fevral · 6 kecha, parvoz, ekskursiyalar, gid, transfer, sug‘urta",
+    "en": "27 Jan – 2 Feb 2027 · 6 nights, flight, excursions, guide, transfer, insurance"
+   },
+   "m": {
+    "ru": "2-разовое питание",
+    "uz": "2 mahal ovqatlanish",
+    "en": "2 meals a day"
+   },
+   "p": {
+    "ru": "535 $ + 250 $ услуги гида",
+    "uz": "535 $ + 250 $ gid xizmati",
+    "en": "535 $ + 250 $ guide fee"
+   },
+   "pp": "pp",
+   "dep": "2027-01-27"
+  },
+  {
+   "c": "turkey",
+   "ph": "turkey",
+   "fb": "turkey",
+   "hot": 0,
+   "r": {
+    "ru": "Сиде",
+    "uz": "Side",
+    "en": "Side"
+   },
+   "h": "Selge Beach Halal Hotel",
+   "d": {
+    "ru": "25 мая – 1 июня 2027 · 7 ночей, перелёт Uzbekistan Airways; цена для семьи 2+2, дети до 12 лет (1 100 $ с человека)",
+    "uz": "2027-yil 25-may – 1-iyun · 7 kecha, Uzbekistan Airways parvozi; narx 2+2 oila uchun, 12 yoshgacha bolalar (1 kishiga 1 100 $)",
+    "en": "25 May – 1 Jun 2027 · 7 nights, Uzbekistan Airways flight; price for a family of 2+2, children under 12 (1 100 $ per person)"
+   },
+   "m": {
+    "ru": "уточняется при бронировании",
+    "uz": "bron qilishda aniqlanadi",
+    "en": "confirmed at booking"
+   },
+   "p": "4 400 $",
+   "pp": "fam",
+   "dep": "2027-05-25"
   }
  ]
 }
