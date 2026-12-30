@@ -570,21 +570,21 @@
     "uz": "Istanbul · Kappadokiya · Antalya",
     "en": "Istanbul · Cappadocia · Antalya"
    },
-   "h": "Экскурсионный тур, отели 4–5★",
+   "h": "Экскурсионный тур, отели 5★",
    "d": {
-    "ru": "16 января 2027 · 6 ночей, перелёт Turkish Airlines из Ташкента, русскоязычный гид, трансферы",
-    "uz": "2027-yil 16-yanvar · 6 kecha, Toshkentdan Turkish Airlines parvozi, rus tilida gid, transferlar",
-    "en": "16 Jan 2027 · 6 nights, Turkish Airlines flight from Tashkent, Russian-speaking guide, transfers"
+    "ru": "16–22 января 2027 (также 30 января – 5 февраля) · 6 ночей, перелёт Turkish Airlines (багаж 23 кг), экскурсии, гид, страховка; последняя ночь в Анталии — всё включено; цена при 2-местном размещении (за двоих — 1 226 $)",
+    "uz": "2027-yil 16–22-yanvar (shuningdek 30-yanvar – 5-fevral) · 6 kecha, Turkish Airlines parvozi (bagaj 23 kg), ekskursiyalar, gid, sug‘urta; Antalyadagi oxirgi kecha — hammasi ichida; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 226 $)",
+    "en": "16–22 Jan 2027 (also 30 Jan – 5 Feb) · 6 nights, Turkish Airlines flight (23 kg baggage), excursions, guide, insurance; last night in Antalya all inclusive; price per person in a double room (for two — 1 226 $)"
    },
    "m": {
-    "ru": "завтрак + ужин",
-    "uz": "nonushta + kechki ovqat",
-    "en": "breakfast + dinner"
+    "ru": "полупансион",
+    "uz": "yarim pansion",
+    "en": "half board"
    },
    "p": {
-    "ru": "650 $ + 250 $ на месте",
-    "uz": "650 $ + joyida 250 $",
-    "en": "650 $ + 250 $ on site"
+    "ru": "613 $ + 250 $ по прилёту",
+    "uz": "613 $ + yetib kelganda 250 $",
+    "en": "613 $ + 250 $ on arrival"
    },
    "pp": "pp",
    "dep": "2027-01-16"
@@ -2166,6 +2166,64 @@
    "p": "4 400 $",
    "pp": "fam",
    "dep": "2027-05-25"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Wyndham Grand Phu Quoc 5★",
+   "d": {
+    "ru": "6–13 января 2027 · 7 ночей, перелёт Uzbekistan Airways; цена при 2-местном размещении (за двоих — 5 500 $), осталось 2 номера",
+    "uz": "2027-yil 6–13-yanvar · 7 kecha, Uzbekistan Airways parvozi; narx 2 kishilik joylashuvda (ikki kishi uchun — 5 500 $), 2 ta xona qoldi",
+    "en": "6–13 Jan 2027 · 7 nights, Uzbekistan Airways flight; price per person in a double room (for two — 5 500 $), 2 rooms left"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": {
+    "ru": "2 750 $",
+    "uz": "2 750 $",
+    "en": "2 750 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-06"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай, Палм-Джумейра",
+    "uz": "Dubay, Palm Jumeyra",
+    "en": "Dubai, Palm Jumeirah"
+   },
+   "h": "Aloft Palm Jumeirah 4★",
+   "d": {
+    "ru": "10–15 января 2027 · 5 ночей, перелёт, трансфер; цена при 2-местном размещении (за двоих — от 1 700 $)",
+    "uz": "2027-yil 10–15-yanvar · 5 kecha, parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 700 $ dan)",
+    "en": "10–15 Jan 2027 · 5 nights, flight, transfer; price per person in a double room (for two — from 1 700 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": {
+    "ru": "от 850 $",
+    "uz": "850 $ dan",
+    "en": "from 850 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-10"
   }
  ]
 }
