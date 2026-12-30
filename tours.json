@@ -1,5 +1,5 @@
 {
- "updated": "29.12.2026",
+ "updated": "30.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
@@ -176,73 +176,6 @@
    "p": "1 312 $",
    "pp": "pp",
    "dep": "2027-01-28"
-  },
-  {
-   "c": "uae",
-   "ph": "rak",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Рас-эль-Хайма, о. Марджан",
-    "uz": "Ras al-Xayma, Marjan oroli",
-    "en": "Ras Al Khaimah, Marjan Island"
-   },
-   "h": "DoubleTree by Hilton Resort & Spa Marjan Island 5★",
-   "d": {
-    "ru": "Вылет 31 декабря 2026 · 6 ночей; цена для семьи 2+2 (1 315 $ с человека)",
-    "uz": "Uchish 2026-yil 31-dekabr · 6 kecha; narx 2+2 oila uchun (1 kishiga 1 315 $)",
-    "en": "Departure 31 Dec 2026 · 6 nights; price for a family of 2+2 (1 315 $ per person)"
-   },
-   "m": "All Inclusive",
-   "p": "5 260 $",
-   "pp": "fam",
-   "dep": "2026-12-31"
-  },
-  {
-   "c": "uae",
-   "ph": "uae",
-   "fb": "uae",
-   "hot": 1,
-   "r": {
-    "ru": "Дубай, Аль-Барша, Новый год",
-    "uz": "Dubay, Al-Barsha, Yangi yil",
-    "en": "Dubai, Al Barsha, New Year"
-   },
-   "h": "Novotel Dubai Al Barsha 4★",
-   "d": {
-    "ru": "Вылет 31 декабря 2026 · 6 ночей; цена для семьи 2+2 (995 $ с человека)",
-    "uz": "Uchish 2026-yil 31-dekabr · 6 kecha; narx 2+2 oila uchun (1 kishiga 995 $)",
-    "en": "Departure 31 Dec 2026 · 6 nights; price for a family of 2+2 (995 $ per person)"
-   },
-   "m": {
-    "ru": "питание — уточняйте у менеджера",
-    "uz": "ovqatlanish — menejerdan aniqlang",
-    "en": "meals — ask our manager"
-   },
-   "p": "3 980 $",
-   "pp": "fam",
-   "dep": "2026-12-31"
-  },
-  {
-   "c": "egypt",
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 1,
-   "r": {
-    "ru": "Шарм-эль-Шейх, Новый год",
-    "uz": "Sharm al-Shayx, Yangi yil",
-    "en": "Sharm El Sheikh, New Year"
-   },
-   "h": "Parrotel Beach Resort 5★",
-   "d": {
-    "ru": "31 декабря 2026 – 7 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена для семьи 2+2 (1 180 $ с человека)",
-    "uz": "2026-yil 31-dekabr – 2027-yil 7-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2+2 oila uchun (1 kishiga 1 180 $)",
-    "en": "31 Dec 2026 – 7 Jan 2027 · 7 nights, flight, transfer, insurance; price for a family of 2+2 (1 180 $ per person)"
-   },
-   "m": "All Inclusive",
-   "p": "4 720 $",
-   "pp": "fam",
-   "dep": "2026-12-31"
   },
   {
    "c": "thai",
@@ -950,31 +883,6 @@
    "dep": "2027-01-07"
   },
   {
-   "c": "azer",
-   "ph": "baku",
-   "fb": "custom",
-   "hot": 1,
-   "r": {
-    "ru": "Баку, Новый год",
-    "uz": "Boku, Yangi yil",
-    "en": "Baku, New Year"
-   },
-   "h": "Premier Palace Baku 5★",
-   "d": {
-    "ru": "31 декабря 2026 – 7 января 2027 · 7 ночей, перелёт из Ташкента; цена при 2-местном размещении (за двоих — 1 000 $)",
-    "uz": "31.12.2026–07.01.2027 · 7 kecha, Toshkentdan parvoz; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 000 $)",
-    "en": "31 Dec 2026–7 Jan 2027 · 7 nights, flight from Tashkent; price per person in a double room (for two — 1 000 $)"
-   },
-   "m": {
-    "ru": "Завтраки",
-    "uz": "Nonushta",
-    "en": "Breakfast"
-   },
-   "p": "500 $",
-   "pp": "pp",
-   "dep": "2026-12-31"
-  },
-  {
    "c": "turkey",
    "ph": "turkey",
    "fb": "turkey",
@@ -1349,35 +1257,6 @@
    "dep": "2027-01-13"
   },
   {
-   "c": "azer",
-   "ph": "baku",
-   "fb": "custom",
-   "hot": 1,
-   "r": {
-    "ru": "Баку, Новый год",
-    "uz": "Boku, Yangi yil",
-    "en": "Baku, New Year"
-   },
-   "h": "Grand Hotel Europe Baku 5★",
-   "d": {
-    "ru": "31 декабря 2026 – 7 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — 1 180 $)",
-    "uz": "31.12.2026–07.01.2027 · 7 kecha, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 180 $)",
-    "en": "31 Dec 2026–7 Jan 2027 · 7 nights, flight, transfer, insurance; price per person in a double room (for two — 1 180 $)"
-   },
-   "m": {
-    "ru": "Завтраки",
-    "uz": "Nonushta",
-    "en": "Breakfast"
-   },
-   "p": {
-    "ru": "от 590 $",
-    "uz": "590 $ dan",
-    "en": "from 590 $"
-   },
-   "pp": "pp",
-   "dep": "2026-12-31"
-  },
-  {
    "c": "uae",
    "ph": "uae",
    "fb": "uae",
@@ -1580,81 +1459,6 @@
     "en": "11–18 Jan 2027 · 7 nights, flight, transfer, insurance; price per person in a double room (for two — 1 570 $)"
    },
    "p": "785 $"
-  },
-  {
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 0,
-   "c": "egypt",
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "pp": "pp",
-   "m": {
-    "ru": "питание, новогодний ужин",
-    "uz": "ovqat, yangi yil kechki ovqati",
-    "en": "meals, New Year dinner"
-   },
-   "h": "Cleopatra Luxury Resort Sharm 5★",
-   "p": "1 930 $",
-   "dep": "2026-12-31",
-   "d": {
-    "ru": "31 декабря – 7 января · 7 ночей, прямой рейс Centrum Air из Ташкента, багаж 23 кг + ручная кладь 5 кг, трансфер, страховка; цена за человека в двухместном номере, 16+",
-    "uz": "2026-yil 31-dekabr – 2027-yil 7-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Centrum Air parvozi, bagaj 23 kg + qo‘l yuki 5 kg, transfer, sug‘urta; narx 2 kishilik xonada bir kishi uchun",
-    "en": "31 Dec – 7 Jan · 7 nights, direct Centrum Air flight from Tashkent, 23 kg baggage + 5 kg hand luggage, transfer, insurance; price per person in a double room, 16+"
-   }
-  },
-  {
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 0,
-   "c": "egypt",
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "pp": "pp",
-   "m": {
-    "ru": "питание, новогодний ужин",
-    "uz": "ovqat, yangi yil kechki ovqati",
-    "en": "meals, New Year dinner"
-   },
-   "h": "Park Regency 5★",
-   "p": "1 950 $",
-   "dep": "2026-12-31",
-   "d": {
-    "ru": "31 декабря – 7 января · 7 ночей, прямой рейс Centrum Air из Ташкента, багаж 23 кг + ручная кладь 5 кг, трансфер, страховка; цена за человека в двухместном номере",
-    "uz": "2026-yil 31-dekabr – 2027-yil 7-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Centrum Air parvozi, bagaj 23 kg + qo‘l yuki 5 kg, transfer, sug‘urta; narx 2 kishilik xonada bir kishi uchun",
-    "en": "31 Dec – 7 Jan · 7 nights, direct Centrum Air flight from Tashkent, 23 kg baggage + 5 kg hand luggage, transfer, insurance; price per person in a double room"
-   }
-  },
-  {
-   "ph": "egypt",
-   "fb": "egypt",
-   "hot": 0,
-   "c": "egypt",
-   "r": {
-    "ru": "Шарм-эль-Шейх",
-    "uz": "Sharm-el-Shayx",
-    "en": "Sharm El Sheikh"
-   },
-   "pp": "pp",
-   "m": {
-    "ru": "питание, новогодний ужин",
-    "uz": "ovqat, yangi yil kechki ovqati",
-    "en": "meals, New Year dinner"
-   },
-   "h": "Maritim Jolie Ville Resort & Casino 5★",
-   "p": "2 140 $",
-   "dep": "2026-12-31",
-   "d": {
-    "ru": "31 декабря – 7 января · 7 ночей, прямой рейс Centrum Air из Ташкента, багаж 23 кг + ручная кладь 5 кг, трансфер, страховка; цена за человека в двухместном номере",
-    "uz": "2026-yil 31-dekabr – 2027-yil 7-yanvar · 7 kecha, Toshkentdan to‘g‘ridan-to‘g‘ri Centrum Air parvozi, bagaj 23 kg + qo‘l yuki 5 kg, transfer, sug‘urta; narx 2 kishilik xonada bir kishi uchun",
-    "en": "31 Dec – 7 Jan · 7 nights, direct Centrum Air flight from Tashkent, 23 kg baggage + 5 kg hand luggage, transfer, insurance; price per person in a double room"
-   }
   },
   {
    "c": "qatar",
@@ -2100,6 +1904,89 @@
    },
    "pp": "pp",
    "dep": "2027-01-13"
+  },
+  {
+   "c": "thai",
+   "ph": "thai",
+   "fb": "custom",
+   "hot": 0,
+   "r": {
+    "ru": "Пхукет, пляж Ката",
+    "uz": "Puket, Kata plyaji",
+    "en": "Phuket, Kata Beach"
+   },
+   "h": "Kata On Sea Bungalows 3★",
+   "d": {
+    "ru": "21–28 февраля 2027 · 7 ночей, перелёт из Ташкента, виза включена; цена при 2-местном размещении (за двоих — 2 156 $)",
+    "uz": "2027-yil 21–28-fevral · 7 kecha, Toshkentdan parvoz, viza kiritilgan; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 156 $)",
+    "en": "21–28 Feb 2027 · 7 nights, flight from Tashkent, visa incl.; price per person in a double room (for two — 2 156 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 078 $",
+   "pp": "pp",
+   "dep": "2027-02-21"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 0,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Pullman Phu Quoc Beach Resort 5★",
+   "d": {
+    "ru": "30 января – 7 февраля 2027 · 7 ночей, прямой рейс Uzbekistan Airways, трансфер, страховка; цена при 2-местном размещении (за двоих — от 4 448 $)",
+    "uz": "2027-yil 30-yanvar – 7-fevral · 7 kecha, Uzbekistan Airways to‘g‘ridan-to‘g‘ri reysi, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 4 448 $ dan)",
+    "en": "30 Jan – 7 Feb 2027 · 7 nights, direct Uzbekistan Airways flight, transfer, insurance; price per person in a double room (for two — from 4 448 $)"
+   },
+   "m": {
+    "ru": "по концепции отеля",
+    "uz": "mehmonxona konsepsiyasi bo‘yicha",
+    "en": "per hotel concept"
+   },
+   "p": {
+    "ru": "от 2 224 $",
+    "uz": "2 224 $ dan",
+    "en": "from 2 224 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-30"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Ibis Mall Avenue Dubai 3★",
+   "d": {
+    "ru": "10–15 января 2027 · 5 ночей, перелёт, трансфер; цена при 2-местном размещении (за двоих — от 1 460 $)",
+    "uz": "2027-yil 10–15-yanvar · 5 kecha, parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 460 $ dan)",
+    "en": "10–15 Jan 2027 · 5 nights, flight, transfer; price per person in a double room (for two — from 1 460 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": {
+    "ru": "от 730 $",
+    "uz": "730 $ dan",
+    "en": "from 730 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-10"
   }
  ]
 }
