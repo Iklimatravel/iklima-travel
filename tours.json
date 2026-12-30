@@ -1987,6 +1987,81 @@
    },
    "pp": "pp",
    "dep": "2027-01-10"
+  },
+  {
+    "c": "egypt",
+    "ph": "egypt",
+    "fb": "egypt",
+    "hot": 1,
+    "r": {
+      "ru": "Шарм-эль-Шейх",
+      "uz": "Sharm-el-Sheyx",
+      "en": "Sharm El Sheikh"
+    },
+    "h": "Amarina Sun Resort 5★",
+    "d": {
+      "ru": "7–21 января 2027 · 14 ночей, всё включено, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 2 294 $)",
+      "uz": "2027-yil 7–21-yanvar · 14 kecha, hammasi ichida, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 2 294 $)",
+      "en": "7–21 Jan 2027 · 14 nights, all inclusive, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 294 $)"
+    },
+    "m": {
+      "ru": "всё включено",
+      "uz": "hammasi ichida",
+      "en": "all inclusive"
+    },
+    "p": "1 147 $",
+    "pp": "pp",
+    "dep": "2027-01-07"
+  },
+  {
+    "c": "egypt",
+    "ph": "egypt",
+    "fb": "egypt",
+    "hot": 1,
+    "r": {
+      "ru": "Шарм-эль-Шейх",
+      "uz": "Sharm-el-Sheyx",
+      "en": "Sharm El Sheikh"
+    },
+    "h": "Charmillion Club Resort 5★",
+    "d": {
+      "ru": "7–21 января 2027 · 14 ночей, всё включено, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении",
+      "uz": "2027-yil 7–21-yanvar · 14 kecha, hammasi ichida, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga",
+      "en": "7–21 Jan 2027 · 14 nights, all inclusive, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room"
+    },
+    "m": {
+      "ru": "всё включено",
+      "uz": "hammasi ichida",
+      "en": "all inclusive"
+    },
+    "p": "1 436 $",
+    "pp": "pp",
+    "dep": "2027-01-07"
+  },
+  {
+    "c": "egypt",
+    "ph": "egypt",
+    "fb": "egypt",
+    "hot": 1,
+    "r": {
+      "ru": "Шарм-эль-Шейх",
+      "uz": "Sharm-el-Sheyx",
+      "en": "Sharm El Sheikh"
+    },
+    "h": "Pickalbatros Royal Moderna 5★",
+    "d": {
+      "ru": "7–21 января 2027 · 14 ночей, всё включено, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении",
+      "uz": "2027-yil 7–21-yanvar · 14 kecha, hammasi ichida, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga",
+      "en": "7–21 Jan 2027 · 14 nights, all inclusive, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room"
+    },
+    "m": {
+      "ru": "всё включено",
+      "uz": "hammasi ichida",
+      "en": "all inclusive"
+    },
+    "p": "1 515 $",
+    "pp": "pp",
+    "dep": "2027-01-07"
   }
  ]
 }
