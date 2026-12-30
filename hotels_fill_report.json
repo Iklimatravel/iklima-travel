@@ -1,13 +1,10 @@
 {
- "time": "2026-12-30 17:01 UTC",
+ "time": "2026-12-30 22:50 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
-  "Canonnier Beachcomber Golf Resort & Spa 4★",
-  "Victoria Beachcomber Resort & Spa 4★",
-  "Trou aux Biches Beachcomber Golf Resort & Spa 5★",
   "Dinarobin Beachcomber Golf Resort & Spa 5★",
   "Экскурсионный тур «Великолепный век», отели 4–5★",
-  "Экскурсионный тур, отели 4–5★",
+  "Экскурсионный тур, отели 5★",
   "Swandor Hotels & Resorts Cam Ranh 5★",
   "Crystal Waterworld Aqua 5★",
   "Crystal Tat Beach Pearl 5★",
@@ -23,24 +20,27 @@
   "Amarina Sun Resort 5★",
   "Charmillion Club Resort 5★",
   "Pickalbatros Royal Moderna 5★",
+  "Wyndham Grand Phu Quoc 5★",
+  "Aloft Palm Jumeirah 4★",
   "Rixos Sharm El Sheikh",
   "Rixos Premium Seagate",
   "Steigenberger Alcazar",
   "Baron Resort Sharm El Sheikh",
   "Savoy Sharm El Sheikh",
   "Sierra Sharm El Sheikh",
-  "Sentido Reef Oasis Senses Resort"
+  "Sentido Reef Oasis Senses Resort",
+  "Xperience Kiroseiz Park Land"
  ],
  "added": 0,
  "report": [
-  "⚠️ Victoria Beachcomber Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Dinarobin Beachcomber Golf Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ Trou aux Biches Beachcomber Golf Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Canonnier Beachcomber Golf Resort & Spa: ни официального сайта, ни страницы туроператора не найдено"
+  "⚠️ Экскурсионный тур, отели: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Экскурсионный тур «Великолепный век», отели 4–: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)"
  ],
  "errors": [
   "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
-  "grounded_urls: у всех бесплатных моделей исчерпан лимит",
+  "grounded_urls: Gemini: нет ответа",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
   "grounded_urls: у всех бесплатных моделей исчерпан лимит",
