@@ -1,10 +1,7 @@
 {
- "time": "2026-12-30 22:50 UTC",
+ "time": "2026-12-31 07:58 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
-  "Dinarobin Beachcomber Golf Resort & Spa 5★",
-  "Экскурсионный тур «Великолепный век», отели 4–5★",
-  "Экскурсионный тур, отели 5★",
   "Swandor Hotels & Resorts Cam Ranh 5★",
   "Crystal Waterworld Aqua 5★",
   "Crystal Tat Beach Pearl 5★",
@@ -13,6 +10,14 @@
   "Fourteen Roses Beach Hotel 3★",
   "Oasia Suites Kuala Lumpur 4★",
   "Seti Sharm Resort 4★",
+  "WorldHotels Long Beach Resort Phu Quoc 5★",
+  "The Up Phu Quoc 4★",
+  "Wyndham Garden Grandworld Phu Quoc 4★",
+  "Gevora Hotel 4★",
+  "Mövenpick Hotel Apartments Al Mamzar Dubai 4★",
+  "Ngoc Chau Hotel 3★",
+  "Crystal Paraiso Aqua Collection 5★",
+  "MD Hotel by Gewan 4★",
   "Muong Thanh Luxury Vien Trieu 5★",
   "Kata On Sea Bungalows 3★",
   "Pullman Phu Quoc Beach Resort 5★",
@@ -22,21 +27,16 @@
   "Pickalbatros Royal Moderna 5★",
   "Wyndham Grand Phu Quoc 5★",
   "Aloft Palm Jumeirah 4★",
+  "Al Khoory Atrium 4★",
   "Rixos Sharm El Sheikh",
-  "Rixos Premium Seagate",
-  "Steigenberger Alcazar",
-  "Baron Resort Sharm El Sheikh",
-  "Savoy Sharm El Sheikh",
-  "Sierra Sharm El Sheikh",
-  "Sentido Reef Oasis Senses Resort",
-  "Xperience Kiroseiz Park Land"
+  "Rixos Premium Seagate"
  ],
  "added": 0,
  "report": [
-  "⚠️ Dinarobin Beachcomber Golf Resort & Spa: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Swandor Hotels & Resorts Cam Ranh: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ Экскурсионный тур, отели: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Экскурсионный тур «Великолепный век», отели 4–: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)"
+  "⚠️ Crystal Waterworld Aqua: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Crystal Tat Beach Pearl: ни официального сайта, ни страницы туроператора не найдено"
  ],
  "errors": [
   "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
