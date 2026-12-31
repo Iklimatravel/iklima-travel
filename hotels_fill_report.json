@@ -1,10 +1,7 @@
 {
- "time": "2026-12-31 07:58 UTC",
+ "time": "2026-12-31 17:13 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
-  "Swandor Hotels & Resorts Cam Ranh 5★",
-  "Crystal Waterworld Aqua 5★",
-  "Crystal Tat Beach Pearl 5★",
   "Armas Gul Beach 5★",
   "Amara Comfort Resort 5★",
   "Fourteen Roses Beach Hotel 3★",
@@ -29,14 +26,17 @@
   "Aloft Palm Jumeirah 4★",
   "Al Khoory Atrium 4★",
   "Rixos Sharm El Sheikh",
-  "Rixos Premium Seagate"
+  "Rixos Premium Seagate",
+  "Sunrise Arabian Beach Resort",
+  "Sunrise Montemare Resort",
+  "Steigenberger Alcazar"
  ],
  "added": 0,
  "report": [
-  "⚠️ Swandor Hotels & Resorts Cam Ranh: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Armas Gul Beach: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ Crystal Waterworld Aqua: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Crystal Tat Beach Pearl: ни официального сайта, ни страницы туроператора не найдено"
+  "⚠️ Fourteen Roses Beach Hotel: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Amara Comfort Resort: ни официального сайта, ни страницы туроператора не найдено"
  ],
  "errors": [
   "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
