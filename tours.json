@@ -1,5 +1,5 @@
 {
- "updated": "31.12.2026",
+ "updated": "01.01.2027",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
@@ -176,56 +176,6 @@
    "p": "1 312 $",
    "pp": "pp",
    "dep": "2027-01-28"
-  },
-  {
-   "c": "thai",
-   "ph": "thai",
-   "fb": "custom",
-   "hot": 1,
-   "r": {
-    "ru": "Пхукет, Патонг",
-    "uz": "Puket, Patong",
-    "en": "Phuket, Patong"
-   },
-   "h": "Mövenpick Myth Hotel Patong 5★",
-   "d": {
-    "ru": "2–9 января 2027 · 7 ночей, перелёт и виза включены",
-    "uz": "2027-yil 2–9-yanvar · 7 kecha, parvoz va viza kiritilgan",
-    "en": "2–9 Jan 2027 · 7 nights, flight & visa incl."
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "2 035 $",
-   "pp": "pp",
-   "dep": "2027-01-02"
-  },
-  {
-   "c": "thai",
-   "ph": "thai",
-   "fb": "custom",
-   "hot": 1,
-   "r": {
-    "ru": "Пхукет, Патонг",
-    "uz": "Puket, Patong",
-    "en": "Phuket, Patong"
-   },
-   "h": "iCheck Inn Central Patong",
-   "d": {
-    "ru": "2–9 января 2027 · 7 ночей, перелёт и виза включены",
-    "uz": "2027-yil 2–9-yanvar · 7 kecha, parvoz va viza kiritilgan",
-    "en": "2–9 Jan 2027 · 7 nights, flight & visa incl."
-   },
-   "m": {
-    "ru": "завтраки",
-    "uz": "nonushta",
-    "en": "breakfast"
-   },
-   "p": "1 520 $",
-   "pp": "pp",
-   "dep": "2027-01-02"
   },
   {
    "c": "turkey",
@@ -1087,35 +1037,6 @@
    "dep": "2027-01-12"
   },
   {
-   "c": "vietnam",
-   "ph": "vietnam",
-   "fb": "vietnam",
-   "hot": 1,
-   "r": {
-    "ru": "Фукуок",
-    "uz": "Fukuok",
-    "en": "Phu Quoc"
-   },
-   "h": "Ngoc Chau Hotel 3★",
-   "d": {
-    "ru": "2–12 января 2027 · 10 ночей, перелёт из Ташкента, трансфер и страховка; цена при 2-местном размещении (за двоих — от 3 272 $)",
-    "uz": "2027-yil 2–12-yanvar · 10 kecha, Toshkentdan parvoz, transfer va sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 3 272 $ dan)",
-    "en": "2–12 Jan 2027 · 10 nights, flight from Tashkent, transfer and insurance; price based on double occupancy (for two — from 3 272 $)"
-   },
-   "m": {
-    "ru": "Завтраки",
-    "uz": "Nonushta",
-    "en": "Breakfast"
-   },
-   "p": {
-    "ru": "от 1 636 $",
-    "uz": "1 636 $ dan",
-    "en": "from 1 636 $"
-   },
-   "pp": "pp",
-   "dep": "2027-01-02"
-  },
-  {
    "c": "turkey",
    "ph": "turkey",
    "fb": "turkey",
@@ -1143,31 +1064,6 @@
    },
    "pp": "pp",
    "dep": "2027-05-22"
-  },
-  {
-   "c": "malaysia",
-   "ph": "malaysia",
-   "fb": "malaysia",
-   "hot": 1,
-   "r": {
-    "ru": "Лангкави",
-    "uz": "Langkavi",
-    "en": "Langkawi"
-   },
-   "h": "Bella Vista Waterfront Resort 3★",
-   "d": {
-    "ru": "Вылет 2 января 2027 · 6 ночей, перелёт Ташкент – Лангкави, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 1 988 $)",
-    "uz": "2027-yil 2-yanvar uchish · 6 kecha, Toshkent – Langkavi parvozi, transfer, sug‘urta; narx ikki kishilik joylashuvda bir kishi uchun (ikki kishiga — 1 988 $)",
-    "en": "Departure 2 Jan 2027 · 6 nights, Tashkent – Langkawi flight, transfer, insurance; price per person in a double room (for two — 1 988 $)"
-   },
-   "m": {
-    "ru": "По программе тура",
-    "uz": "Tur dasturi bo‘yicha",
-    "en": "As per tour package"
-   },
-   "p": "994 $",
-   "pp": "pp",
-   "dep": "2027-01-02"
   },
   {
    "c": "uae",
@@ -2270,6 +2166,81 @@
    "p": "1 310 $",
    "pp": "pp",
    "dep": "2027-01-03"
+  },
+  {
+   "c": "uae",
+   "ph": "rak",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Рас-эль-Хайма, о. Марджан",
+    "uz": "Ras-al-Xayma, Marjan oroli",
+    "en": "Ras Al Khaimah, Marjan Island"
+   },
+   "h": "Rixos Bab Al Bahr 5★",
+   "d": {
+    "ru": "6–12 января 2027 · 6 ночей, свой песчаный пляж, 8 бассейнов с подогревом (за двоих — 3 010 $)",
+    "uz": "2027-yil 6–12-yanvar · 6 kecha, o‘z qumli plyaji, 8 ta isitiladigan basseyn (ikki kishi uchun — 3 010 $)",
+    "en": "6–12 Jan 2027 · 6 nights, private sandy beach, 8 heated pools (for two — 3 010 $)"
+   },
+   "m": {
+    "ru": "ультра всё включено",
+    "uz": "ultra hammasi kiritilgan",
+    "en": "ultra all inclusive"
+   },
+   "p": "1 505 $",
+   "pp": "pp",
+   "dep": "2027-01-06"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-ash-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Sharm Grand Plaza Resort 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, свой пляж, 4 бассейна (за двоих — 2 560 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, o‘z plyaji, 4 ta basseyn (ikki kishi uchun — 2 560 $)",
+    "en": "7–21 Jan 2027 · 14 nights, private beach, 4 pools (for two — 2 560 $)"
+   },
+   "m": {
+    "ru": "питание уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals on request"
+   },
+   "p": "1 280 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Mama Shelter Dubai 5★",
+   "d": {
+    "ru": "6–12 января 2027 · 6 ночей, центр Дубая, 5 минут до Бурдж-Халифа (за двоих — 1 930 $)",
+    "uz": "2027-yil 6–12-yanvar · 6 kecha, Dubay markazi, Burj Xalifagacha 5 daqiqa (ikki kishi uchun — 1 930 $)",
+    "en": "6–12 Jan 2027 · 6 nights, central Dubai, 5 minutes to Burj Khalifa (for two — 1 930 $)"
+   },
+   "m": {
+    "ru": "питание уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals on request"
+   },
+   "p": "965 $",
+   "pp": "pp",
+   "dep": "2027-01-06"
   }
  ]
 }
