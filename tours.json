@@ -2245,6 +2245,31 @@
    },
    "pp": "pp",
    "dep": "2027-01-10"
+  },
+  {
+   "c": "jordan",
+   "ph": "jordan",
+   "fb": "jordan",
+   "hot": 1,
+   "r": {
+    "ru": "Амман · Мёртвое море · Вади Рам · Акаба · Петра",
+    "uz": "Amman · O‘lik dengiz · Wadi Rum · Aqaba · Petra",
+    "en": "Amman · Dead Sea · Wadi Rum · Aqaba · Petra"
+   },
+   "h": "Экскурсионный тур, отели 3★",
+   "d": {
+    "ru": "3–9 января 2027 · 6 ночей, перелёт, трансфер, виза, экскурсии, гид, страховка; цена при 2-местном размещении (за двоих — 2 620 $); отели 4★ — 1 355 $, 5★ — 1 590 $ с человека",
+    "uz": "2027-yil 3–9-yanvar · 6 kecha, parvoz, transfer, viza, ekskursiyalar, gid, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 620 $); 4★ mehmonxonalar — 1 355 $, 5★ — 1 590 $ bir kishi uchun",
+    "en": "3–9 Jan 2027 · 6 nights, flight, transfer, visa, excursions, guide, insurance; price per person in a double room (for two — 2 620 $); 4★ hotels — 1 355 $, 5★ — 1 590 $ per person"
+   },
+   "m": {
+    "ru": "2-разовое питание",
+    "uz": "2 mahal ovqatlanish",
+    "en": "2 meals a day"
+   },
+   "p": "1 310 $",
+   "pp": "pp",
+   "dep": "2027-01-03"
   }
  ]
 }
