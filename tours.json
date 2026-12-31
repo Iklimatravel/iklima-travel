@@ -1,5 +1,5 @@
 {
- "updated": "30.12.2026",
+ "updated": "31.12.2026",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
@@ -1056,64 +1056,6 @@
    "p": "805 $",
    "pp": "pp",
    "dep": "2027-01-14"
-  },
-  {
-   "c": "maldives",
-   "ph": "maldives",
-   "fb": "maldives",
-   "hot": 1,
-   "r": {
-    "ru": "Мальдивы, Новый год",
-    "uz": "Maldiv orollari, Yangi yil",
-    "en": "Maldives, New Year"
-   },
-   "h": "Отель подбирается при бронировании",
-   "d": {
-    "ru": "Вылет 1 января 2027 · 7 ночей; цена с человека при 2-местном размещении (за двоих — от 1 998 $)",
-    "uz": "2027-yil 1-yanvar uchish · 7 kecha; narx 2 kishilik joylashuvda bir kishi uchun (ikki kishiga — 1 998 $ dan)",
-    "en": "Departure 1 Jan 2027 · 7 nights; price per person in a double room (for two — from 1 998 $)"
-   },
-   "m": {
-    "ru": "уточняется при бронировании",
-    "uz": "bron qilishda aniqlanadi",
-    "en": "confirmed at booking"
-   },
-   "p": {
-    "ru": "от 999 $",
-    "uz": "999 $ dan",
-    "en": "from 999 $"
-   },
-   "pp": "pp",
-   "dep": "2027-01-01"
-  },
-  {
-   "c": "georgia",
-   "ph": "georgia",
-   "fb": "custom",
-   "hot": 1,
-   "r": {
-    "ru": "Тбилиси, Новый год",
-    "uz": "Tbilisi, Yangi yil",
-    "en": "Tbilisi, New Year"
-   },
-   "h": "Отель подбирается при бронировании",
-   "d": {
-    "ru": "Вылет 1 января 2027 · 7 ночей; цена с человека при 2-местном размещении (за двоих — от 1 354 $)",
-    "uz": "2027-yil 1-yanvar uchish · 7 kecha; narx 2 kishilik joylashuvda bir kishi uchun (ikki kishiga — 1 354 $ dan)",
-    "en": "Departure 1 Jan 2027 · 7 nights; price per person in a double room (for two — from 1 354 $)"
-   },
-   "m": {
-    "ru": "уточняется при бронировании",
-    "uz": "bron qilishda aniqlanadi",
-    "en": "confirmed at booking"
-   },
-   "p": {
-    "ru": "от 677 $",
-    "uz": "677 $ dan",
-    "en": "from 677 $"
-   },
-   "pp": "pp",
-   "dep": "2027-01-01"
   },
   {
    "c": "uae",
@@ -2221,6 +2163,85 @@
     "ru": "от 850 $",
     "uz": "850 $ dan",
     "en": "from 850 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-10"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "qatar",
+   "hot": 1,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "Al Mansour Suites Hotel 4★",
+   "d": {
+    "ru": "4–11 января 2027 · 7 ночей, рейс Centrum Air, багаж, трансфер, страховка; цена при 2-местном размещении (за двоих — 1 640 $)",
+    "uz": "2027-yil 4–11-yanvar · 7 kecha, Centrum Air reysi, bagaj, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 640 $)",
+    "en": "4–11 Jan 2027 · 7 nights, Centrum Air flight, baggage, transfer, insurance; price per person in a double room (for two — 1 640 $)"
+   },
+   "m": {
+    "ru": "уточняется при бронировании",
+    "uz": "bron qilishda aniqlanadi",
+    "en": "confirmed at booking"
+   },
+   "p": "820 $",
+   "pp": "pp",
+   "dep": "2027-01-04"
+  },
+  {
+   "c": "qatar",
+   "ph": "uae",
+   "fb": "qatar",
+   "hot": 1,
+   "r": {
+    "ru": "Доха",
+    "uz": "Doha",
+    "en": "Doha"
+   },
+   "h": "The Bentley Luxury Hotel & Suites 5★",
+   "d": {
+    "ru": "4–11 января 2027 · 7 ночей, рейс Centrum Air, багаж, трансфер, страховка; цена при 2-местном размещении (за двоих — 2 222 $)",
+    "uz": "2027-yil 4–11-yanvar · 7 kecha, Centrum Air reysi, bagaj, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 222 $)",
+    "en": "4–11 Jan 2027 · 7 nights, Centrum Air flight, baggage, transfer, insurance; price per person in a double room (for two — 2 222 $)"
+   },
+   "m": {
+    "ru": "уточняется при бронировании",
+    "uz": "bron qilishda aniqlanadi",
+    "en": "confirmed at booking"
+   },
+   "p": "1 111 $",
+   "pp": "pp",
+   "dep": "2027-01-04"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Al Khoory Atrium 4★",
+   "d": {
+    "ru": "10–15 января 2027 · 5 ночей, перелёт, трансфер; цена при 2-местном размещении (за двоих — от 1 500 $)",
+    "uz": "2027-yil 10–15-yanvar · 5 kecha, parvoz, transfer; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 500 $ dan)",
+    "en": "10–15 Jan 2027 · 5 nights, flight, transfer; price per person in a double room (for two — from 1 500 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": {
+    "ru": "от 750 $",
+    "uz": "750 $ dan",
+    "en": "from 750 $"
    },
    "pp": "pp",
    "dep": "2027-01-10"
