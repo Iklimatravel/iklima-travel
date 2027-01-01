@@ -2328,6 +2328,381 @@
    },
    "pp": "pp",
    "dep": "2027-01-19"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Royal Grand Sharm 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; 16+; цена с человека при 2-местном размещении (за двоих — 3 525 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; 16+; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 3 525 $)",
+    "en": "7–21 Jan 2027 · 14 nights, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; 16+; price per person in a double room (for two — 3 525 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 763 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Sunrise Arabian Beach 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт Centrum Air из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 4 459 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan Centrum Air parvozi, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 4 459 $)",
+    "en": "7–21 Jan 2027 · 14 nights, Centrum Air flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 4 459 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "2 230 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Charmillion Club Aqua Park 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 2 599 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 2 599 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 599 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 300 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Pickalbatros Golf Beach 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 2 986 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 2 986 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 986 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 493 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Pickalbatros Laguna Vista 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 3 063 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 3 063 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 3 063 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 532 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Naama Bay Hotel & Resort 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 2 803 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 2 803 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 803 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 402 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Xperience Sea Breeze 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 2 914 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 2 914 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 2 914 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "1 457 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Swissôtel Sharm El Sheikh 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 5 296 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 5 296 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 5 296 $)"
+   },
+   "m": {
+    "ru": "ультра всё включено",
+    "uz": "ultra hammasi ichida",
+    "en": "ultra all inclusive"
+   },
+   "p": "2 648 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Pickalbatros Palace 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 3 554 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 3 554 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 3 554 $)"
+   },
+   "m": {
+    "ru": "питание уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals on request"
+   },
+   "p": "1 777 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Reef Oasis Blue Bay 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 3 791 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 3 791 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 3 791 $)"
+   },
+   "m": {
+    "ru": "питание уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals on request"
+   },
+   "p": "1 896 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Steigenberger Alcazar 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 4 536 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 4 536 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 4 536 $)"
+   },
+   "m": {
+    "ru": "AI+",
+    "uz": "AI+",
+    "en": "AI+"
+   },
+   "p": "2 268 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Sunrise White Hills 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 5 925 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 5 925 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 5 925 $)"
+   },
+   "m": {
+    "ru": "Premium AI",
+    "uz": "Premium AI",
+    "en": "Premium AI"
+   },
+   "p": "2 963 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Rixos Sharm El Sheikh 5★ (18+)",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; 18+; цена с человека при 2-местном размещении (за двоих — 6 885 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; 18+; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 6 885 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; 18+; price per person in a double room (for two — 6 885 $)"
+   },
+   "m": {
+    "ru": "ультра всё включено",
+    "uz": "ultra hammasi ichida",
+    "en": "ultra all inclusive"
+   },
+   "p": "3 443 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Rixos Premium Seagate 5★",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; цена с человека при 2-местном размещении (за двоих — 6 952 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 6 952 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; price per person in a double room (for two — 6 952 $)"
+   },
+   "m": {
+    "ru": "ультра всё включено",
+    "uz": "ultra hammasi ichida",
+    "en": "ultra all inclusive"
+   },
+   "p": "3 476 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 0,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-el-Sheyx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "JAZ Elite Palace 5★ (16+)",
+   "d": {
+    "ru": "7–21 января 2027 · 14 ночей, перелёт из Ташкента, багаж 20 кг, трансфер, страховка; 16+; цена с человека при 2-местном размещении (за двоих — 7 581 $)",
+    "uz": "2027-yil 7–21-yanvar · 14 kecha, Toshkentdan parvoz, bagaj 20 kg, transfer, sug‘urta; 16+; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 7 581 $)",
+    "en": "7–21 Jan 2027 · 14 nights, flight from Tashkent, 20 kg baggage, transfer, insurance; 16+; price per person in a double room (for two — 7 581 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "3 791 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
   }
  ]
 }
