@@ -1,9 +1,7 @@
 {
- "time": "2027-01-01 08:17 UTC",
+ "time": "2027-01-01 17:24 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
-  "The Up Phu Quoc 4★",
-  "Wyndham Garden Grandworld Phu Quoc 4★",
   "Gevora Hotel 4★",
   "Mövenpick Hotel Apartments Al Mamzar Dubai 4★",
   "Crystal Paraiso Aqua Collection 5★",
@@ -23,19 +21,21 @@
   "Rixos Bab Al Bahr 5★",
   "Sharm Grand Plaza Resort 5★",
   "Mama Shelter Dubai 5★",
-  "Rixos Sharm El Sheikh",
-  "Rixos Premium Seagate",
-  "Sunrise Arabian Beach Resort",
-  "Sunrise Montemare Resort",
-  "Four Seasons Resort Sharm El Sheikh",
-  "Steigenberger Alcazar",
-  "Pickalbatros Moderna Aqua Park"
+  "Royal Grand Sharm 5★",
+  "Sunrise Arabian Beach 5★",
+  "Charmillion Club Aqua Park 5★",
+  "Pickalbatros Golf Beach 5★",
+  "Pickalbatros Laguna Vista 5★",
+  "Naama Bay Hotel & Resort 5★",
+  "Xperience Sea Breeze 5★",
+  "Swissôtel Sharm El Sheikh 5★",
+  "Pickalbatros Palace 5★"
  ],
  "added": 0,
  "report": [
-  "⚠️ The Up Phu Quoc: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Mövenpick Hotel Apartments Al Mamzar Dubai: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ Wyndham Garden Grandworld Phu Quoc: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ Crystal Paraiso Aqua Collection: ни официального сайта, ни страницы туроператора не найдено",
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)"
  ],
  "errors": [
