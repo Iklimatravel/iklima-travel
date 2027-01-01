@@ -2703,6 +2703,56 @@
    "p": "3 791 $",
    "pp": "pp",
    "dep": "2027-01-07"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Шарм-эль-Шейх",
+    "uz": "Sharm-ash-Shayx",
+    "en": "Sharm El Sheikh"
+   },
+   "h": "Baron Palms Resort 5★",
+   "d": {
+    "ru": "7–14 января 2027 · 7 ночей, перелёт из Ташкента, отель только для взрослых 16+; цена при 2-местном размещении (за двоих — 3 100 $)",
+    "uz": "2027-yil 7–14-yanvar · 7 kecha, Toshkentdan parvoz, mehmonxona faqat kattalar uchun (16+); narx 2 kishilik joylashuvda (ikki kishi uchun — 3 100 $)",
+    "en": "7–14 Jan 2027 · 7 nights, flight from Tashkent, adults-only hotel 16+; price per person in a double room (for two — 3 100 $)"
+   },
+   "m": {
+    "ru": "питание уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals on request"
+   },
+   "p": "1 550 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Wyndham Grand Phu Quoc 5★",
+   "d": {
+    "ru": "10–19 января 2027 · 9 ночей, номер Deluxe, перелёт из Ташкента; цена при 2-местном размещении (за двоих — 5 100 $)",
+    "uz": "2027-yil 10–19-yanvar · 9 kecha, Deluxe xona, Toshkentdan parvoz; narx 2 kishilik joylashuvda (ikki kishi uchun — 5 100 $)",
+    "en": "10–19 Jan 2027 · 9 nights, Deluxe room, flight from Tashkent; price per person in a double room (for two — 5 100 $)"
+   },
+   "m": {
+    "ru": "всё включено",
+    "uz": "hammasi ichida",
+    "en": "all inclusive"
+   },
+   "p": "2 550 $",
+   "pp": "pp",
+   "dep": "2027-01-10"
   }
  ]
 }
