@@ -1,5 +1,5 @@
 {
- "updated": "01.01.2027",
+ "updated": "02.01.2027",
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
@@ -176,60 +176,6 @@
    "p": "1 312 $",
    "pp": "pp",
    "dep": "2027-01-28"
-  },
-  {
-   "c": "turkey",
-   "ph": "turkey",
-   "fb": "turkey",
-   "hot": 1,
-   "r": {
-    "ru": "Стамбул · Каппадокия · Анталья",
-    "uz": "Istanbul · Kappadokiya · Antalya",
-    "en": "Istanbul · Cappadocia · Antalya"
-   },
-   "h": "Экскурсионный тур 3 в 1",
-   "d": {
-    "ru": "3–9 января 2027 · 6 ночей, перелёт, экскурсии, трансфер, страховка; цена с человека (за двоих — 1 230 $), гид 250 $ с человека",
-    "uz": "2027-yil 3–9-yanvar · 6 kecha, parvoz, ekskursiyalar, transfer, sug‘urta; narx bir kishi uchun (ikki kishiga — 1 230 $), gid har bir kishiga 250 $",
-    "en": "3–9 Jan 2027 · 6 nights, flight, excursions, transfer, insurance; price per person (for two — 1 230 $), guide 250 $ per person"
-   },
-   "m": {
-    "ru": "2-разовое питание",
-    "uz": "2 mahal ovqatlanish",
-    "en": "half board (2 meals a day)"
-   },
-   "p": {
-    "ru": "615 $ + 250 $ услуги гида",
-    "uz": "615 $ + 250 $ gid xizmati",
-    "en": "615 $ + 250 $ guide fee"
-   },
-   "pp": "pp",
-   "dep": "2027-01-03"
-  },
-  {
-   "c": "turkey",
-   "ph": "turkey",
-   "fb": "turkey",
-   "hot": 1,
-   "r": {
-    "ru": "Стамбул + Анталья",
-    "uz": "Istanbul + Antalya",
-    "en": "Istanbul + Antalya"
-   },
-   "h": "Pullman Istanbul + Porto Bello Hotel Resort",
-   "d": {
-    "ru": "3–10 января 2027 · 7 ночей: Стамбул 2 + Анталья 5, перелёт Turkish Airlines (за двоих — 2 370 $)",
-    "uz": "2027-yil 3–10-yanvar · 7 kecha: Istanbul 2 + Antalya 5, Turkish Airlines parvozi (ikki kishi uchun — 2 370 $)",
-    "en": "3–10 Jan 2027 · 7 nights: Istanbul 2 + Antalya 5, Turkish Airlines flight (for two — 2 370 $)"
-   },
-   "m": {
-    "ru": "Стамбул — завтраки, Анталья — всё включено",
-    "uz": "Istanbul — nonushta, Antalya — hammasi ichida",
-    "en": "Istanbul — breakfast, Antalya — all inclusive"
-   },
-   "p": "1 185 $",
-   "pp": "pp",
-   "dep": "2027-01-03"
   },
   {
    "c": "maldives",
@@ -2143,31 +2089,6 @@
    "dep": "2027-01-10"
   },
   {
-   "c": "jordan",
-   "ph": "jordan",
-   "fb": "jordan",
-   "hot": 1,
-   "r": {
-    "ru": "Амман · Мёртвое море · Вади Рам · Акаба · Петра",
-    "uz": "Amman · O‘lik dengiz · Wadi Rum · Aqaba · Petra",
-    "en": "Amman · Dead Sea · Wadi Rum · Aqaba · Petra"
-   },
-   "h": "Экскурсионный тур, отели 3★",
-   "d": {
-    "ru": "3–9 января 2027 · 6 ночей, перелёт, трансфер, виза, экскурсии, гид, страховка; цена при 2-местном размещении (за двоих — 2 620 $); отели 4★ — 1 355 $, 5★ — 1 590 $ с человека",
-    "uz": "2027-yil 3–9-yanvar · 6 kecha, parvoz, transfer, viza, ekskursiyalar, gid, sug‘urta; narx 2 kishilik joylashuvda (ikki kishiga — 2 620 $); 4★ mehmonxonalar — 1 355 $, 5★ — 1 590 $ bir kishi uchun",
-    "en": "3–9 Jan 2027 · 6 nights, flight, transfer, visa, excursions, guide, insurance; price per person in a double room (for two — 2 620 $); 4★ hotels — 1 355 $, 5★ — 1 590 $ per person"
-   },
-   "m": {
-    "ru": "2-разовое питание",
-    "uz": "2 mahal ovqatlanish",
-    "en": "2 meals a day"
-   },
-   "p": "1 310 $",
-   "pp": "pp",
-   "dep": "2027-01-03"
-  },
-  {
    "c": "uae",
    "ph": "rak",
    "fb": "uae",
@@ -2753,6 +2674,81 @@
    "p": "2 550 $",
    "pp": "pp",
    "dep": "2027-01-10"
+  },
+  {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Китай: Пекин + Шанхай",
+    "uz": "Xitoy: Pekin + Shanxay",
+    "en": "China: Beijing + Shanghai"
+   },
+   "h": "Отели 4★ · скоростной поезд",
+   "d": {
+    "ru": "4–10 января 2027 · 6 ночей, перелёт, трансферы, скоростной поезд Пекин – Шанхай; цена при 2-местном размещении (за двоих — 2 892 $)",
+    "uz": "2027-yil 4–10-yanvar · 6 kecha, parvoz, transferlar, Pekin – Shanxay tezyurar poyezdi; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 892 $)",
+    "en": "4–10 Jan 2027 · 6 nights, flight, transfers, Beijing – Shanghai high-speed train; price per person in a double room (for two — 2 892 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 446 $",
+   "pp": "pp",
+   "dep": "2027-01-04"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "Tahiti Central Hotel 3★",
+   "d": {
+    "ru": "С 5 января 2027 · 11+1 ночь, перелёт Uzbekistan Airways; цена при 2-местном размещении (за двоих — 3 019 $)",
+    "uz": "2027-yil 5-yanvardan · 11+1 kecha, Uzbekistan Airways parvozi; narx 2 kishilik joylashuvda (ikki kishi uchun — 3 019 $)",
+    "en": "From 5 Jan 2027 · 11+1 nights, Uzbekistan Airways flight; price per person in a double room (for two — 3 019 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 510 $",
+   "pp": "pp",
+   "dep": "2027-01-05"
+  },
+  {
+   "c": "malaysia",
+   "ph": "malaysia",
+   "fb": "malaysia",
+   "hot": 1,
+   "r": {
+    "ru": "Лангкави",
+    "uz": "Langkavi",
+    "en": "Langkawi"
+   },
+   "h": "Langkasuka Hotel 3★",
+   "d": {
+    "ru": "С 30 января 2027 · 6+1 ночь, прямой рейс Malaysia Airlines; цена при 2-местном размещении (за двоих — 1 800 $)",
+    "uz": "2027-yil 30-yanvardan · 6+1 kecha, Malaysia Airlines to‘g‘ridan-to‘g‘ri reysi; narx 2 kishilik joylashuvda (ikki kishi uchun — 1 800 $)",
+    "en": "From 30 Jan 2027 · 6+1 nights, direct Malaysia Airlines flight; price per person in a double room (for two — 1 800 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "900 $",
+   "pp": "pp",
+   "dep": "2027-01-30"
   }
  ]
 }
