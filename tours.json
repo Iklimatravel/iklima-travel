@@ -2241,6 +2241,93 @@
    "p": "965 $",
    "pp": "pp",
    "dep": "2027-01-06"
+  },
+  {
+   "c": "maldives",
+   "ph": "maldives",
+   "fb": "maldives",
+   "hot": 1,
+   "r": {
+    "ru": "Мальдивы",
+    "uz": "Maldiv orollari",
+    "en": "Maldives"
+   },
+   "h": "Горящий тур из Ташкента",
+   "d": {
+    "ru": "12–19 января 2027 · 7 ночей, вылет из Ташкента; цена с человека при 2-местном размещении (за двоих — от 2 282 $)",
+    "uz": "2027-yil 12–19-yanvar · 7 kecha, Toshkentdan uchish; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 2 282 $ dan)",
+    "en": "12–19 Jan 2027 · 7 nights, departure from Tashkent; price per person in a double room (for two — from 2 282 $)"
+   },
+   "m": {
+    "ru": "питание уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals on request"
+   },
+   "p": {
+    "ru": "от 1 141 $",
+    "uz": "1 141 $ dan",
+    "en": "from 1 141 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-12"
+  },
+  {
+   "c": "uae",
+   "ph": "uae",
+   "fb": "uae",
+   "hot": 1,
+   "r": {
+    "ru": "Дубай",
+    "uz": "Dubay",
+    "en": "Dubai"
+   },
+   "h": "Перелёт Fly Dubai из Ташкента",
+   "d": {
+    "ru": "13–20 января 2027 · 7 ночей, перелёт Fly Dubai из Ташкента; цена с человека при 2-местном размещении (за двоих — от 1 336 $)",
+    "uz": "2027-yil 13–20-yanvar · 7 kecha, Toshkentdan Fly Dubai parvozi; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 1 336 $ dan)",
+    "en": "13–20 Jan 2027 · 7 nights, Fly Dubai flight from Tashkent; price per person in a double room (for two — from 1 336 $)"
+   },
+   "m": {
+    "ru": "питание уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals on request"
+   },
+   "p": {
+    "ru": "от 668 $",
+    "uz": "668 $ dan",
+    "en": "from 668 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-13"
+  },
+  {
+   "c": "egypt",
+   "ph": "egypt",
+   "fb": "egypt",
+   "hot": 1,
+   "r": {
+    "ru": "Египет",
+    "uz": "Misr",
+    "en": "Egypt"
+   },
+   "h": "Горящий тур из Ташкента",
+   "d": {
+    "ru": "19–26 января 2027 · 7 ночей, вылет из Ташкента; цена с человека при 2-местном размещении (за двоих — от 1 598 $)",
+    "uz": "2027-yil 19–26-yanvar · 7 kecha, Toshkentdan uchish; narx 2 kishilik joylashuvda 1 kishiga (ikki kishi uchun — 1 598 $ dan)",
+    "en": "19–26 Jan 2027 · 7 nights, departure from Tashkent; price per person in a double room (for two — from 1 598 $)"
+   },
+   "m": {
+    "ru": "питание уточняйте у менеджера",
+    "uz": "ovqatlanish — menejerdan aniqlang",
+    "en": "meals on request"
+   },
+   "p": {
+    "ru": "от 799 $",
+    "uz": "799 $ dan",
+    "en": "from 799 $"
+   },
+   "pp": "pp",
+   "dep": "2027-01-19"
   }
  ]
 }
