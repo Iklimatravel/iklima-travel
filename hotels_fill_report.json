@@ -1,10 +1,8 @@
 {
- "time": "2027-01-02 02:00 UTC",
+ "time": "2027-01-02 12:13 UTC",
  "model": "gemini-2.5-flash",
  "todo": [
   "Gevora Hotel 4★",
-  "Sheraton Sharjah Beach Resort & Spa 5★",
-  "Hampton by Hilton Marjan Island 4★",
   "The Westin Turtle Bay Resort & Spa 5★",
   "MD Hotel by Gewan 4★",
   "Muong Thanh Luxury Vien Trieu 5★",
@@ -29,13 +27,15 @@
   "Xperience Sea Breeze 5★",
   "Swissôtel Sharm El Sheikh 5★",
   "Pickalbatros Palace 5★",
-  "Reef Oasis Blue Bay 5★"
+  "Reef Oasis Blue Bay 5★",
+  "Steigenberger Alcazar 5★",
+  "Sunrise White Hills 5★"
  ],
  "added": 0,
  "report": [
   "⏸ лимит Gemini на сегодня исчерпан — продолжу завтра (у всех бесплатных моделей исчерпан лимит)",
-  "⚠️ Hampton by Hilton Marjan Island: ни официального сайта, ни страницы туроператора не найдено",
-  "⚠️ Sheraton Sharjah Beach Resort & Spa: ни официального сайта, ни страницы туроператора не найдено"
+  "⚠️ MD Hotel by Gewan: ни официального сайта, ни страницы туроператора не найдено",
+  "⚠️ The Westin Turtle Bay Resort & Spa: ни официального сайта, ни страницы туроператора не найдено"
  ],
  "errors": [
   "404 gemini-2.5-flash: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
