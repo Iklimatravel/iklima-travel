@@ -3,6 +3,77 @@
  "note": "Туры на сайте. c: uae|egypt|maldives|turkey|thai|vietnam|bali|azer|cruise; ph: фото (uae,rak,egypt,maldives,turkey,thai,vietnam,bali,cruise,baku); hot:1 горящий/0 раннее; pp: fam (за семью 2+2) или pp (с человека)",
  "tours": [
   {
+   "c": "china",
+   "ph": "vietnam",
+   "fb": "china",
+   "hot": 1,
+   "r": {
+    "ru": "Хайнань, Санья",
+    "uz": "Xaynan, Sanya",
+    "en": "Hainan, Sanya"
+   },
+   "h": "Mangrove Tree Resort World Sanya Bay 5★",
+   "d": {
+    "ru": "7–14 января 2027 · 7 ночей, перелёт, трансфер, страховка; цена при 2-местном размещении (за двоих — 2 900 $)",
+    "uz": "2027-yil 7–14-yanvar · 7 kecha, parvoz, transfer, sug‘urta; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 900 $)",
+    "en": "7–14 Jan 2027 · 7 nights, flight, transfer, insurance; price per person in a double room (for two — 2 900 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 450 $",
+   "pp": "pp",
+   "dep": "2027-01-07"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 1,
+   "r": {
+    "ru": "Фукуок",
+    "uz": "Fukuok",
+    "en": "Phu Quoc"
+   },
+   "h": "SK Boutique Hotel 3★",
+   "d": {
+    "ru": "6–13 января 2027 · 7 ночей, перелёт из Ташкента; цена с человека для семьи 2 взрослых + 1 ребёнок (за семью — 3 450 $)",
+    "uz": "2027-yil 6–13-yanvar · 7 kecha, Toshkentdan parvoz; 2 kattalar + 1 bola oilasi uchun 1 kishiga narx (oila uchun — 3 450 $)",
+    "en": "6–13 Jan 2027 · 7 nights, flight from Tashkent; price per person for a family of 2 adults + 1 child (for the family — 3 450 $)"
+   },
+   "m": {
+    "ru": "завтраки",
+    "uz": "nonushta",
+    "en": "breakfast"
+   },
+   "p": "1 150 $",
+   "pp": "pp",
+   "dep": "2027-01-06"
+  },
+  {
+   "c": "vietnam",
+   "ph": "vietnam",
+   "fb": "vietnam",
+   "hot": 0,
+   "r": {
+    "ru": "Камрань (Нячанг)",
+    "uz": "Kamran (Nyachang)",
+    "en": "Cam Ranh (Nha Trang)"
+   },
+   "h": "Swandor Hotels & Resorts Cam Ranh 5★",
+   "d": {
+    "ru": "30 марта – 6 апреля 2027 · 7 ночей; цена при 2-местном размещении (за двоих — 2 978 $)",
+    "uz": "2027-yil 30-mart – 6-aprel · 7 kecha; narx 2 kishilik joylashuvda (ikki kishi uchun — 2 978 $)",
+    "en": "30 Mar – 6 Apr 2027 · 7 nights; price per person in a double room (for two — 2 978 $)"
+   },
+   "m": "Ultra All Inclusive",
+   "p": "1 489 $",
+   "pp": "pp",
+   "dep": "2027-03-30"
+  },
+  {
    "c": "qatar",
    "ph": "uae",
    "fb": "uae",
